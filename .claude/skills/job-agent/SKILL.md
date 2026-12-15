@@ -234,14 +234,16 @@ are none, skip this section silently - `jobs/page.json` says `"mail": "off"` and
 1. Search read-only for mail from the last 14 days from or about the companies in the tracker
    that are past "Ready to send", plus common application-system senders (Workday, Greenhouse,
    Lever, Workable, SuccessFactors, Teamtailor, HireVue, SHL, Pymetrics, TestGorilla).
-2. Write what you found to a file as the mail watcher expects (see the top of
-   `scripts/mailwatch.py`), then:
+2. Write what you found to a JSON file - a list, one object per mail, with `id`, `from`,
+   `subject`, `date` and `body` (plain text; a snippet will do if that is all there is) - then:
 
    ```bash
    python3 scripts/mailwatch.py <messages.json>            # look first
    python3 scripts/mailwatch.py <messages.json> --apply    # then record
    ```
 
+   Lines that start `Look -` are mails it would not decide on. Pass each to him in a short
+   alert or in the day's summary; never decide them for it.
 3. It updates the tracker: a reply, a test with its deadline, an interview with its time, an
    offer, a no. It only ever moves an application forward, and anything it is unsure of it
    reports for him to look at instead of deciding.

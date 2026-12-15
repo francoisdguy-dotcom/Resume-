@@ -811,7 +811,7 @@ _COND = re.compile(
     r"(?:candidates|applicants|anyone|people)\s+who|"
     r"(?:successful|shortlisted|selected|suitable|unsuccessful)\s+(?:candidates|applicants)|"
     r"only\s+(?:successful|shortlisted)|(?:does|do|did)\s+not\s+mean|typically|usually|normally|generally|"
-    r"were\s+to)\b", re.I)
+    r"were\s+to|otherwise|please\s+consider|presum\w+|take\s+it\s+that|treat\s+(?:this|your))\b", re.I)
 _COND_POST = re.compile(
     r"[^.!?\n]{0,80}\b(?:if\s+(?:you|we|your)\b(?!\s+(?:have\s+any|need|require|would\s+like|wish|prefer|"
     r"are\s+unable|cannot|are\s+still|remain|can\s+not|have\s+questions))|unless\b|should\s+you\s+be\b)", re.I)
@@ -820,6 +820,15 @@ _CLAUSE = re.compile(r"[,;:]|\bbut\b|\bhowever\b|\band\b|\bso\b", re.I)
 _GENERIC = re.compile(r"\b(?:candidates|applicants)\b", re.I)
 _UNTIL = re.compile(r"\b(?:until|till|once|when|after|before|as\s+soon\s+as)\b", re.I)
 _REJECT_POST = re.compile(r"[^.!?\n]{0,60}\b(?:until|unless|without|yet)\b", re.I)
+_FIXABLE = re.compile(
+    r"\b(?:incomplete|missing|upload|re-?submit|resend|provide\s+(?:us\s+with\s+)?(?:your|proof|evidence)|"
+    r"in\s+order\s+to\s+(?:proceed|continue|progress)|log\s?in\s+(?:and|to)\s+complete|"
+    r"please\s+(?:send|supply|attach)\s+(?:us\s+)?(?:your|a|an|the|proof|evidence))\b", re.I)
+
+
+def _not_fixable(text: str, m: re.Match) -> bool:
+    """A "no" followed by what he must send to fix it is not a no."""
+    return not _FIXABLE.search(text[max(0, m.start() - 120):m.end() + 220])
 
 
 def _around(text: str, start: int, end: int, back: int = 240, fwd: int = 200) -> tuple[str, str]:
@@ -885,6 +894,14 @@ def _near(text: str, spans: Iterable[tuple[int, int]], pattern: re.Pattern, back
     return any(pattern.search(text[max(0, s - back):e + fwd]) for s, e in spans)
 
 
+def _same_sentence(text: str, spans: Iterable[tuple[int, int]], pattern: re.Pattern) -> bool:
+    for s, e in spans:
+        pre, post = _around(text, s, e)
+        if pattern.search(pre + text[s:e] + post):
+            return True
+    return False
+
+
 # -- a stage already behind him is not an invitation to it
 
 _PAST_STAGE = _rx(
@@ -913,7 +930,8 @@ _THEY_WILL = re.compile(
 _REJECT_NEG = _rx(   # carry their own "not"
     r"\bnot\s+(?:to\s+)?(?:be\s+|been\s+)?(?:able\s+to\s+)?(?:progress\w*|proceed\w*|mov\w+|tak\w+|pursu\w+|"
     r"continu\w+|advanc\w+|carry\w*)\s+(?:forward\s+|ahead\s+|on\s+)?(?:with\s+)?"
-    r"(?:your\s+(?:application|candidacy|candidature)|you\s+(?:any\s+)?(?:forward|further|to\s+the\s+next))",
+    r"(?:your\s+(?:application|candidacy|candidature)|"
+    r"you\s+(?:any\s+)?(?:forward|further|to\s+the\s+next\s+(?:stage|round|step|phase)))",
     r"\bunable\s+to\s+(?:progress|proceed\s+with|take|move\s+forward\s+with|advance|pursue|continue\s+with|consider)\s+"
     r"your\s+(?:application|candidacy|candidature)",
     r"\bnot\s+(?:been\s+)?successful\s+(?:on\s+this\s+occasion|this\s+time|at\s+this\s+(?:time|stage)|"
@@ -951,6 +969,14 @@ _SOFT_NO = _rx(
     r"\b(?:position|role|vacancy)\s+(?:has\s+been|is|has\s+now\s+been)\s+(?:closed|withdrawn|cancelled|on\s+hold|put\s+on\s+hold)\b",
     r"\bunable\s+to\s+offer\s+you\b", r"\bfuture\s+(?:vacancies|opportunities|openings|roles)\b",
 )
+_DECISION = _rx(
+    r"\bdifferent\s+direction\b", r"\bnot\s+(?:the|a|an)\s+(?:right\s+|good\s+|suitable\s+|strong\s+)?(?:fit|match)\b",
+    r"\bdecided\s+(?:to|not|that|against)\b", r"\bother\s+(?:candidates|applicants)\b", r"\bmore\s+closely\b",
+    r"\bstronger\s+(?:pool|field|candidates|applicants)\b", r"\bdifficult\s+decision\b", r"\bbest\s+of\s+luck\b",
+    r"\bgood\s+luck\s+(?:in|with)\s+your\s+(?:search|future|career)\b",
+    r"\bnot\s+(?:be\s+)?(?:moving|proceeding|progressing|taking|going)\b", r"\bat\s+this\s+time\b",
+    r"\bnot\s+(?:been\s+)?successful\b", r"\bunsuccessful\b", r"\bdeclin\w+\b", r"\bno\s+longer\b",
+)
 _UNFORTUNATELY = re.compile(r"\bunfortunately\b|\bsadly\b|\bregrettably\b|\bsorry\s+to\b|\bbad\s+news\b", re.I)
 
 # -- offer: explicit wording only
@@ -958,8 +984,7 @@ _UNFORTUNATELY = re.compile(r"\bunfortunately\b|\bsadly\b|\bregrettably\b|\bsorr
 _OFFER_DIRECT = _rx(
     r"\b(?:pleased|delighted|happy|thrilled|excited|glad|proud)\s+to\s+(?:be\s+able\s+to\s+)?(?:formally\s+|now\s+)?offer\s+you\b",
     r"\b(?:would|will)\s+like\s+to\s+(?:formally\s+)?offer\s+you\b",
-    r"\bwe\s+are\s+(?:formally\s+|now\s+)?offering\s+you\b",
-    r"\b(?:i|we)\s+(?:can\s+)?(?:now\s+)?(?:formally\s+)?offer\s+you\b",
+    r"\bwe\s+are\s+(?:formally\s+|now\s+)?offering\s+you\s+(?=the\b)",
 )
 _OFFER_OBJECT = re.compile(
     r"\b(?:position|role|job|post|employment|place\s+on|internship|placement|contract|traineeship|apprenticeship|"
@@ -969,16 +994,19 @@ _OFFER_NOT_OBJECT = re.compile(
     r"conversation|tour|visit|adjustments?|support|help|advice|guidance|session|day|event|webinar|stage|round|"
     r"discount|trial|alternative|another)\b", re.I)
 _OFFER_NOUN = _rx(
-    r"\boffer\s+of\s+(?:employment|a\s+(?:position|role|job|place))\b",
+    r"\boffer\s+of\s+(?:employment|(?:a|the)\s+(?:position|role|job))\b",
     r"\b(?:formal|conditional|unconditional|verbal|written|contingent)\s+offer\b", r"\boffer\s+letter\b",
     r"\b(?:job|employment)\s+offer\b",
     r"\b(?:make|making|made|extend|extending|extended)\s+(?:you\s+|to\s+you\s+)?an?\s+(?:formal\s+|conditional\s+)?offer\b",
-    r"\b(?:accept|accepting|sign|signing|decline)\s+(?:the|this|our|your)\s+offer\b", r"\byour\s+offer\b",
+    r"\b(?:accept|accepting|sign|signing|decline)\s+(?:the|this|our|your)\s+offer\b",
+    r"\byour\s+offer\b(?!\s+(?:to\b|for\s+help|of\s+(?!employment|(?:a|the)\s+(?:position|role|job)\b)))",
 )
 _OFFER_AFFIRM = re.compile(
     r"\b(?:pleased|delighted|happy|thrilled|excited|glad|congratulations|attached|enclosed|please\s+find|herewith|"
     r"confirm\w*|accept\w*|sign\w*|we\s+are\s+making|we\s+have\s+made|would\s+like\s+to\s+(?:make|extend))\b", re.I)
-_OFFER_GUARD = re.compile(r"\b(?:any|before|prior\s+to|once|when|where|until|unless)\b", re.I)
+_OFFER_GUARD = re.compile(
+    r"\b(?:any|before|prior\s+to|once|when|where|until|unless|successful\s+(?:candidates?|applicants?)|candidates|"
+    r"applicants|typically|usually|normally)\b", re.I)
 
 
 def _offer_object(text: str, m: re.Match) -> bool:
@@ -992,7 +1020,9 @@ def _offer_object(text: str, m: re.Match) -> bool:
 
 def _offer_affirmed(text: str, m: re.Match) -> bool:
     pre, post = _around(text, m.start(), m.end())
-    return bool(_OFFER_AFFIRM.search(pre + " " + m.group(0) + " " + post))
+    # The warm word has to be outside the phrase itself: "asked to accept the offer" affirms nothing.
+    clause = re.split(r"\band\b|\bbut\b|[,;:]", post[:60], maxsplit=1)[0]
+    return bool(_OFFER_AFFIRM.search(pre + " | " + post)) and not _OFFER_NOT_OBJECT.search(clause)
 
 
 # -- tests
@@ -1022,29 +1052,37 @@ _TEST_TOPIC = _rx(
     r"\bassessment\s+(?:link|invitation|invite|platform|portal)\b", r"\byour\s+(?:\w+\s+)?(?:assessments?|tests?)\b",
     r"\btake[- ]home\s+(?:task|test|exercise|assignment)\b",
 )
-_EV_TEST = re.compile(
+_EV_TEST = re.compile(      # may sit a sentence away
     r"\b(?:invite\s+you|inviting\s+you|you\s+(?:are|have\s+been)\s+invited|"
-    r"please\s+(?:complete|take|sit|click|use|log|follow|find|ensure|make\s+sure|note|access|start)|"
-    r"click\s+(?:here|the|on|below)|link\s+(?:below|above|to)|the\s+link|log\s?in|deadline|within\s+\d|"
-    r"next\s+(?:step|stage)|would\s+like\s+you\s+to|you\s+(?:will\s+)?(?:need|have|must|should)\s+to\s+(?:complete|take|sit)|"
-    r"you\s+(?:are|will\s+be)\s+(?:required|asked)\s+to|has\s+been\s+(?:sent|assigned|issued)|"
+    r"please\s+(?:complete|take|sit|access|start|begin|record|submit|log\s?in)|"
+    r"would\s+like\s+you\s+to|you\s+(?:will\s+)?(?:need|have|must|should)\s+to\s+(?:complete|take|sit)|"
+    r"you\s+are\s+(?:required|asked)\s+to|has\s+been\s+(?:sent|assigned|issued))\b", re.I)
+_EV_TEST_SAME = re.compile(  # only counts in the same sentence
+    r"\b(?:click\s+(?:here|the|on|below)|link|log\s?in|deadline|within\s+\d|next\s+(?:step|stage)|"
     r"is\s+(?:now\s+)?(?:available|ready|open|waiting)|reminder|you\s+have\s+\d|expires?|due\s+(?:by|on))\b", re.I)
 
 # -- interviews
 
 _CENTRE = _rx(r"\bassessment\s+(?:centre|center|day)\b", r"\bselection\s+day\b", r"\bsuperday\b")
+_NOT_A_STAGE = r"(?!\s+(?:skills|tips|techniques|workshop|webinar|training|preparation|prep|guide|coaching|practice|scheduler|coordinator)\b)"
 _STAGE = (r"(?:interview|assessment\s+(?:centre|center|day)|phone\s+screen|screening\s+call|call|chat|conversation|"
-          r"discussion|meeting)")
+          r"discussion|meeting)\b" + _NOT_A_STAGE)
+_NOT_A_TASK = r"(?!(?:complete|take|sit|submit|fill|record|watch|read|apply|register|download|view|visit|follow|start|begin)\b)"
+_WD_FULL_EARLY = "monday|tuesday|wednesday|thursday|friday|saturday|sunday"
 _INTERVIEW_DIRECT = _rx(
     r"\b(?:invite\s+you|inviting\s+you|you\s+(?:are|have\s+been|are\s+being)\s+invited|invitation)\s+(?:to|for)\s+"
     r"(?:attend\s+|join\s+(?:us\s+)?(?:for\s+|at\s+)?|take\s+part\s+in\s+|participate\s+in\s+)?"
-    r"(?:an?\s+|the\s+|our\s+|your\s+)?(?:\w+[\s-]+){0,4}?" + _STAGE + r"\b",
-    r"\b(?:your|the)\s+(?:\w+[\s-]+){0,3}?interview\s+(?:with\s+[^.!?\n]{0,40}?\s+)?"
+    r"(?:an?\s+|the\s+|our\s+|your\s+)?" + _NOT_A_TASK + r"(?:\w+[\s-]+){0,4}?" + _STAGE,
+    r"\byour\s+(?:\w+[\s-]+){0,3}?interview\s+(?:with\s+[^.!?\n]{0,40}?\s+)?"
     r"(?:is|has\s+been|will\s+be|will\s+take\s+place|takes\s+place)\s+(?:now\s+)?"
-    r"(?:scheduled|confirmed|booked|arranged|set|held|conducted|taking\s+place|on|at|via|by|over|with)\b",
+    r"(?:scheduled|confirmed|booked|arranged|set|held|conducted|taking\s+place|on|at|via|by|over|with|tomorrow|"
+    r"today|this|next|" + _WD_FULL_EARLY + r")\b",
+    r"\bthe\s+(?:\w+[\s-]+){0,2}?interview\s+(?:is|has\s+been|will\s+be|will\s+take\s+place|takes\s+place)\s+"
+    r"(?:now\s+)?(?:scheduled|confirmed|booked|arranged|(?:held\s+|taking\s+place\s+)?on\s+(?:the\s+)?"
+    r"(?:\d|mon|tue|wed|thu|fri|sat|sun))",
     r"\binterview\s+(?:confirmation|invitation|invite|booking|arrangements?|details\s+(?:are|below|as\s+follows))\b",
     r"\bconfirm\w*\s+(?:of\s+)?your\s+(?:\w+[\s-]+){0,2}?interview\b", r"\binvitation\s+to\s+interview\b",
-    r"\byour\s+(?:\w+[\s-]+){0,2}?interview\s+(?:on|at|tomorrow|today|this|next)\b",
+    r"\byour\s+(?:\w+[\s-]+){0,2}?interview\s+(?:on\b|tomorrow\b|today\b|this\b|next\b|at\s+\d)",
     r"\bdetails\s+(?:of|for)\s+your\s+(?:\w+[\s-]+){0,2}?interview\b",
     r"\b(?:schedule|book|arrange|set\s+up|organi[sz]e)\s+(?:an?|your|the)\s+(?:\w+[\s-]+){0,3}?"
     r"(?:interview|phone\s+screen|screening\s+call|call|chat|conversation|slot|time\s+to\s+(?:speak|talk|chat|meet))\b",
@@ -1061,14 +1099,15 @@ _HARD_STAGE = re.compile(r"interview|assessment|phone\s+screen|screening", re.I)
 _INTERVIEW_TOPIC = _rx(
     r"\b(?:phone|telephone|video|teams|zoom|face[- ]to[- ]face|in[- ]person|first[- ]round|second[- ]round|"
     r"final[- ]round|first|second|final|initial|panel|technical|competency|virtual|1st|2nd)\s+"
-    r"(?:stage\s+|round\s+)?interview\b",
+    r"(?:stage\s+|round\s+)?interview\b" + _NOT_A_STAGE,
     r"\bphone\s+screen\b", r"\bscreening\s+call\b", r"\b(?:introductory|intro|initial|exploratory)\s+(?:call|chat|conversation)\b",
 )
 _EV_INTERVIEW = re.compile(
     r"\b(?:invite\s+you|inviting\s+you|you\s+(?:are|have\s+been)\s+invited|"
     r"(?:would|will)\s+like\s+to\s+(?:meet|speak|talk|chat|interview|arrange|schedule|set\s+up|organi[sz]e|book|have\s+a|invite)|"
     r"are\s+you\s+(?:available|free|able)|"
-    r"please\s+(?:confirm|let|book|choose|select|pick|join|attend|arrive|bring|use|click|reply)|"
+    r"please\s+(?:book|choose|select|pick|join|attend|arrive|bring)|"
+    r"please\s+confirm\s+(?:that\s+)?(?:you\s+(?:can|are\s+able\s+to|will)|your\s+(?:attendance|availability))|"
     r"look(?:ing)?\s+forward\s+to\s+(?:meeting|speaking|seeing|talking|interviewing)|calendar\s+invit\w+|dial[- ]in|"
     r"meeting\s+link|joining\s+(?:link|instructions|details)|has\s+been\s+(?:scheduled|booked|confirmed|arranged)|"
     r"is\s+(?:scheduled|booked|confirmed|arranged)\s+for|will\s+take\s+place|will\s+be\s+held)\b", re.I)
@@ -1108,7 +1147,7 @@ _VIDEO = re.compile(r"\bvideo\b|\bteams\b|\bzoom\b|\bgoogle\s+meet\b|\bwebex\b",
 
 _ACK = _rx(
     r"\b(?:received|receipt\s+of|got)\s+your\s+(?:job\s+)?(?:application|cv|resume|submission)\b",
-    r"\bthank(?:s|\s+you)\s+(?:\w+\s+){0,2}?for\s+(?:your\s+(?:recent\s+)?(?:application|interest\s+in|submission)|"
+    r"\bthank(?:s|\s+you)\s+(?:\w+\s+){0,2}?for\s+(?:your\s+(?:recent\s+)?(?:application|submission)|"
     r"applying|taking\s+the\s+time\s+to\s+apply|submitting\s+your\s+(?:application|cv))\b",
     r"\byour\s+application\b[^.!?\n]{0,60}?\b(?:has\s+been|was|is\s+now|has\s+now\s+been)\s+(?:successfully\s+)?"
     r"(?:received|submitted|sent|registered|logged)\b",
@@ -1137,6 +1176,7 @@ class _Sig:
     test: bool = False
     ack: bool = False
     soft_no: int = 0
+    decision: bool = False
     unfortunately: bool = False
     weak_offer: bool = False
     weak_interview: bool = False
@@ -1169,12 +1209,15 @@ def _signals(text: str, platform: bool = False) -> _Sig:
         return sig
 
     # Rejection and offer are read from the text as written.
-    hits_a, _ = _scan(_REJECT_NEG, text, neg=False, post_guard=_REJECT_POST)
-    hits_b, _ = _scan(_REJECT_POS, text, post_guard=_REJECT_POST)
+    hits_a, _ = _scan(_REJECT_NEG, text, neg=False, post_guard=_REJECT_POST, accept=_not_fixable)
+    hits_b, _ = _scan(_REJECT_POS, text, post_guard=_REJECT_POST, accept=_not_fixable)
     hits_c, _ = _scan(_REJECT_FILLED, text, extra=_UNTIL)
     sig.reject = bool(hits_a or hits_b or hits_c)
+    if not sig.reject and (_scan(_REJECT_NEG, text, neg=False)[0] or _scan(_REJECT_POS, text)[0]):
+        sig.soft_no += 1    # a "no" with strings attached: his to read
     sig.soft_no = sum(1 for p in _SOFT_NO if _scan((p,), text, neg=False)[0])
     sig.unfortunately = bool(_UNFORTUNATELY.search(text))
+    sig.decision = any(_scan((p,), text, neg=False)[0] for p in _DECISION)
 
     direct, _ = _scan(_OFFER_DIRECT, text, accept=_offer_object)
     nouns, _ = _scan(_OFFER_NOUN, text, extra=_OFFER_GUARD)
@@ -1203,7 +1246,7 @@ def _signals(text: str, platform: bool = False) -> _Sig:
     topics, _ = _scan(_INTERVIEW_TOPIC, work_i, generic=True)
     topics = topics + centre
     sig.centre = bool(centre)
-    evidenced = bool(topics) and _near(work_i, topics, _EV_INTERVIEW)
+    evidenced = bool(topics) and _same_sentence(work_i, topics, _EV_INTERVIEW)
     sig.interview = bool(direct_i) or evidenced
     sig.call_only = sig.call_only and not evidenced
     sig.weak_interview = not sig.interview and (bool(topics) or bool(_GOOD_NEWS.search(work_i)))
@@ -1215,7 +1258,7 @@ def _signals(text: str, platform: bool = False) -> _Sig:
     topic_t, _ = _scan(_TEST_TOPIC, work_t)
     test_spans = ondemand + do + topic_t
     if test_spans:
-        if platform or _near(work_t, test_spans, _EV_TEST):
+        if platform or _near(work_t, test_spans, _EV_TEST) or _same_sentence(work_t, test_spans, _EV_TEST_SAME):
             sig.test = True
         else:
             sig.weak_test = True
@@ -1272,7 +1315,8 @@ def _judge(text: str, subject: str, rd: _Read) -> _Verdict:
         if _ACCOUNT.search(text) and not sig.ack:
             v.kind, v.confidence, v.flags = "unrelated", "high", {"account"}
             return v
-        if marketing >= 1 and not sig.ack and not sig.soft_no and not sig.reschedule and not sig.cancelled:
+        if marketing >= 1 and not sig.ack and not sig.soft_no and not sig.decision and not sig.reschedule \
+                and not sig.cancelled:
             v.kind, v.confidence, v.flags = "unrelated", "high", {"marketing"}
             return v
     elif marketing >= 2:
@@ -1281,8 +1325,10 @@ def _judge(text: str, subject: str, rd: _Read) -> _Verdict:
 
     if sig.reject and (sig.offer or sig.interview or sig.test):
         v.kind, v.flags = "info", {"mixed"}
+    elif sig.reject and sig.withdrawn:
+        v.kind, v.flags = "info", {"withdrawn"}
     elif sig.offer:
-        if sig.interview or sig.test or sig.soft_no:
+        if (sig.interview and not sig.call_only) or sig.test or sig.soft_no:
             v.kind, v.flags = "offer", {"mixed"}
         else:
             v.kind, v.confidence = "offer", "high"
@@ -1302,14 +1348,16 @@ def _judge(text: str, subject: str, rd: _Read) -> _Verdict:
                 v.flags.add("also_test")
             if sig.unfortunately:
                 v.flags.add("unfortunately")
+            if sig.weak_offer:
+                v.flags.add("offer_word")
     elif sig.incomplete:
         v.kind, v.flags = "info", {"incomplete"}
     elif sig.withdrawn:
         v.kind, v.flags = "info", {"withdrawn"}
     elif sig.ack:
         v.kind = "acknowledged"
-        if sig.soft_no:
-            v.flags = {"soft_no"}
+        if sig.soft_no or sig.decision or sig.unfortunately:
+            v.flags = {"soft_no"}   # "thank you for applying" also opens most rejections
         else:
             v.confidence = "high"
     elif sig.weak_offer:
@@ -1318,7 +1366,7 @@ def _judge(text: str, subject: str, rd: _Read) -> _Verdict:
         v.kind, v.flags = "interview", {"weak"}
     elif sig.weak_test:
         v.kind, v.flags = "test", {"weak"}
-    elif sig.soft_no:
+    elif sig.soft_no or sig.decision:
         v.kind, v.flags = "info", {"soft_no"}
     elif sig.unfortunately:
         v.kind, v.flags = "info", {"unclear"}
@@ -1380,6 +1428,10 @@ _TIME = (r"(?:(?P<h>\d{1,2})(?:[:.](?P<m>[0-5]\d))?\s?(?P<ap>a\.?m\.?|p\.?m\.?)(
          r"|(?P<word>12\s+noon|noon|midday))")
 _AFTER_TIME = re.compile(
     r"[\s,;.]*(?:\(\s*)?(?:(?:at|@|from|starting(?:\s+at)?|commencing(?:\s+at)?|time\s*:?|-|between)\s*){0,3}" + _TIME, re.I)
+_AFTER_SPAN = re.compile(
+    r"[\s,;.]*(?:\(\s*)?(?:(?:at|@|from|time\s*:?|between)\s*){0,2}(?P<a>\d{1,2})(?:[:.](?P<am>[0-5]\d))?\s?(?:-|to|and)\s?"
+    r"(?P<b>\d{1,2})(?:[:.](?P<bm>[0-5]\d))?\s?(?P<ap>a\.?m\.?|p\.?m\.?)(?![a-z])", re.I)
+_TIME_LABEL = re.compile(r"\b(?:time|start(?:s|ing)?(?:\s+time)?)\s*:\s*" + _TIME, re.I)
 _AFTER_BARE = re.compile(
     r"[\s,]*(?:at|@)\s*(?P<bh>\d{1,2})(?![\d:]|\.\d|\s?(?:a\.?m|p\.?m|st\b|nd\b|rd\b|th\b|/|%))"
     r"(?!\s+(?:days?|hours?|weeks?|minutes?|mins?|people|candidates|[a-z]+\s+(?:street|road|lane|square|avenue|place|st|rd)\b))\b",
@@ -1425,6 +1477,12 @@ _ASIDE = re.compile(
     r"\b(?:closed|closure|holidays?|out\s+of\s+(?:the\s+)?office|annual\s+leave|on\s+leave|away|back\s+(?:on|in)|"
     r"returns?|start(?:ing)?\s+date|closing\s+date|advert|applications?\s+(?:close|open|reopen)|posted|published|"
     r"applied|joined|founded|programme\s+(?:starts|begins)|intake|reopens?)\b", re.I)
+_CLOSURE = re.compile(
+    r"\boffices?\s+(?:\w+\s+){0,3}?(?:clos\w+|shut\w*)|\b(?:we|team|firm)\s+(?:are|is|will\s+be)\s+(?:clos\w+|shut)|"
+    r"\bbank\s+holiday|\b(?:christmas|easter|festive|holiday)\s+(?:break|closure|period|shutdown)|"
+    r"\bclosing\s+date\s+for\s+(?:applications|the\s+(?:role|vacancy|position|job|post|advert))|"
+    r"\bapplications?\s+(?:will\s+)?(?:close|open|reopen)\w*|\bapplication\s+deadline\b|"
+    r"\b(?:role|vacancy|position|advert|job|posting)\s+(?:will\s+)?(?:closes?|expires?)\b", re.I)
 _TEST_WORD = re.compile(r"\b(?:tests?|assessments?|sitting|exam|session)\b", re.I)
 _ISO_DATE = re.compile(r"(?<![\d-])(20\d\d)-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])(?:[T ]([01]\d|2[0-3]):([0-5]\d))?(?![\d-])")
 _DMY = re.compile(
@@ -1451,7 +1509,16 @@ _END_OF_WEEK = re.compile(r"\b(?:by|before)\s+(?:the\s+)?end\s+of\s+(?P<which>th
 _RELATIVE_DAY = re.compile(r"\b(?P<w>today|tonight|tomorrow)\b", re.I)
 _WEEKDAY = re.compile(
     r"\b(?:(?P<mod>next|this\s+coming|this|coming|on|by|before|until|till|for)\s+)?(?P<wd>" + _WD_FULL +
-    r"|mon|tues|tue|weds|wed|thurs|thur|thu|fri)\b", re.I)
+    r"|mon|tues|tue|weds|wed|thurs|thur|thu|fri)\b(?:\s+(?:the\s+)?(?P<dom>\d{1,2})(?:st|nd|rd|th)\b)?", re.I)
+_ORDINAL_DAY = re.compile(
+    r"\b(?P<cue>on|by|before|until|for)\s+the\s+(?P<d>\d{1,2})(?:st|nd|rd|th)\b(?=\s*(?:$|[.,;!?)]|at\b|@|from\b|-))", re.I)
+_WINDOW_BEFORE = re.compile(
+    r"(?:\b(?:between|from)\s+(?:the\s+)?\d{1,2}(?:st|nd|rd|th)?\s*(?:and|to|-|&)\s*|"
+    r"\b\d{1,2}(?:st|nd|rd|th)?\s*(?:-|to|or|and|&|/)\s*|"
+    r"\b(?:week\s+(?:commencing|beginning|starting|of)|w/c)\s+)$", re.I)
+_NEXT_WEEK_AFTER = re.compile(r"\s*,?\s*(?:of\s+)?next\s+week\b", re.I)
+_NEXT_WEEK_BEFORE = re.compile(r"\bnext\s+week,?\s+(?:on\s+)?$", re.I)
+_WEEK_AFTER = re.compile(r"\s+week\b", re.I)
 _WD_RANGE_AFTER = re.compile(r"\s*(?:-|to|through|and|&|/|or)\s*(?:" + _WD + r")\b", re.I)
 _WD_RANGE_BEFORE = re.compile(r"\b(?:" + _WD + r")\s*(?:-|to|through|and|&|/|or)\s*$", re.I)
 _WD_LABEL_BEFORE = re.compile(r"\b(?:date|day|when)\s*:\s*$", re.I)
@@ -1500,6 +1567,18 @@ def _zone(text: str, pos: int) -> str:
 
 def _time_near(text: str, start: int, end: int) -> dict | None:
     """A time of day attached to the date at text[start:end], if one is stated."""
+    sp = _AFTER_SPAN.match(text, end)
+    if sp:
+        a, b = int(sp.group("a")), int(sp.group("b"))
+        minute = int(sp.group("am") or 0)
+        if 1 <= a <= 12 and 1 <= b <= 12:
+            pm = sp.group("ap").lower().startswith("p")
+            # "2-3pm" starts in the afternoon; "11-1pm" starts in the morning.
+            start_pm = pm and (a == 12 or a < b or b == 12)
+            hour = a % 12 + (12 if start_pm else 0)
+            shown = f"{a}:{minute:02d} {'PM' if start_pm else 'AM'}"
+            return {"h": hour, "m": minute, "shown": shown, "guessed": False,
+                    "tz": _zone(text, sp.end()), "end": sp.end()}
     m = _AFTER_TIME.match(text, end)
     if m:
         clock = _clock(m)
@@ -1569,7 +1648,9 @@ def _candidate(text: str, start: int, end: int, received: datetime, day: date | 
         "past": past,
         "theirs": _is_theirs(pre),
         "request": bool(_REQUEST.search(pre + " " + post)),
-        "aside": bool(_ASIDE.search(pre + " " + post)),
+        "aside": bool(_ASIDE.search(pre + " " + post)) or bool(_CLOSURE.search(pre + " " + post))
+        or bool(_WINDOW_BEFORE.search(text[max(0, start - 40):start])),
+        "closure": bool(_CLOSURE.search(pre + " " + post)),
         "near_test": bool(_TEST_WORD.search(pre + " " + post)),
         "pos": start,
     }
@@ -1757,6 +1838,24 @@ def _find_dates(text: str, received: datetime, uk: bool) -> list[dict]:
         if claim(m.start(), m.end()):
             out.append(_candidate(text, m.start(), m.end(), received, friday, deadline=True, clock=False))
 
+    for m in _ORDINAL_DAY.finditer(text):
+        dom = int(m.group("d"))
+        if not 1 <= dom <= 31:
+            continue
+        target = None
+        year, month = today.year, today.month
+        for _ in range(3):
+            c = _safe_date(year, month, dom)
+            if c is not None and c >= today:
+                target = c
+                break
+            month += 1
+            if month > 12:
+                year, month = year + 1, 1
+        if target is not None and claim(m.start(), m.end()):
+            out.append(_candidate(text, m.start(), m.end(), received, target,
+                                  deadline=m.group("cue").lower() in ("by", "before", "until")))
+
     for m in _RELATIVE_DAY.finditer(text):
         word = m.group("w").lower()
         day = today + timedelta(days=1 if word == "tomorrow" else 0)
@@ -1771,17 +1870,27 @@ def _find_dates(text: str, received: datetime, uk: bool) -> list[dict]:
         mod = " ".join((m.group("mod") or "").lower().split())
         if _WD_RANGE_AFTER.match(text, m.end()) or _WD_RANGE_BEFORE.search(text[max(0, m.start() - 16):m.start()]):
             continue    # "Monday to Friday" is office hours
-        probe = _candidate(text, m.start(), m.end(), received, today)
+        tail = _NEXT_WEEK_AFTER.match(text, m.end())
+        week_on = None if tail or m.group("dom") else _WEEK_AFTER.match(text, m.end())
+        lead_next = _NEXT_WEEK_BEFORE.search(text[max(0, m.start() - 20):m.start()])
+        end = (tail or week_on).end() if (tail or week_on) else m.end()
+        probe = _candidate(text, m.start(), end, received, today)
         if len(word) <= 5 and not mod:
             continue    # a bare "wed" or "thu" is too easily something else
-        if not mod and not probe["has_time"] and not _WD_LABEL_BEFORE.search(text[max(0, m.start() - 10):m.start()]):
+        if not (mod or probe["has_time"] or tail or week_on or lead_next
+                or _WD_LABEL_BEFORE.search(text[max(0, m.start() - 10):m.start()])):
             continue
         wd = _WEEKDAYS[word]
         delta = (wd - today.weekday()) % 7
         is_deadline = mod in ("by", "before", "until", "till") or probe["deadline"]
         chosen: date | None = None
         readings: list[date] = []
-        if mod == "next":
+        monday_next = today + timedelta(days=7 - today.weekday())
+        if tail or lead_next:
+            chosen = monday_next + timedelta(days=wd)       # "Tuesday next week"
+        elif week_on:
+            chosen = today + timedelta(days=(delta or 7) + 7)   # "Tuesday week"
+        elif mod == "next":
             first = today + timedelta(days=delta or 7)
             if first.isocalendar()[:2] == today.isocalendar()[:2] or today.weekday() > 4:
                 readings = [first, first + timedelta(days=7)]   # this week's or next week's
@@ -1797,12 +1906,44 @@ def _find_dates(text: str, received: datetime, uk: bool) -> list[dict]:
                 readings = [today, today + timedelta(days=7)]
         else:
             chosen = today + timedelta(days=delta)
-        if not claim(m.start(), m.end()):
+        if m.group("dom"):
+            # "Thursday 18th": the day of the month has to agree with the weekday.
+            dom = int(m.group("dom"))
+            by_number = None
+            year, month = today.year, today.month
+            for _ in range(3):
+                c = _safe_date(year, month, dom) if 1 <= dom <= 31 else None
+                if c is not None and c >= today:
+                    by_number = c
+                    break
+                month += 1
+                if month > 12:
+                    year, month = year + 1, 1
+            if by_number is None:
+                continue
+            if by_number.weekday() == wd:
+                chosen, readings = by_number, []
+            else:
+                nearest = chosen or (readings[0] if readings else today + timedelta(days=delta or 7))
+                chosen, readings = None, [by_number, nearest]
+        if not claim(m.start(), end):
             continue
         if chosen is not None:
-            out.append(_candidate(text, m.start(), m.end(), received, chosen, deadline=is_deadline))
+            out.append(_candidate(text, m.start(), end, received, chosen, deadline=is_deadline))
         else:
-            out.append(_candidate(text, m.start(), m.end(), received, None, readings=readings, deadline=is_deadline))
+            out.append(_candidate(text, m.start(), end, received, None, readings=readings, deadline=is_deadline))
+
+    labelled = list(_TIME_LABEL.finditer(text))
+    plain_days = [c for c in out if not c["has_time"] and not c["ambiguous"] and not c["deadline"] and not c["past"]]
+    if len(labelled) == 1 and len(plain_days) == 1 and not any(c["has_time"] for c in out):
+        clock = _clock(labelled[0])
+        cand = plain_days[0]
+        if clock and abs(labelled[0].start() - cand["pos"]) < 400:
+            cand["when"] = f"{cand['when'][:10]}T{clock[0]:02d}:{clock[1]:02d}"
+            cand["has_time"], cand["time"], cand["guessed_time"] = True, clock[2], clock[3]
+            cand["tz"] = _zone(text, labelled[0].end())
+            cand["tz_home"] = cand["tz"].upper() in _TZ_HOME if cand["tz"] else True
+            cand["past"] = datetime.fromisoformat(cand["when"]) < received
 
     out.sort(key=lambda c: c["pos"])
     return out
@@ -1882,7 +2023,8 @@ def _plan(kind: str, v: _Verdict, cands: list[dict]) -> tuple[dict | None, str, 
     usable = [c for c in cands if not c["past"] and not c["theirs"]]
     unsure = [c for c in usable if c["ambiguous"]]
     fixed = [c for c in usable if not c["ambiguous"] and not c["deadline"] and not c["aside"]]
-    due = sorted((c for c in usable if not c["ambiguous"] and c["deadline"]), key=lambda c: c["when"])
+    due = sorted((c for c in usable if not c["ambiguous"] and c["deadline"] and not c.get("closure")),
+                 key=lambda c: c["when"])
     sig = v.sig
 
     def zone_note(c: dict) -> tuple[str, bool]:
@@ -2114,6 +2256,9 @@ def _assess_one(msg: Message, ents: dict[str, Any], keys: dict[str, _Key], statu
     if "unfortunately" in v.flags:
         look = True
         date_note = date_note or "has an 'unfortunately' in it, read it"
+    if "offer_word" in v.flags:
+        look = True
+        date_note = date_note or "it also talks about an offer, read it"
     bits = [head] + [b for b in (date_note, tail) if b]
     return _finding(msg, m.entry_id, v.kind, new_status, event, "high", look, f"{name}: {'; '.join(bits)}.", action)
 
