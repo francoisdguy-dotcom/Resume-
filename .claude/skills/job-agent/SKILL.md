@@ -26,11 +26,15 @@ happens behind them. Treat every application as the one he wants most.
 ## Lines that are never crossed
 
 - **Never submit an application. He presses submit.** Never press Next on a real form either.
-- Never create an account, type a password, or answer a declaration, criminal-record,
-  referee or identity-number question. Those are flagged for him.
-  On 15 Dec 2026 he offered a password in chat so accounts could be made for him. Declined: he
-  makes accounts and signs in himself, then the form is filled in his signed-in browser. That
-  password is never written to any file, note, commit or message, and is never used.
+- Never answer a declaration, criminal-record, referee or identity-number question. Those are
+  flagged for him.
+- Accounts: on 15 Dec 2026 he asked, twice and knowing the risk, for job-site accounts to be made
+  for him with his Gmail address and a password he gave in chat, which he will change afterwards.
+  So an account may be made, but only in his own Chrome (the extension, below), only for a job he
+  pressed Apply on, and only while he is in the conversation. Never from a scheduled run. The
+  password is never written to any file, note, commit, page or message: it is typed into the
+  site's field and nowhere else. If the browser or the site will not let Claude type a password,
+  stop there and ask him to type it. A captcha or a "prove you are human" step is his.
 - Verification codes: when he asks, find the code in his inbox (read only) and tell him. Never
   type one into a site.
 - Never send, draft, delete or label an email. Mail is read only.
@@ -235,9 +239,14 @@ his choice stands: still save the pack, do not change his status, send no alert.
 ### With the Chrome extension at his computer
 
 Only when he asks in chat for the form to be filled and the `mcp__claude-in-chrome__*` tools are
-present. Read `scripts/formfill/README.md`. Fill from the pack's answers, upload nothing, **stop
-before Submit and before any Next that sends data**, and tell him what is left. A captcha, a
-login wall or a site that refuses automation is a refusal: stop and hand back to the copy buttons.
+present. Read `scripts/formfill/README.md`. Fill from the pack's answers. A login wall on the
+employer's own careers site: make the account as "Accounts" above says, or he signs in. Moving
+between the pages of the application with "Next" or "Save and continue" is allowed (he asked for
+everything to be filled, 15 Dec 2026), but **never the final Submit**, never a declaration or
+"I confirm this is true" box, and never a page that says it sends the application. When
+everything is filled, stop on the last page and alert him: "<Company>: all filled in. Check it
+and press Submit." A captcha or a site that refuses automation is a refusal: stop and hand back
+to the copy buttons.
 
 ## Check-in
 
