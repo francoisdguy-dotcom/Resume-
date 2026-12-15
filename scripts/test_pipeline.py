@@ -140,6 +140,62 @@ def main() -> int:
     check("pull: when he moves a job himself, the old note is cleared", back[A].status == "shortlisted" and back[A].note == "")
     check("push then pull is stable", S.push_ops({B: entries[B]}, have) == [])
 
+    # ---- a page document that has not changed since it was last read never wins
+    iv = {"kind": "interview", "when": "2026-12-18T14:00", "detail": "", "source": "mail"}
+    dl = {"kind": "deadline", "when": "2026-12-20", "detail": "", "source": "you"}
+    e1 = {A: entry(A, status="submitted", applied_on="2026-12-10")}
+    page1 = {job_key(A): {"data": {"id": A, "status": "submitted", "applied_on": "2026-12-10", "events": [dl], "by": "you", "at": "t1"}, "version": 3}}
+    S.pull(e1, page1, today="2026-12-15")
+    check("pull: his deadline arrives", e1[A].events == [dl] and e1[A].page.get("status") == "submitted")
+    e1[A].touch("interview", on="2026-12-16")          # the mail watcher moves it on, not yet pushed
+    e1[A].add_event("interview", "2026-12-18T14:00", source="mail")
+    res = S.pull(e1, page1, today="2026-12-16")
+    check("pull: an unchanged page document cannot undo the tracker", e1[A].status == "interview" and iv in e1[A].events and dl in e1[A].events and res["changed"] == [], (e1[A].status, e1[A].events, res))
+    page2 = {job_key(A): {"data": {"id": A, "status": "submitted", "applied_on": "2026-12-10", "events": [dl, {"kind": "test", "when": "2026-12-17", "detail": "", "source": "you"}], "by": "you", "at": "t2"}, "version": 4}}
+    S.pull(e1, page2, today="2026-12-16")
+    check("pull: a date he adds joins the tracker's dates, losing none", e1[A].status == "interview" and len(e1[A].events) == 3 and iv in e1[A].events, e1[A].events)
+    page3 = {job_key(A): {"data": {"id": A, "status": "submitted", "applied_on": "2026-12-10", "events": [dl], "by": "you", "at": "t3"}, "version": 5}}
+    S.pull(e1, page3, today="2026-12-16")
+    check("pull: a date he removes goes, the others stay", [ev["kind"] for ev in e1[A].events] == ["interview", "deadline"], e1[A].events)
+    stale = {job_key(A): {"data": {"id": A, "status": "submitted", "events": [], "by": "claude", "at": "t4"}, "version": 6}}
+    S.pull(e1, stale, today="2026-12-16")
+    check("pull: a document Claude wrote last never overrides the tracker", e1[A].status == "interview" and len(e1[A].events) == 2)
+    e2 = {A: entry(A)}
+    prep = {job_key(A): {"data": {"id": A, "status": "preparing", "signal": "sending", "by": "you", "at": "t1"}, "version": 1}}
+    r1 = S.pull(e2, prep, today="2026-12-15")
+    e2[A].touch("tailored", on="2026-12-15")           # the pack is built; the push is then refused
+    prep2 = {job_key(A): {"data": {"id": A, "status": "preparing", "signal": "fired", "by": "you", "at": "t2"}, "version": 2}}
+    r2 = S.pull(e2, prep2, today="2026-12-15")
+    check("pull: a late 'signal' write does not send a built job back to the queue", len(r1["requests"]) == 1 and e2[A].status == "tailored" and r2["requests"] == [], (e2[A].status, r2))
+    sentp = {job_key(A): {"data": {"id": A, "status": "submitted", "applied_on": "2026-12-15", "by": "you", "at": "t3"}, "version": 3}}
+    S.pull(e2, sentp, today="2026-12-15")
+    check("pull: his own next step still lands", e2[A].status == "submitted" and e2[A].applied_on == "2026-12-15")
+    T.save(e2, tmp / "rt.json")
+    check("tracker: what the page said is kept across save and load", T.load(tmp / "rt.json")[A].page.get("status") == "submitted")
+
+    # ---- push never writes over what it could not read
+    skipped: list[str] = []
+    ops = S.push_ops({A: entry(A, status="tailored")}, {job_key(A): {"data": {"id": A, "status": "preparing"}, "version": None}}, now="x", skipped=skipped)
+    check("push: a document without a version is left alone and named", ops == [] and len(skipped) == 1, (ops, skipped))
+    skipped = []
+    ops = S.push_ops({A: entry(A, status="tailored")}, {}, now="x", blocked={job_key(A)}, skipped=skipped)
+    check("push: a document that could not be read is left alone and named", ops == [] and len(skipped) == 1, (ops, skipped))
+    d3, n3, blocked3, broken3 = S.read_state_full(state_file(tmp, [{"id": job_key(A), "data": {"id": "someone:else"}, "version": 1}, doc(B, status="skipped")]))
+    check("read: a mismatched document is blocked by key, the rest read", blocked3 == {job_key(A)} and not broken3 and job_key(B) in d3)
+    d4, n4, blocked4, broken4 = S.read_state_full(state_file(tmp, ["{not json", doc(B, status="skipped")]))
+    check("read: an unreadable line marks the whole list as broken", broken4 and job_key(B) in d4)
+    sfb = state_file(tmp, ["{not json"])
+    proc = subprocess.run([sys.executable, str(HERE / "sync_state.py"), "push", str(sfb), "--out", str(tmp / "ops-b")], capture_output=True, text=True)
+    check("push CLI refuses a state list it could not read in full", proc.returncode == 1 and "Not pushing" in proc.stdout and not list((tmp / "ops-b").glob("ops-*.json")), proc.stdout)
+
+    # ---- chase: the tracker and the page agree on the day
+    from datetime import date as _d
+    sent14 = entry(A, status="submitted", applied_on="2026-12-01")
+    check("chase: not yet at 13 days", T.needs_chase(sent14, _d(2026, 12, 14)) == 0)
+    check("chase: due at 14 days, the same day the page says so", T.needs_chase(sent14, _d(2026, 12, 15)) == 14)
+    check("chase: counts on", T.needs_chase(sent14, _d(2026, 12, 20)) == 19)
+    check("chase: never for a job that has moved on", T.needs_chase(entry(A, status="interview", applied_on="2026-12-01"), _d(2026, 12, 30)) == 0)
+
     # CLI round trip on a temp folder
     out = tmp / "ops"
     sf = state_file(tmp, [])
@@ -196,6 +252,21 @@ def main() -> int:
     ans.write_text(json.dumps({"answers": [{"q": "Argus proficiency?", "a": "None"}, {"q": "Do you hold the CFA?", "a": "No"}]}), encoding="utf-8")
     proc = subprocess.run([sys.executable, str(HERE / "fact_guard.py"), "answers", str(ans)], capture_output=True, text=True)
     check("guard: a question may name a tool; the answer is what counts", proc.returncode == 0, proc.stdout)
+    for q, a in [("Date of birth", "14/03/2001"), ("Passport number", "123456789"), ("Sort code", "12-34-56"), ("Sort code", "123456"),
+                 ("Account number", "12345678"), ("National Insurance number", "ab123456c"), ("NI number", "AB-12-34-56-C"),
+                 ("SSN", "123456789"), ("Anything else?", "D.O.B. 14/03/2001"), ("About you", "Born 14 March 2001"),
+                 ("Travel", "Passport number is 123456789"), ("UK driving licence number", "GUY99 123456"), ("Share code", "W12 345 67X")]:
+        ans.write_text(json.dumps({"answers": [{"q": "Name", "a": "Francois Guy"}, {"q": q, "a": a}]}), encoding="utf-8")
+        proc = subprocess.run([sys.executable, str(HERE / "fact_guard.py"), "answers", str(ans)], capture_output=True, text=True)
+        check(f"guard: private answer refused: {q} / {a}", proc.returncode == 1 and "private" in proc.stdout and "answer 2" in proc.stdout, proc.stdout)
+    for q, a in [("Do you have a valid passport?", "Yes"), ("Date of birth", "Left for you"), ("Do you have a UK bank account number and sort code?", "Yes"),
+                 ("Phone", "+44 7886 191376"), ("When can you start?", "September 2027"), ("Are you over 18?", "Yes"),
+                 ("Right to work", "British citizen. I also hold a US passport."), ("RICS membership", "Student Member (ID 0987507)")]:
+        ans.write_text(json.dumps({"answers": [{"q": q, "a": a}]}), encoding="utf-8")
+        proc = subprocess.run([sys.executable, str(HERE / "fact_guard.py"), "answers", str(ans)], capture_output=True, text=True)
+        check(f"guard: ordinary answer passes: {q} / {a}", proc.returncode == 0, proc.stdout)
+    for note in ["Bank details: the form asks for sort code and account number. Add them yourself.", "Date of birth: question 12 asks for it."]:
+        check(f"guard: a note that only names a private field is not a leak: {note[:30]}", fact_guard.private_in(note) == [], fact_guard.private_in(note))
     proc = subprocess.run([sys.executable, str(HERE / "fact_guard.py"), "text", str(tmp / "missing.txt")], capture_output=True, text=True)
     check("guard: missing file is exit 2", proc.returncode == 2)
 
@@ -203,7 +274,15 @@ def main() -> int:
     check("letter: every special character is escaped",
           build_letter.escape("\\input{x} $5 & 10% #1 a_b ~ ^ <b> | \"q\"") ==
           r"\textbackslash{}input\{x\} \$5 \& 10\% \#1 a\_b \textasciitilde{} \textasciicircum{} \textless{}b\textgreater{} \textbar{} ''q''")
-    check("letter: control characters and emoji dropped", build_letter.escape("a\x00b\x1bc\U0001F600d‮") == "abcd")
+    check("letter: control and invisible characters dropped", build_letter.escape("a\x00b\x1bc\u200bd\u202e") == "abcd")
+    for odd in ["\U0001F600", "\u4e2d", "\u2192", "\u03b1"]:
+        try:
+            build_letter.escape("fine " + odd + " text")
+            check(f"letter: refuses a character it cannot print (U+{ord(odd):04X})", False)
+        except ValueError as exc:
+            check(f"letter: refuses a character it cannot print (U+{ord(odd):04X})", f"U+{ord(odd):04X}" in str(exc), str(exc))
+    check("letter: accented names survive", build_letter.escape("S\u00f8ndergaard S\u00e3o \u00c5sa \u0160koda Mu\u00f1oz") == "S\u00f8ndergaard S\u00e3o \u00c5sa \u0160koda Mu\u00f1oz")
+    check("letter: odd hyphens and spaces become plain ones", build_letter.escape("long\u2011term \u00a350\u202fmillion 3\u00d74") == r"long-term \pounds{}50 million 3x4")
     check("letter: paragraphs split on blank lines", build_letter.paragraphs("a\nb\n\n\n c \r\n\r\nd") == ["a b", "c", "d"])
     header = build_letter.header_from_cv()
     check("letter: header comes from the CV and omits the right-to-work line", "Francois D. Guy" in header and "7886 191376" in header and "right to work" not in header)
@@ -270,6 +349,9 @@ def main() -> int:
         check("pack: the CV pieces rebuild the exact PDF", b"".join(base64.b64decode(p) for p in parts) == cv_pdf.read_bytes())
         lparts = [json.loads((out / f"letter-{i}.json").read_text())["b64"] for i in range(pack["letter_parts"])]
         check("pack: the letter pieces rebuild the exact PDF", b"".join(base64.b64decode(p) for p in lparts) == letter_pdf.read_bytes())
+        cdocs = [json.loads((out / f"cv-{i}.json").read_text()) for i in range(pack["cv_parts"])]
+        check("pack: every piece carries the build stamp and its place", all(d["built_at"] == pack["built_at"] and d["n"] == pack["cv_parts"] and d["i"] == i for i, d in enumerate(cdocs)))
+        check("pack: the pack records each file's size", pack["cv_bytes"] == len(cv_pdf.read_bytes()) and pack["letter_bytes"] == len(letter_pdf.read_bytes()))
         check("pack: names, link, flags and answers are as given", pack["cv_name"] == "Francois Guy CV - Fixture & Sons" and pack["link"] == "https://example.invalid/apply"
               and pack["flags"] == ["Referees: the form asks for two. Add them yourself."] and len(pack["answers"]) == 3 and pack["id"] == "fix:pack")
         check("pack: paths are ones the store accepts", all(__import__("re").fullmatch(r"(files|packs)/[A-Za-z0-9_\-.~:@+]+", m["path"]) for m in manifest))
@@ -298,6 +380,15 @@ def main() -> int:
 
         check("pack: an answer claiming a tool refused", "Bloomberg" in with_answers({"answers": [{"q": "Tools", "a": "Excel, Bloomberg"}]}))
         check("pack: a private number in an answer refused", "private" in with_answers({"answers": [{"q": "NI", "a": "AB123456C"}]}))
+        check("pack: a date of birth as an answer refused", "private" in with_answers({"answers": [{"q": "Date of birth", "a": "14/03/2001"}]}))
+        check("pack: a passport number as an answer refused", "private" in with_answers({"answers": [{"q": "Passport number", "a": "123456789"}]}))
+        check("pack: bank details as answers refused", "private" in with_answers({"answers": [{"q": "Sort code", "a": "12-34-56"}]})
+              and "private" in with_answers({"answers": [{"q": "Account number", "a": "12345678"}]}))
+        check("pack: a private value inside a flag refused", "private" in with_answers({"answers": [{"q": "a", "a": "b"}], "flags": ["Sort code 12-34-56 is needed"]}))
+        for okflag in ["Bank details: the form asks for sort code and account number. Add them yourself.",
+                       "The form asks if you hold CFA or ACA. Left for you.", "Asks about Argus experience. Left blank.",
+                       "Date of birth: question 12 asks for it. Add it yourself.", "Passport number: add it yourself."]:
+            check(f"pack: a flag may name what the form asks for: {okflag[:28]}", with_answers({"answers": [{"q": "a", "a": "b"}], "flags": [okflag]}) == "", with_answers({"answers": [{"q": "a", "a": "b"}], "flags": [okflag]}))
         check("pack: a TODO answer refused", "TODO" in with_answers({"answers": [{"q": "Salary", "a": "TODO"}]}))
         check("pack: an empty answer refused", "empty" in with_answers({"answers": [{"q": "Salary", "a": " "}]}))
         check("pack: answers of the wrong shape refused", with_answers(["x"]) != "" and with_answers({"answers": [3]}) != "" and with_answers({"answers": [{"q": 1, "a": 2}]}) != "")

@@ -86,6 +86,9 @@ class Entry:
     note: str = ""
     history: list[dict[str, str]] = field(default_factory=list)
     events: list[dict[str, str]] = field(default_factory=list)
+    # What the page's saved state said the last time it was read. A page value
+    # only counts as his change if it differs from this.
+    page: dict[str, Any] = field(default_factory=dict)
 
     def add_event(self, kind: str, when: str, detail: str = "", source: str = "") -> bool:
         """Record a test, interview or deadline. Returns False if it was already there.
@@ -174,7 +177,11 @@ def upsert_from_posting(entries: dict[str, Entry], posting: dict[str, Any], *, o
 
 
 def needs_chase(entry: Entry, today: date | None = None) -> int:
-    """Days overdue a chase, or 0. Only ever true for something submitted."""
+    """Days since it was sent, once that reaches CHASE_AFTER_DAYS; otherwise 0.
+
+    The page shows "Chase?" from the same day, so the two never disagree.
+    Only ever true for something submitted.
+    """
     if entry.status != "submitted" or not entry.applied_on:
         return 0
     try:
@@ -182,7 +189,7 @@ def needs_chase(entry: Entry, today: date | None = None) -> int:
     except ValueError:
         return 0
     elapsed = ((today or date.today()) - sent).days
-    return max(0, elapsed - CHASE_AFTER_DAYS)
+    return elapsed if elapsed >= CHASE_AFTER_DAYS else 0
 
 
 def upcoming_events(entries: dict[str, Entry], today: date | None = None, within_days: int = 14) -> list[tuple[int, dict[str, str], Entry]]:

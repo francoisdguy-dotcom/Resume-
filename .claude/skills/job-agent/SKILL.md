@@ -147,6 +147,9 @@ python3 scripts/fact_guard.py text FOLDER/letter.txt --source FOLDER/jd.md --sou
 python3 scripts/build_letter.py FOLDER/letter.txt --company "<Company>" --out FOLDER/letter.pdf
 ```
 
+The letter builder refuses a character it cannot print rather than dropping it (an arrow, an
+emoji, a non-Latin name). Reword and build again. Accented Latin names print as written.
+
 **6. Answers.** Write `FOLDER/answers.json`:
 
 ```json
@@ -170,7 +173,9 @@ python3 scripts/build_letter.py FOLDER/letter.txt --company "<Company>" --out FO
   wording is fine, and set the value to true.
 - **Never an answer** for: referees, declarations, criminal record, passwords, identity or bank
   numbers, date of birth, a forced salary figure. Each becomes one short line in `flags`, saying
-  what it is and that it is his.
+  what it is and that it is his. A flag may name the thing ("Date of birth: question 12. Add it
+  yourself."); it may never carry the value. The packer refuses any answer to a question that
+  asks for one of these if the answer holds a number.
 - Order the answers the way a form runs: who he is, right to work, education, work, then the
   written questions.
 
@@ -271,7 +276,10 @@ python3 scripts/sync_state.py push STATE --out <a scratch folder>
 
 Send each `ops-N.json` it writes as the `ops` of one `db_write` call, one call at a time. If a
 call is refused because a document changed, he pressed something mid-run: start the run's sync
-again (list `state`, `pull`, `push`) - his change wins.
+again (list `state`, `pull`, `push`) - his change wins. `pull` only takes from the page what he
+changed since the last read, so pulling twice never undoes work done in between. If `push` says
+"Not pushing" or "left alone", the list could not be read cleanly: list `state` again; if it
+still says so, tell him which job and stop writing to it.
 
 Then commit what changed (`applications/`, `jobs/`) and push:
 

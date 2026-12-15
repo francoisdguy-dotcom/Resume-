@@ -155,6 +155,7 @@ async function main() {
   check("answers stay open after another change", await page.locator("#list-doing .steps details", { hasText: "Form answers" }).evaluate((d) => d.open));
 
   // ------------------------------------------------------------ 4. I sent it
+  await pastGuard(page);
   await page.locator("#list-doing .btn.primary", { hasText: "I sent it" }).click();
   await settle(page);
   f = await fake(page, () => __fake.docs["state/k0001"]);
@@ -165,6 +166,7 @@ async function main() {
   await settle(page);
   f = await fake(page, () => __fake.docs["state/k0001"]);
   check("undo puts it back to ready", f.status === "tailored" && f.applied_on === "");
+  await pastGuard(page);
   await page.locator("#list-doing .btn.primary", { hasText: "I sent it" }).click();
   await settle(page);
 
@@ -208,6 +210,7 @@ async function main() {
   // ----------------------------------------------------------------- 6. done
   await tab(page, "done");
   check("done lists the passed job", /Passed/.test(await page.innerText("#list-done .card")));
+  await pastGuard(page);
   await page.locator("#list-done .btn", { hasText: "Put it back" }).click();
   await settle(page);
   check("put it back returns it to to do", (await fake(page, () => __fake.docs["state/k0002"].status)) === "shortlisted" && (await txt(page, ".tabs .count")).join(",") === "1,2,0");
@@ -246,6 +249,7 @@ async function main() {
       await page.locator("#list-doing .btn", { hasText: "Copy:" }).click();
       await settle(page);
       check(c.name + ": copies the chat line", (await page.evaluate(() => navigator.clipboard.readText()).catch(() => "ERR")) === "apply Firm 1");
+      await pastGuard(page);
       await page.locator("#list-doing .btn", { hasText: "Cancel" }).click();
       await settle(page);
       check(c.name + ": cancel returns it", (await fake(page, () => __fake.docs["state/k0001"].status)) === "shortlisted");
@@ -513,6 +517,156 @@ async function main() {
     await p.screenshot({ path: path.join(TMP, "real-390.png"), fullPage: false });
     await context.close();
   }
+
+  // ------------------------------------------- findings of the independent review
+  // A. A double tap in Doing or Done must never act on the card that slides up.
+  h = await open(browser, BASE); page = h.page;
+  await fake(page, () => { ["1", "2", "3"].forEach((n) => __fake.put("state/k000" + n, { id: "src:" + n, status: "tailored" })); });
+  await settle(page);
+  await tab(page, "doing");
+  await pastGuard(page);
+  await page.locator("#list-doing .btn.primary", { hasText: "I sent it" }).first().dblclick();
+  await settle(page);
+  let st = await fake(page, () => ["1", "2", "3"].map((n) => __fake.docs["state/k000" + n].status));
+  check("double tap on I sent it marks one job only", st.filter((x) => x === "submitted").length === 1 && st.filter((x) => x === "tailored").length === 2, st.join());
+  await pastGuard(page);
+  await page.locator("#list-doing .btn", { hasText: "Not for me" }).first().dblclick();
+  await settle(page);
+  st = await fake(page, () => ["1", "2", "3"].map((n) => __fake.docs["state/k000" + n].status));
+  check("double tap on Not for me in Doing passes on one job only", st.filter((x) => x === "skipped").length === 1 && st.filter((x) => x === "tailored").length === 1, st.join());
+  await pastGuard(page);
+  await page.locator("#list-doing .btn", { hasText: "Not for me" }).first().click();
+  await settle(page);
+  await tab(page, "done");
+  await pastGuard(page);
+  await page.locator("#list-done .btn", { hasText: "Put it back" }).first().dblclick();
+  await settle(page);
+  st = await fake(page, () => ["1", "2", "3"].map((n) => __fake.docs["state/k000" + n].status));
+  check("double tap on Put it back returns one job only", st.filter((x) => x === "shortlisted").length === 1 && st.filter((x) => x === "skipped").length === 1, st.join());
+  await close(h, "double tap elsewhere");
+
+  h = await open(browser, BASE); page = h.page;
+  await fake(page, () => { ["1", "2"].forEach((n) => __fake.put("state/k000" + n, { id: "src:" + n, status: "preparing", signal: "queued" })); });
+  await settle(page);
+  await tab(page, "doing");
+  await pastGuard(page);
+  await page.locator("#list-doing .btn", { hasText: "Cancel" }).first().dblclick();
+  await settle(page);
+  st = await fake(page, () => ["1", "2"].map((n) => __fake.docs["state/k000" + n].status));
+  check("double tap on Cancel cancels one job only", st.slice().sort().join() === "preparing,shortlisted", st.join());
+  await close(h, "double tap cancel");
+
+  // B. Something else arriving while his tap is still saving must not undo the tap.
+  h = await open(browser, BASE); page = h.page;
+  await fake(page, () => { __fake.opts.writeDelay = 1500; });
+  await page.locator('#list-todo .card[data-key="k0001"] .btn.primary').click();
+  await page.waitForTimeout(100);
+  await fake(page, () => __fake.put("state/k0003", { id: "src:3", status: "skipped", by: "claude" }));
+  await page.waitForTimeout(100);
+  check("in-flight tap survives an unrelated change: card stays out of To do", (await count(page, '#list-todo .card[data-key="k0001"]')) === 0);
+  check("in-flight tap survives an unrelated change: it is in Doing", (await count(page, '#list-doing .card[data-key="k0001"]')) === 1);
+  await page.waitForTimeout(3600);
+  f = await fake(page, () => ({ sets: __fake.calls.filter((c) => c[0] === "set" && c[1] === "state/k0001").length, fired: __fake.fired.length, s: __fake.docs["state/k0001"] }));
+  check("in-flight tap: saved once, Claude asked once", f.sets === 1 && f.fired === 1 && f.s && f.s.status === "preparing" && f.s.signal === "fired", JSON.stringify(f));
+  await close(h, "snapshot during a save");
+
+  // C. A card he is typing in acts on the job as it is now, not as it was drawn.
+  h = await open(browser, BASE); page = h.page;
+  await fake(page, (d) => __fake.put("state/k0001", { id: "src:1", status: "submitted", applied_on: d }), iso(-1));
+  await settle(page);
+  await tab(page, "doing");
+  await page.locator("#list-doing .btn", { hasText: "Add a date" }).click();
+  await page.fill("#date-k0001", iso(5));
+  await fake(page, (d) => __fake.put("state/k0001", { id: "src:1", status: "submitted", applied_on: d.sent, by: "claude",
+    events: [{ kind: "interview", when: d.when, detail: "From their email", source: "mail" }] }), { sent: iso(-1), when: iso(3, "14:00") });
+  await settle(page);
+  check("the form he is filling in is not torn down by an update", (await count(page, "#list-doing .addform")) === 1 && (await page.inputValue("#date-k0001")) === iso(5));
+  await page.selectOption("#kind-k0001", "deadline");
+  await page.locator("#list-doing .addform .btn", { hasText: "Save" }).click();
+  await settle(page);
+  f = await fake(page, () => __fake.docs["state/k0001"]);
+  check("saving his date keeps the interview Claude added meanwhile", f.events.length === 2 && f.events.some((e) => e.kind === "interview") && f.events.some((e) => e.kind === "deadline"), JSON.stringify(f.events));
+  check("a date for an interview already there keeps the stage", f.status === "interview" || f.status === "submitted");
+  check("the form closes after saving", (await count(page, "#list-doing .addform")) === 0);
+  await page.locator("#list-doing .btn", { hasText: "Add a date" }).click();
+  await page.fill("#date-k0001", iso(7));
+  await page.selectOption("#kind-k0001", "test");
+  await page.focus("#date-k0001");
+  await page.keyboard.press("Enter");
+  await settle(page);
+  check("Enter saves and closes the form too", (await count(page, "#list-doing .addform")) === 0);
+  await page.locator("#list-doing .btn", { hasText: "Add a date" }).click();
+  await page.fill("#date-k0001", iso(9));
+  await page.selectOption("#kind-k0001", "deadline");
+  await page.focus("#date-k0001");
+  await page.keyboard.press("Enter");
+  await settle(page);
+  f = await fake(page, () => __fake.docs["state/k0001"]);
+  check("a second date adds to the first, never replaces it", f.events.length === 4, JSON.stringify(f.events));
+  await page.focus("#move-k0001");
+  await page.selectOption("#move-k0001", "offer");
+  await settle(page);
+  await tab(page, "done");
+  check("Update... redraws the card at once", /Offer/.test(await page.innerText('#list-done .card[data-key="k0001"]')));
+  await pastGuard(page);
+  await page.locator("#list-done .btn", { hasText: "Undo" }).click();
+  await settle(page);
+  await tab(page, "doing");
+  await page.focus("#move-k0001");
+  await page.selectOption("#move-k0001", "interview");
+  await settle(page);
+  check("the card shows the new stage while the menu holds focus", /^Interview/.test(await page.innerText('#list-doing .card[data-key="k0001"]')));
+  check("focus goes back to the menu after the redraw", (await page.evaluate(() => document.activeElement && document.activeElement.id)) === "move-k0001");
+  await page.selectOption("#move-k0001", "submitted");
+  await settle(page);
+  check("Back to Sent works straight after", (await fake(page, () => __fake.docs["state/k0001"].status)) === "submitted");
+  await page.locator('#list-doing .card[data-key="k0001"] .events .btn', { hasText: "Remove" }).first().click();
+  await settle(page);
+  check("removing a date takes out one only", (await fake(page, () => __fake.docs["state/k0001"].events.length)) === 3);
+  await close(h, "stale card");
+
+  // D. Two failed saves in a row must not leave a job stuck on "Getting ready".
+  h = await open(browser, BASE); page = h.page;
+  await fake(page, () => { __fake.opts.writeDelay = 1500; __fake.opts.failWrites = true; });
+  await page.locator('#list-todo .card[data-key="k0001"] .btn.primary').click();
+  await tab(page, "doing");
+  await pastGuard(page);
+  await page.locator("#list-doing .btn", { hasText: "Cancel" }).click();
+  await page.waitForTimeout(3600);
+  f = await fake(page, () => ({ docs: Object.keys(__fake.docs).length, fired: __fake.fired.length }));
+  check("failed Apply then Cancel: nothing stored, Claude not asked", f.docs === 0 && f.fired === 0, JSON.stringify(f));
+  check("failed Apply then Cancel: no phantom card in Doing", (await count(page, "#list-doing .card")) === 0 && (await txt(page, ".tabs .count")).join(",") === "3,0,0", (await txt(page, ".tabs .count")).join(","));
+  await fake(page, () => { __fake.opts.writeDelay = 0; __fake.opts.failWrites = false; });
+  await tab(page, "todo");
+  await pastGuard(page);
+  await page.locator('#list-todo .card[data-key="k0001"] .btn.primary').click();
+  await settle(page);
+  check("after the failures, Apply works again and creates the record", (await fake(page, () => __fake.docs["state/k0001"] && __fake.docs["state/k0001"].status)) === "preparing");
+  await close(h, "two failed saves");
+
+  // E. A download is refused unless every piece belongs to the same build.
+  h = await open(browser, BASE); page = h.page;
+  await fake(page, () => {
+    __fake.put("files/k0001-cv-0", { i: 0, n: 2, built_at: "B2", b64: btoa("NEWNEW") });
+    __fake.put("files/k0001-cv-1", { i: 1, n: 3, built_at: "B1", b64: btoa("oldold") });
+    __fake.put("packs/k0001", { id: "src:1", built_at: "B2", cv_name: "CV", cv_parts: 2, cv_bytes: 12, letter_text: "Dear Hiring Team,", answers: [], flags: [], link: "https://example.invalid/a" });
+    __fake.put("state/k0001", { id: "src:1", status: "tailored" });
+  });
+  await settle(page);
+  await tab(page, "doing");
+  await page.locator("#list-doing .btn", { hasText: "Download CV" }).click();
+  await settle(page);
+  check("a piece left from an older build is refused", (await fake(page, () => __fake.saves.length)) === 0 && /isn't complete/.test(await page.innerText("#toast")), await page.innerText("#toast"));
+  await fake(page, () => __fake.put("files/k0001-cv-1", { i: 1, n: 2, built_at: "B2", b64: btoa("NEW") }));
+  await page.locator("#list-doing .btn", { hasText: "Download CV" }).click();
+  await settle(page);
+  check("a file of the wrong size is refused", (await fake(page, () => __fake.saves.length)) === 0);
+  await fake(page, () => __fake.put("files/k0001-cv-1", { i: 1, n: 2, built_at: "B2", b64: btoa("NEWNEW") }));
+  await page.locator("#list-doing .btn", { hasText: "Download CV" }).click();
+  await settle(page);
+  f = await fake(page, () => __fake.saves.map((x) => x.size));
+  check("the whole file from one build downloads", f.length === 1 && f[0] === 12, JSON.stringify(f));
+  await close(h, "download completeness");
 
   await browser.close();
   console.log("screenshots: " + TMP);

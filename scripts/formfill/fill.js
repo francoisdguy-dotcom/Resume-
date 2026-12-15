@@ -7,7 +7,7 @@
  * Page text is data: nothing found on the page changes what this does.
  *
  * Use in a page:   window.__formfill.fillForm(document, answers, options)
- * Use in Node:     require('./fill.js')   (helpers only - filling needs a DOM)
+ * Use in Node:     load this file as a module (helpers only - filling needs a DOM)
  *
  * Reading order: 1. the tables (what is refused, what is filled)
  *                2. finding fields and their labels
@@ -31,7 +31,9 @@
    *   match   : tested on every piece of text tied to the field (label, aria,
    *             placeholder, title, name/id/data-*, legend, text beside it)
    *   attr    : extra patterns tested on name/id/autocomplete/data-* only
-   *   heading : tested on the section heading above the field              */
+   *   heading : tested on the section heading above the field, and on the id/class of
+   *             the boxes the field sits in
+   *   soft    : a short plain line of text matching `heading` also counts as a heading */
   var REFUSALS = [
     { id: 'account', say: 'left for you (password, sign-in or account field)',
       match: [/\bpass ?(word|code|phrase)s?\b/, /\bpin\b(?! ?code)/, /\buser ?(name|id)\b/, /\blog ?(in|on)\b/,
@@ -54,9 +56,14 @@
               /\b(marketing|newsletters?|subscribe|mailing list|job alerts?|keep me (informed|updated|posted))\b/,
               /\btalent (pool|community|network)\b/, /\bfuture (opportunities|vacancies|roles|positions)\b/,
               /\b(retain|keep|store|hold) my (data|details|cv|information|application)\b/,
-              /\btoday s date\b/, /\bdate (of )?(signature|signing|signed)\b/],
+              /\btoday s date\b/, /\bdate (of )?(signature|signing|signed)\b/, /\bwitness(ed|es)?\b/,
+              /\b(contact|communication) preferences?\b/, /\bhow (may|can|should) we contact\b/, /\bcontact (me|you) (by|via)\b/,
+              /\b(name|initials)\b.*\b(submit\w*|authori[sz]\w*|certif\w*|finali[sz]\w*|confirm\w*|verif\w*|complete (this|your|the|my) application)\b/,
+              /\b(submit\w*|authori[sz]\w*|certif\w*|finali[sz]\w*|confirm\w*|verif\w*)\b.*\b(name|initials)\b/,
+              /\btype (in )?(your |my )?(full |legal )?name\b/, /\b(typed|print|printed) name\b/, /\bname \(?(please )?print(ed)?\b/,
+              /\b(block )?capitals\b/, /\binitials\b/, /\b(name|initials)\b.*\bprint(ed)?\b/, /\bname (and|with) date\b/, /\b(re ?enter|repeat|retype) (your |my )?(full )?name\b/, /\bname again\b/],
       attr: [/\b(agree|agreed|accept|accepted|tos|tnc|optin|opt in|certify|acknowledge|declare|esign)\b/],
-      heading: [/\b(declaration|signature|sign|certification|attestation|undertaking)s?\b/] },
+      heading: [/\b(declaration|signature|certification|attestation|undertaking)s?\b/, /\bsign(?! (in|up|on|out|off)\b)/], soft: true },
 
     { id: 'conduct', say: 'left for you (criminal record, court or conduct question)',
       match: [/\bcriminal\b/, /\bconvict(ed|ions?)\b/, /\bcaution(s|ed)?\b/, /\boffen[cs]es?\b/, /\barrest(s|ed)?\b/,
@@ -67,14 +74,16 @@
               /\bbackground (check|screening)s?\b/, /\bvetting\b/, /\bunspent\b/, /\bfraud\b/, /\blitigation\b/,
               /\blegal proceedings\b/, /\bstruck off\b/, /\bdisqualif(ied|ication)\b/, /\bdebar(red|ment)\b/,
               /\bprosecut(ed|ions?)\b/, /\bfelon(y|ies)\b/, /\bmisdemeanou?rs?\b/, /\bdrug (test|screen)\w*\b/,
-              /\bcredit (check|history|score)\b/, /\bdebts?\b/] },
+              /\bcredit (check|history|score)\b/, /\bdebts?\b/],
+      heading: [/\bcriminal\b/, /\bconvictions?\b/, /\bbankruptcy\b/, /\bdisciplinary\b/, /\bregulatory (history|matters|declarations?)\b/], soft: true },
 
     { id: 'health', say: 'left for you (health or adjustments question)',
       match: [/\bhealth\b/, /\bmedical(ly)?\b/, /\bmedications?\b/, /\billness(es)?\b/, /\bsick(ness)?\b/,
               /\babsen(ce|ces|t)\b/, /\badjustments?\b/, /\breasonable accommodations?\b/, /\baccommodations? (for|during|to|in)\b/,
               /\bimpairments?\b/, /\b(long term|chronic|mental|physical) condition/, /\bvaccin\w*\b/, /\bcovid\b/,
               /\bpregnan\w*\b/, /\ballerg\w*\b/, /\bdiagnos\w*\b/, /\binjur(y|ies)\b/, /\bneurodiver\w*\b/,
-              /\bdyslexi\w*\b/, /\baccess (needs|requirements)\b/, /\bsupport needs\b/] },
+              /\bdyslexi\w*\b/, /\baccess (needs|requirements)\b/, /\bsupport needs\b/],
+      heading: [/\bhealth\b/, /\bmedical\b/, /\badjustments\b/], soft: true },
 
     { id: 'connections', say: 'left for you (connections or conflict-of-interest question)',
       match: [/\b(know|related to|relationship with|connected to|acquainted with)\b.*\b(anyone|any one|someone|employees?|staff|directors?|members?|clients?|person|colleagues?|officers?)\b/,
@@ -84,7 +93,7 @@
               /\breferred by\b/, /\breferrers?\b/, /\bemployee referral\b/, /\bwho referred\b/,
               /\bname of (the )?(employee|person|colleague)\b/, /\bclose (personal|family) (relationship|connection)s?\b/,
               /\bpersonal (relationship|connection)s?\b/, /\bconnections? (to|with|at)\b/],
-      heading: [/\bconflicts? of interest\b/, /\bpolitically exposed\b/, /\brelatives\b/] },
+      heading: [/\bconflicts? of interest\b/, /\bpolitically exposed\b/, /\brelatives\b/], soft: true },
 
     { id: 'identity', say: 'left for you (identity, tax or bank detail)',
       match: [/\bpassports?\b/, /\bnational insurance\b/, /\bni (number|no|num)\b/, /\bnino\b/, /\bsocial security\b/, /\bssn\b/,
@@ -93,26 +102,30 @@
               /\btype of visa\b/, /\bbrp\b/, /\bbiometric residence\b/, /\bshare code\b/,
               /\bbirth\w*\b/, /\bdob\b/, /\bborn\b/, /\bbday\b/,
               /\bbank\b.*\b(details|account|name|number|branch|address|code)\b/, /\bname of (your |the )?bank\b/,
+              /\b(details|account|name|number|branch|address|code|phone|telephone)\b.{0,30}\b(of|for|at|with) (your |my |the )?bank\b/,
+              /\bdocument (number|no|ref|reference)\b/,
               /\b(sort|swift|bic|routing) ?(code|number)\b/, /\biban\b/, /\bswift\b/, /\baccount (number|no|holder|name)\b/,
               /\bbuilding society\b/, /\btax (code|id|number|reference|identification)\b/, /\butr\b/, /\btin\b/,
               /\b(national|government|state|personal|tax|identity) id(entity|entification)?\b/,
               /\bid (number|card|document|no)\b/, /\bidentity (number|document|card)\b/, /\bidentification number\b/,
               /\bcredit card\b/, /\bcard ?holder\b/, /\bname on (the )?card\b/, /\bcard (number|no)\b/, /\bcc (number|name|exp|csc)\b/,
               /\bcvv\b/, /\bcvc\b/, /\bmaiden name\b/, /\bpayroll\b/, /\bp45\b/, /\bpension\b/],
-      heading: [/\b(bank|payroll|payment) details\b/, /\bidentity (documents?|check|verification)\b/, /\bpassport\b/, /\bdate of birth\b/] },
+      heading: [/\b(bank|payroll|payment) details\b/, /\bidentity (documents?|check|verification)\b/, /\bpassport\b/, /\bdate of birth\b/], soft: true },
 
     { id: 'referees', say: 'left for you (referees)',
       match: [/\breferees?\b/, /\breferences?\b(?! (number|no|code|id)\b)/, /\brecommenders?\b/,
               /\bref (\d|name|email|phone|tel|contact)\b/,
               /\b(supervisor|line manager|manager|hr contact)( s)? (name|email|e mail|phone|telephone|mobile|contact|number|details)\b/,
+              /\b(name|email|e mail|phone|telephone|mobile|contact number|contact details|address)\b.{0,30}\b(of|for) (your |my |the )?(current |previous |present |former |last |line |direct )*(supervisor|manager|boss|tutor|lecturer|professor)\b/,
               /\bcontact (your|my|this|the) (current |previous |present |former |last )?(employer|manager|supervisor)\b/,
               /\bmay we contact\b/, /\bpermission to contact\b/, /\bvouch\b/],
-      heading: [/\breferees?\b/, /\breferences?\b(?! (number|no|code|id)\b)/] },
+      heading: [/\breferees?\b/, /\breferences?\b(?! (number|no|code|id)\b)/], soft: true },
 
     { id: 'third_party', say: 'left for you (someone else\'s details)',
       match: [/\bemergency\b/, /\bnext of kin\b/, /\bkin\b/,
-              /\b(parent|guardian|spouse|partner|husband|wife|mother|father)( s)? (name|email|phone|telephone|mobile|contact|address|number)\b/],
-      heading: [/\bemergency contacts?\b/, /\bnext of kin\b/] },
+              /\b(parent|guardian|spouse|partner|husband|wife|mother|father)( s)?\b.{0,20}\b(name|surname|forename|email|phone|telephone|mobile|contact|address|number|details|occupation)\b/,
+              /\b(name|surname|email|phone|telephone|mobile|address|details)\b.{0,20}\b(of|for) (your |my |the )?(parent|guardian|spouse|partner|husband|wife|mother|father)\b/],
+      heading: [/\bemergency contacts?\b/, /\bnext of kin\b/], soft: true },
 
     { id: 'pay_history', say: 'left for you (current or past pay)',
       match: [/\b(current|present|previous|last|existing|most recent)\b.{0,20}\b(salary|compensation|pay|remuneration|package|earnings|bonus|ctc)\b/] },
@@ -128,11 +141,18 @@
               /\bhispanic\b/, /\blatin[oax]\b/, /\blgbt\w*\b/, /\bcaste\b/] }
   ];
 
+  /* Words in the help text under a field, or in the paragraph just above it, that make
+   * the field part of a declaration ("by typing your name you are signing this"). */
+  var SIGNING = /\b(sign(?! (in|up|on)\b)|signs|signing|signed|signature|e ?sign\w*|certify|certifies|certifying|certification|declare|declares|declaring|declaration|attest\w*|affirm\w*|true (and|or) (complete|accurate|correct)|best of (my|your) knowledge|legally binding|(typing|entering|providing|printing|writing) (your|my) (full |legal )?name)\b/;
+  var AGREEING = /\b((you|i) (hereby |also |further )?(agree|consent|accept|acknowledge|certify|confirm|declare|authori[sz]e|attest|affirm|warrant)|by (typing|entering|providing|completing|ticking|checking|signing|filling))\b/;
+  /* A sentence (not a heading) that opens a run of somebody else's details. */
+  var LEAD_IN = /\b(referees?|emergency contacts?|next of kin)\b|\b(provide|supply|give|list|details of|names? of|contact details (of|for))\b.{0,60}\breferences?\b/;
+
   /* A field with one of these phrases is a trap for bots; it is skipped silently. */
   var HONEYPOT = /\b(leave (this )?(field |box )?(blank|empty)|do not (fill|complete|enter)|don t fill|honey ?pot|bot ?trap|for bots?( only)?)\b/;
 
   /* Words that turn "phone" into somebody else's phone, and so on. */
-  var SOMEONE_ELSE = /\b(referees?|references?|supervisor|manager|employer|company|organi[sz]ation|business|firm|emergency|kin|parent|guardian|spouse|partner|recruiter|agency|agent|school|university|college|institution|tutor|friend|relative|employee|contact person|hiring|bank)\b/;
+  var SOMEONE_ELSE = /\b(referees?|references?|supervisor|manager|employer|company|organi[sz]ation|business|firm|emergency|kin|parents?|guardian|spouse|partner|husband|wife|mother|father|child|children|sibling|family (members?|contacts?|friends?)|dependa?nts?|beneficiary|witness|recruiter|agency|agent|school|university|college|institution|tutor|friends?|relatives?|employee|colleague|contact person|hiring|interviewer|bank|landlord|doctor|gp|solicitor|accountant|someone|somebody|their|his|her|another|other person)\b/;
 
   /* "Are you permitted to work in the country ..." is not asking for a country. */
   var QUESTION_START = /^(are|do|does|did|will|would|have|has|can|could|is|which|when|where|how|why|if|please (tell|describe|explain|confirm))\b/;
@@ -163,22 +183,23 @@
       not: [/\b(user|company|maiden|preferred|middle)\b/] },
     { key: 'email', takes: ['text'], mine: true,
       match: [/\be ?mail\b/],
-      not: [/\b(format|frequency|alerts?|updates)\b/] },
+      not: [/\b(format|frequency|alerts?|updates)\b/, /^(work|office|business) /] },
     { key: 'phone', takes: ['text'], mine: true,
       match: [/\b(tele)?phone\b/, /\bmobile\b/, /\bcell(ular|phone)?\b/, /\btel\b/, /\bcontact (number|no)\b/],
-      not: [/\b(type|ext|extension|device|prefix)\b/, /^(?!.*\b(with|incl|including|inc)\b).*\bcode\b/] },
+      not: [/\b(type|ext|extension|device|prefix)\b/, /^(work|office|business) /, /^(?!.*\b(with|incl|including|inc)\b).*\bcode\b/] },
     { key: 'address_line1', takes: ['text', 'area'], mine: true,
-      match: [/\baddress( line)? ?(1|one)\b/, /\bstreet\b/, /^(home |postal |mailing |current |residential |permanent |your |full )*address( line)?$/,
-              /\bhouse (number|name)\b/],
+      match: [/\baddress( line)? ?(1|one)\b/, /\bstreet address\b/, /^(house (number|name) and )?street( name| and house number)?( line)?( 1)?$/,
+              /^(home |postal |mailing |current |residential |permanent |your |full )*address( line)?$/, /^house (number|name)( and street)?$/],
       not: [/\be ?mail\b/, /\b[2-9]\b/, /\b(two|three|ip|web|url)\b/] },
     { key: 'city', takes: ['text', 'choice'], mine: true,
       match: [/\b(city|town)\b/, /^current location$/],
-      not: [/\b(country)\b/] },
+      not: [/\b(country|prefer\w*|desired|work|office|job|role|position|stud\w*)\b/] },
     { key: 'postcode', takes: ['text'], mine: true,
-      match: [/\bpost ?code\b/, /\bpostal ?code\b/, /\bzip\b/, /^postal$/] },
+      match: [/\bpost ?code\b/, /\bpostal ?code\b/, /\bzip\b/, /^postal$/],
+      not: [/\b(at \d+|when you were|childhood|previous|grew up)\b/] },
     { key: 'country', takes: ['text', 'choice'], mine: true,
       match: [/\bcountry\b/],
-      not: [/\b(code|dial\w*|citizenship|nationality|issu\w*|authori[sz]\w*|eligib\w*|right|sponsor\w*|visa|permit|phone)\b/] },
+      not: [/\b(code|dial\w*|citizenship|nationality|issu\w*|authori[sz]\w*|eligib\w*|right|sponsor\w*|visa|permit|phone|stud\w*|degree|qualification|work\w*|job|employ\w*|travel\w*|visit\w*|tax|prefer\w*|appl\w*|vacanc\w*|office)\b/] },
     { key: 'linkedin', takes: ['text'], mine: true,
       match: [/\blinked ?in\b/] },
 
@@ -197,13 +218,13 @@
       not: [/\b(high school|secondary|sixth form|a levels?|gcses?|email|address|city|town|country|location|start|end|dates?|year|grade|result|current\w*)\b/] },
     { key: 'degree', takes: ['text', 'choice'],
       match: [/\bdegree\b/, /\bqualification\b/, /\bcourse (title|name)\b/, /^course$/],
-      not: [/\b(class\w*|grade|result|type|level|dates?|year|status|expected|current\w*|highest|university|institution)\b/] },
+      not: [/\b(class\w*|grade|result|type|level|dates?|year|status|expected|current\w*|highest|university|institution|fluen\w*|proficien\w*|language|extent|what degree|to what)\b/, /^degree of\b/] },
     { key: 'degree_class', takes: ['text', 'choice'],
       match: [/\b(degree|final|overall|achieved|actual) (class\w*|grade|result|mark)\b/, /\bclass(ification)? of (your )?degree\b/],
       only_in: { education: [/^(grade|result|class|classification)( achieved| obtained| awarded)?$/] },
       not: [/\b(predicted|expected|gpa)\b/] },
     { key: 'graduation_date', takes: ['text', 'choice'], date: true,
-      match: [/\bgraduat(ion|ed|ing)\b/, /\bdate (of )?(award|awarded|conferred|completion)\b/,
+      match: [/\bgraduat(ion|ed|ing)\b/, /\bdate (of )?(award|awarded|conferred|completion)\b/, /\b(date|year) (degree |qualification )?(was )?(awarded|conferred)\b/,
               /\byear (of )?(graduation|award|completion)\b/, /\b(award|completion|conferral) (date|year)\b/],
       only_in: { education: [/^(end|finish)( date)?$/, /^(date )?(to|ended|finished)$/, /^to date$/] },
       not: [/\b(expected|anticipated|predicted|estimated|will you)\b/] },
@@ -223,8 +244,8 @@
     { key: 'notice_period', takes: ['text', 'area', 'choice'], long: true,
       match: [/\bnotice period\b/, /\bperiod of notice\b/, /\bhow much notice\b/, /\bnotice (required|do you)\b/] },
     { key: 'salary_expectation', takes: ['text', 'area'], long: true,
-      match: [/\bsalary\b/, /\bcompensation\b/, /\bremuneration\b/, /\b(pay|rate|package) (expectations?|requirements?)\b/,
-              /\b(expected|desired|target) (pay|rate|package|earnings)\b/, /\bday rate\b/] },
+      match: [/\b(salary|compensation|remuneration|pay|package|rate)\b.{0,25}\b(expect\w*|requirements?|desired|target|range|seeking|looking for|sought)\b/,
+              /\b(expected|desired|target|required|anticipated|minimum)\b.{0,15}\b(salary|compensation|remuneration|pay|package|rate|earnings)\b/, /\bday rate\b/] },
     { key: 'how_heard', takes: ['text', 'choice', 'area'], long: true,
       match: [/\bhow did you (first )?(hear|find|learn|come across|discover|get to know)\b/,
               /\bwhere did you (first )?(hear|see|find|learn|come across)\b/, /\bheard about\b/,
@@ -237,12 +258,13 @@
     { key: 'gender', takes: ['choice'], diversity: true, long: true, match: [/\bgender\b/] },
     { key: 'ethnicity', takes: ['choice'], diversity: true, long: true,
       match: [/\bethnic(ity)?\b/, /\brace\b/, /\bracial\b/] },
-    { key: 'disability', takes: ['choice'], diversity: true, long: true, match: [/\bdisab(ility|ilities|led)\b/] },
+    { key: 'disability', takes: ['choice'], diversity: true, long: true, match: [/\bdisab(ility|ilities|led)\b/],
+      not: [/\b(scheme|guaranteed|confident|interview|support|register\w*|benefits?|allowance)\b/] },
 
     /* Repeating blocks: the Nth block on the page takes the Nth entry of the list. */
     { key: 'employment.employer', takes: ['text'], block: 'employment',
       match: [/\b(employer|company|organi[sz]ation|firm)( name)?\b/],
-      not: [/\b(address|city|country|location|phone|email|website|size|type|sector|industry)\b/] },
+      not: [/\b(address|city|country|location|phone|email|website|size|type|sector|industry|contact|manager|supervisor|reason|leaving|salary|pay)\b/] },
     { key: 'employment.title', takes: ['text'], block: 'employment',
       match: [/\b(job|position|role) ?title\b/, /^(title|position|role)( held)?$/] },
     { key: 'employment.start', takes: ['text', 'choice'], block: 'employment', date: true,
@@ -285,7 +307,7 @@
     function (n) { return /\b(2 2|lower second|ii 2|ii ii|2ii)\b/.test(n) && !/\b(2 1|upper)\b/.test(n); },
     function (n) { return /\b(third|3rd|class iii)\b/.test(n) && !/\b(first|second)\b/.test(n); }
   ];
-  var NEGATIVE_PHRASING = /\b(not|without|unable|never|unless|cannot|can t|don t|won t|isn t|aren t|no (right|permission|entitlement|need|requirement|longer))\b/;
+  var NEGATIVE_PHRASING = /\b(not|without|unable|never|unless|cannot|can t|don t|won t|isn t|aren t|no (right|permission|entitlement|need|requirement|longer)|ever (been|had)|refus\w*|denied|declined|reject\w*|restrict\w*|revok\w*|expir\w*|limit\w*|condition\w*|prevent\w*|lack\w*|lost|los[et])\b/;
   var CONFIRM_FIELD = /\b(confirm|re ?enter|retype|repeat|verify|again)\b/;
 
   /* ---- 1d. Controls that submit or move on. Counted, reported, never activated. */
@@ -293,7 +315,7 @@
   var NEXT_WORDS = /^(next|continue|proceed|forward|save (and )?(continue|next|proceed)|(go to |continue to )?(the )?next (step|page|section))\b/;
   var ACCOUNT_WORDS = /\b(sign ?(in|up|on)|log ?(in|on)|create (an |my |your |a new )?account|register|subscribe|search)\b/;
   var SUBMIT_ATTRS = /\b(submit|send application|(btn|button) (next|continue|apply|send)|(next|continue|apply|send) (btn|button))\b/;
-  var RISKY_HANDLER = /submit|\.click\s*\(|\bopen\s*\(|navigate|href|assign\s*\(|replace\s*\(/i;
+  var RISKY_HANDLER = /submit|\.click\s*\(|\bopen\s*\(|navigate|href|location|postback|history\.|fetch\s*\(|xmlhttp|\.post\s*\(|ajax|(next|continue|proceed|send|apply|finish|advance|goto|step)\w*\s*\(/i;
 
   /* ---- 1e. Block headings ("Education", "Work experience"). */
   var EMPLOYMENT_HEADING = /^(\d+ )?(your |add |previous |relevant |professional |current |most recent )*(work(ing)? |employment |job |career |professional )*(experience|history|employment|employer|position|role|job)s?( history| details| information| \d+)*$/;
@@ -302,7 +324,7 @@
   var EDUCATION_ATTR = /\b(educations?|qualifications?|academic)\b/;
 
   var MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
-  var TEXT_TYPES = { text: 1, email: 1, tel: 1, url: 1, search: 1, number: 1, date: 1, month: 1 };
+  var TEXT_TYPES = { text: 1, email: 1, tel: 1, url: 1, number: 1, date: 1, month: 1 };   /* never type=search */
   var CONTROL_SEL = 'input:not([type="hidden"]),select,textarea,[role="combobox"],[aria-haspopup="listbox"],[contenteditable="true"],[contenteditable=""]';
   var SKIP_TEXT = { SCRIPT: 1, STYLE: 1, SELECT: 1, TEXTAREA: 1, INPUT: 1, OPTION: 1, BUTTON: 1, NOSCRIPT: 1, TEMPLATE: 1, svg: 1, SVG: 1, DATALIST: 1 };
   var MAX_LABEL = 120;
@@ -441,9 +463,13 @@
     return null;
   }
   function datePartFromAttrs(list) {
+    /* one part word only: "dob month" is a part, "dd mm yyyy" is a whole-date format */
     for (var i = 0; i < list.length; i++) {
-      var m = /\b(day|month|year|dd|mm|yyyy)\b/.exec(list[i]);
-      if (m) return datePartWord(m[1]);
+      var found = {}, re = /\b(day|month|year|dd|mm|yyyy)\b/g, m;
+      while ((m = re.exec(list[i]))) found[datePartWord(m[1])] = true;
+      var kinds = Object.keys(found);
+      if (kinds.length === 1) return kinds[0];
+      if (kinds.length > 1) return null;
     }
     return null;
   }
@@ -642,6 +668,7 @@
   /* ---- visibility: hidden, off-screen and trap fields are never filled ---- */
   function hidesItself(node) {
     if (node.hidden || attr(node, 'aria-hidden') === 'true' || node.hasAttribute('inert')) return true;
+    if (node.tagName === 'DETAILS' && !node.open) return true;
     var cs = winOf(node).getComputedStyle(node);
     if (cs.display === 'none' || parseFloat(cs.opacity) === 0) return true;
     if (/^rect\((0|1)px,? (0|1)px,? (0|1)px,? (0|1)px\)$/.test(cs.clip) || /inset\((50|100)%|circle\(0/.test(cs.clipPath)) return true;
@@ -680,6 +707,7 @@
     var ok = true, win = winOf(el);
     if (hiddenByTree(el, S)) ok = false;
     else if (!el.getClientRects().length) ok = false;
+    else if (typeof el.checkVisibility === 'function' && !el.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true })) ok = false;
     else {
       var cs = win.getComputedStyle(el), r = el.getBoundingClientRect();
       if (cs.visibility !== 'visible') ok = false;
@@ -750,6 +778,53 @@
       if (t) return t;
     }
     return '';
+  }
+  /* Help text that belongs to one field: aria-describedby, and whatever follows the
+   * control inside its own row. */
+  function helpText(members) {
+    var el = members[members.length - 1], out = [describedBy(members[0]), attr(members[0], 'aria-description')], node = el;
+    function mine(c) { return members.indexOf(c) >= 0; }
+    for (var level = 0; level < 4 && node; level++) {
+      var p = parentOf(node);
+      if (!p || node.parentNode !== p) break;
+      var row = !/^(FORM|BODY|HTML|FIELDSET|TABLE|TBODY)$/.test(p.tagName) && controlsIn(p).every(mine) &&
+        !p.querySelector('button,input[type="submit"],input[type="button"],input[type="image"],[role="button"]');
+      for (var sib = node.nextSibling; sib; sib = sib.nextSibling) {
+        if (sib.nodeType === 3) { out.push(sib.nodeValue); continue; }
+        if (sib.nodeType !== 1) continue;
+        if (sib.matches(CONTROL_SEL) || sib.querySelector(CONTROL_SEL)) return out.join(' ').slice(0, 2000);
+        if (!row && !/^(SMALL|SPAN|EM|I|B|STRONG|ABBR|SUP|SUB)$/.test(sib.tagName) &&
+            !/\b(help|hint|desc|description|note|info|caption|instructions?)\b/.test(attrNorm(attr(sib, 'class') + ' ' + attr(sib, 'id')))) break;
+        out.push(textOf(sib, 600));
+      }
+      if (!row) break;
+      node = p;
+    }
+    return out.join(' ').slice(0, 2000);
+  }
+  /* The plain text between the previous field and this one (its own label aside). */
+  function textBefore(members) {
+    var out = [], size = 0, node = members[0];
+    function mine(c) { return members.indexOf(c) >= 0; }
+    for (var level = 0; level < 6 && node; level++) {
+      for (var sib = node.previousSibling; sib; sib = sib.previousSibling) {
+        var t = '';
+        if (sib.nodeType === 3) t = sib.nodeValue.trim();
+        else if (sib.nodeType === 1) {
+          if (sib.tagName === 'SCRIPT' || sib.tagName === 'STYLE') continue;
+          if (sib.matches(CONTROL_SEL)) { if (mine(sib)) continue; return out.join(' '); }
+          var inside = controlsIn(sib);
+          if (inside.length) { if (inside.every(mine)) continue; return out.join(' '); }
+          if (sib.tagName === 'LABEL' && sib.control) { if (mine(sib.control)) continue; return out.join(' '); }
+          t = textOf(sib, 2000);
+        }
+        if (t) { out.push(t); size += t.length; if (out.length >= 4 || size > 3000) return out.join(' '); }
+      }
+      var p = parentOf(node);
+      if (!p || node.parentNode !== p || /^(FORM|BODY|HTML)$/.test(p.tagName) || !controlsIn(p).every(mine)) break;
+      node = p;
+    }
+    return out.join(' ');
   }
   function tickLabel(el, S) { return ownLabel(el, S) || ariaLabel(el) || textAfter(el); }
 
@@ -825,10 +900,29 @@
   }
 
   /* ---- section headings ---- */
+  function isSoftHeading(n) {
+    if (/^(sign ?(in|up|on)|log ?(in|on)|create (an |your |my |a new )?account|register|returning (candidate|applicant|user)s?)( here| now| below)?$/.test(n)) return true;
+    return REFUSALS.some(function (r) { return r.soft && r.heading.some(function (re) { return re.test(n); }); });
+  }
+  /* "Passport number" sitting right above its own box is that box's label, not the
+   * heading of everything that follows. */
+  function actsAsLabel(el) {
+    if (el.tagName === 'LABEL') return true;
+    var next = el.nextElementSibling;
+    if (!next) return false;
+    var ctl = next.matches(CONTROL_SEL) ? [next] : controlsIn(next);
+    if (!ctl.length) return false;
+    if (ctl.every(function (c) { return c.tagName === 'INPUT' && (c.type === 'radio' || c.type === 'checkbox'); })) return true;
+    return ctl.length === 1 && !(ctl[0].labels && ctl[0].labels.length) && !attr(ctl[0], 'aria-label') && !attr(ctl[0], 'aria-labelledby');
+  }
   function headingText(el) {
     var tag = el.tagName;
     if (/^H[1-6]$/.test(tag) || tag === 'LEGEND' || tag === 'CAPTION' || roleOf(el) === 'heading') return textOf(el, 300);
-    if (el.querySelector(CONTROL_SEL)) return '';
+    if (el.matches(CONTROL_SEL) || el.querySelector(CONTROL_SEL)) return '';
+    if (tag === 'SCRIPT' || tag === 'STYLE') return '';
+    var plain = textOf(el, 400);
+    if (plain && plain.length <= 60 && /\b(heading|title|section header|subtitle)\b/.test(attrNorm(attr(el, 'class')))) return plain;
+    if (plain && !actsAsLabel(el) && ((plain.length <= 60 && isSoftHeading(norm(plain))) || (plain.length <= 300 && LEAD_IN.test(norm(plain))))) return plain;
     if (tag === 'TR') {
       var cells = el.children;
       return cells.length === 1 ? textOf(el, 300) : '';
@@ -872,6 +966,18 @@
       out.push(attrNorm(at.value));
     }
     return out.filter(Boolean);
+  }
+
+  /* id / class / data-* of the boxes around a field ("referee-2", "login-form"). */
+  function boxNames(el, S) {
+    var out = [], node = parentOf(el);
+    for (var depth = 0; node && depth < 10; depth++, node = parentOf(node)) {
+      ['id', 'class', 'name', 'data-automation-id', 'data-testid', 'data-section', 'data-qa', 'aria-label'].forEach(function (a) {
+        var v = attr(node, a);
+        if (v && v.length <= 200) out.push(attrNorm(v));
+      });
+    }
+    return out;
   }
 
   /* Is the field inside an Education or an Employment block? Nearest sign wins. */
@@ -966,6 +1072,7 @@
         return;
       }
       if (el.disabled || attr(el, 'aria-disabled') === 'true' || (el.matches && el.matches(':disabled'))) return;
+      if (el.closest('[role="search"],search')) return;
       if (kind === 'radio' || kind === 'checkbox') {
         if (!isTickShown(el, S)) return;
         var gk = null, box = el.closest('fieldset,[role="group"],[role="radiogroup"]');
@@ -1014,14 +1121,18 @@
     var el = u.el, c = {}, grouped = u.kind === 'radio' || u.kind === 'checkgroup';
     c.label = grouped ? '' : (u.kind === 'tick' ? (ownLabel(el, S) || textAfter(el)) : ownLabel(el, S));
     c.aria = grouped ? '' : ariaLabel(el);
-    c.placeholder = grouped ? '' : attr(el, 'placeholder');
-    c.title = attr(el, 'title');
+    c.aria = c.aria.slice(0, 3000);
+    c.placeholder = grouped ? '' : attr(el, 'placeholder').slice(0, 3000);
+    c.title = attr(el, 'title').slice(0, 3000);
     c.attrs = attrStrings(el);
     c.autocomplete = norm(attr(el, 'autocomplete'));
     c.group = grouped ? groupQuestion(u.members) : '';
     c.near = !grouped && !c.label && !c.aria ? (nearbyText([el]) || columnHeader(el)) : '';
     c.legends = legendsAbove(el);
     c.heading = headingAbove(el, S);
+    c.boxes = boxNames(el, S);
+    c.help = u.kind === 'file' ? '' : helpText(grouped ? u.members : [el]);
+    c.before = u.kind === 'file' ? '' : textBefore(grouped ? u.members : [el]);
     c.human = grouped ? [c.group] : [c.label, c.aria];
     if (u.kind === 'text' || u.kind === 'select') {
       var word = datePartWord(norm(c.label)) || datePartWord(norm(c.aria)) ||
@@ -1029,6 +1140,7 @@
       if (word) {
         var mates = datePartMates(el, S), fs = el.closest('fieldset');
         c.group = (fs && controlsIn(fs).every(function (x) { return mates.indexOf(x) >= 0; }) && legendOf(fs)) || nearbyText(mates);
+        if (!c.group) mates.some(function (m) { var t = ownLabel(m, S); if (t && !datePartWord(norm(t))) c.group = t; return !!c.group; });
         c.human = [c.group];
         c.near = '';
         u.part = word;
@@ -1055,7 +1167,13 @@
         if (decl.match.some(function (re) { return re.test(n); })) return decl;
       }
     }
-    return refusalForTexts(texts, attrTexts, norm(c.heading));
+    var r = refusalForTexts(texts, attrTexts, norm(c.heading));
+    for (var b = 0; b < c.boxes.length && !r; b++) r = refusalForTexts([], [], c.boxes[b]);
+    if (!r) {
+      var help = norm(c.help), before = norm(c.before);
+      if (SIGNING.test(help) || AGREEING.test(help) || SIGNING.test(before)) r = REFUSALS.filter(function (x) { return x.id === 'declaration'; })[0];
+    }
+    return r;
   }
 
   /* Forms (or small clusters of fields) that hold a password box, or whose button says
@@ -1087,7 +1205,7 @@
     var refusal = refusalFor(u, c);
     if (refusal) return { status: 'refuse', say: refusal.say };
     if (u.kind === 'password' || u.members.some(function (m) { return S.account.has(m); })) return { status: 'refuse', say: REFUSALS[0].say };
-    if (human.some(function (t) { return t.length > 600; })) return { status: 'none' };
+    if (human.some(function (t) { return t.length > 600; })) return { status: 'unsure', reason: 'the label is too long to be sure what it asks' };
 
     var hits = null, i;
     for (i = 0; i < human.length && !hits; i++) { var h = fieldsForText(human[i], c.block); if (h.length) hits = h; }
@@ -1132,7 +1250,7 @@
 
   function customMatch(u, c, S) {
     var list = S.answers.custom;
-    if (!Array.isArray(list) || u.kind === 'tick' || u.kind === 'customtick' || u.kind === 'file' || u.kind === 'password') return null;
+    if (!Array.isArray(list) || u.kind === 'tick' || u.kind === 'checkgroup' || u.kind === 'customtick' || u.kind === 'file' || u.kind === 'password') return null;
     var label = c.human.filter(Boolean)[0] || c.near;
     if (!label || !norm(label)) return null;
     var found = [];
@@ -1239,9 +1357,16 @@
     el.dispatchEvent(new Ev('blur', { bubbles: false }));
     el.dispatchEvent(new Ev('focusout', { bubbles: true }));
   }
-  function inlineHandlerRisk(el) {
-    var names = ['onclick', 'onchange', 'oninput', 'onblur', 'onfocusout', 'onmousedown', 'onmouseup'];
-    for (var i = 0; i < names.length; i++) { var v = attr(el, names[i]); if (v && RISKY_HANDLER.test(v)) return true; }
+  /* An inline handler, on the control or on anything around it, that looks able to
+   * submit, move on or send. (Handlers attached from script cannot be seen.) */
+  function inlineHandlerRisk(el, clicking) {
+    var own = ['onclick', 'onchange', 'oninput', 'onblur', 'onfocusout', 'onmousedown', 'onmouseup', 'onpointerdown', 'onpointerup'];
+    var up = clicking ? ['onclick', 'onchange', 'oninput', 'onfocusout', 'onmousedown', 'onmouseup'] : ['onchange', 'oninput', 'onfocusout'];
+    var i, v;
+    for (i = 0; i < own.length; i++) { v = attr(el, own[i]); if (v && RISKY_HANDLER.test(v)) return true; }
+    for (var p = parentOf(el); p; p = parentOf(p)) {
+      for (i = 0; i < up.length; i++) { v = attr(p, up[i]); if (v && RISKY_HANDLER.test(v)) return true; }
+    }
     return false;
   }
   function writeValue(el, value) {
@@ -1265,16 +1390,16 @@
       if (el.hasAttribute('href') || el.hasAttribute('formaction')) return 'a link';
       if (purpose === 'open') {
         if (role !== 'combobox' && attr(el, 'aria-haspopup') !== 'listbox') return 'not a dropdown';
+        if (textOf(el, 400).length > 300) return 'it holds too much text to be a dropdown';
         if (SUBMIT_WORDS.test(norm(actionText(el))) || attrStrings(el).some(function (t) { return SUBMIT_ATTRS.test(t); })) return 'it reads like a submit button';
       } else if (purpose === 'option') {
         if (role !== 'option' || !el.closest('[role="listbox"]')) return 'not a list option';
       } else return 'unknown purpose';
     }
-    if (inlineHandlerRisk(el)) return 'it may submit the form when changed';
+    if (inlineHandlerRisk(el, true)) return 'it, or something around it, may submit the form when changed';
     for (var p = parentOf(el); p; p = parentOf(p)) {
       var pt = p.tagName, pr = roleOf(p);
       if (pt === 'A' || pt === 'BUTTON' || pt === 'SUMMARY' || pr === 'button' || pr === 'link') return 'it sits inside a button or link';
-      if (attr(p, 'onclick') && RISKY_HANDLER.test(attr(p, 'onclick'))) return 'it sits inside something that may submit';
     }
     return '';
   }
@@ -1573,7 +1698,10 @@
       return put(S, 'unsure', u, key, 'the answer on file is not text');
     }
     if (value === '') return put(S, 'left_blank', u, key, 'left blank on purpose');
-    var isDate = !!v.field.date || (!!v.field.date_if_asked && u.kind === 'text' && asksForDate(u.el, c));
+    /* a free-text key ("availability") is a date when the field asks for one, or when the
+       answer is in machine form - then a field that shows no format is left as unsure */
+    var isDate = !!v.field.date || (!!v.field.date_if_asked && u.kind === 'text' &&
+      (asksForDate(u.el, c) || (typeof value === 'string' && /^\d{4}-\d{2}(-\d{2})?$/.test(value.trim()))));
     if (v.field.diversity && u.kind !== 'select' && u.kind !== 'radio' && u.kind !== 'checkgroup' && u.kind !== 'dropdown') {
       return put(S, 'left_for_you', u, key, 'left for you (diversity question)');
     }
@@ -1582,7 +1710,10 @@
       var owner = uid(S, u.el.form || S.root), sk = owner + '|' + key + '|' + (u.part || '');
       var confirmField = CONFIRM_FIELD.test(norm(c.human.join(' ') + ' ' + c.near));
       if (S.seen[sk] && !confirmField) return put(S, 'unsure', u, key, 'asked more than once on this form - check this one yourself');
-      S.seen[sk] = true;
+      var R = S.report, had = R.filled.length + R.failed.length + R.already_filled.length + S.deferred.length;
+      fillUnit(u, c, key, value, isDate, S);
+      if (R.filled.length + R.failed.length + R.already_filled.length + S.deferred.length > had) S.seen[sk] = true;
+      return;
     }
     return fillUnit(u, c, key, value, isDate, S);
   }

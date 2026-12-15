@@ -60,6 +60,8 @@
     packs: {},            // key -> pack doc
     caps: { mcp: undefined, comments: undefined, downloads: undefined },
     chains: {},           // key -> promise, one write at a time per job
+    pending: {},          // key -> how many of his writes are still on their way
+    saved: {},            // key -> the last copy the store itself confirmed
     adding: {},           // key -> true while the "add a date" form is open
     openAnswers: {},      // key -> true while answers are expanded
     dirty: {},            // key -> card needs a redraw once focus leaves it
@@ -212,7 +214,6 @@
     }
     var key = job.key;
     var before = S.overlay[key];
-    var exists = !!before;
     var stamp = new Date().toISOString();
     var next = {};
     var k;
@@ -220,24 +221,41 @@
     for (k in fields) if (Object.prototype.hasOwnProperty.call(fields, k)) next[k] = fields[k];
     next.id = job.id; next.at = stamp; next.by = "you";
     S.overlay[key] = next;           // show it straight away
+    S.pending[key] = (S.pending[key] || 0) + 1;
     renderAll();
 
+    var patch = {};
+    for (var f in fields) if (Object.prototype.hasOwnProperty.call(fields, f)) patch[f] = fields[f];
+    patch.id = job.id; patch.at = stamp; patch.by = "you";
     var run = function () {
+      // Decided when the write actually goes, from what the store has confirmed.
       var ref = S.db.doc("state/" + key);
-      var patch = {};
-      for (var f in fields) if (Object.prototype.hasOwnProperty.call(fields, f)) patch[f] = fields[f];
-      patch.id = job.id; patch.at = stamp; patch.by = "you";
-      return exists ? ref.update(patch) : ref.set(next);
+      return S.saved[key] ? ref.update(patch) : ref.set(patch);
+    };
+    var settleKey = function () {
+      S.pending[key] = Math.max(0, (S.pending[key] || 1) - 1);
+      if (!S.pending[key]) delete S.pending[key];
     };
     var chain = (S.chains[key] || Promise.resolve()).then(run, run);
     S.chains[key] = chain.then(function () {}, function () {});
     return chain.then(function () {
+      settleKey();
+      var conf = S.saved[key], merged = {}, m;
+      if (conf && typeof conf.at === "string" && conf.at >= stamp) merged = conf;   // the store already has it, or newer
+      else {
+        if (conf) for (m in conf) if (Object.prototype.hasOwnProperty.call(conf, m)) merged[m] = conf[m];
+        for (m in patch) if (Object.prototype.hasOwnProperty.call(patch, m)) merged[m] = patch[m];
+        S.saved[key] = merged;
+      }
+      if (!S.pending[key]) { S.overlay[key] = merged; renderAll(); }
       if (okMessage) toast(okMessage);
       return true;
     }, function () {
-      // Put back what was there, unless something newer has arrived since.
-      if (S.overlay[key] === next) {
-        if (before) S.overlay[key] = before; else delete S.overlay[key];
+      settleKey();
+      // Go back to what the store last confirmed - never to an earlier tap that
+      // did not save either. If more of his writes are on their way, leave them.
+      if (!S.pending[key]) {
+        if (S.saved[key]) S.overlay[key] = S.saved[key]; else delete S.overlay[key];
       }
       renderAll();
       toast("That didn't save. Try again.");
@@ -335,7 +353,7 @@
     for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
     return out;
   }
-  function downloadFile(job, kind, filename, parts, btn) {
+  function downloadFile(job, kind, filename, parts, btn, built, size) {
     var dl = S.caps.downloads;
     if (!dl || !S.db) { toast("Downloads don't work here. Open this page in Claude."); return; }
     var n = Math.max(1, Math.min(20, parts | 0));
@@ -348,9 +366,14 @@
       for (var j = 0; j < snaps.length; j++) {
         var d = snaps[j] && snaps[j].exists ? snaps[j].data() : null;
         if (!d || typeof d.b64 !== "string") throw new Error("missing");
+        // Every piece must belong to this build. A piece left from an older one is refused.
+        if (typeof d.n === "number" && d.n !== n) throw new Error("mixed");
+        if (typeof d.i === "number" && d.i !== j) throw new Error("mixed");
+        if (built && typeof d.built_at === "string" && d.built_at !== built) throw new Error("mixed");
         var bytes = b64ToBytes(d.b64);
         chunks.push(bytes); total += bytes.length;
       }
+      if (typeof size === "number" && size > 0 && total !== size) throw new Error("mixed");
       var all = new Uint8Array(total), at = 0;
       for (var c = 0; c < chunks.length; c++) { all.set(chunks[c], at); at += chunks[c].length; }
       return dl.save({ filename: filename, data: all });
@@ -362,6 +385,7 @@
       if (code === "declined") return;
       toast(code === "host_unavailable" ? "This app can't save files. Open the page in a browser."
         : err && err.message === "missing" ? "The file isn't there yet. Ask Claude to rebuild it."
+        : err && err.message === "mixed" ? "The file isn't complete. Try again in a minute."
         : "Couldn't save the file. Try again.");
     });
   }
@@ -431,8 +455,13 @@
         h("button", {
           type: "button", class: "btn quiet small", text: "Remove", disabled: !canWrite(), "aria-label": "Remove " + label,
           onclick: function () {
-            var rest = e.events.filter(function (_, i) { return i !== idx; });
-            writeState(j, { events: rest });
+            // Take this one date out of the list as it stands now, not as it was drawn.
+            var now = eff(j).events, cut = -1;
+            for (var i = 0; i < now.length; i++) {
+              if (now[i].kind === ev.kind && now[i].when === ev.when && now[i].detail === ev.detail) { cut = i; break; }
+            }
+            if (cut < 0) { renderAll(true); return; }
+            writeState(j, { events: now.filter(function (_, n) { return n !== cut; }) });
           }
         })
       ]);
@@ -455,16 +484,18 @@
           var d = dateIn.value, t = timeIn.value;
           var when = d ? (t ? d + "T" + t : d) : "";
           if (!parseWhen(when)) { toast("Pick a date first."); return; }
-          var next = e.events.concat([{ kind: kindSel.value, when: when, detail: "", source: "you" }]);
+          var cur = eff(j);                      // as it stands now: Claude may have added a date meanwhile
+          var next = cur.events.concat([{ kind: kindSel.value, when: when, detail: "", source: "you" }]);
           delete S.adding[j.key];
           var fields = { events: cleanEvents(next) };
           // A date for a test or interview moves the job to that stage if it is behind it.
           var order = ["preparing", "tailored", "submitted", "acknowledged", "test", "interview"];
           if ((kindSel.value === "test" || kindSel.value === "interview") &&
-              order.indexOf(e.status) >= 0 && order.indexOf(e.status) < order.indexOf(kindSel.value)) {
+              order.indexOf(cur.status) >= 0 && order.indexOf(cur.status) < order.indexOf(kindSel.value)) {
             fields.status = kindSel.value;
           }
           writeState(j, fields, "Date saved.");
+          redrawCard(j.key, "button");
         }
       }, [kindSel, dateIn, timeIn,
         h("button", { type: "submit", class: "btn small", text: "Save" }),
@@ -484,7 +515,7 @@
     var canDl = !!S.caps.downloads && !!S.db;
     if (p.cv_parts) {
       var cvBtn = h("button", { type: "button", class: "btn small", text: "Download CV", disabled: !canDl });
-      cvBtn.addEventListener("click", function () { downloadFile(j, "cv", fileName(p.cv_name || ("Francois Guy CV " + j.company), "pdf"), p.cv_parts, cvBtn); });
+      cvBtn.addEventListener("click", function () { downloadFile(j, "cv", fileName(p.cv_name || ("Francois Guy CV " + j.company), "pdf"), p.cv_parts, cvBtn, p.built_at, p.cv_bytes); });
       steps.push(h("div", { class: "step" }, [h("span", { class: "n", text: String(n++) }), cvBtn]));
     }
     if (typeof p.letter_text === "string" && p.letter_text) {
@@ -493,7 +524,7 @@
       var row = [h("span", { class: "n", text: String(n++) }), copyBtn];
       if (p.letter_parts) {
         var lBtn = h("button", { type: "button", class: "btn small", text: "Download letter", disabled: !canDl });
-        lBtn.addEventListener("click", function () { downloadFile(j, "letter", fileName(p.letter_name || ("Francois Guy Cover Letter " + j.company), "pdf"), p.letter_parts, lBtn); });
+        lBtn.addEventListener("click", function () { downloadFile(j, "letter", fileName(p.letter_name || ("Francois Guy Cover Letter " + j.company), "pdf"), p.letter_parts, lBtn, p.built_at, p.letter_bytes); });
         row.push(lBtn);
       }
       steps.push(h("div", { class: "step" }, row));
@@ -548,7 +579,7 @@
         kids.push(h("div", { class: "meta", text: "Want it now? Send this to Claude in chat." }));
         row.push(cb);
       }
-      row.push(h("button", { type: "button", class: "btn quiet small", text: "Cancel", disabled: !canWrite(), onclick: function () { setStatus(j, "shortlisted", { signal: "" }); } }));
+      row.push(h("button", { type: "button", class: "btn quiet small", text: "Cancel", disabled: !canWrite(), onclick: function () { if (tooSoon()) return; setStatus(j, "shortlisted", { signal: "" }); } }));
       row.push(viewLink(j));
       kids.push(h("div", { class: "row" }, row));
     } else if (e.status === "tailored") {
@@ -558,12 +589,13 @@
         h("button", {
           type: "button", class: "btn primary", text: "I sent it", disabled: !canWrite(),
           onclick: function () {
+            if (tooSoon()) return;
             setStatus(j, "submitted", { applied_on: todayIso() }).then(function (ok) {
               if (ok) toast("Marked as sent.", "Undo", function () { setStatus(j, "tailored", { applied_on: "" }); });
             });
           }
         }),
-        h("button", { type: "button", class: "btn quiet", text: "Not for me", disabled: !canWrite(), onclick: function () { setStatus(j, "skipped"); } })
+        h("button", { type: "button", class: "btn quiet", text: "Not for me", disabled: !canWrite(), onclick: function () { if (tooSoon()) return; setStatus(j, "skipped"); } })
       ]));
     } else {
       var sel = h("select", { id: "move-" + j.key, "aria-label": "Update " + str(j.company, 60), disabled: !canWrite() }, [
@@ -577,9 +609,10 @@
       ]);
       sel.addEventListener("change", function () {
         var v = sel.value; sel.value = "";
-        if (!v || v === e.status) return;
-        var was = e.status;
+        var was = eff(j).status;               // as it stands now, not as it was drawn
+        if (!v || v === was) return;
         setStatus(j, v).then(function (ok) { if (ok) toast("Updated.", "Undo", function () { setStatus(j, was); }); });
+        redrawCard(j.key, "select");
       });
       kids.push.apply(kids, eventsBlock(e));
       kids.push(h("div", { class: "row" }, [sel, e.pack ? null : viewLink(j)]));
@@ -597,10 +630,24 @@
     kids.splice(0, 0, h("div", { class: cls, text: STATUS_LABEL[e.status] }));
     var back = e.status === "skipped" ? "shortlisted" : "submitted";
     kids.push(h("div", { class: "row" }, [
-      h("button", { type: "button", class: "btn quiet small", text: e.status === "skipped" ? "Put it back" : "Undo", disabled: !canWrite(), onclick: function () { setStatus(j, back); } }),
+      h("button", { type: "button", class: "btn quiet small", text: e.status === "skipped" ? "Put it back" : "Undo", disabled: !canWrite(), onclick: function () { if (tooSoon()) return; setStatus(j, back); } }),
       viewLink(j)
     ]));
     return h("article", { class: "card", "data-key": j.key }, kids);
+  }
+
+  // After a card's own field saved: redraw it even though it holds focus, then
+  // give focus back so the keyboard is not left nowhere.
+  function redrawCard(key, focusTag) {
+    renderAll(true);
+    var cards = document.querySelectorAll("article.card");
+    for (var i = 0; i < cards.length; i++) {
+      if (cards[i].getAttribute("data-key") !== key) continue;
+      if (cards[i].offsetParent === null) continue;      // on a tab that is not showing
+      var t = cards[i].querySelector(focusTag + ":not([disabled])");
+      if (t) { try { t.focus(); } catch (err) { /* fine */ } }
+      return;
+    }
   }
 
   // What a card shows, as a string: if it has not changed, the card is left alone.
@@ -786,11 +833,14 @@
     try {
       db.collection("state").onSnapshot(function (snap) {
         var fresh = {};
-        var seen = takeDocs(snap, fresh);
-        // Keep a local change that is still being written.
-        for (var k in S.overlay) {
-          if (!Object.prototype.hasOwnProperty.call(S.overlay, k)) continue;
-          if (!seen[k] && snap && snap.metadata && snap.metadata.hasPendingWrites) fresh[k] = S.overlay[k];
+        takeDocs(snap, fresh);
+        var confirmed = {}, k;
+        for (k in fresh) if (Object.prototype.hasOwnProperty.call(fresh, k)) confirmed[k] = fresh[k];
+        S.saved = confirmed;
+        // A tap that is still being saved stays on screen, whatever else arrives.
+        for (k in S.pending) {
+          if (!Object.prototype.hasOwnProperty.call(S.pending, k) || !S.pending[k]) continue;
+          if (S.overlay[k]) fresh[k] = S.overlay[k];
         }
         S.overlay = fresh;
         onLive(snap);

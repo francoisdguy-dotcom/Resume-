@@ -38,8 +38,17 @@ OPS_PER_CALL = 40
 
 def read_state(path: Path) -> tuple[dict[str, dict[str, Any]], list[str]]:
     """The page's state documents by key, plus a note for every line skipped."""
+    docs, notes, _blocked, _broken = read_state_full(path)
+    return docs, notes
+
+
+def read_state_full(path: Path) -> tuple[dict[str, dict[str, Any]], list[str], set[str], bool]:
+    """As read_state, plus the keys of documents that exist but could not be
+    trusted (never written over), and whether any line could not be read at all."""
     docs: dict[str, dict[str, Any]] = {}
     notes: list[str] = []
+    blocked: set[str] = set()
+    broken = False
     try:
         text = path.read_text(encoding="utf-8")
     except OSError as exc:
@@ -52,21 +61,29 @@ def read_state(path: Path) -> tuple[dict[str, dict[str, Any]], list[str]]:
             row = json.loads(line)
         except json.JSONDecodeError:
             notes.append(f"line {n}: not JSON, skipped")
+            broken = True
             continue
         if not isinstance(row, dict):
             notes.append(f"line {n}: not a document, skipped")
+            broken = True
             continue
         key, data = row.get("id"), row.get("data")
-        if not isinstance(key, str) or not isinstance(data, dict):
-            notes.append(f"line {n}: no id or data, skipped")
+        if not isinstance(key, str):
+            notes.append(f"line {n}: no id, skipped")
+            broken = True
+            continue
+        if not isinstance(data, dict):
+            notes.append(f"line {n}: no data, skipped")
+            blocked.add(key)
             continue
         jid = data.get("id")
         if not isinstance(jid, str) or job_key(jid) != key:
             notes.append(f"line {n}: {key!r} does not match the job it names, skipped")
+            blocked.add(key)
             continue
         version = row.get("version")
-        docs[key] = {"data": data, "version": version if isinstance(version, int) else None}
-    return docs, notes
+        docs[key] = {"data": data, "version": version if isinstance(version, int) and not isinstance(version, bool) else None}
+    return docs, notes, blocked, broken
 
 
 def clean_events(raw: Any) -> list[dict[str, str]]:
@@ -145,7 +162,15 @@ def pull(entries: dict[str, T.Entry], docs: dict[str, dict[str, Any]], today: st
                 continue
             entry = T.upsert_from_posting(entries, rec, on=stamp)
             changed.append(f"{entry.company} - {entry.role}: added")
-        if status and status != entry.status:
+        seen = entry.page if isinstance(entry.page, dict) else {}
+        fresh_entry = not seen
+        # Claude wrote this document last, so it says nothing the tracker does not
+        # already know - and the tracker may have moved on since (mail, a rebuild).
+        his = data.get("by") != "claude"
+        page_applied = clean_date(data.get("applied_on")) if "applied_on" in data else None
+        page_events = clean_events(data.get("events")) if "events" in data else None
+
+        if his and status and status != entry.status and (fresh_entry or status != seen.get("status")):
             before = entry.status
             entry.history.append({"date": stamp, "status": status, "note": "from the page"})
             entry.status = status
@@ -154,15 +179,40 @@ def pull(entries: dict[str, T.Entry], docs: dict[str, dict[str, Any]], today: st
             if status == "submitted" and not entry.applied_on:
                 entry.applied_on = stamp
             changed.append(f"{entry.company} - {entry.role}: {T.STATUS_LABEL[before]} -> {T.STATUS_LABEL[status]}")
-        if "applied_on" in data:
-            applied = clean_date(data.get("applied_on"))
-            if applied != entry.applied_on and (applied or entry.status in ("shortlisted", "preparing", "tailored")):
-                entry.applied_on = applied
-        if "events" in data:
-            events = clean_events(data.get("events"))
-            if events != entry.events:
-                entry.events = events
+        if his and page_applied is not None and (fresh_entry or page_applied != seen.get("applied_on")):
+            if page_applied != entry.applied_on and (page_applied or entry.status in ("shortlisted", "preparing", "tailored")):
+                entry.applied_on = page_applied
+        if his and page_events is not None:
+            # Only what he added or took away since the last read. A date the mail
+            # watcher put in the tracker meanwhile is kept.
+            was = seen.get("events") if isinstance(seen.get("events"), list) else []
+            ident = lambda ev: (ev.get("kind"), ev.get("when"))  # noqa: E731
+            was_ids = {ident(ev) for ev in was if isinstance(ev, dict)}
+            now_ids = {ident(ev) for ev in page_events}
+            added = [ev for ev in page_events if ident(ev) not in was_ids]
+            removed = was_ids - now_ids
+            have_ids = {ident(ev) for ev in entry.events}
+            merged = [ev for ev in entry.events if ident(ev) not in removed]
+            merged += [ev for ev in added if ident(ev) not in have_ids]
+            merged = clean_events(merged)
+            if merged != clean_events(entry.events):
+                entry.events = merged
                 changed.append(f"{entry.company} - {entry.role}: dates updated")
+        # Remember what the page said, for next time.
+        memo: dict[str, Any] = {"at": str(data.get("at") or "")[:40]}
+        if status:
+            memo["status"] = status
+        elif "status" in seen:
+            memo["status"] = seen["status"]
+        if page_applied is not None:
+            memo["applied_on"] = page_applied
+        elif "applied_on" in seen:
+            memo["applied_on"] = seen["applied_on"]
+        if page_events is not None:
+            memo["events"] = page_events
+        elif "events" in seen:
+            memo["events"] = seen["events"]
+        entry.page = memo
         if entry.status == "preparing":
             requests.append({
                 "key": key, "id": jid, "company": entry.company, "role": entry.role,
@@ -186,13 +236,23 @@ def desired_state(entry: T.Entry) -> dict[str, Any]:
             "note": NOTE_HIDDEN.sub("", entry.note or "").strip()[:140]}
 
 
-def push_ops(entries: dict[str, T.Entry], docs: dict[str, dict[str, Any]], now: str | None = None) -> list[dict[str, Any]]:
-    """The writes that bring the page's state up to the tracker."""
+def push_ops(entries: dict[str, T.Entry], docs: dict[str, dict[str, Any]], now: str | None = None,
+             blocked: set[str] | None = None, skipped: list[str] | None = None) -> list[dict[str, Any]]:
+    """The writes that bring the page's state up to the tracker.
+
+    A document that exists on the page but could not be read cleanly (`blocked`),
+    or that came without a version, is left alone and named in `skipped`.
+    """
     stamp = now or datetime.now(timezone.utc).isoformat(timespec="seconds")
     ops: list[dict[str, Any]] = []
+    blocked = blocked or set()
     for jid, entry in sorted(entries.items()):
         key = job_key(jid)
         want = desired_state(entry)
+        if key in blocked:
+            if skipped is not None:
+                skipped.append(f"{entry.company}: its saved state could not be read, so it was not written over")
+            continue
         doc = docs.get(key)
         if doc is None:
             if entry.status == "shortlisted" and not entry.events and not want["note"]:
@@ -211,10 +271,12 @@ def push_ops(entries: dict[str, T.Entry], docs: dict[str, dict[str, Any]], now: 
             diff["note"] = want["note"]
         if not diff:
             continue
-        op: dict[str, Any] = {"op": "update", "path": f"state/{key}", "data": {**diff, "at": stamp, "by": "claude"}}
-        if doc.get("version"):
-            op["ifVersion"] = doc["version"]
-        ops.append(op)
+        if not doc.get("version"):
+            if skipped is not None:
+                skipped.append(f"{entry.company}: its saved state came without a version, so it was not written over")
+            continue
+        ops.append({"op": "update", "path": f"state/{key}", "ifVersion": doc["version"],
+                    "data": {**diff, "at": stamp, "by": "claude"}})
     return ops
 
 
@@ -230,7 +292,7 @@ def main(argv: list[str]) -> int:
     p2.add_argument("--out", required=True, help="folder for ops-N.json files")
     args = ap.parse_args(argv[1:])
 
-    docs, read_notes = read_state(Path(args.state))
+    docs, read_notes, blocked, broken = read_state_full(Path(args.state))
     entries = T.load()
 
     if args.cmd == "pull":
@@ -253,11 +315,20 @@ def main(argv: list[str]) -> int:
                 print("Nothing to do.")
         return 0
 
-    ops = push_ops(entries, docs)
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob("ops-*.json"):
         old.unlink()
+    if broken:
+        # Part of the list is unreadable, so there is no telling what is on the page.
+        for note in read_notes:
+            print("note:", note)
+        print("Not pushing: the saved state could not be read in full. List it again, then pull and push.")
+        return 1
+    skipped: list[str] = []
+    ops = push_ops(entries, docs, blocked=blocked, skipped=skipped)
+    for line in skipped:
+        print("left alone:", line)
     files = []
     for i in range(0, len(ops), OPS_PER_CALL):
         f = out / f"ops-{i // OPS_PER_CALL}.json"

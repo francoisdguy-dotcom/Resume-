@@ -167,8 +167,12 @@ def build(entry: T.Entry, cv: Path, letter: Path, letter_pdf: Path | None, answe
             raise Refused(f"Cannot read source {s}.")
     allowed = fact_guard.allowed_numbers(sources)
     problems = guard("letter", letter_text, allowed)
-    problems += guard("answers", "\n".join(a["a"] for a in answers), allowed)
-    problems += guard("flags", "\n".join(flags), set())
+    problems += [p for p in guard("answers", "\n".join(a["a"] for a in answers), allowed) if "private:" not in p]
+    problems += [f"answers: {p}" for p in fact_guard.answers_private(answers)]
+    # A flag is a note to him about the form ("it asks for bank details - add them
+    # yourself"), so it may name anything. It may not carry a private value.
+    for n, flag in enumerate(flags, 1):
+        problems += [f"flag {n}: {p}" for p in fact_guard.private_in(flag)]
     if problems:
         raise Refused("Not built - fix these first:\n  " + "\n  ".join(problems))
 
@@ -189,19 +193,24 @@ def build(entry: T.Entry, cv: Path, letter: Path, letter_pdf: Path | None, answe
             op["ifVersion"] = have[path]
         manifest.append(op)
 
+    # Every piece carries the build's stamp, so the page can refuse to stitch a
+    # file together from two different builds.
+    built_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
     cv_parts = chunks(cv_bytes)
     for i, b64 in enumerate(cv_parts):
-        add(f"files/{key}-cv-{i}", out / f"cv-{i}.json", {"i": i, "n": len(cv_parts), "b64": b64})
+        add(f"files/{key}-cv-{i}", out / f"cv-{i}.json", {"i": i, "n": len(cv_parts), "built_at": built_at, "b64": b64})
     letter_parts = chunks(letter_bytes) if letter_bytes else []
     for i, b64 in enumerate(letter_parts):
-        add(f"files/{key}-letter-{i}", out / f"letter-{i}.json", {"i": i, "n": len(letter_parts), "b64": b64})
+        add(f"files/{key}-letter-{i}", out / f"letter-{i}.json", {"i": i, "n": len(letter_parts), "built_at": built_at, "b64": b64})
 
     company = safe_name(entry.company)
     pack = {
         "id": entry.id,
-        "built_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "built_at": built_at,
         "cv_name": f"Francois Guy CV - {company}",
         "cv_parts": len(cv_parts),
+        "cv_bytes": len(cv_bytes),
+        "letter_bytes": len(letter_bytes),
         "letter_text": letter_text,
         "letter_name": f"Francois Guy Cover Letter - {company}",
         "letter_parts": len(letter_parts),

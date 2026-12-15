@@ -39,20 +39,44 @@ ESCAPES = {
     "\u2013": "--", "\u2014": "---", "\u2026": "...", "\u00a0": "~", "\u00a3": r"\pounds{}",
     "\u20ac": r"\texteuro{}",
 }
-# Letters with accents that the T1 fonts carry; anything else unusual is dropped.
-SAFE_EXTRA = set("éèêëáàâäíìîïóòôöúùûüçñÉÈÊËÁÀÂÄÍÌÎÏÓÒÔÖÚÙÛÜÇÑ")
+# Characters that print as something plain. Unusual hyphens and spaces come in
+# with pasted text and must not vanish: "long-term" is not "longterm".
+ESCAPES.update({ch: "-" for ch in "\u2010\u2011\u2012\u2212"})
+ESCAPES.update({ch: " " for ch in "\u2002\u2003\u2004\u2005\u2006\u2007\u2008\u2009\u200a\u202f\u205f\u3000"})
+ESCAPES.update({"\u00d7": "x", "\u2022": r"\textbullet{}", "\u00b7": r"\textperiodcentered{}",
+                "\u00ab": "``", "\u00bb": "''", "\u2032": "'", "\u00b0": r"\textdegree{}"})
+# Marks with no width, which carry nothing a reader would miss.
+INVISIBLE = set("\u200b\u200c\u200d\u2060\ufeff\u00ad\u200e\u200f\u202a\u202b\u202c\u202d\u202e")
+
+
+def printable_letter(ch: str) -> bool:
+    """Accented Latin letters the T1 fonts carry (Søndergaard, São Paulo, Škoda)."""
+    code = ord(ch)
+    return ch.isalpha() and (0x00C0 <= code <= 0x017F)
 
 
 def escape(text: str) -> str:
+    """The text made safe for LaTeX.
+
+    Raises ValueError for a visible character it cannot print. A letter that
+    silently loses a character from someone's name is worse than no letter.
+    """
     out: list[str] = []
+    lost: list[str] = []
     for ch in text:
         if ch in ESCAPES:
             out.append(ESCAPES[ch])
         elif ch == "\t":
             out.append(" ")
-        elif 32 <= ord(ch) < 127 or ch in SAFE_EXTRA:
+        elif 32 <= ord(ch) < 127 or printable_letter(ch):
             out.append(ch)
-        # everything else (control characters, emoji, odd symbols) is left out
+        elif ord(ch) < 32 or 127 <= ord(ch) < 160 or ch in INVISIBLE:
+            continue                      # control characters: nothing to print
+        elif ch not in lost:
+            lost.append(ch)
+    if lost:
+        named = ", ".join(f"{c!r} (U+{ord(c):04X})" for c in lost[:8])
+        raise ValueError(f"the letter has characters that cannot be printed: {named}. Reword or replace them.")
     return "".join(out)
 
 

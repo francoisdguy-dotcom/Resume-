@@ -3,1519 +3,1071 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jobs &mdash; Tuesday 15 December 2026</title>
-<meta name="claude:search" content="A daily shortlist of real estate finance and credit jobs worth applying to, ranked best first. Each job is a card giving the employer, location, how recently it was posted, and a short plain-English reason it is a good match, with a button through to the original posting and a toggle revealing how it scored. Also called a job digest, job feed, application shortlist or careers dashboard.">
+<title>Job search</title>
+<meta name="claude:search" content="A personal job search tracker. It lists real estate jobs found each day, with an Apply button that asks Claude to prepare a tailored CV, cover letter and form answers. Three tabs show jobs to do, applications in progress and finished ones, with upcoming tests and interviews at the top.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600;700&display=swap">
 <style>
-  :root {
-    --ink: #1a1a1a; --ink-soft: #5c5c5c; --line: #e4e0d8;
-    --bg: #faf9f6; --card: #ffffff; --accent: #1f4e46; --warn: #8a5a1b;
-    --warn-bg: #fdf4e3;
+/* Layout idea: one narrow column, phone first. Three tabs. One green button per card. */
+:root {
+  --bg: #f3f5f1;
+  --surface: #ffffff;
+  --ink: #15201b;
+  --muted: #5b6862;
+  --line: #dde2da;
+  --accent: #0f5f4b;
+  --accent-ink: #ffffff;
+  --accent-soft: #e3efe9;
+  --warn: #8a4b00;
+  --warn-soft: #fbefd9;
+  --bad: #9c2f28;
+  --good: #0f5f4b;
+  --font-display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Figtree", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1513;
+    --surface: #18211d;
+    --ink: #e9efeb;
+    --muted: #9eaba4;
+    --line: #2b3732;
+    --accent: #62d2aa;
+    --accent-ink: #06241b;
+    --accent-soft: #1c332b;
+    --warn: #f0b860;
+    --warn-soft: #33291a;
+    --bad: #f08b82;
+    --good: #62d2aa;
+    color-scheme: dark;
   }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --ink: #ece9e3; --ink-soft: #a3a09a; --line: #32302c;
-      --bg: #171614; --card: #201f1c; --accent: #7fb5a8; --warn: #e0b36a;
-      --warn-bg: #2a2114;
-    }
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; padding: 2rem 1.25rem 4rem;
-    background: var(--bg); color: var(--ink);
-    font: 16px/1.55 ui-sans-serif, -apple-system, "Segoe UI", system-ui, sans-serif;
-    -webkit-font-smoothing: antialiased;
-  }
-  main { max-width: 44rem; margin: 0 auto; }
-  .page-head { margin-bottom: 2rem; }
-  .page-head h1 { font-size: 1.5rem; margin: 0 0 .35rem; letter-spacing: -0.01em; }
-  .page-head p { margin: 0; color: var(--ink-soft); font-size: .95rem; }
-  .alert {
-    margin: 1rem 0 0; padding: .7rem .9rem; border-radius: 8px;
-    background: var(--warn-bg); color: var(--warn); font-size: .9rem;
-    border: 1px solid color-mix(in srgb, var(--warn) 25%, transparent);
-  }
-  .card {
-    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
-    padding: 1.25rem; margin-bottom: 1rem;
-  }
-  .card header { display: flex; gap: .85rem; align-items: flex-start; }
-  .rank {
-    flex: none; width: 1.75rem; height: 1.75rem; border-radius: 50%;
-    background: var(--accent); color: var(--card);
-    display: grid; place-items: center; font-size: .85rem; font-weight: 600;
-  }
-  .headline { flex: 1 1 auto; min-width: 0; }
-  .card h2 { font-size: 1.08rem; margin: 0 0 .15rem; line-height: 1.35; }
-  .company { margin: 0; color: var(--ink-soft); font-size: .9rem; }
-  .status {
-    flex: none; font-size: .72rem; text-transform: uppercase; letter-spacing: .05em;
-    padding: .25rem .5rem; border-radius: 5px; border: 1px solid var(--line);
-    color: var(--ink-soft); white-space: nowrap;
-  }
-  .status-held { opacity: .75; }
-  .status-submitted, .status-acknowledged, .status-interview, .status-offer {
-    background: var(--accent); color: var(--card); border-color: var(--accent);
-  }
-  .chips { display: flex; flex-wrap: wrap; gap: .4rem; margin: .8rem 0 0; }
-  .chip {
-    font-size: .78rem; color: var(--ink-soft);
-    border: 1px solid var(--line); border-radius: 20px; padding: .15rem .6rem;
-  }
-  .chip-warn { color: var(--warn); background: var(--warn-bg); border-color: transparent; }
-  .why { margin-top: 1rem; }
-  .why h3 {
-    font-size: .74rem; text-transform: uppercase; letter-spacing: .07em;
-    color: var(--ink-soft); margin: 0 0 .4rem; font-weight: 600;
-  }
-  .why ul { margin: 0; padding-left: 1.1rem; }
-  .why li { margin-bottom: .2rem; }
-  .note { margin: .6rem 0 0; font-size: .88rem; color: var(--ink-soft); font-style: italic; }
-  .actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.1rem; }
-  .btn {
-    font: inherit; font-size: .88rem; padding: .45rem .9rem; border-radius: 7px;
-    cursor: pointer; text-decoration: none; display: inline-block; border: 1px solid var(--accent);
-  }
-  .btn-primary { background: var(--accent); color: var(--card); }
-  .btn-ghost { background: transparent; color: var(--accent); }
-  .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-  details { margin-top: 1rem; border-top: 1px solid var(--line); padding-top: .7rem; }
-  summary {
-    cursor: pointer; font-size: .8rem; color: var(--ink-soft);
-    list-style: none; user-select: none;
-  }
-  summary::-webkit-details-marker { display: none; }
-  summary::before { content: "▸ "; }
-  details[open] summary::before { content: "▾ "; }
-  details table { width: 100%; border-collapse: collapse; margin-top: .6rem; font-size: .82rem; }
-  details th {
-    text-align: left; font-weight: 500; color: var(--ink-soft);
-    padding: .25rem .6rem .25rem 0; vertical-align: top; white-space: nowrap;
-  }
-  details td { padding: .25rem 0; word-break: break-word; }
-  .held {
-    margin: .9rem 0 0; padding: .55rem .75rem; border-radius: 7px;
-    background: var(--warn-bg); color: var(--warn); font-size: .86rem;
-    border: 1px solid color-mix(in srgb, var(--warn) 22%, transparent);
-  }
-  .tier { margin-top: 2rem; border: none; padding: 0; }
-  .tier > summary {
-    font-size: .95rem; color: var(--ink); padding: .8rem 0;
-    border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
-    margin-bottom: 1rem;
-  }
-  .tier > summary strong { color: var(--accent); }
-  footer { margin-top: 2.5rem; font-size: .82rem; color: var(--ink-soft); }
-  footer code {
-    background: color-mix(in srgb, var(--ink) 7%, transparent);
-    padding: .1rem .35rem; border-radius: 4px; font-size: .95em;
-  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1513;
+  --surface: #18211d;
+  --ink: #e9efeb;
+  --muted: #9eaba4;
+  --line: #2b3732;
+  --accent: #62d2aa;
+  --accent-ink: #06241b;
+  --accent-soft: #1c332b;
+  --warn: #f0b860;
+  --warn-soft: #33291a;
+  --bad: #f08b82;
+  --good: #62d2aa;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.45 var(--font-body);
+  -webkit-text-size-adjust: 100%;
+}
+main { max-width: 620px; margin: 0 auto; padding: 20px 16px 72px; display: flex; flex-direction: column; gap: 16px; }
+header.top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+h1 { font: 700 28px/1.1 var(--font-display); margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+.meta { color: var(--muted); font-size: 13px; }
+.note { background: var(--warn-soft); color: var(--warn); border-radius: 10px; padding: 10px 12px; font-size: 14px; }
+.note[hidden] { display: none; }
+
+/* Next up */
+.next { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; }
+.next[hidden] { display: none; }
+.next h2 { font: 600 13px/1 var(--font-body); margin: 0; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+.next ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.next li { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+.next .when { font-weight: 700; font-variant-numeric: tabular-nums; min-width: 7.5em; }
+.next .today .when { color: var(--bad); }
+.next .what { color: var(--ink); overflow-wrap: anywhere; }
+
+/* Tabs */
+.tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; background: var(--line); padding: 4px; border-radius: 12px; }
+.tabs button { appearance: none; border: 0; background: transparent; color: var(--muted); font: 600 15px/1 var(--font-body); padding: 11px 6px; border-radius: 9px; cursor: pointer; display: flex; gap: 6px; align-items: center; justify-content: center; }
+.tabs button[aria-selected="true"] { background: var(--surface); color: var(--ink); }
+.tabs .count { font-variant-numeric: tabular-nums; font-size: 13px; color: var(--muted); }
+.tabs button[aria-selected="true"] .count { color: var(--accent); }
+
+/* Cards */
+.list { display: flex; flex-direction: column; gap: 10px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+.card h3 { font: 700 18px/1.25 var(--font-display); margin: 0; overflow-wrap: anywhere; text-wrap: balance; }
+.card .where { color: var(--muted); font-size: 14px; overflow-wrap: anywhere; }
+.card .why { font-size: 15px; overflow-wrap: anywhere; }
+.card .jobnote { font-size: 15px; color: var(--warn, #8a4b00); overflow-wrap: anywhere; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { font-size: 12px; font-weight: 600; padding: 3px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); white-space: nowrap; }
+.chip.plain { background: transparent; border: 1px solid var(--line); color: var(--muted); }
+.chip.warn { background: var(--warn-soft); color: var(--warn); }
+.chip.bad { background: transparent; border: 1px solid var(--bad); color: var(--bad); }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.row.spread { justify-content: space-between; }
+button, select, input { font: inherit; }
+.btn { appearance: none; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 10px; padding: 10px 14px; font-weight: 600; font-size: 15px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); padding-inline: 22px; }
+.btn.quiet { border-color: transparent; background: transparent; color: var(--muted); padding-inline: 8px; font-weight: 500; }
+.btn.small { min-height: 36px; padding: 6px 10px; font-size: 14px; }
+.btn:disabled { opacity: 0.5; cursor: default; }
+.btn:focus-visible, .tabs button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+a.link { color: var(--accent); font-weight: 600; text-decoration: none; }
+a.link:hover { text-decoration: underline; }
+select, input[type="date"], input[type="time"] { border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 10px; padding: 8px 10px; min-height: 40px; max-width: 100%; }
+.status { font-size: 14px; font-weight: 600; color: var(--muted); }
+.status.live { color: var(--accent); }
+.status.bad { color: var(--bad); }
+.steps { display: flex; flex-direction: column; gap: 8px; border-top: 1px solid var(--line); padding-top: 10px; }
+.steps .step { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.steps .n { width: 22px; height: 22px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-size: 12px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.flags { margin: 0; padding-left: 18px; font-size: 14px; color: var(--warn); display: flex; flex-direction: column; gap: 2px; }
+.answers { display: flex; flex-direction: column; gap: 6px; }
+.answers .qa { display: grid; grid-template-columns: 1fr auto; gap: 4px 8px; align-items: center; border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; }
+.answers .q { font-size: 12px; color: var(--muted); grid-column: 1 / -1; overflow-wrap: anywhere; }
+.answers .a { font-size: 15px; overflow-wrap: anywhere; white-space: pre-wrap; min-width: 0; }
+.letter { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 14px; border: 1px solid var(--line); border-radius: 10px; padding: 10px; max-height: 260px; overflow: auto; }
+details > summary { cursor: pointer; font-weight: 600; color: var(--muted); padding: 6px 0; list-style-position: inside; }
+details.held > summary { font-size: 15px; padding: 10px 2px; }
+.events { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+.events li { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.addform { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.empty { color: var(--muted); text-align: center; padding: 28px 12px; border: 1px dashed var(--line); border-radius: 14px; }
+.toast { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 10px 14px; border-radius: 12px; font-size: 14px; display: flex; gap: 12px; align-items: center; max-width: calc(100% - 32px); z-index: 10; }
+.toast[hidden] { display: none; }
+.toast button { appearance: none; background: transparent; border: 0; color: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; padding: 4px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (prefers-reduced-motion: no-preference) {
+  .card { transition: border-color 0.15s; }
+}
+@media (max-width: 400px) {
+  h1 { font-size: 24px; }
+  .btn.primary { flex: 1 1 100%; }
+}
+
 </style>
 </head>
 <body>
 <main>
-  <div class="page-head">
-    <h1>37 worth a look</h1>
-    <p>Tuesday 15 December 2026 &middot; 0 applied so far</p>
-    
+  <header class="top">
+    <h1>Job search</h1>
+    <div class="meta" id="meta"></div>
+  </header>
+  <div class="note" id="note" role="status" hidden></div>
+  <section class="next" id="next" aria-labelledby="next-h" hidden>
+    <h2 id="next-h">Next up</h2>
+    <ul id="next-list"></ul>
+  </section>
+  <div class="tabs" role="tablist" aria-label="Jobs">
+    <button type="button" role="tab" id="tab-todo" aria-controls="panel-todo" aria-selected="true">To do <span class="count">0</span></button>
+    <button type="button" role="tab" id="tab-doing" aria-controls="panel-doing" aria-selected="false" tabindex="-1">Doing <span class="count">0</span></button>
+    <button type="button" role="tab" id="tab-done" aria-controls="panel-done" aria-selected="false" tabindex="-1">Done <span class="count">0</span></button>
   </div>
-
-  
-    <article class="card" data-status="shortlisted">
-      <header>
-        <span class="rank">1</span>
-        <div class="headline">
-          <h2>Real Estate Lending Underwriter</h2>
-          <p class="company">900 Stewart Avenue Careers &middot; Garden City South, New York, United States</p>
-        </div>
-        <span class="status status-shortlisted">Worth a look</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 6 months ago</span>
-        <span class="chip chip-warn">may already be filled</span>
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>construction and development lending, stress testing, site monitoring</li></ul>
-        <p class="note">US role - US citizenship is a genuine differentiator here (S1)</p><p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/2V2JJ1KrY82GUQ7Z3kYxPp/real-estate-lending-underwriter-in-garden-city-south-at-900-stewart-avenue-careers" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 1">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>8.57</td></tr><tr><th>Fact-bank evidence</th><td>M2/M4/M5</td></tr><tr><th>Signals</th><td>real_estate, lending, credit_analysis, construction_development</td></tr><tr><th>Bracket</th><td>graduate-2027</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>on site</td></tr><tr><th>Found via</th><td>commercial real estate debt</td></tr><tr><th>Record id</th><td>workable_search:0f80a0f2-c476-44bb-bd9c-631bd2321189</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="shortlisted">
-      <header>
-        <span class="rank">2</span>
-        <div class="headline">
-          <h2>Draws Coordinator</h2>
-          <p class="company">Merchants Mortgage &amp; Trust Corporation &middot; Tampa, Florida, United States</p>
-        </div>
-        <span class="status status-shortlisted">Worth a look</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 6 weeks ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>construction and development lending, stress testing, site monitoring</li><li>live construction loan intervention and phased completion advice</li></ul>
-        <p class="note">Rules out sponsorship - a positive signal given British and US citizenship (S1)</p><p class="note">US role - US citizenship is a genuine differentiator here (S1)</p><p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/wm6hd7SbVgEEku74x7L2sk/hybrid-draws-coordinator-in-tampa-at-merchants-mortgage-%26-trust-corporation" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 2">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>7.13</td></tr><tr><th>Fact-bank evidence</th><td>M2/M4/M5, M6</td></tr><tr><th>Signals</th><td>lending, construction_development, asset_management</td></tr><tr><th>Bracket</th><td>graduate-2027</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>hybrid</td></tr><tr><th>Found via</th><td>construction lending</td></tr><tr><th>Record id</th><td>workable_search:f5c049ed-d441-4744-b804-d5e5e527927b</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="shortlisted">
-      <header>
-        <span class="rank">3</span>
-        <div class="headline">
-          <h2>Graduate surveyor</h2>
-          <p class="company">Cluttons &middot; Newcastle upon Tyne, England, United Kingdom</p>
-        </div>
-        <span class="status status-shortlisted">Worth a look</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 3 weeks ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>trust and holding company administration, Viewpoint certified</li></ul>
-        
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/mTVfSZ6hnBd8mezhha6Ddy/hybrid-graduate-surveyor-in-newcastle-upon-tyne-at-cluttons" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 3">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>7.03</td></tr><tr><th>Fact-bank evidence</th><td>C1/C2/C4</td></tr><tr><th>Signals</th><td>real_estate, lending, investment_transactions, valuation_agency, private_client</td></tr><tr><th>Bracket</th><td>off-cycle-internship</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>not stated</td></tr><tr><th>Workplace</th><td>hybrid</td></tr><tr><th>Found via</th><td>property economist</td></tr><tr><th>Record id</th><td>workable_search:a93686a6-581c-49de-8faa-1a66c3f07ae4</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="shortlisted">
-      <header>
-        <span class="rank">4</span>
-        <div class="headline">
-          <h2>Bridging Underwriter</h2>
-          <p class="company">Castle Trust Bank &middot; London, England, United Kingdom</p>
-        </div>
-        <span class="status status-shortlisted">Worth a look</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 2 weeks ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>construction and development lending, stress testing, site monitoring</li></ul>
-        <p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/nFdAcHbCLcthbPTUwfibid/hybrid-bridging-underwriter-in-london-at-castle-trust-bank" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 4">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>6.60</td></tr><tr><th>Fact-bank evidence</th><td>M2/M4/M5</td></tr><tr><th>Signals</th><td>real_estate, lending, credit_analysis, construction_development</td></tr><tr><th>Bracket</th><td>experienced-or-unclear</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>hybrid</td></tr><tr><th>Found via</th><td>real estate credit</td></tr><tr><th>Record id</th><td>workable_search:af89ad74-9c83-4ce7-963e-9f16ce949b16</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="shortlisted">
-      <header>
-        <span class="rank">5</span>
-        <div class="headline">
-          <h2>QC Analyst - KYC Managed Service</h2>
-          <p class="company">Capitex &middot; London, England, United Kingdom</p>
-        </div>
-        <span class="status status-shortlisted">Worth a look</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 2 months ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>AML/KYC and source-of-funds verification under the TCI AML/CFT regime</li></ul>
-        <p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/mMSt9uZ1eyTnErwuj2HDVw/hybrid-qc-analyst---kyc-managed-service-in-london-at-capitex" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 5">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>6.40</td></tr><tr><th>Fact-bank evidence</th><td>C3</td></tr><tr><th>Signals</th><td>real_estate, lending, compliance_aml</td></tr><tr><th>Bracket</th><td>graduate-2027</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Contract</td></tr><tr><th>Workplace</th><td>hybrid</td></tr><tr><th>Found via</th><td>real estate credit</td></tr><tr><th>Record id</th><td>workable_search:a85e584a-822e-483e-be9d-a5899c75800c</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="shortlisted">
-      <header>
-        <span class="rank">6</span>
-        <div class="headline">
-          <h2>Construction Draw Analyst</h2>
-          <p class="company">LendingOne &middot; Boca Raton, Florida, United States</p>
-        </div>
-        <span class="status status-shortlisted">Worth a look</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 6 months ago</span>
-        <span class="chip chip-warn">may already be filled</span>
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>construction and development lending, stress testing, site monitoring</li><li>live construction loan intervention and phased completion advice</li></ul>
-        <p class="note">US role - US citizenship is a genuine differentiator here (S1)</p><p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/uN1oGT47XV9UWm8v1Q4BaH/construction-draw-analyst-in-boca-raton-at-lendingone" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 6">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>6.14</td></tr><tr><th>Fact-bank evidence</th><td>M2/M4/M5, M6</td></tr><tr><th>Signals</th><td>real_estate, lending, construction_development, asset_management</td></tr><tr><th>Bracket</th><td>experienced-or-unclear</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>not stated</td></tr><tr><th>Workplace</th><td>on site</td></tr><tr><th>Found via</th><td>construction lending</td></tr><tr><th>Record id</th><td>workable_search:e92c564f-45af-4523-9f91-8e1f381ebe57</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="shortlisted">
-      <header>
-        <span class="rank">7</span>
-        <div class="headline">
-          <h2>Graduate Underwriting Assistant Consultant</h2>
-          <p class="company">G MASS &middot; London, England, United Kingdom</p>
-        </div>
-        <span class="status status-shortlisted">Worth a look</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 5 weeks ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>Matched on sector and role, no single standout.</li></ul>
-        <p class="note">Rules out sponsorship - a positive signal given British and US citizenship (S1)</p><p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/6v34E2auqVdfkcVaQiuSVz/hybrid-graduate-underwriting-assistant-consultant-in-london-at-g-mass" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 7">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>6.10</td></tr><tr><th>Fact-bank evidence</th><td>&mdash;</td></tr><tr><th>Signals</th><td>real_estate, credit_analysis</td></tr><tr><th>Bracket</th><td>graduate-2027</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>hybrid</td></tr><tr><th>Found via</th><td>real estate valuation graduate</td></tr><tr><th>Record id</th><td>workable_search:2c8b88b5-34ef-4d26-854f-45a88520cb5b</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="shortlisted">
-      <header>
-        <span class="rank">8</span>
-        <div class="headline">
-          <h2>Special Assets Officer - To 155K - Schaumburg, IL - Job 3764-6264</h2>
-          <p class="company">The Symicor Group &middot; Schaumburg, Illinois, United States</p>
-        </div>
-        <span class="status status-shortlisted">Worth a look</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 8 months ago</span>
-        <span class="chip chip-warn">may already be filled</span>
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>loan default taken through court to power of sale, and onward disposal</li></ul>
-        <p class="note">US role - US citizenship is a genuine differentiator here (S1)</p><p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/ihdn5mKLgfzxS4N2rjcqTr/special-assets-officer---to-155k---schaumburg%2C-il---job-3764-6264-in-schaumburg-at-the-symicor-group" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 8">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>6.05</td></tr><tr><th>Fact-bank evidence</th><td>M7</td></tr><tr><th>Signals</th><td>real_estate, lending, credit_analysis, enforcement_workout</td></tr><tr><th>Bracket</th><td>experienced-or-unclear</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>on site</td></tr><tr><th>Found via</th><td>construction lending</td></tr><tr><th>Record id</th><td>workable_search:8beee071-a0ff-48d4-ba03-78c8d539b2bf</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="shortlisted">
-      <header>
-        <span class="rank">9</span>
-        <div class="headline">
-          <h2>Entry-Level Real Estate Agent (Investment Sales)</h2>
-          <p class="company">Story Homes Inc. &middot; Irvine, California, United States</p>
-        </div>
-        <span class="status status-shortlisted">Worth a look</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 15 months ago</span>
-        <span class="chip chip-warn">may already be filled</span>
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>Matched on sector and role, no single standout.</li></ul>
-        <p class="note">US role - US citizenship is a genuine differentiator here (S1)</p><p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/2X24FmwTKr8vFnfzCE1vPW/hybrid-entry-level-real-estate-agent-(investment-sales)-in-irvine-at-story-homes-inc." target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 9">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>5.96</td></tr><tr><th>Fact-bank evidence</th><td>&mdash;</td></tr><tr><th>Signals</th><td>real_estate, investment_transactions, valuation_agency</td></tr><tr><th>Bracket</th><td>graduate-2027</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>hybrid</td></tr><tr><th>Found via</th><td>real estate credit</td></tr><tr><th>Record id</th><td>workable_search:0fc7b38c-d23e-4286-a4ea-3dacb85aab10</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="shortlisted">
-      <header>
-        <span class="rank">10</span>
-        <div class="headline">
-          <h2>Middle Office and Accounting Analyst</h2>
-          <p class="company">Man Group &middot; Fort Worth, Texas, United States</p>
-        </div>
-        <span class="status status-shortlisted">Worth a look</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted yesterday</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>construction and development lending, stress testing, site monitoring</li><li>live construction loan intervention and phased completion advice</li></ul>
-        <p class="note">US role - US citizenship is a genuine differentiator here (S1)</p><p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/uhABsFzL7TQxYTFwZg1QFq/middle-office-and-accounting-analyst-in-fort-worth-at-man-group" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 10">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>5.78</td></tr><tr><th>Fact-bank evidence</th><td>M2/M4/M5, M6</td></tr><tr><th>Signals</th><td>real_estate, lending, construction_development, asset_management</td></tr><tr><th>Bracket</th><td>experienced-or-unclear</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>not stated</td></tr><tr><th>Workplace</th><td>on site</td></tr><tr><th>Found via</th><td>commercial real estate debt</td></tr><tr><th>Record id</th><td>workable_search:e5111ce1-ce20-40fc-9fa1-acfeac4d983e</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="shortlisted">
-      <header>
-        <span class="rank">11</span>
-        <div class="headline">
-          <h2>Asset Management Associate - Private Credit and Asset-Based Lending</h2>
-          <p class="company">CCaventus Asset Management &middot; New York, United States</p>
-        </div>
-        <span class="status status-shortlisted">Worth a look</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 3 months ago</span>
-        <span class="chip chip-warn">may already be filled</span>
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>live construction loan intervention and phased completion advice</li></ul>
-        <p class="note">Mentions ~2 years&#x27; experience - borderline, worth reading</p><p class="note">US role - US citizenship is a genuine differentiator here (S1)</p><p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/jssWkxQwa74uBDgcK6T8ge/asset-management-associate---private-credit-and-asset-based-lending-in-new-york-at-ccaventus-asset-management" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 11">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>5.70</td></tr><tr><th>Fact-bank evidence</th><td>M6</td></tr><tr><th>Signals</th><td>real_estate, lending, credit_analysis, asset_management</td></tr><tr><th>Bracket</th><td>experienced-or-unclear</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>on site</td></tr><tr><th>Found via</th><td>real estate credit</td></tr><tr><th>Record id</th><td>workable_search:95766f2f-a594-4255-a13d-b7336b1215d7</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="shortlisted">
-      <header>
-        <span class="rank">12</span>
-        <div class="headline">
-          <h2>Graduate Building Surveyor</h2>
-          <p class="company">Baily Garner &middot; Eltham, England, United Kingdom</p>
-        </div>
-        <span class="status status-shortlisted">Worth a look</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 8 weeks ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>Matched on sector and role, no single standout.</li></ul>
-        
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/jRbZUdpMueRZHQ1NgW6vaV/hybrid-graduate-building-surveyor-in-eltham-at-baily-garner" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 12">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>5.32</td></tr><tr><th>Fact-bank evidence</th><td>&mdash;</td></tr><tr><th>Signals</th><td>real_estate, valuation_agency</td></tr><tr><th>Bracket</th><td>off-cycle-internship</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>hybrid</td></tr><tr><th>Found via</th><td>graduate surveyor</td></tr><tr><th>Record id</th><td>workable_search:98a2b7f2-4830-4a0b-9afc-878622cbdd5b</td></tr></table>
-      </details>
-    </article>
-    
-
-  <details class="tier">
-      <summary><strong>25 held back</strong> &mdash; each with the reason.
-      The scorer is not always right; if one of these looks good, say so and it gets promoted.</summary>
-      
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">13</span>
-        <div class="headline">
-          <h2>Portfolio/Specialty Financing ASC - Associate</h2>
-          <p class="company">Nomura &middot; London, England, United Kingdom</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 4 weeks ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">Nothing in it names real estate - it matched only on lending, credit_analysis, enforcement_workout, which is the same language a corporate credit or commodities desk uses</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>loan default taken through court to power of sale, and onward disposal</li></ul>
-        <p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/hCxtQidFes5TbevkRMDUB6/portfolio%2Fspecialty-financing-asc---associate-in-london-at-nomura" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 13">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>7.60</td></tr><tr><th>Fact-bank evidence</th><td>M7</td></tr><tr><th>Signals</th><td>lending, credit_analysis, enforcement_workout</td></tr><tr><th>Bracket</th><td>graduate-2027</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>not stated</td></tr><tr><th>Workplace</th><td>on site</td></tr><tr><th>Found via</th><td>real estate credit</td></tr><tr><th>Record id</th><td>workable_search:86ac64fa-2011-4949-86a0-527964216ebb</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">14</span>
-        <div class="headline">
-          <h2>Valuation Quality Control/Review Appraiser (U.S)</h2>
-          <p class="company">World Business Lenders, LLC &middot; Jersey City, New Jersey, United States</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 8 weeks ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">States ~7+ years&#x27; experience - he has placement-level experience; Requires RICS chartered status - he holds Student Member (ID 0987507) only</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>loan default taken through court to power of sale, and onward disposal</li></ul>
-        <p class="note">US role - US citizenship is a genuine differentiator here (S1)</p><p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/tkG8H7NzSen64eAsPH21DM/remote-valuation-quality-control%2Freview-appraiser-(u.s)-in-jersey-city-at-world-business-lenders%2C-llc" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 14">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>6.77</td></tr><tr><th>Fact-bank evidence</th><td>M7</td></tr><tr><th>Signals</th><td>real_estate, lending, credit_analysis, asset_and_development, valuation_agency, enforcement_workout</td></tr><tr><th>Bracket</th><td>graduate-2027</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>remote</td></tr><tr><th>Found via</th><td>real estate credit</td></tr><tr><th>Record id</th><td>workable_search:dd669bb5-5667-444b-833a-579a213a8127</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">15</span>
-        <div class="headline">
-          <h2>Field Engineer, Quantity Surveyor</h2>
-          <p class="company">Foresight Works Ltd &middot; Fort Worth, Texas, United States</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 10 days ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">Requires RICS chartered status - he holds Student Member (ID 0987507) only</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>construction and development lending, stress testing, site monitoring</li></ul>
-        <p class="note">US role - US citizenship is a genuine differentiator here (S1)</p><p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/1X6cNLYBGXmBSfkmoPJEWc/hybrid-field-engineer%2C-quantity-surveyor-in-fort-worth-at-foresight-works-ltd" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 15">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>6.50</td></tr><tr><th>Fact-bank evidence</th><td>M2/M4/M5</td></tr><tr><th>Signals</th><td>real_estate, valuation_agency, construction_development</td></tr><tr><th>Bracket</th><td>graduate-2027</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>hybrid</td></tr><tr><th>Found via</th><td>property research forecasting</td></tr><tr><th>Record id</th><td>workable_search:07b11d39-7088-4c48-a308-c54e42686e5f</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">16</span>
-        <div class="headline">
-          <h2>Internal Property Surveyor - RICS Qualified - 12 months FTC</h2>
-          <p class="company">Shawbrook Bank &middot; United Kingdom</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">Requires RICS chartered status - he holds Student Member (ID 0987507) only</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>loan default taken through court to power of sale, and onward disposal</li></ul>
-        <p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://careers.shawbrook.co.uk/en/jobs/internal-property-surveyor-rics-qualified-12-months-ftc-en-ref1817w-shawbrook" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 16">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>6.27</td></tr><tr><th>Fact-bank evidence</th><td>M7</td></tr><tr><th>Signals</th><td>real_estate, lending, credit_analysis, valuation_agency, enforcement_workout</td></tr><tr><th>Bracket</th><td>experienced-or-unclear</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>not stated</td></tr><tr><th>Workplace</th><td>not stated</td></tr><tr><th>Found via</th><td>board:shawbrook</td></tr><tr><th>Record id</th><td>board:shawbrook:https://careers.shawbrook.co.uk/en/jobs/internal-property-surveyor-rics-qualified-12-months-ftc-en-ref1817w-shawbrook</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">17</span>
-        <div class="headline">
-          <h2>Internal Property Surveyor (RICS Qualified)</h2>
-          <p class="company">Shawbrook Bank &middot; United Kingdom</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">Requires RICS chartered status - he holds Student Member (ID 0987507) only</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>loan default taken through court to power of sale, and onward disposal</li></ul>
-        <p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://careers.shawbrook.co.uk/en/jobs/internal-property-surveyor-rics-qualified-en-ref1800e-shawbrook" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 17">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>6.27</td></tr><tr><th>Fact-bank evidence</th><td>M7</td></tr><tr><th>Signals</th><td>real_estate, lending, credit_analysis, valuation_agency, enforcement_workout</td></tr><tr><th>Bracket</th><td>experienced-or-unclear</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>not stated</td></tr><tr><th>Workplace</th><td>not stated</td></tr><tr><th>Found via</th><td>board:shawbrook</td></tr><tr><th>Record id</th><td>board:shawbrook:https://careers.shawbrook.co.uk/en/jobs/internal-property-surveyor-rics-qualified-en-ref1800e-shawbrook</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">18</span>
-        <div class="headline">
-          <h2>Group Property Surveyor</h2>
-          <p class="company">Holiday Extras &middot; United Kingdom</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 4 weeks ago</span>
-        
-        
-        <span class="chip">resume-research.tex</span>
-      </div>
-
-      <p class="held">Requires RICS chartered status - he holds Student Member (ID 0987507) only</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>Matched on sector and role, no single standout.</li></ul>
-        <p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/tcYEgkrtYSQKbuezzXojXH/remote-group-property-surveyor-in-united-kingdom-at-holiday-extras" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 18">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>6.27</td></tr><tr><th>Fact-bank evidence</th><td>&mdash;</td></tr><tr><th>Signals</th><td>real_estate, investment_transactions, asset_and_development, research_strategy</td></tr><tr><th>Bracket</th><td>graduate-2027</td></tr><tr><th>Tailor from</th><td>resume-research.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>remote</td></tr><tr><th>Found via</th><td>real estate credit</td></tr><tr><th>Record id</th><td>workable_search:dc52d7d4-b85d-4608-95e9-c2c89c3bf367</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">19</span>
-        <div class="headline">
-          <h2>SBA Special Assets Officer</h2>
-          <p class="company">Celtic Bank &middot; Salt Lake City, Utah, United States</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 13 days ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">States ~5+ years&#x27; experience - he has placement-level experience</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>loan default taken through court to power of sale, and onward disposal</li><li>live construction loan intervention and phased completion advice</li><li>trust and holding company administration, Viewpoint certified</li></ul>
-        <p class="note">US role - US citizenship is a genuine differentiator here (S1)</p><p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/2WSykyzdhJ9iGdSXPiwaGV/hybrid-sba-special-assets-officer-in-salt-lake-city-at-celtic-bank" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 19">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>6.05</td></tr><tr><th>Fact-bank evidence</th><td>C1/C2/C4, M6, M7</td></tr><tr><th>Signals</th><td>real_estate, lending, valuation_agency, enforcement_workout, asset_management, private_client</td></tr><tr><th>Bracket</th><td>experienced-or-unclear</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>hybrid</td></tr><tr><th>Found via</th><td>commercial real estate debt</td></tr><tr><th>Record id</th><td>workable_search:0fc2759d-3caf-45c7-b3f4-6a38fb738b69</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">20</span>
-        <div class="headline">
-          <h2>2027 MBA Summer Intern - Credit Research Analyst, EMEA</h2>
-          <p class="company">PIMCO &middot; London, England, United Kingdom</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 3 weeks ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">Open only to MBA candidates - the LSE course is an MSc, so this is an eligibility gate rather than a gap that a good application can argue past</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>Matched on sector and role, no single standout.</li></ul>
-        
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/3QnXBm2EpGvnvYSRahcvYZ/2027-mba-summer-intern---credit-research-analyst%2C-emea-in-london-at-pimco" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 20">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>6.00</td></tr><tr><th>Fact-bank evidence</th><td>&mdash;</td></tr><tr><th>Signals</th><td>lending, credit_analysis</td></tr><tr><th>Bracket</th><td>off-cycle-internship</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>on site</td></tr><tr><th>Found via</th><td>real estate credit</td></tr><tr><th>Record id</th><td>workable_search:16f382c7-c41d-4e3f-ab88-9e1c0d6f8295</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">21</span>
-        <div class="headline">
-          <h2>Graduate Credit Control Analyst</h2>
-          <p class="company">G MASS &middot; London, England, United Kingdom</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 2 months ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">Nothing in it names real estate - it matched only on lending, credit_analysis, which is the same language a corporate credit or commodities desk uses</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>Matched on sector and role, no single standout.</li></ul>
-        
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/iVinkCGr7sgee1m2QdGy58/hybrid-graduate-credit-control-analyst-in-london-at-g-mass" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 21">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>6.00</td></tr><tr><th>Fact-bank evidence</th><td>&mdash;</td></tr><tr><th>Signals</th><td>lending, credit_analysis</td></tr><tr><th>Bracket</th><td>off-cycle-internship</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>hybrid</td></tr><tr><th>Found via</th><td>real estate credit</td></tr><tr><th>Record id</th><td>workable_search:911c7afa-4a16-401d-b360-2d0f199edcaf</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">22</span>
-        <div class="headline">
-          <h2>Associate Property Management Surveyor</h2>
-          <p class="company">Workman LLP &middot; London, England, United Kingdom</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 5 days ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">Requires RICS chartered status - he holds Student Member (ID 0987507) only</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>Matched on sector and role, no single standout.</li></ul>
-        <p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/qxyCorKrpcTnk4QNC1rEzj/hybrid-associate-property-management-surveyor-in-london-at-workman-llp" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 22">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>6.00</td></tr><tr><th>Fact-bank evidence</th><td>&mdash;</td></tr><tr><th>Signals</th><td>real_estate, investment_transactions</td></tr><tr><th>Bracket</th><td>graduate-2027</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>hybrid</td></tr><tr><th>Found via</th><td>property economist</td></tr><tr><th>Record id</th><td>workable_search:c6c37df6-0c90-4c2b-aa1e-5ce3fd04f7cc</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">23</span>
-        <div class="headline">
-          <h2>Private Equity Analyst / Associate - Japan Business Coverage Team</h2>
-          <p class="company">Neuberger Berman &middot; New York, United States</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 6 days ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">Nothing in it names real estate - it matched only on lending, enforcement_workout, which is the same language a corporate credit or commodities desk uses</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>loan default taken through court to power of sale, and onward disposal</li></ul>
-        <p class="note">US role - US citizenship is a genuine differentiator here (S1)</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/vzsXTKBoVHQ4UKaRm9C9Ro/private-equity-analyst-%2F-associate---japan-business-coverage-team-in-new-york-at-neuberger-berman" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 23">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>5.96</td></tr><tr><th>Fact-bank evidence</th><td>M7</td></tr><tr><th>Signals</th><td>lending, enforcement_workout</td></tr><tr><th>Bracket</th><td>off-cycle-internship</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>on site</td></tr><tr><th>Found via</th><td>property investment analyst</td></tr><tr><th>Record id</th><td>workable_search:ef852eb8-0682-486c-be9d-f33ccc127ab0</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">24</span>
-        <div class="headline">
-          <h2>Investment Banking Associate</h2>
-          <p class="company">Javelin Global Commodities &middot; New York, United States</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 3 weeks ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">Nothing in it names real estate - it matched only on lending, credit_analysis, which is the same language a corporate credit or commodities desk uses</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>Matched on sector and role, no single standout.</li></ul>
-        <p class="note">US role - US citizenship is a genuine differentiator here (S1)</p><p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/iZ6sPiJAKMejnkpSAfZLqa/investment-banking-associate-in-new-york-at-javelin-global-commodities" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 24">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>5.70</td></tr><tr><th>Fact-bank evidence</th><td>&mdash;</td></tr><tr><th>Signals</th><td>lending, credit_analysis</td></tr><tr><th>Bracket</th><td>graduate-2027</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>on site</td></tr><tr><th>Found via</th><td>commercial real estate debt</td></tr><tr><th>Record id</th><td>workable_search:91a41e4f-282f-4817-b8ac-15ea534c0fb1</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">25</span>
-        <div class="headline">
-          <h2>Associate General Counsel, Americas</h2>
-          <p class="company">Enfinity Global &middot; Miami, Florida, United States</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 4 months ago</span>
-        <span class="chip chip-warn">may already be filled</span>
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">States ~12+ years&#x27; experience - he has placement-level experience</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>construction and development lending, stress testing, site monitoring</li></ul>
-        <p class="note">US role - US citizenship is a genuine differentiator here (S1)</p><p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/69Nzs1cMFvvYrbSbgAPZqm/associate-general-counsel%2C-americas-in-miami-at-enfinity-global" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 25">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>5.60</td></tr><tr><th>Fact-bank evidence</th><td>M2/M4/M5</td></tr><tr><th>Signals</th><td>real_estate, lending, investment_transactions, construction_development</td></tr><tr><th>Bracket</th><td>graduate-2027</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>on site</td></tr><tr><th>Found via</th><td>real estate finance</td></tr><tr><th>Record id</th><td>workable_search:29b858ed-2273-47f7-a256-cd20035757e0</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">26</span>
-        <div class="headline">
-          <h2>2027 MBA Summer Intern – Credit Research Analyst, US</h2>
-          <p class="company">PIMCO &middot; Newport Beach, California, United States</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 6 weeks ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">Open only to MBA candidates - the LSE course is an MSc, so this is an eligibility gate rather than a gap that a good application can argue past</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>Matched on sector and role, no single standout.</li></ul>
-        <p class="note">US role - US citizenship is a genuine differentiator here (S1)</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/4KjCnc2EZ2HAem8XPWDwpX/2027-mba-summer-intern-%E2%80%93-credit-research-analyst%2C-us-in-newport-beach-at-pimco" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 26">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>5.42</td></tr><tr><th>Fact-bank evidence</th><td>&mdash;</td></tr><tr><th>Signals</th><td>lending, credit_analysis</td></tr><tr><th>Bracket</th><td>off-cycle-internship</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>on site</td></tr><tr><th>Found via</th><td>credit risk analyst</td></tr><tr><th>Record id</th><td>workable_search:1e57e09b-f3c9-49d3-b5c9-714e36ae986d</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">27</span>
-        <div class="headline">
-          <h2>Quantitative Research Analyst, Mortgages</h2>
-          <p class="company">PIMCO &middot; London, England, United Kingdom</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 7 weeks ago</span>
-        
-        
-        <span class="chip">resume-research.tex</span>
-      </div>
-
-      <p class="held">States ~3+ years&#x27; experience - he has placement-level experience</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>loan default taken through court to power of sale, and onward disposal</li><li>dissertation (78%): SVAR, DCC-MGARCH, threshold regression in Stata and Python</li><li>built and shipped a production Next.js/Supabase rental platform</li></ul>
-        <p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/1mDPLd266o3rtzbDgiNiLi/quantitative-research-analyst%2C-mortgages-in-london-at-pimco" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 27">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>5.26</td></tr><tr><th>Fact-bank evidence</th><td>A3, M7, T1</td></tr><tr><th>Signals</th><td>lending, enforcement_workout, quantitative_research, technical_build</td></tr><tr><th>Bracket</th><td>experienced-or-unclear</td></tr><tr><th>Tailor from</th><td>resume-research.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>on site</td></tr><tr><th>Found via</th><td>property investment analyst</td></tr><tr><th>Record id</th><td>workable_search:02e22f58-fb5b-4441-a6d9-b13ea9e1e24d</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">28</span>
-        <div class="headline">
-          <h2>Loan Portfolio Manager (private lending)</h2>
-          <p class="company">F2 Finance &middot; Santa Monica, California, United States</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 2 weeks ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">States ~5+ years&#x27; experience - he has placement-level experience</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>loan default taken through court to power of sale, and onward disposal</li><li>live construction loan intervention and phased completion advice</li></ul>
-        <p class="note">Title suggests a step above entry level - a stretch, not a bar</p><p class="note">US role - US citizenship is a genuine differentiator here (S1)</p><p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/xaQ7wshmTVpj4ijwT2RQfg/loan-portfolio-manager-(private-lending)-in-santa-monica-at-f2-finance" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 28">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>5.14</td></tr><tr><th>Fact-bank evidence</th><td>M6, M7</td></tr><tr><th>Signals</th><td>real_estate, lending, credit_analysis, investment_transactions, enforcement_workout, asset_management</td></tr><tr><th>Bracket</th><td>experienced-or-unclear</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>on site</td></tr><tr><th>Found via</th><td>commercial real estate debt</td></tr><tr><th>Record id</th><td>workable_search:fc6aa48c-b25d-4f6f-9172-fdb760a59f13</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">29</span>
-        <div class="headline">
-          <h2>Trader, Investment Grade Credit</h2>
-          <p class="company">PIMCO &middot; Newport Beach, California, United States</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 7 weeks ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">States ~8+ years&#x27; experience - he has placement-level experience</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>construction and development lending, stress testing, site monitoring</li></ul>
-        <p class="note">US role - US citizenship is a genuine differentiator here (S1)</p><p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/un2C841AV9gomE2z5CUBfG/trader%2C-investment-grade-credit-in-newport-beach-at-pimco" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 29">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>5.05</td></tr><tr><th>Fact-bank evidence</th><td>M2/M4/M5</td></tr><tr><th>Signals</th><td>lending, credit_analysis, construction_development</td></tr><tr><th>Bracket</th><td>graduate-2027</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>on site</td></tr><tr><th>Found via</th><td>investment agency surveyor</td></tr><tr><th>Record id</th><td>workable_search:e5af8071-2f50-4086-8a76-96da1ae662e0</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">30</span>
-        <div class="headline">
-          <h2>Property manager</h2>
-          <p class="company">Cluttons &middot; London, England, United Kingdom</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 8 weeks ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">Requires RICS chartered status - he holds Student Member (ID 0987507) only</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>construction and development lending, stress testing, site monitoring</li><li>trust and holding company administration, Viewpoint certified</li></ul>
-        <p class="note">Title suggests a step above entry level - a stretch, not a bar</p><p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/cQr8T14huKCHvgBM35HxMi/hybrid-property-manager-in-london-at-cluttons" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 30">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>5.00</td></tr><tr><th>Fact-bank evidence</th><td>C1/C2/C4, M2/M4/M5</td></tr><tr><th>Signals</th><td>real_estate, valuation_agency, construction_development, private_client</td></tr><tr><th>Bracket</th><td>experienced-or-unclear</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>not stated</td></tr><tr><th>Workplace</th><td>hybrid</td></tr><tr><th>Found via</th><td>property economist</td></tr><tr><th>Record id</th><td>workable_search:5fd7b77c-261f-40e8-ac05-e2f52723af47</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">31</span>
-        <div class="headline">
-          <h2>Banking</h2>
-          <p class="company">TargetJobs &middot; United Kingdom</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">Requires CFA progress - fact bank is explicit there is no CFA and no exam sat</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>Matched on sector and role, no single standout.</li></ul>
-        
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://targetjobs.co.uk/graduate-jobs/banking" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 31">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>4.94</td></tr><tr><th>Fact-bank evidence</th><td>&mdash;</td></tr><tr><th>Signals</th><td>real_estate, lending</td></tr><tr><th>Bracket</th><td>off-cycle-internship</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>not stated</td></tr><tr><th>Workplace</th><td>not stated</td></tr><tr><th>Found via</th><td>board:targetjobs</td></tr><tr><th>Record id</th><td>board:targetjobs:https://targetjobs.co.uk/graduate-jobs/banking</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">32</span>
-        <div class="headline">
-          <h2>Construction Property</h2>
-          <p class="company">TargetJobs &middot; United Kingdom</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">Requires RICS chartered status - he holds Student Member (ID 0987507) only</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>Matched on sector and role, no single standout.</li></ul>
-        <p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://targetjobs.co.uk/graduate-jobs/construction-property" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 32">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>4.94</td></tr><tr><th>Fact-bank evidence</th><td>&mdash;</td></tr><tr><th>Signals</th><td>real_estate, valuation_agency</td></tr><tr><th>Bracket</th><td>graduate-2027</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>not stated</td></tr><tr><th>Workplace</th><td>not stated</td></tr><tr><th>Found via</th><td>board:targetjobs</td></tr><tr><th>Record id</th><td>board:targetjobs:https://targetjobs.co.uk/graduate-jobs/construction-property</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">33</span>
-        <div class="headline">
-          <h2>Residential Property Legal Assistant</h2>
-          <p class="company">HCB Solicitors &middot; Wigan, England, United Kingdom</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 11 days ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">Scored 4.9, below the 5.0 threshold</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>AML/KYC and source-of-funds verification under the TCI AML/CFT regime</li></ul>
-        
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/6Pf54VtpsawNArLGvMEGAJ/residential-property-legal-assistant-in-wigan-at-hcb-solicitors" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 33">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>4.90</td></tr><tr><th>Fact-bank evidence</th><td>C3</td></tr><tr><th>Signals</th><td>real_estate, compliance_aml</td></tr><tr><th>Bracket</th><td>off-cycle-internship</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>on site</td></tr><tr><th>Found via</th><td>property economist</td></tr><tr><th>Record id</th><td>workable_search:2f16524e-e77d-4f0c-8a29-7267c0ae235e</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">34</span>
-        <div class="headline">
-          <h2>Loan Officer</h2>
-          <p class="company">Capital Impact Partners &middot; Oakland, California, United States</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 3 weeks ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">States ~3+ years&#x27; experience - he has placement-level experience</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>construction and development lending, stress testing, site monitoring</li><li>live construction loan intervention and phased completion advice</li></ul>
-        <p class="note">US role - US citizenship is a genuine differentiator here (S1)</p><p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/spK2Lm32oDmmZYEsGzri8G/remote-loan-officer-in-oakland-at-capital-impact-partners" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 34">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>4.87</td></tr><tr><th>Fact-bank evidence</th><td>M2/M4/M5, M6</td></tr><tr><th>Signals</th><td>real_estate, lending, credit_analysis, construction_development, asset_management</td></tr><tr><th>Bracket</th><td>experienced-or-unclear</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>remote</td></tr><tr><th>Found via</th><td>real estate credit</td></tr><tr><th>Record id</th><td>workable_search:d5de3af5-a1f6-45cb-b5ba-d965c9f1d29a</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">35</span>
-        <div class="headline">
-          <h2>Mortgage Recoveries Manager</h2>
-          <p class="company">Castle Trust Bank &middot; Basingstoke, England, United Kingdom</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 5 weeks ago</span>
-        
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">Scored 4.84, below the 5.0 threshold</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>loan default taken through court to power of sale, and onward disposal</li></ul>
-        <p class="note">Title suggests a step above entry level - a stretch, not a bar</p><p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/p7cNL1G5VQwSJCShqVwc8L/hybrid-mortgage-recoveries-manager-in-basingstoke-at-castle-trust-bank" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 35">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>4.84</td></tr><tr><th>Fact-bank evidence</th><td>M7</td></tr><tr><th>Signals</th><td>real_estate, lending, enforcement_workout</td></tr><tr><th>Bracket</th><td>experienced-or-unclear</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>hybrid</td></tr><tr><th>Found via</th><td>commercial real estate debt</td></tr><tr><th>Record id</th><td>workable_search:bb1fed78-8e6a-4bd0-bd1c-05b035cfef4e</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">36</span>
-        <div class="headline">
-          <h2>Fractional MLRO / Nominated Officer - Annex 1 Registration</h2>
-          <p class="company">Capitex &middot; London, England, United Kingdom</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 3 months ago</span>
-        <span class="chip chip-warn">may already be filled</span>
-        
-        <span class="chip">resume.tex</span>
-      </div>
-
-      <p class="held">Nothing in it names real estate - it matched only on lending, compliance_aml, which is the same language a corporate credit or commodities desk uses</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>AML/KYC and source-of-funds verification under the TCI AML/CFT regime</li></ul>
-        <p class="note">Title names no role in his field - body matches alone did not promote it</p><p class="note">Rules out sponsorship - a positive signal given British and US citizenship (S1)</p><p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/fbK6Uw1GEVV6rgad96Ua2W/hybrid-fractional-mlro-%2F-nominated-officer---annex-1-registration-in-london-at-capitex" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 36">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>4.70</td></tr><tr><th>Fact-bank evidence</th><td>C3</td></tr><tr><th>Signals</th><td>lending, compliance_aml</td></tr><tr><th>Bracket</th><td>graduate-2027</td></tr><tr><th>Tailor from</th><td>resume.tex</td></tr><tr><th>Employment</th><td>Contract</td></tr><tr><th>Workplace</th><td>hybrid</td></tr><tr><th>Found via</th><td>real estate credit</td></tr><tr><th>Record id</th><td>workable_search:72dff0fe-3b8c-4895-a8f1-0449ff6903a4</td></tr></table>
-      </details>
-    </article>
-    
-
-    <article class="card" data-status="held">
-      <header>
-        <span class="rank">37</span>
-        <div class="headline">
-          <h2>Property Manager</h2>
-          <p class="company">PeakMade Real Estate &middot; Davis, California, United States</p>
-        </div>
-        <span class="status status-held">Held back</span>
-      </header>
-
-      <div class="chips">
-        <span class="chip">posted 2 weeks ago</span>
-        
-        
-        <span class="chip">resume-research.tex</span>
-      </div>
-
-      <p class="held">Scored 4.69, below the 5.0 threshold</p>
-
-      <div class="why">
-        <h3>Why this one</h3>
-        <ul><li>construction and development lending, stress testing, site monitoring</li></ul>
-        <p class="note">Body reads as graduate-2027 but the title does not - early-career bonus withheld</p><p class="note">Title suggests a step above entry level - a stretch, not a bar</p><p class="note">US role - US citizenship is a genuine differentiator here (S1)</p><p class="note">Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat</p>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://jobs.workable.com/view/bFY3YaRduSXfqvzaJ9iTuo/property-manager-in-davis-at-peakmade-real-estate" target="_blank" rel="noopener">Read the posting</a>
-        <button class="btn btn-ghost" data-copy="/apply 37">Copy apply command</button>
-      </div>
-
-      <details>
-        <summary>How it scored</summary>
-        <table><tr><th>Match score</th><td>4.69</td></tr><tr><th>Fact-bank evidence</th><td>M2/M4/M5</td></tr><tr><th>Signals</th><td>real_estate, asset_and_development, research_strategy, construction_development</td></tr><tr><th>Bracket</th><td>experienced-or-unclear</td></tr><tr><th>Tailor from</th><td>resume-research.tex</td></tr><tr><th>Employment</th><td>Full-time</td></tr><tr><th>Workplace</th><td>on site</td></tr><tr><th>Found via</th><td>property economist</td></tr><tr><th>Record id</th><td>workable_search:568fefb7-b5b5-4416-bc8a-255bbe0025c2</td></tr></table>
-      </details>
-    </article>
-    
+  <section id="panel-todo" role="tabpanel" aria-labelledby="tab-todo">
+    <div class="list" id="list-todo"></div>
+    <div class="empty" id="empty-todo" hidden>Nothing new today.</div>
+    <details class="held" id="held" hidden>
+      <summary id="held-count">Held back</summary>
+      <div class="list" id="list-held"></div>
     </details>
-
-  <footer>
-    <p>Say <code>/apply 1</code> (or any number above) and the CV gets tailored to that
-    posting, the evidence map and gap report get written, and the tracker updates.
-    Nothing is submitted without you.</p>
-  </footer>
+  </section>
+  <section id="panel-doing" role="tabpanel" aria-labelledby="tab-doing" hidden>
+    <div class="list" id="list-doing"></div>
+    <div class="empty" id="empty-doing" hidden>Nothing in progress. Press Apply on a job.</div>
+  </section>
+  <section id="panel-done" role="tabpanel" aria-labelledby="tab-done" hidden>
+    <div class="list" id="list-done"></div>
+    <div class="empty" id="empty-done" hidden>Nothing here yet.</div>
+  </section>
 </main>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script type="application/json" id="data">{"day":"2026-12-15","generated":"15 Dec, 07:04","apply_trigger":"trig_01RpzpSSW2pjuRbVRRxq6nVU","mail":"off","jobs":[{"key":"180efe3818fa26d2","id":"board:shawbrook:https://careers.shawbrook.co.uk/en/jobs/internal-property-surveyor-rics-qualified-12-months-ftc-en-ref1817w-shawbrook","role":"Internal Property Surveyor - RICS Qualified - 12 months FTC","company":"Shawbrook Bank","place":"UK","url":"https://careers.shawbrook.co.uk/en/jobs/internal-property-surveyor-rics-qualified-12-months-ftc-en-ref1817w-shawbrook","why":"Valuation and surveying, workouts, lending","tier":"held","held_reason":"Needs a chartered surveyor","score":6.3,"fresh":"","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"dbeeb1a65ca2d223","id":"board:shawbrook:https://careers.shawbrook.co.uk/en/jobs/internal-property-surveyor-rics-qualified-en-ref1800e-shawbrook","role":"Internal Property Surveyor (RICS Qualified)","company":"Shawbrook Bank","place":"UK","url":"https://careers.shawbrook.co.uk/en/jobs/internal-property-surveyor-rics-qualified-en-ref1800e-shawbrook","why":"Valuation and surveying, workouts, lending","tier":"held","held_reason":"Needs a chartered surveyor","score":6.3,"fresh":"","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"c4857952b29abf00","id":"board:targetjobs:https://targetjobs.co.uk/graduate-jobs/banking","role":"Banking","company":"TargetJobs","place":"UK","url":"https://targetjobs.co.uk/graduate-jobs/banking","why":"Lending, real estate","tier":"held","held_reason":"Needs CFA","score":4.9,"fresh":"","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"0a80328dffa7133d","id":"board:targetjobs:https://targetjobs.co.uk/graduate-jobs/construction-property","role":"Construction Property","company":"TargetJobs","place":"UK","url":"https://targetjobs.co.uk/graduate-jobs/construction-property","why":"Valuation and surveying, real estate","tier":"held","held_reason":"Needs a chartered surveyor","score":4.9,"fresh":"","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"20cb4984da8eb1dd","id":"workable_search:02e22f58-fb5b-4441-a6d9-b13ea9e1e24d","role":"Quantitative Research Analyst, Mortgages","company":"PIMCO","place":"London, UK","url":"https://jobs.workable.com/view/1mDPLd266o3rtzbDgiNiLi/quantitative-research-analyst%2C-mortgages-in-london-at-pimco","why":"Quant research, workouts, lending","tier":"held","held_reason":"Wants 3+ years' experience","score":5.3,"fresh":"Posted 7 weeks ago","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"93743d573cf1c73f","id":"workable_search:07b11d39-7088-4c48-a308-c54e42686e5f","role":"Field Engineer, Quantity Surveyor","company":"Foresight Works Ltd","place":"Fort Worth, US","url":"https://jobs.workable.com/view/1X6cNLYBGXmBSfkmoPJEWc/hybrid-field-engineer%2C-quantity-surveyor-in-fort-worth-at-foresight-works-ltd","why":"Valuation and surveying, development finance, real estate","tier":"held","held_reason":"Needs a chartered surveyor","score":4.9,"fresh":"Posted 10 days ago","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"c5abbf6354dfe3b0","id":"workable_search:0f80a0f2-c476-44bb-bd9c-631bd2321189","role":"Real Estate Lending Underwriter","company":"900 Stewart Avenue Careers","place":"Garden City South, US","url":"https://jobs.workable.com/view/2V2JJ1KrY82GUQ7Z3kYxPp/real-estate-lending-underwriter-in-garden-city-south-at-900-stewart-avenue-careers","why":"Development finance, lending, credit","tier":"held","held_reason":"Starts now - your MSc runs to August 2027","score":6.5,"fresh":"Posted 6 months ago","stale":true,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"22c7e17c4a0bea5b","id":"workable_search:169cb8c4-0df0-4a14-a05b-eb1a464ec195","role":"Loans Administration - Associate","company":"G MASS","place":"London, UK","url":"https://jobs.workable.com/view/3MX8vGc1Ay7N4oER6qbymv/hybrid-loans-administration---associate-in-london-at-g-mass","why":"Development finance, lending","tier":"held","held_reason":"Weak match (4.6)","score":4.6,"fresh":"Posted 4 weeks ago","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"02c7a077d9cd30d5","id":"workable_search:16f382c7-c41d-4e3f-ab88-9e1c0d6f8295","role":"2027 MBA Summer Intern - Credit Research Analyst, EMEA","company":"PIMCO","place":"London, UK","url":"https://jobs.workable.com/view/3QnXBm2EpGvnvYSRahcvYZ/2027-mba-summer-intern---credit-research-analyst%2C-emea-in-london-at-pimco","why":"Lending, credit","tier":"held","held_reason":"MBA students only","score":6.0,"fresh":"Posted 3 weeks ago","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"00b607674864b049","id":"workable_search:2c8b88b5-34ef-4d26-854f-45a88520cb5b","role":"Graduate Underwriting Assistant Consultant","company":"G MASS","place":"London, UK","url":"https://jobs.workable.com/view/6v34E2auqVdfkcVaQiuSVz/hybrid-graduate-underwriting-assistant-consultant-in-london-at-g-mass","why":"Credit, real estate","tier":"held","held_reason":"Starts now - your MSc runs to August 2027","score":6.1,"fresh":"Posted 5 weeks ago","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"58d5f374010bb7a8","id":"workable_search:4f737215-8334-4b5e-824a-1c16d5a683de","role":"2027 Summer Intern - Account Analyst, London","company":"PIMCO","place":"London, UK","url":"https://jobs.workable.com/view/aP31KunUE7CVddGuEuYcVh/2027-summer-intern---account-analyst%2C-london-in-london-at-pimco","why":"Lending","tier":"held","held_reason":"Not real estate","score":4.6,"fresh":"Posted 6 weeks ago","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"c0b83a918392ade0","id":"workable_search:5fd7b77c-261f-40e8-ac05-e2f52723af47","role":"Property manager","company":"Cluttons","place":"London, UK","url":"https://jobs.workable.com/view/cQr8T14huKCHvgBM35HxMi/hybrid-property-manager-in-london-at-cluttons","why":"Valuation and surveying, development finance, real estate","tier":"held","held_reason":"Needs a chartered surveyor","score":5.0,"fresh":"Posted 8 weeks ago","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"1c4b00eec24f9fac","id":"workable_search:760da2ef-7d5d-4fda-a05f-d605521b9da5","role":"Operational Due Diligence Associate Analyst","company":"Albourne Partners Limited","place":"London, UK","url":"https://jobs.workable.com/view/fzvsfA1v1EBJUjV5YaDdBP/hybrid-operational-due-diligence-associate-analyst-in-london-at-albourne-partners-limited","why":"Lending","tier":"held","held_reason":"Needs CFA","score":4.6,"fresh":"Posted 4 weeks ago","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"0de28ce744ce3a13","id":"workable_search:86ac64fa-2011-4949-86a0-527964216ebb","role":"Portfolio/Specialty Financing ASC - Associate","company":"Nomura","place":"London, UK","url":"https://jobs.workable.com/view/hCxtQidFes5TbevkRMDUB6/portfolio%2Fspecialty-financing-asc---associate-in-london-at-nomura","why":"Workouts, lending, credit","tier":"held","held_reason":"Not real estate","score":7.6,"fresh":"Posted 4 weeks ago","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"295623d785617bee","id":"workable_search:86ad998d-9432-42c0-9da7-97c576681e02","role":"Actuarial Analyst","company":"Lane Clark \u0026 Peacock","place":"London, UK","url":"https://jobs.workable.com/view/hCzrgZy5Ze8bCgT5X8W16y/hybrid-actuarial-analyst-in-london-at-lane-clark-%26-peacock","why":"Lending","tier":"held","held_reason":"Not real estate","score":4.7,"fresh":"Posted yesterday","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"b045586d0532ca0c","id":"workable_search:911c7afa-4a16-401d-b360-2d0f199edcaf","role":"Graduate Credit Control Analyst","company":"G MASS","place":"London, UK","url":"https://jobs.workable.com/view/iVinkCGr7sgee1m2QdGy58/hybrid-graduate-credit-control-analyst-in-london-at-g-mass","why":"Lending, credit","tier":"held","held_reason":"Not real estate","score":6.0,"fresh":"Posted 2 months ago","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"1c33e4c42231c114","id":"workable_search:98a2b7f2-4830-4a0b-9afc-878622cbdd5b","role":"Graduate Building Surveyor","company":"Baily Garner","place":"Eltham, UK","url":"https://jobs.workable.com/view/jRbZUdpMueRZHQ1NgW6vaV/hybrid-graduate-building-surveyor-in-eltham-at-baily-garner","why":"Valuation and surveying, real estate","tier":"held","held_reason":"Wants a Building Surveying degree","score":5.3,"fresh":"Posted 8 weeks ago","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"c59ba3182b35d9ac","id":"workable_search:abcac60c-9be9-4ab6-987b-0f3183f1b33b","role":"Private Credit Placement Executive","company":"mcl finance","place":"London, UK","url":"https://jobs.workable.com/view/ndoBCmBVXhvvUshQT4EymT/private-credit-placement-executive-in-london-at-mcl-finance","why":"Lending","tier":"held","held_reason":"Needs a qualified accountant","score":4.6,"fresh":"Posted 4 days ago","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"45579c3c8f610989","id":"workable_search:af89ad74-9c83-4ce7-963e-9f16ce949b16","role":"Bridging Underwriter","company":"Castle Trust Bank","place":"London, UK","url":"https://jobs.workable.com/view/nFdAcHbCLcthbPTUwfibid/hybrid-bridging-underwriter-in-london-at-castle-trust-bank","why":"Development finance, lending, credit","tier":"held","held_reason":"Starts now - your MSc runs to August 2027","score":6.6,"fresh":"Posted 2 weeks ago","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"9f526775022d3285","id":"workable_search:c0bd1d88-3615-4739-bd0f-1d6760fe69cc","role":"Graduate Bordereaux Analyst","company":"G MASS","place":"London, UK","url":"https://jobs.workable.com/view/pNpSFvnENE87Z9NN6VGyLC/hybrid-graduate-bordereaux-analyst-in-london-at-g-mass","why":"Credit","tier":"held","held_reason":"Not real estate","score":4.6,"fresh":"Posted 2 months ago","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"a0f935ebe222bbef","id":"workable_search:c6c37df6-0c90-4c2b-aa1e-5ce3fd04f7cc","role":"Associate Property Management Surveyor","company":"Workman LLP","place":"London, UK","url":"https://jobs.workable.com/view/qxyCorKrpcTnk4QNC1rEzj/hybrid-associate-property-management-surveyor-in-london-at-workman-llp","why":"Investment, real estate","tier":"held","held_reason":"Needs a chartered surveyor","score":6.0,"fresh":"Posted 5 days ago","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"21c17cc86cb3fc12","id":"workable_search:dc52d7d4-b85d-4608-95e9-c2c89c3bf367","role":"Group Property Surveyor","company":"Holiday Extras","place":"UK","url":"https://jobs.workable.com/view/tcYEgkrtYSQKbuezzXojXH/remote-group-property-surveyor-in-united-kingdom-at-holiday-extras","why":"Investment, research, asset management","tier":"held","held_reason":"Needs a chartered surveyor","score":6.3,"fresh":"Posted 4 weeks ago","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"a3e0c75b63e88615","id":"workable_search:dd669bb5-5667-444b-833a-579a213a8127","role":"Valuation Quality Control/Review Appraiser (U.S)","company":"World Business Lenders, LLC","place":"Jersey City, US","url":"https://jobs.workable.com/view/tkG8H7NzSen64eAsPH21DM/remote-valuation-quality-control%2Freview-appraiser-(u.s)-in-jersey-city-at-world-business-lenders%2C-llc","why":"Asset management, valuation and surveying, workouts","tier":"held","held_reason":"Wants 7+ years' experience","score":5.1,"fresh":"Posted 8 weeks ago","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"40bb04036f1708c4","id":"workable_search:e92c564f-45af-4523-9f91-8e1f381ebe57","role":"Construction Draw Analyst","company":"LendingOne","place":"Boca Raton, US","url":"https://jobs.workable.com/view/uN1oGT47XV9UWm8v1Q4BaH/construction-draw-analyst-in-boca-raton-at-lendingone","why":"Development finance, lending, real estate","tier":"held","held_reason":"Weak match (4.65)","score":4.7,"fresh":"Posted 6 months ago","stale":true,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"a25f8b3332b0da93","id":"workable_search:f5c049ed-d441-4744-b804-d5e5e527927b","role":"Draws Coordinator","company":"Merchants Mortgage \u0026 Trust Corporation","place":"Tampa, US","url":"https://jobs.workable.com/view/wm6hd7SbVgEEku74x7L2sk/hybrid-draws-coordinator-in-tampa-at-merchants-mortgage-%26-trust-corporation","why":"Development finance, lending","tier":"held","held_reason":"Starts now - your MSc runs to August 2027","score":5.4,"fresh":"Posted 6 weeks ago","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""},{"key":"e2715a6ee52569d9","id":"workable_search:a93686a6-581c-49de-8faa-1a66c3f07ae4","role":"Graduate surveyor","company":"Cluttons","place":"Newcastle upon Tyne, UK","url":"https://jobs.workable.com/view/mTVfSZ6hnBd8mezhha6Ddy/hybrid-graduate-surveyor-in-newcastle-upon-tyne-at-cluttons","why":"Valuation for banks and lenders, with APC support. Based in Newcastle.","tier":"main","held_reason":"","score":7.0,"fresh":"Posted 3 weeks ago","stale":false,"status":"shortlisted","events":[],"applied_on":"","note":""}]}</script>
 <script>
-  document.querySelectorAll("[data-copy]").forEach(function (b) {
-    b.addEventListener("click", function () {
-      var text = b.getAttribute("data-copy");
-      var done = function () {
-        var was = b.textContent;
-        b.textContent = "Copied";
-        setTimeout(function () { b.textContent = was; }, 1400);
-      };
+/* Job search page.
+ *
+ * What is baked in at publish: the jobs (role, company, link, why).
+ * What lives in the saved data: what he did with each one (status, dates),
+ * and the pack Claude builds when he presses Apply.
+ *
+ * Rules this file keeps:
+ *  - Nothing here sends anything to an employer. Apply asks Claude to build a
+ *    pack. "I sent it" only records that HE pressed submit on their site.
+ *  - Every value from the jobs data or the saved data is set as text, never
+ *    as markup. Links are used only when they start with https://.
+ *  - No button writes until the saved data has answered once, so a slow
+ *    connection can never overwrite what is already stored.
+ */
+(function () {
+  "use strict";
+
+  var DATA;
+  try {
+    DATA = JSON.parse(document.getElementById("data").textContent);
+  } catch (e) {
+    DATA = { jobs: [], day: "", generated: "", apply_trigger: "", mail: "off" };
+  }
+  if (!DATA || typeof DATA !== "object") DATA = { jobs: [] };
+  if (!Array.isArray(DATA.jobs)) DATA.jobs = [];
+  // Drop anything that is not a job with a usable key; one bad row must not take the page down.
+  (function () {
+    var seen = {};
+    DATA.jobs = DATA.jobs.filter(function (j) {
+      if (!j || typeof j !== "object" || typeof j.key !== "string" || !j.key || seen[j.key]) return false;
+      seen[j.key] = true;
+      return true;
+    });
+  })();
+
+  var STATUS_LABEL = {
+    shortlisted: "New",
+    preparing: "Getting ready",
+    tailored: "Ready to send",
+    submitted: "Sent",
+    acknowledged: "They replied",
+    test: "Test",
+    interview: "Interview",
+    offer: "Offer",
+    rejected: "No",
+    skipped: "Passed"
+  };
+  var DOING = ["preparing", "tailored", "submitted", "acknowledged", "test", "interview"];
+  var DONE = ["offer", "rejected", "skipped"];
+  var EVENT_LABEL = { interview: "Interview", test: "Test", deadline: "Deadline" };
+  var CHASE_DAYS = 14;
+  var TRIGGER_SERVER = "Claude Code Remote";
+
+  var S = {
+    tab: "todo",
+    db: null,
+    dbLive: false,        // a confirmed (not cached) answer has arrived
+    dbOff: false,         // saved data is not available in this view
+    overlay: {},          // key -> saved state doc
+    packs: {},            // key -> pack doc
+    caps: { mcp: undefined, comments: undefined, downloads: undefined },
+    chains: {},           // key -> promise, one write at a time per job
+    pending: {},          // key -> how many of his writes are still on their way
+    saved: {},            // key -> the last copy the store itself confirmed
+    adding: {},           // key -> true while the "add a date" form is open
+    openAnswers: {},      // key -> true while answers are expanded
+    dirty: {},            // key -> card needs a redraw once focus leaves it
+    toastTimer: null,
+    lastMove: 0,          // when a card last left a list
+    loadTimer: null
+  };
+
+  // ------------------------------------------------------------------ helpers
+  function h(tag, attrs, children) {
+    var el = document.createElement(tag);
+    if (attrs) {
+      for (var k in attrs) {
+        if (!Object.prototype.hasOwnProperty.call(attrs, k)) continue;
+        var v = attrs[k];
+        if (v === null || v === undefined || v === false) continue;
+        if (k === "class") el.className = v;
+        else if (k === "text") el.textContent = String(v);
+        else if (k.slice(0, 2) === "on" && typeof v === "function") el.addEventListener(k.slice(2), v);
+        else if (v === true) el.setAttribute(k, "");
+        else el.setAttribute(k, String(v));
+      }
+    }
+    if (children) {
+      for (var i = 0; i < children.length; i++) {
+        var c = children[i];
+        if (c === null || c === undefined || c === false) continue;
+        el.appendChild(typeof c === "string" ? document.createTextNode(c) : c);
+      }
+    }
+    return el;
+  }
+  function str(v, max) {
+    if (v === null || v === undefined) return "";
+    var s = String(v);
+    if (max && s.length > max) s = s.slice(0, max - 1) + "…";
+    return s;
+  }
+  function safeUrl(u) {
+    return typeof u === "string" && /^https:\/\//i.test(u) ? u : "";
+  }
+  function pad(n) { return n < 10 ? "0" + n : "" + n; }
+  function todayIso() {
+    var d = new Date();
+    return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+  }
+  // "2026-12-18" or "2026-12-18T14:00" -> {date: Date at local midnight, time: "14:00"|""}
+  function parseWhen(when) {
+    if (typeof when !== "string") return null;
+    var m = /^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/.exec(when.trim());
+    if (!m) return null;
+    var y = +m[1], mo = +m[2], d = +m[3];
+    if (mo < 1 || mo > 12 || d < 1 || d > 31) return null;
+    var date = new Date(y, mo - 1, d);
+    if (date.getMonth() !== mo - 1 || date.getDate() !== d) return null;
+    var time = "";
+    if (m[4] !== undefined) {
+      if (+m[4] > 23 || +m[5] > 59) return null;
+      time = m[4] + ":" + m[5];
+    }
+    return { date: date, time: time };
+  }
+  function daysFromToday(date) {
+    var now = new Date();
+    var a = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    return Math.round((date.getTime() - a.getTime()) / 86400000);
+  }
+  var DAY = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+  var MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function niceDate(date) {
+    var n = daysFromToday(date);
+    if (n === 0) return "Today";
+    if (n === 1) return "Tomorrow";
+    return DAY[date.getDay()] + " " + date.getDate() + " " + MON[date.getMonth()];
+  }
+  function shortDate(iso) {
+    var p = parseWhen(iso);
+    return p ? p.date.getDate() + " " + MON[p.date.getMonth()] : "";
+  }
+  function cleanEvents(list) {
+    var out = [];
+    if (!Array.isArray(list)) return out;
+    for (var i = 0; i < list.length; i++) {
+      var ev = list[i];
+      if (!ev || typeof ev !== "object") continue;
+      if (!EVENT_LABEL[ev.kind] || !parseWhen(ev.when)) continue;
+      out.push({ kind: ev.kind, when: String(ev.when).trim().slice(0, 16), detail: str(ev.detail, 140), source: str(ev.source, 40) });
+    }
+    out.sort(function (a, b) { return a.when < b.when ? -1 : a.when > b.when ? 1 : 0; });
+    return out;
+  }
+
+  // The job as it stands now: baked facts, with the saved state on top.
+  function eff(job) {
+    var o = S.overlay[job.key];
+    var status = job.status, events = job.events, applied = job.applied_on || "", signal = "", at = "";
+    var note = typeof job.note === "string" ? job.note : "";
+    if (o && typeof o === "object") {
+      if (typeof o.status === "string" && STATUS_LABEL[o.status]) status = o.status;
+      if (Array.isArray(o.events)) events = o.events;
+      if (typeof o.applied_on === "string") applied = o.applied_on;
+      if (typeof o.signal === "string") signal = o.signal;
+      if (typeof o.at === "string") at = o.at;
+      if (typeof o.note === "string") note = o.note;
+    }
+    if (!STATUS_LABEL[status]) status = "shortlisted";
+    var pack = S.packs[job.key] || null;
+    // A pack that has arrived means it is ready, even if the status has not caught up.
+    if (pack && status === "preparing") status = "tailored";
+    return { job: job, status: status, events: cleanEvents(events), applied_on: applied, signal: signal, at: at, pack: pack, note: str(note, 140) };
+  }
+  function tabOf(e) {
+    if (DONE.indexOf(e.status) >= 0) return "done";
+    if (DOING.indexOf(e.status) >= 0) return "doing";
+    return "todo";
+  }
+  function canWrite() { return !!S.db && S.dbLive && !S.dbOff; }
+
+  // -------------------------------------------------------------------- toast
+  function toast(message, undoLabel, undoFn) {
+    var box = document.getElementById("toast");
+    if (!box) return;
+    box.textContent = "";
+    box.appendChild(h("span", { text: message }));
+    if (undoLabel && undoFn) {
+      box.appendChild(h("button", { type: "button", text: undoLabel, onclick: function () { hideToast(); undoFn(); } }));
+    }
+    box.hidden = false;
+    if (S.toastTimer) clearTimeout(S.toastTimer);
+    S.toastTimer = setTimeout(hideToast, undoFn ? 7000 : 4000);
+  }
+  function hideToast() {
+    var box = document.getElementById("toast");
+    if (box) box.hidden = true;
+    if (S.toastTimer) { clearTimeout(S.toastTimer); S.toastTimer = null; }
+  }
+  function setNote(text) {
+    var n = document.getElementById("note");
+    if (!n) return;
+    n.textContent = text || "";
+    n.hidden = !text;
+  }
+
+  // ------------------------------------------------------------------- writes
+  // One write at a time per job. Returns a promise of true/false.
+  function writeState(job, fields, okMessage) {
+    if (!canWrite()) {
+      toast(S.dbOff ? "Can't save here. Open this page in Claude." : "Still loading. Try again in a moment.");
+      return Promise.resolve(false);
+    }
+    var key = job.key;
+    var before = S.overlay[key];
+    var stamp = new Date().toISOString();
+    var next = {};
+    var k;
+    if (before) for (k in before) if (Object.prototype.hasOwnProperty.call(before, k)) next[k] = before[k];
+    for (k in fields) if (Object.prototype.hasOwnProperty.call(fields, k)) next[k] = fields[k];
+    next.id = job.id; next.at = stamp; next.by = "you";
+    S.overlay[key] = next;           // show it straight away
+    S.pending[key] = (S.pending[key] || 0) + 1;
+    renderAll();
+
+    var patch = {};
+    for (var f in fields) if (Object.prototype.hasOwnProperty.call(fields, f)) patch[f] = fields[f];
+    patch.id = job.id; patch.at = stamp; patch.by = "you";
+    var run = function () {
+      // Decided when the write actually goes, from what the store has confirmed.
+      var ref = S.db.doc("state/" + key);
+      return S.saved[key] ? ref.update(patch) : ref.set(patch);
+    };
+    var settleKey = function () {
+      S.pending[key] = Math.max(0, (S.pending[key] || 1) - 1);
+      if (!S.pending[key]) delete S.pending[key];
+    };
+    var chain = (S.chains[key] || Promise.resolve()).then(run, run);
+    S.chains[key] = chain.then(function () {}, function () {});
+    return chain.then(function () {
+      settleKey();
+      var conf = S.saved[key], merged = {}, m;
+      if (conf && typeof conf.at === "string" && conf.at >= stamp) merged = conf;   // the store already has it, or newer
+      else {
+        if (conf) for (m in conf) if (Object.prototype.hasOwnProperty.call(conf, m)) merged[m] = conf[m];
+        for (m in patch) if (Object.prototype.hasOwnProperty.call(patch, m)) merged[m] = patch[m];
+        S.saved[key] = merged;
+      }
+      if (!S.pending[key]) { S.overlay[key] = merged; renderAll(); }
+      if (okMessage) toast(okMessage);
+      return true;
+    }, function () {
+      settleKey();
+      // Go back to what the store last confirmed - never to an earlier tap that
+      // did not save either. If more of his writes are on their way, leave them.
+      if (!S.pending[key]) {
+        if (S.saved[key]) S.overlay[key] = S.saved[key]; else delete S.overlay[key];
+      }
+      renderAll();
+      toast("That didn't save. Try again.");
+      return false;
+    });
+  }
+
+  function setStatus(job, status, extra, okMessage) {
+    var fields = { status: status };
+    if (extra) for (var k in extra) if (Object.prototype.hasOwnProperty.call(extra, k)) fields[k] = extra[k];
+    return writeState(job, fields, okMessage);
+  }
+
+  // Tell Claude to start. Three routes, best first. Returns "fired", "commented" or "queued".
+  function signalClaude(job, cardEl) {
+    var text = "APPLY " + job.key + " | " + str(job.company, 80) + " | " + str(job.role, 120);
+    var mcp = S.caps.mcp, comments = S.caps.comments;
+    var tryComments = function () {
+      if (!comments || typeof comments.canSendToClaude !== "function") return Promise.resolve("queued");
+      return Promise.resolve()
+        .then(function () { return comments.canSendToClaude(); })
+        .then(function (can) {
+          if (can !== "available") return "queued";
+          return comments.anchorFor(cardEl).then(function (anchor) {
+            return comments.sendToClaude({ anchor: anchor, text: "Apply to this job. " + text });
+          }).then(function () { return "commented"; });
+        })
+        .then(null, function () { return "queued"; });
+    };
+    if (mcp && DATA.apply_trigger && typeof mcp.callTool === "function") {
+      return Promise.resolve()
+        .then(function () { return mcp.callTool(TRIGGER_SERVER, "fire_trigger", { trigger_id: DATA.apply_trigger, text: text }); })
+        .then(function () { return "fired"; }, function (err) {
+          var code = err && err.code;
+          // These two mean the request may have gone through. Do not send it a second way.
+          if (code === "server_unavailable" || code === "upstream_error") return "fired";
+          return tryComments();
+        });
+    }
+    return tryComments();
+  }
+
+  // When a card leaves the list the next one slides under his finger. A second
+  // tap in that moment must not land on a different job.
+  function tooSoon() {
+    var now = Date.now();
+    if (S.lastMove && now - S.lastMove < 700) return true;
+    S.lastMove = now;
+    return false;
+  }
+
+  function onApply(job, cardEl) {
+    if (tooSoon()) return;
+    setStatus(job, "preparing", { signal: "sending", requested_at: new Date().toISOString() }).then(function (ok) {
+      if (!ok) return;
+      signalClaude(job, cardEl).then(function (how) {
+        writeState(job, { signal: how });
+        toast(how === "queued" ? "Saved. Claude starts at the next check." : "On it. You'll get an alert when it's ready.");
+      });
+    });
+  }
+
+  // ---------------------------------------------------------------- clipboard
+  function copyText(text, btn) {
+    var done = function () {
+      if (!btn) return;
+      var was = btn.textContent;
+      btn.textContent = "Copied";
+      setTimeout(function () { btn.textContent = was; }, 1500);
+    };
+    var fallback = function () {
+      try {
+        var ta = h("textarea", { readonly: true, "aria-hidden": "true", style: "position:fixed;top:0;left:0;opacity:0;" });
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = document.execCommand && document.execCommand("copy");
+        document.body.removeChild(ta);
+        if (ok) done(); else toast("Couldn't copy. Press and hold the text to copy it.");
+      } catch (e) {
+        toast("Couldn't copy. Press and hold the text to copy it.");
+      }
+    };
+    try {
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(done, done);
-      } else {
-        done();
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else fallback();
+    } catch (e) { fallback(); }
+  }
+
+  // ---------------------------------------------------------------- downloads
+  function b64ToBytes(b64) {
+    var bin = atob(b64);
+    var out = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+  function downloadFile(job, kind, filename, parts, btn, built, size) {
+    var dl = S.caps.downloads;
+    if (!dl || !S.db) { toast("Downloads don't work here. Open this page in Claude."); return; }
+    var n = Math.max(1, Math.min(20, parts | 0));
+    var was = btn.textContent;
+    btn.disabled = true; btn.textContent = "Getting file…";
+    var gets = [];
+    for (var i = 0; i < n; i++) gets.push(S.db.doc("files/" + job.key + "-" + kind + "-" + i).get());
+    Promise.all(gets).then(function (snaps) {
+      var chunks = [], total = 0;
+      for (var j = 0; j < snaps.length; j++) {
+        var d = snaps[j] && snaps[j].exists ? snaps[j].data() : null;
+        if (!d || typeof d.b64 !== "string") throw new Error("missing");
+        // Every piece must belong to this build. A piece left from an older one is refused.
+        if (typeof d.n === "number" && d.n !== n) throw new Error("mixed");
+        if (typeof d.i === "number" && d.i !== j) throw new Error("mixed");
+        if (built && typeof d.built_at === "string" && d.built_at !== built) throw new Error("mixed");
+        var bytes = b64ToBytes(d.b64);
+        chunks.push(bytes); total += bytes.length;
+      }
+      if (typeof size === "number" && size > 0 && total !== size) throw new Error("mixed");
+      var all = new Uint8Array(total), at = 0;
+      for (var c = 0; c < chunks.length; c++) { all.set(chunks[c], at); at += chunks[c].length; }
+      return dl.save({ filename: filename, data: all });
+    }).then(function () {
+      btn.disabled = false; btn.textContent = was;
+    }, function (err) {
+      btn.disabled = false; btn.textContent = was;
+      var code = err && err.code;
+      if (code === "declined") return;
+      toast(code === "host_unavailable" ? "This app can't save files. Open the page in a browser."
+        : err && err.message === "missing" ? "The file isn't there yet. Ask Claude to rebuild it."
+        : err && err.message === "mixed" ? "The file isn't complete. Try again in a minute."
+        : "Couldn't save the file. Try again.");
+    });
+  }
+  function fileName(base, ext) {
+    var s = str(base, 80).replace(/[^A-Za-z0-9 _.-]+/g, " ").replace(/\s+/g, " ").trim().replace(/ /g, "_");
+    return (s || "file") + "." + ext;
+  }
+
+  // -------------------------------------------------------------------- cards
+  function chipsFor(e) {
+    var j = e.job, out = [];
+    if (j.score !== undefined && j.score !== null && isFinite(+j.score)) out.push(h("span", { class: "chip", text: "Match " + (+j.score).toFixed(1) }));
+    if (j.fresh) out.push(h("span", { class: "chip plain", text: str(j.fresh, 24) }));
+    if (j.stale) out.push(h("span", { class: "chip warn", text: "May be filled" }));
+    return out;
+  }
+  function viewLink(j) {
+    var url = safeUrl(j.url);
+    return url ? h("a", { class: "link", href: url, target: "_blank", rel: "noopener noreferrer", text: "View job" }) : null;
+  }
+  function head(e) {
+    var j = e.job;
+    var kids = [
+      h("h3", { text: str(j.role, 160) || "Untitled role" }),
+      h("div", { class: "where", text: [str(j.company, 100), str(j.place, 100)].filter(Boolean).join(" · ") })
+    ];
+    if (e.note) kids.push(h("div", { class: "jobnote", text: e.note }));
+    return kids;
+  }
+
+  function todoCard(e, held) {
+    var j = e.job, kids = head(e);
+    var card;
+    if (held && j.held_reason) kids.push(h("div", { class: "chips" }, [h("span", { class: "chip warn", text: str(j.held_reason, 90) })]));
+    else {
+      if (j.why) kids.push(h("div", { class: "why", text: str(j.why, 140) }));
+      var chips = chipsFor(e);
+      if (chips.length) kids.push(h("div", { class: "chips" }, chips));
+    }
+    var ready = canWrite();
+    var apply = h("button", {
+      type: "button", class: "btn " + (held ? "" : "primary"), text: held ? "Apply anyway" : "Apply",
+      disabled: !ready, onclick: function () { onApply(j, card); }
+    });
+    var pass = h("button", {
+      type: "button", class: "btn quiet", text: "Not for me", disabled: !ready,
+      onclick: function () {
+        if (tooSoon()) return;
+        setStatus(j, "skipped").then(function (ok) {
+          if (ok) toast("Moved to Done.", "Undo", function () { setStatus(j, "shortlisted"); });
+        });
       }
     });
-  });
+    kids.push(h("div", { class: "row" }, [apply, held ? null : pass, viewLink(j)]));
+    card = h("article", { class: "card", "data-key": j.key }, kids);
+    return card;
+  }
+
+  function eventsBlock(e) {
+    var j = e.job;
+    var items = e.events.map(function (ev, idx) {
+      var p = parseWhen(ev.when);
+      var label = EVENT_LABEL[ev.kind] + " · " + niceDate(p.date) + (p.time ? ", " + p.time : "");
+      return h("li", null, [
+        h("span", { text: label }),
+        ev.detail ? h("span", { class: "meta", text: ev.detail }) : null,
+        h("button", {
+          type: "button", class: "btn quiet small", text: "Remove", disabled: !canWrite(), "aria-label": "Remove " + label,
+          onclick: function () {
+            // Take this one date out of the list as it stands now, not as it was drawn.
+            var now = eff(j).events, cut = -1;
+            for (var i = 0; i < now.length; i++) {
+              if (now[i].kind === ev.kind && now[i].when === ev.when && now[i].detail === ev.detail) { cut = i; break; }
+            }
+            if (cut < 0) { renderAll(true); return; }
+            writeState(j, { events: now.filter(function (_, n) { return n !== cut; }) });
+          }
+        })
+      ]);
+    });
+    var block = [];
+    if (items.length) block.push(h("ul", { class: "events" }, items));
+    if (S.adding[j.key]) {
+      var kindId = "kind-" + j.key, dateId = "date-" + j.key, timeId = "time-" + j.key;
+      var kindSel = h("select", { id: kindId, "aria-label": "What is it" }, [
+        h("option", { value: "interview", text: "Interview" }),
+        h("option", { value: "test", text: "Test" }),
+        h("option", { value: "deadline", text: "Deadline" })
+      ]);
+      var dateIn = h("input", { id: dateId, type: "date", "aria-label": "Date", min: todayIso() });
+      var timeIn = h("input", { id: timeId, type: "time", "aria-label": "Time, if known" });
+      block.push(h("form", {
+        class: "addform",
+        onsubmit: function (evt) {
+          evt.preventDefault();
+          var d = dateIn.value, t = timeIn.value;
+          var when = d ? (t ? d + "T" + t : d) : "";
+          if (!parseWhen(when)) { toast("Pick a date first."); return; }
+          var cur = eff(j);                      // as it stands now: Claude may have added a date meanwhile
+          var next = cur.events.concat([{ kind: kindSel.value, when: when, detail: "", source: "you" }]);
+          delete S.adding[j.key];
+          var fields = { events: cleanEvents(next) };
+          // A date for a test or interview moves the job to that stage if it is behind it.
+          var order = ["preparing", "tailored", "submitted", "acknowledged", "test", "interview"];
+          if ((kindSel.value === "test" || kindSel.value === "interview") &&
+              order.indexOf(cur.status) >= 0 && order.indexOf(cur.status) < order.indexOf(kindSel.value)) {
+            fields.status = kindSel.value;
+          }
+          writeState(j, fields, "Date saved.");
+          redrawCard(j.key, "button");
+        }
+      }, [kindSel, dateIn, timeIn,
+        h("button", { type: "submit", class: "btn small", text: "Save" }),
+        h("button", { type: "button", class: "btn quiet small", text: "Cancel", onclick: function () { delete S.adding[j.key]; delete S.dirty[j.key]; renderAll(true); } })
+      ]));
+    } else {
+      block.push(h("button", {
+        type: "button", class: "btn quiet small", text: "Add a date", disabled: !canWrite(),
+        onclick: function () { S.adding[j.key] = true; renderAll(); var f = document.getElementById("date-" + j.key); if (f) f.focus(); }
+      }));
+    }
+    return block;
+  }
+
+  function packBlock(e) {
+    var j = e.job, p = e.pack, steps = [], n = 1;
+    var canDl = !!S.caps.downloads && !!S.db;
+    if (p.cv_parts) {
+      var cvBtn = h("button", { type: "button", class: "btn small", text: "Download CV", disabled: !canDl });
+      cvBtn.addEventListener("click", function () { downloadFile(j, "cv", fileName(p.cv_name || ("Francois Guy CV " + j.company), "pdf"), p.cv_parts, cvBtn, p.built_at, p.cv_bytes); });
+      steps.push(h("div", { class: "step" }, [h("span", { class: "n", text: String(n++) }), cvBtn]));
+    }
+    if (typeof p.letter_text === "string" && p.letter_text) {
+      var copyBtn = h("button", { type: "button", class: "btn small", text: "Copy cover letter" });
+      copyBtn.addEventListener("click", function () { copyText(p.letter_text, copyBtn); });
+      var row = [h("span", { class: "n", text: String(n++) }), copyBtn];
+      if (p.letter_parts) {
+        var lBtn = h("button", { type: "button", class: "btn small", text: "Download letter", disabled: !canDl });
+        lBtn.addEventListener("click", function () { downloadFile(j, "letter", fileName(p.letter_name || ("Francois Guy Cover Letter " + j.company), "pdf"), p.letter_parts, lBtn, p.built_at, p.letter_bytes); });
+        row.push(lBtn);
+      }
+      steps.push(h("div", { class: "step" }, row));
+      steps.push(h("details", null, [h("summary", { text: "Read the letter" }), h("div", { class: "letter", text: str(p.letter_text, 8000) })]));
+    }
+    var answers = Array.isArray(p.answers) ? p.answers.filter(function (a) { return a && typeof a === "object" && a.q; }).slice(0, 80) : [];
+    if (answers.length) {
+      var det = h("details", { open: !!S.openAnswers[j.key] }, [
+        h("summary", { text: "Form answers (" + answers.length + ")" }),
+        h("div", { class: "answers" }, answers.map(function (a) {
+          var val = str(a.a, 4000);
+          var b = h("button", { type: "button", class: "btn small", text: "Copy" });
+          b.addEventListener("click", function () { copyText(val, b); });
+          return h("div", { class: "qa" }, [h("div", { class: "q", text: str(a.q, 200) }), h("div", { class: "a", text: val }), b]);
+        }))
+      ]);
+      det.addEventListener("toggle", function () { if (det.open) S.openAnswers[j.key] = true; else delete S.openAnswers[j.key]; });
+      steps.push(h("div", { class: "step" }, [h("span", { class: "n", text: String(n++) }), det]));
+    }
+    var flags = Array.isArray(p.flags) ? p.flags.filter(function (f) { return typeof f === "string" && f; }).slice(0, 12) : [];
+    if (flags.length) {
+      steps.push(h("div", null, [h("div", { class: "status", text: "Left for you" }), h("ul", { class: "flags" }, flags.map(function (f) { return h("li", { text: str(f, 160) }); }))]));
+    }
+    var link = safeUrl(p.link) || safeUrl(j.url);
+    if (link) {
+      steps.push(h("div", { class: "step" }, [h("span", { class: "n", text: String(n++) }),
+        h("a", { class: "btn small", href: link, target: "_blank", rel: "noopener noreferrer", text: "Open the application" })]));
+    }
+    return h("div", { class: "steps" }, steps);
+  }
+
+  function doingCard(e) {
+    var j = e.job, kids = head(e), card;
+    var line = STATUS_LABEL[e.status];
+    if (e.status === "submitted" && e.applied_on) {
+      line = "Sent " + shortDate(e.applied_on);
+      var p = parseWhen(e.applied_on);
+      if (p && -daysFromToday(p.date) >= CHASE_DAYS) kids.push(h("div", { class: "chips" }, [h("span", { class: "chip warn", text: "No reply in " + (-daysFromToday(p.date)) + " days. Chase?" })]));
+    }
+    kids.splice(0, 0, h("div", { class: "status live", text: line }));
+
+    if (e.status === "preparing") {
+      var msg = e.signal === "queued" ? "Saved. Claude starts at the next check (7am, 1pm, 7pm)."
+        : e.signal === "sending" ? "Asking Claude…"
+        : "Building your CV, letter and answers. You'll get an alert.";
+      kids.push(h("div", { class: "why", text: msg }));
+      var row = [];
+      if (e.signal === "queued") {
+        var cmd = "apply " + str(j.company, 60);
+        var cb = h("button", { type: "button", class: "btn small", text: "Copy: “" + cmd + "”" });
+        cb.addEventListener("click", function () { copyText(cmd, cb); });
+        kids.push(h("div", { class: "meta", text: "Want it now? Send this to Claude in chat." }));
+        row.push(cb);
+      }
+      row.push(h("button", { type: "button", class: "btn quiet small", text: "Cancel", disabled: !canWrite(), onclick: function () { if (tooSoon()) return; setStatus(j, "shortlisted", { signal: "" }); } }));
+      row.push(viewLink(j));
+      kids.push(h("div", { class: "row" }, row));
+    } else if (e.status === "tailored") {
+      if (e.pack) kids.push(packBlock(e));
+      else kids.push(h("div", { class: "why", text: "Pack is ready. Ask Claude if you can't see it here." }));
+      kids.push(h("div", { class: "row" }, [
+        h("button", {
+          type: "button", class: "btn primary", text: "I sent it", disabled: !canWrite(),
+          onclick: function () {
+            if (tooSoon()) return;
+            setStatus(j, "submitted", { applied_on: todayIso() }).then(function (ok) {
+              if (ok) toast("Marked as sent.", "Undo", function () { setStatus(j, "tailored", { applied_on: "" }); });
+            });
+          }
+        }),
+        h("button", { type: "button", class: "btn quiet", text: "Not for me", disabled: !canWrite(), onclick: function () { if (tooSoon()) return; setStatus(j, "skipped"); } })
+      ]));
+    } else {
+      var sel = h("select", { id: "move-" + j.key, "aria-label": "Update " + str(j.company, 60), disabled: !canWrite() }, [
+        h("option", { value: "", text: "Update…" }),
+        h("option", { value: "acknowledged", text: "They replied" }),
+        h("option", { value: "test", text: "Test" }),
+        h("option", { value: "interview", text: "Interview" }),
+        h("option", { value: "offer", text: "Offer" }),
+        h("option", { value: "rejected", text: "They said no" }),
+        h("option", { value: "submitted", text: "Back to Sent" })
+      ]);
+      sel.addEventListener("change", function () {
+        var v = sel.value; sel.value = "";
+        var was = eff(j).status;               // as it stands now, not as it was drawn
+        if (!v || v === was) return;
+        setStatus(j, v).then(function (ok) { if (ok) toast("Updated.", "Undo", function () { setStatus(j, was); }); });
+        redrawCard(j.key, "select");
+      });
+      kids.push.apply(kids, eventsBlock(e));
+      kids.push(h("div", { class: "row" }, [sel, e.pack ? null : viewLink(j)]));
+      if (e.pack) {
+        kids.push(h("details", null, [h("summary", { text: "What I sent" }), packBlock(e)]));
+      }
+    }
+    card = h("article", { class: "card", "data-key": j.key }, kids);
+    return card;
+  }
+
+  function doneCard(e) {
+    var j = e.job, kids = head(e);
+    var cls = e.status === "offer" ? "status live" : e.status === "rejected" ? "status bad" : "status";
+    kids.splice(0, 0, h("div", { class: cls, text: STATUS_LABEL[e.status] }));
+    var back = e.status === "skipped" ? "shortlisted" : "submitted";
+    kids.push(h("div", { class: "row" }, [
+      h("button", { type: "button", class: "btn quiet small", text: e.status === "skipped" ? "Put it back" : "Undo", disabled: !canWrite(), onclick: function () { if (tooSoon()) return; setStatus(j, back); } }),
+      viewLink(j)
+    ]));
+    return h("article", { class: "card", "data-key": j.key }, kids);
+  }
+
+  // After a card's own field saved: redraw it even though it holds focus, then
+  // give focus back so the keyboard is not left nowhere.
+  function redrawCard(key, focusTag) {
+    renderAll(true);
+    var cards = document.querySelectorAll("article.card");
+    for (var i = 0; i < cards.length; i++) {
+      if (cards[i].getAttribute("data-key") !== key) continue;
+      if (cards[i].offsetParent === null) continue;      // on a tab that is not showing
+      var t = cards[i].querySelector(focusTag + ":not([disabled])");
+      if (t) { try { t.focus(); } catch (err) { /* fine */ } }
+      return;
+    }
+  }
+
+  // What a card shows, as a string: if it has not changed, the card is left alone.
+  function sig(e, kind) {
+    return JSON.stringify([kind, e.status, e.events, e.applied_on, e.signal, e.note, e.pack ? [e.pack.built_at, e.pack.cv_parts, e.pack.letter_parts, (e.pack.answers || []).length] : 0,
+      canWrite(), !!S.caps.downloads, !!S.adding[e.job.key], todayIso()]);
+  }
+  function holdsFocus(el) {
+    var a = document.activeElement;
+    return !!a && el.contains(a) && /^(INPUT|SELECT|TEXTAREA)$/.test(a.tagName);
+  }
+  // Bring a list's children in line with `items`, keeping cards that have not changed
+  // and never rebuilding one that holds a field he is typing in.
+  function reconcile(box, items, force) {
+    var have = {};
+    var kids = Array.prototype.slice.call(box.children);
+    for (var i = 0; i < kids.length; i++) {
+      var k = kids[i].getAttribute("data-key");
+      if (k) have[k] = kids[i]; else box.removeChild(kids[i]);
+    }
+    var prev = null;
+    for (var n = 0; n < items.length; n++) {
+      var it = items[n], key = it.e.job.key, old = have[key], el = old;
+      delete have[key];
+      var s = sig(it.e, it.kind);
+      if (!old || old._sig !== s) {
+        if (old && !force && holdsFocus(old)) {
+          S.dirty[key] = true;
+        } else {
+          el = it.build(it.e);
+          el._sig = s;
+          if (old) box.replaceChild(el, old); else box.appendChild(el);
+          delete S.dirty[key];
+        }
+      }
+      var want = prev ? prev.nextSibling : box.firstChild;
+      if (el !== want) box.insertBefore(el, want);
+      prev = el;
+    }
+    for (var gone in have) if (Object.prototype.hasOwnProperty.call(have, gone)) box.removeChild(have[gone]);
+  }
+
+  function renderNext(all) {
+    var box = document.getElementById("next"), list = document.getElementById("next-list");
+    if (!box || !list) return;
+    var rows = [];
+    all.forEach(function (e) {
+      if (e.status === "rejected" || e.status === "skipped") return;
+      e.events.forEach(function (ev) {
+        var p = parseWhen(ev.when);
+        var n = daysFromToday(p.date);
+        if (n >= 0 && n <= 14) rows.push({ when: ev.when, n: n, p: p, ev: ev, e: e });
+      });
+    });
+    rows.sort(function (a, b) { return a.when < b.when ? -1 : a.when > b.when ? 1 : 0; });
+    list.textContent = "";
+    rows.slice(0, 8).forEach(function (r) {
+      list.appendChild(h("li", { class: r.n === 0 ? "today" : "" }, [
+        h("span", { class: "when", text: niceDate(r.p.date) + (r.p.time ? " " + r.p.time : "") }),
+        h("span", { class: "what", text: EVENT_LABEL[r.ev.kind] + " · " + str(r.e.job.company, 60) })
+      ]));
+    });
+    box.hidden = rows.length === 0;
+  }
+
+  function renderAll(force) {
+    var all = DATA.jobs.map(eff);
+    var todo = [], held = [], doing = [], done = [];
+    all.forEach(function (e) {
+      var t = tabOf(e);
+      if (t === "doing") doing.push(e);
+      else if (t === "done") done.push(e);
+      else if (e.job.tier === "held") held.push(e);
+      else if (e.job.listed !== false) todo.push(e);
+    });
+    var rank = function (a, b) { return (+b.job.score || 0) - (+a.job.score || 0); };
+    todo.sort(rank); held.sort(rank);
+    var order = { interview: 0, test: 1, tailored: 2, acknowledged: 3, preparing: 4, submitted: 5 };
+    doing.sort(function (a, b) { return (order[a.status] - order[b.status]) || rank(a, b); });
+    var dorder = { offer: 0, rejected: 1, skipped: 2 };
+    done.sort(function (a, b) { return (dorder[a.status] - dorder[b.status]) || rank(a, b); });
+
+    renderNext(all);
+    var counts = { todo: todo.length, doing: doing.length, done: done.length };
+    ["todo", "doing", "done"].forEach(function (t) {
+      var b = document.getElementById("tab-" + t);
+      if (!b) return;
+      b.setAttribute("aria-selected", S.tab === t ? "true" : "false");
+      b.tabIndex = S.tab === t ? 0 : -1;
+      var c = b.querySelector(".count");
+      if (c) c.textContent = String(counts[t]);
+      var panel = document.getElementById("panel-" + t);
+      if (panel) panel.hidden = S.tab !== t;
+    });
+
+    reconcile(document.getElementById("list-todo"), todo.map(function (e) { return { e: e, kind: "todo", build: function (x) { return todoCard(x, false); } }; }), force);
+    reconcile(document.getElementById("list-held"), held.map(function (e) { return { e: e, kind: "held", build: function (x) { return todoCard(x, true); } }; }), force);
+    reconcile(document.getElementById("list-doing"), doing.map(function (e) { return { e: e, kind: "doing", build: doingCard }; }), force);
+    reconcile(document.getElementById("list-done"), done.map(function (e) { return { e: e, kind: "done", build: doneCard }; }), force);
+
+    var heldBox = document.getElementById("held");
+    if (heldBox) {
+      heldBox.hidden = held.length === 0;
+      var hs = document.getElementById("held-count");
+      if (hs) hs.textContent = "Held back · " + held.length;
+    }
+    var show = function (id, on) { var el = document.getElementById(id); if (el) el.hidden = !on; };
+    show("empty-todo", todo.length === 0);
+    show("empty-doing", doing.length === 0);
+    show("empty-done", done.length === 0);
+  }
+
+  // --------------------------------------------------------------------- tabs
+  function selectTab(t, focus) {
+    if (["todo", "doing", "done"].indexOf(t) < 0) t = "todo";
+    S.tab = t;
+    try { localStorage.setItem("jobsearch.tab", t); } catch (e) { /* fine without it */ }
+    renderAll();
+    if (focus) { var b = document.getElementById("tab-" + t); if (b) b.focus(); }
+  }
+  function wireTabs() {
+    var names = ["todo", "doing", "done"];
+    names.forEach(function (t, i) {
+      var b = document.getElementById("tab-" + t);
+      if (!b) return;
+      b.addEventListener("click", function () { selectTab(t); });
+      b.addEventListener("keydown", function (evt) {
+        if (evt.key === "ArrowRight") { evt.preventDefault(); selectTab(names[(i + 1) % 3], true); }
+        if (evt.key === "ArrowLeft") { evt.preventDefault(); selectTab(names[(i + 2) % 3], true); }
+      });
+    });
+    try { var saved = localStorage.getItem("jobsearch.tab"); if (names.indexOf(saved) >= 0) S.tab = saved; } catch (e) { /* fine */ }
+  }
+
+  // ---------------------------------------------------------------- saved data
+  function settle(p, ms) {
+    // Resolve to the capability, or null if it does not answer in time or throws.
+    return new Promise(function (resolve) {
+      var done = false;
+      var t = setTimeout(function () { if (!done) { done = true; resolve(null); } }, ms);
+      Promise.resolve().then(function () { return p(); }).then(function (v) {
+        if (!done) { done = true; clearTimeout(t); resolve(v || null); }
+      }, function () {
+        if (!done) { done = true; clearTimeout(t); resolve(null); }
+      });
+    });
+  }
+  function use(name) {
+    return function () {
+      if (!window.claude || typeof window.claude.use !== "function") return null;
+      return window.claude.use(name);
+    };
+  }
+  function takeDocs(snap, into) {
+    var seen = {};
+    var docs = snap && Array.isArray(snap.docs) ? snap.docs : [];
+    for (var i = 0; i < docs.length; i++) {
+      var d = docs[i];
+      if (!d || !d.exists || typeof d.id !== "string") continue;
+      var body = d.data();
+      if (body && typeof body === "object") { into[d.id] = body; seen[d.id] = true; }
+    }
+    return seen;
+  }
+  function startDb(db) {
+    S.db = db;
+    S.loadTimer = setTimeout(function () {
+      if (!S.dbLive) setNote("Can't reach your saved data yet. Buttons switch on when it loads.");
+    }, 10000);
+    var onLive = function (snap) {
+      if (snap && snap.metadata && snap.metadata.fromCache === false && !S.dbLive) {
+        S.dbLive = true;
+        if (S.loadTimer) { clearTimeout(S.loadTimer); S.loadTimer = null; }
+        setNote("");
+      }
+    };
+    var onDead = function () {
+      S.dbOff = true;
+      if (S.loadTimer) { clearTimeout(S.loadTimer); S.loadTimer = null; }
+      setNote("Saved data isn't available right now. You can still read the list.");
+      renderAll();
+    };
+    try {
+      db.collection("state").onSnapshot(function (snap) {
+        var fresh = {};
+        takeDocs(snap, fresh);
+        var confirmed = {}, k;
+        for (k in fresh) if (Object.prototype.hasOwnProperty.call(fresh, k)) confirmed[k] = fresh[k];
+        S.saved = confirmed;
+        // A tap that is still being saved stays on screen, whatever else arrives.
+        for (k in S.pending) {
+          if (!Object.prototype.hasOwnProperty.call(S.pending, k) || !S.pending[k]) continue;
+          if (S.overlay[k]) fresh[k] = S.overlay[k];
+        }
+        S.overlay = fresh;
+        onLive(snap);
+        renderAll();
+      }, onDead);
+      db.collection("packs").onSnapshot(function (snap) {
+        var fresh = {};
+        takeDocs(snap, fresh);
+        S.packs = fresh;
+        renderAll();
+      }, function () { /* the list still works without packs */ });
+    } catch (e) { onDead(); }
+  }
+
+  function boot() {
+    wireTabs();
+    var meta = document.getElementById("meta");
+    if (meta) {
+      var bits = [];
+      if (DATA.generated) bits.push("Updated " + str(DATA.generated, 40));
+      bits.push(DATA.mail === "on" ? "Mail watch on" : "Mail watch off");
+      meta.textContent = bits.join(" · ");
+    }
+    renderAll();
+    document.addEventListener("focusout", function () {
+      // A card that changed while he was typing in it is redrawn once he leaves it.
+      setTimeout(function () { for (var k in S.dirty) { if (Object.prototype.hasOwnProperty.call(S.dirty, k)) { renderAll(); break; } } }, 0);
+    });
+    settle(use("db"), 75000).then(function (db) {
+      if (db && typeof db.collection === "function") startDb(db);
+      else { S.dbOff = true; setNote("Changes can't be saved in this view. Open the page in Claude to use the buttons."); renderAll(); }
+    });
+    settle(use("mcp"), 75000).then(function (v) { S.caps.mcp = v; });
+    settle(use("comments"), 75000).then(function (v) { S.caps.comments = v; });
+    settle(use("downloads"), 75000).then(function (v) { S.caps.downloads = v; renderAll(); });
+    // Dates roll over at midnight; "Today" and "Tomorrow" must follow.
+    setInterval(function () { renderAll(); }, 10 * 60 * 1000);
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+})();
+
 </script>
 </body>
 </html>

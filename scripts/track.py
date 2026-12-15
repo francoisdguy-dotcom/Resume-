@@ -38,7 +38,7 @@ def cmd_list(args: argparse.Namespace) -> int:
     for e in rows:
         label = T.STATUS_LABEL.get(e.status, e.status)
         due = T.needs_chase(e)
-        tail = f"   [chase: {due + T.CHASE_AFTER_DAYS}d no reply]" if due else ""
+        tail = f"   [chase: {due}d no reply]" if due else ""
         print(f"  {label:<{width}}  {e.company} - {e.role}{tail}")
     return 0
 
@@ -74,8 +74,7 @@ def cmd_chase(args: argparse.Namespace) -> int:
         print("Nothing overdue a chase.")
         return 0
     for days, e in due:
-        total = days + T.CHASE_AFTER_DAYS
-        print(f"  {total:>3}d  {e.company} - {e.role}   (sent {e.applied_on})")
+        print(f"  {days:>3}d  {e.company} - {e.role}   (sent {e.applied_on})")
     return 0
 
 
