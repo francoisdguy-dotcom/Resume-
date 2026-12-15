@@ -25,7 +25,7 @@ matches.
 
 | Employer | Title | Dates |
 |---|---|---|
-| Meridian Financial Group (Private Real Estate Mortgage Fund) | Credit Risk Analyst (Summer Placement) | June – Sept 2025; June – Sept 2026 |
+| Meridian Financial Group | Credit & Underwriting Analyst, private real estate mortgage fund | June – Sept 2025 and June – Sept 2026 (8 months) |
 | TCI Rent | Co-Founder (non-operational) | 2025 – 2026 |
 | Coriats HSMA | Compliance Assistant | July – Sept 2024 |
 | Baker Tilly | Accounting Intern | June – July 2022 |

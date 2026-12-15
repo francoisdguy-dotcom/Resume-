@@ -12,16 +12,18 @@
   "closes": null,
   "employment_type": "",
   "workplace": "hybrid",
-  "fetched_at": "2026-12-15T01:08:24+00:00",
-  "query": "graduate analyst real estate",
+  "fetched_at": "2026-12-15T02:05:12+00:00",
+  "query": "property economist",
   "extra": {
     "geo_weight": 0.95
   },
   "assessment": {
-    "score": 6.08,
+    "score": 7.03,
     "signals": [
       "real_estate",
       "lending",
+      "investment_transactions",
+      "valuation_agency",
       "private_client"
     ],
     "evidence": [
@@ -29,6 +31,7 @@
     ],
     "blockers": [],
     "target": "off-cycle-internship",
+    "cv_track": "lending",
     "notes": []
   }
 }

@@ -34,12 +34,71 @@ from dataclasses import dataclass, field
 # monitoring or enforcement, and those are where he is genuinely unusual.
 
 SECTOR_SIGNALS: dict[str, tuple[float, list[str]]] = {
-    "real_estate": (1.0, [r"real estate", r"\bproperty\b", r"\bCRE\b", r"\bREIT"]),
+    # Widened 15 December 2026. "real estate" and "property" alone missed a
+    # construction lending posting that said "residential development" and
+    # "construction loans" throughout and never used either word - which is
+    # exactly his core specialism (M2).
+    "real_estate": (1.0, [
+        r"real estate", r"\bpropert(y|ies)\b", r"\bCRE\b", r"\bREIT",
+        r"(residential|commercial|mixed[- ]use|industrial|retail|office) develop",
+        r"\bhousing\b", r"\bmultifamily\b", r"\bstudent housing\b",
+        r"\bbuild[- ]to[- ]rent\b", r"\bBTR\b", r"\blandlord", r"\btenant",
+        r"\bletting", r"\bleasehold\b", r"\bfreehold\b", r"\bvaluation surveyor\b",
+        r"\bsurveying\b", r"\bland\b[^,;.]{0,20}(acquisition|development|bank)",
+    ]),
     "lending": (1.0, [r"\blend(ing|er)\b", r"\bloan", r"\bmortgage", r"\bdebt\b",
                       r"\bcredit facilit", r"\borigination"]),
     "credit_analysis": (1.0, [r"underwrit", r"credit analy", r"credit risk",
                               r"credit paper", r"credit committee", r"\bDSCR\b",
                               r"\bLTV\b", r"\bLTC\b", r"\bICR\b"]),
+    # Added 15 December 2026. Francois is open to the whole of real estate, not
+    # only the debt side: REPE and REIB first, but equally agency at a good firm
+    # or research at a house like PMA or Capital Economics. The gate was turning
+    # all of that away, because a pure acquisitions or forecasting posting may
+    # never say "loan" or "underwrite".
+    #
+    # Every pattern below is anchored to real estate in some way. A bare
+    # "acquisitions" or "research" would open the gate to the entire market and
+    # undo the work that stopped a sales job ranking first.
+    "investment_transactions": (1.0, [
+        r"real estate private equity", r"\bREPE\b",
+        r"real estate investment bank", r"\bREIB\b",
+        r"(real estate|propert(y|ies)|\\bCRE\\b)[^,;.]{0,30}(acquisition|disposal|transaction|deal team)",
+        r"(acquisition|disposal|transaction)[^,;.]{0,30}(real estate|propert(y|ies)|\\bCRE\\b)",
+        r"investment (analyst|associate|manager)[^,;.]{0,30}(real estate|propert|infrastructure)",
+        r"(real estate|propert)[^,;.]{0,30}investment (analyst|associate|manager|team)",
+        r"capital markets[^,;.]{0,30}(real estate|propert)",
+        r"\bjoint venture\b[^,;.]{0,30}(real estate|propert|development)",
+    ]),
+    "asset_and_development": (1.0, [
+        r"asset management[^,;.]{0,30}(real estate|propert(y|ies)\b)",
+        r"(real estate|propert)[^,;.]{0,30}asset management",
+        r"development (manager|management|appraisal|monitor)",
+        r"(residual|development) (valuation|appraisal)",
+        r"\bbusiness plan\b[^,;.]{0,30}(asset|propert|scheme)",
+        r"\bNOI\b", r"\bERV\b", r"\bvoids?\b", r"\brent roll\b",
+        r"letting strateg", r"\basset business plan\b",
+    ]),
+    "valuation_agency": (1.0, [
+        r"\bRICS\b", r"\bAPC\b", r"red book", r"chartered surveyor",
+        r"(valuation|appraisal)[^,;.]{0,30}(real estate|propert|asset|portfolio)",
+        r"(real estate|propert)[^,;.]{0,30}(valuation|appraisal)",
+        r"(investment|letting|leasing|agency|brokerage)[^,;.]{0,25}(agent|surveyor|broker)",
+        r"\btenant representation\b", r"\blandlord representation\b",
+        r"(commercial|residential) (agency|brokerage)",
+    ]),
+    # Every pattern here must name real estate. "house view", "market outlook"
+    # and "research analyst" were unanchored in the first cut, and a private
+    # equity role covering Japanese industrials - no mention of real estate
+    # anywhere in it - ranked first at 8.66 on the strength of them.
+    "research_strategy": (1.0, [
+        r"(real estate|propert(y|ies)|\\bCRE\\b|\\bREIT|\\bhousing\\b|\\bland\\b)[^,;.]{0,40}(research|forecast|outlook|strateg)",
+        r"(research|forecast|outlook|strateg)[^,;.]{0,40}(real estate|propert(y|ies)|\\bCRE\\b|\\bREIT|\\bhousing\\b)",
+        r"(house view|market outlook)[^,;.]{0,40}(real estate|propert|\\bCRE\\b|\\bREIT)",
+        r"(real estate|propert|\\bCRE\\b|\\bREIT)[^,;.]{0,40}(house view|market outlook)",
+        r"property economist", r"real estate economist",
+        r"(real estate|propert)[^,;.]{0,25}(research|strategy) (analyst|associate)",
+    ]),
 }
 
 # Patterns must be unambiguous IN CONTEXT. A bare generic word matched anywhere in
@@ -50,6 +109,21 @@ SECTOR_SIGNALS: dict[str, tuple[float, list[str]]] = {
 # word that does not occur in ordinary business prose.
 
 DIFFERENTIATOR_SIGNALS: dict[str, tuple[float, list[str], str]] = {
+    # Stated priority, 15 December 2026: REPE and REIB above everything else.
+    # Weighted at the top of the scale so these surface ahead of a merely
+    # adjacent real estate role, not because the evidence is stronger - it is
+    # the same M8 development and A3 quant work - but because this is where he
+    # wants to land.
+    "repe_reib": (
+        2.5,
+        [r"real estate private equity", r"\bREPE\b",
+         r"real estate investment bank", r"\bREIB\b",
+         r"real estate (private equity|investment bank)",
+         r"(private equity|investment bank)[^,;.]{0,12}(real estate|propert)\b(?!\s*[,;]|\s+and\b)",
+         r"\bopportunistic\b[^,;.]{0,30}(real estate|fund|propert)",
+         r"value[- ]add[^,;.]{0,25}(real estate|fund|propert|strateg)"],
+        "M8 - underwrote a 34-unit development end to end, pricing and absorption alongside the principal",
+    ),
     # M2 + M4 + M5: construction/development is a distinct discipline, and the
     # fact bank is explicit that it should lead for these postings.
     "construction_development": (
@@ -58,7 +132,12 @@ DIFFERENTIATOR_SIGNALS: dict[str, tuple[float, list[str], str]] = {
          r"development (financ|lend|loan|exit|appraisal)",
          r"\bGDV\b", r"residential development", r"build[- ]to[- ]rent", r"\bBTR\b",
          r"\bdrawdown", r"loan draws?\b", r"cost overrun", r"\bJCT\b",
-         r"bridging (loan|financ)", r"\bmezzanine\b"],
+         r"bridging (loan|financ)",
+         # "mezzanine" alone is a capital-structure term every private equity
+         # and leveraged credit posting uses. It anchored a Japanese industrials
+         # PE role onto a real estate shortlist, so it must name the asset.
+         r"(real estate|propert|development|construction|CRE)[^,;.]{0,30}mezzanine",
+         r"mezzanine[^,;.]{0,30}(real estate|propert|development|construction|CRE)"],
         "M2/M4/M5 - construction and development lending, stress testing, site monitoring",
     ),
     # M7: the single most differentiating fact in the file.
@@ -78,7 +157,7 @@ DIFFERENTIATOR_SIGNALS: dict[str, tuple[float, list[str], str]] = {
         [r"loan (monitoring|servicing|administration)", r"portfolio monitoring",
          r"covenant (monitor|compliance|test|breach)", r"borrower relation",
          r"credit surveillance",
-         r"asset management.{0,30}(real estate|propert|credit|debt|loan)"],
+         r"asset management[^,;.]{0,30}(real estate|propert|credit|debt|loan)"],
         "M6 - live construction loan intervention and phased completion advice",
     ),
     # A3: the dissertation's named methods are the strongest quant evidence.
@@ -93,9 +172,9 @@ DIFFERENTIATOR_SIGNALS: dict[str, tuple[float, list[str], str]] = {
     "technical_build": (
         1.2,
         [r"\bproptech\b", r"\bNext\.js\b", r"\bSupabase\b", r"data pipeline",
-         r"\bPython\b.{0,40}(model|analys|data|financ)",
-         r"(model|analys|data|financ).{0,40}\bPython\b",
-         r"\bSQL\b.{0,40}(quer|data|report)"],
+         r"\bPython\b[^,;.]{0,40}(model|analys|data|financ)",
+         r"(model|analys|data|financ)[^,;.]{0,40}\bPython\b",
+         r"\bSQL\b[^,;.]{0,40}(quer|data|report)"],
         "T1 - built and shipped a production Next.js/Supabase rental platform",
     ),
     # C3: named, regime-specific regulatory experience.
@@ -292,10 +371,33 @@ class Assessment:
     evidence: list[str] = field(default_factory=list)
     blockers: list[str] = field(default_factory=list)
     target: str = "unclassified"
+    cv_track: str = "lending"
     notes: list[str] = field(default_factory=list)
     verdict: str = "flagged"
     # Set by decide(), so the digest reports the gate that actually fired.
     flag_reason: str = ""
+
+
+# Sector signals that actually say "real estate". lending and credit_analysis
+# deliberately are not here: a corporate credit or commodities financing role
+# matches both and is not his field. Francois asked for all of real estate, so
+# real estate is the thing the gate tests for.
+RE_ANCHORED_SIGNALS = {
+    "real_estate",
+    # Construction and development lending is real estate by definition, and a
+    # posting can describe it in full without ever writing "real estate".
+    "construction_development",
+    "investment_transactions",
+    "asset_and_development",
+    "valuation_agency",
+    "research_strategy",
+}
+
+# Sector signals establish that a posting is in his field. They do not measure
+# how good a fit it is - that is what the differentiators are for. Without a cap
+# a wordy posting touching six sectors outscores a focused one touching two, and
+# the seniority penalty, tuned when three was the maximum, stops biting.
+MAX_SECTOR_SCORE = 3.0
 
 
 def _matches(patterns: list[str], text: str) -> bool:
@@ -336,6 +438,32 @@ def classify_target(title: str, text: str) -> str:
     return "experienced-or-unclear"
 
 
+# Which baseline CV a posting should be tailored from. There are two, and they
+# are not interchangeable: resume.tex leads with lending and credit, while
+# resume-research.tex leads with the dissertation's econometrics and the
+# forecasting skills. Sending the lending CV to a research house buries the one
+# thing that would make him interesting to them, and the reverse is equally bad.
+CV_FILES = {
+    "research": "resume-research.tex",
+    "lending": "resume.tex",
+}
+
+
+def cv_track(signals: list[str]) -> str:
+    """Which baseline CV to start a tailored version from.
+
+    Research wins on a tie. A posting carrying both lending and research signals
+    is usually a research seat inside a debt business, and the research CV still
+    carries the full work history - whereas the lending CV carries no econometrics
+    at all, so routing a research role to it loses evidence that cannot be
+    recovered by tailoring.
+    """
+    research = {"research_strategy", "quantitative_research"}
+    if research & set(signals):
+        return "research"
+    return "lending"
+
+
 def starts_immediately(title: str, text: str) -> bool:
     """True when the posting reads as a role someone fills now.
 
@@ -346,9 +474,9 @@ def starts_immediately(title: str, text: str) -> bool:
     blob = f"{title}\n{text}"
     if _matches(INTERNSHIP_TERMS, blob):
         return False
-    if re.search(r"\b202[789]\b.{0,40}\b(intake|cohort|start|programme|program)\b", blob, re.I):
+    if re.search(r"\b202[789]\b[^,;.]{0,40}\b(intake|cohort|start|programme|program)\b", blob, re.I):
         return False
-    if re.search(r"\b(intake|cohort|programme|program)\b.{0,40}\b202[789]\b", blob, re.I):
+    if re.search(r"\b(intake|cohort|programme|program)\b[^,;.]{0,40}\b202[789]\b", blob, re.I):
         return False
     return True
 
@@ -468,6 +596,9 @@ def assess(
             "an option as an internship, or if they would hold the seat"
         )
 
+    result.sector_score = min(result.sector_score, MAX_SECTOR_SCORE)
+    result.cv_track = cv_track(result.signals)
+
     # --- total ------------------------------------------------------------
     raw = (
         result.sector_score
@@ -495,6 +626,17 @@ def decide(assessment: Assessment, min_score: float) -> str:
         return "flagged"
     if assessment.sector_score <= 0:
         assessment.flag_reason = "Outside his field on the evidence available"
+        return "flagged"
+    # Real estate is the common thread across every track he wants - REPE, REIB,
+    # research, agency, lending. Matching "lending" and "credit" alone describes
+    # a corporate credit or commodities financing desk, which is not the ask.
+    if not (RE_ANCHORED_SIGNALS & set(assessment.signals)):
+        others = [s for s in assessment.signals if not s.startswith("-")]
+        assessment.flag_reason = (
+            "Nothing in it names real estate - it matched only on "
+            f"{', '.join(others) or 'general finance language'}, which is the same "
+            "language a corporate credit or commodities desk uses"
+        )
         return "flagged"
     # A role is what its title says. Without a relevant role noun in the title,
     # body matches are coincidence rather than evidence.

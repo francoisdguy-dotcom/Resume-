@@ -12,25 +12,24 @@
   "closes": null,
   "employment_type": "Contract",
   "workplace": "hybrid",
-  "fetched_at": "2026-12-15T01:07:22+00:00",
+  "fetched_at": "2026-12-15T02:03:02+00:00",
   "query": "real estate credit",
   "extra": {
     "geo_weight": 1.0
   },
   "assessment": {
-    "score": 7.6,
+    "score": 6.4,
     "signals": [
       "real_estate",
       "lending",
-      "asset_management",
       "compliance_aml"
     ],
     "evidence": [
-      "M6 - live construction loan intervention and phased completion advice",
       "C3 - AML/KYC and source-of-funds verification under the TCI AML/CFT regime"
     ],
     "blockers": [],
     "target": "graduate-2027",
+    "cv_track": "lending",
     "notes": [
       "Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat"
     ]

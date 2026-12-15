@@ -12,7 +12,7 @@
   "closes": null,
   "employment_type": "Full-time",
   "workplace": "hybrid",
-  "fetched_at": "2026-12-15T01:09:28+00:00",
+  "fetched_at": "2026-12-15T02:07:46+00:00",
   "query": "construction lending",
   "extra": {
     "geo_weight": 0.85,
@@ -33,6 +33,7 @@
     ],
     "blockers": [],
     "target": "graduate-2027",
+    "cv_track": "lending",
     "notes": [
       "Rules out sponsorship - a positive signal given British and US citizenship (S1)",
       "US role - US citizenship is a genuine differentiator here (S1)",

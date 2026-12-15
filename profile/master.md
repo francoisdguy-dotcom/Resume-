@@ -26,9 +26,13 @@ the phrasing that matches the posting's vocabulary — it does not write new one
 > is committed to a remote repository.
 
 ### M1 — Underwriting volume and pace
-**Fact.** Analyses live lending opportunities at a pace of roughly one deal per day, assessing each
-against LTV, LTC, and DSCR thresholds.
-**Quantified.** ~1 deal per day. Ticket sizes $400k–$5M. Typical LTV ~50%.
+**Fact.** *Corrected 15 December 2026.* Produced the market research, comparables, and feasibility
+analysis feeding lending decisions, and **owned the credit process end-to-end on 2 live loan
+applications totalling $400k**, assessed against LTV, LTC, and DSCR thresholds.
+**Quantified.** 2 deals owned end-to-end, $400k total. Typical LTV ~50%.
+**Superseded.** The earlier "~1 deal per day, tickets $400k–$5M" came from interview and was
+flagged unconfirmed at OQ-3. `resume-research.tex` corrects it downward, and Francois confirmed
+that version is accurate. The pace claim must not be used.
 **Tags.** credit, underwriting, volume, risk metrics
 **Phrasings.**
 - "Underwrite roughly one lending opportunity per day, sizing debt against collateral and testing
@@ -124,7 +128,9 @@ and "supported" — the interview answer was explicit that this was a supporting
 **Fact.** Underwrote a 34-unit residential development. Executed the commercial workstream
 alongside the principal, owning pricing strategy, absorption assumptions, strata budget, and
 go-to-market plan. First building is now complete and on the market.
-**Quantified.** 34 units. GDV **$38M**. Price points **$825k–$1.3M**.
+**Quantified.** 34 units. GDV **c.$50m** *(corrected 15 Dec 2026 from $38M, per
+`resume-research.tex`, which Francois confirmed is the accurate version)*. Price points
+**$825k–$1.3M**.
 **Tags.** development, underwriting, pricing, absorption, go-to-market, transactions
 **Phrasings.**
 - "Underwrote a 34-unit residential development with a \$38M GDV, owning pricing strategy across
@@ -134,7 +140,7 @@ go-to-market plan. First building is now complete and on the market.
 - "Set pricing and absorption assumptions on a 34-unit scheme, with the first building delivered
   and now selling."
 
-**Note.** The baseline CV omits the \$38M GDV, which is the largest and most credible figure
+**Note.** The baseline CV omits the GDV, which is the largest and most credible figure
 available anywhere in this file — larger than the \$20m+ book. Surface it for development,
 investment, and transaction-facing roles. "First building complete and on the market" converts the
 claim from projected to delivered, which is worth more than the number alone.

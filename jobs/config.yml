@@ -38,6 +38,23 @@ queries:
   - credit risk analyst
   - real estate underwriter
   - debt fund analyst
+  # Equity side. Stated priority 15 December 2026: REPE and REIB first.
+  - real estate private equity
+  - real estate investment banking
+  - real estate acquisitions analyst
+  - real estate investment analyst
+  - property investment analyst
+  # Research, strategy and forecasting - the resume-research.tex track.
+  - real estate research analyst
+  - property economist
+  - real estate strategy
+  - property research forecasting
+  # Asset management, development and agency.
+  - real estate asset management
+  - development manager real estate
+  - graduate surveyor
+  - investment agency surveyor
+  - real estate valuation graduate
   # Early-career shapes.
   - graduate analyst real estate
   - real estate analyst graduate

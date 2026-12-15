@@ -362,6 +362,7 @@ def run(config: dict, sources: set[str], args) -> int:
             "evidence": assessment.evidence,
             "blockers": assessment.blockers,
             "target": assessment.target,
+                "cv_track": assessment.cv_track,
             "notes": assessment.notes,
         }
         (run_dir / f"{record_filename(posting.id)}.json").write_text(
@@ -554,6 +555,7 @@ def rescore(day: str, min_score: float, limit: int, write: bool = False) -> int:
                 "evidence": assessment.evidence,
                 "blockers": assessment.blockers,
                 "target": assessment.target,
+                "cv_track": assessment.cv_track,
                 "notes": assessment.notes,
             }
             (run_dir / f"{record_filename(posting.id)}.json").write_text(

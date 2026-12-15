@@ -20,7 +20,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 from jobsources.posting import Posting, html_to_text, slugify  # noqa: E402
 from screening import (  # noqa: E402
-    assess, classify_target, decide, required_years, starts_immediately,
+    assess, classify_target, cv_track, decide, required_years, starts_immediately,
 )
 
 FAILURES: list[str] = []
@@ -256,7 +256,11 @@ for title, desc, want_fragment in [
     ("Real Estate Analyst", "Argus Enterprise required.", "Argus"),
     ("Operations Coordinator", "Real estate lending team, drawdown schedules.", "Title names no role"),
     ("Barista", "Make coffee.", "Outside his field"),
-    ("Credit Analyst", "Mid-market corporate credit papers.", "below the"),
+    # Reason updated 15 Dec 2026: once real estate became a requirement rather
+    # than one sector among several, this posting stopped being "a bit short" and
+    # became "not his field". The new reason names the real blocker - mid-market
+    # corporate credit is the exact case the anchor rule was written for.
+    ("Credit Analyst", "Mid-market corporate credit papers.", "names real estate"),
 ]:
     a = assess(title, desc, 1.0, "United Kingdom")
     decide(a, 5.0)
@@ -332,6 +336,51 @@ check("undated permanent role reads as immediate", starts_immediately("Associate
 check("dated 2027 intake does not", starts_immediately("Analyst", "Our 2027 graduate intake opens now."), False)
 check("internship does not", starts_immediately("Summer Intern", "Summer internship programme."), False)
 print("  availability flags immediate starts, not dated intakes or internships")
+
+
+# The widened sector gate, 15 December 2026. Francois is open to all of real
+# estate, REPE and REIB first. The gate must open for those without reopening
+# for everything - the sales-closer failure is the thing being guarded against.
+for title, desc, want_in in [
+    ("Analyst, Real Estate Private Equity",
+     "European real estate private equity, value-add and opportunistic acquisitions and "
+     "dispositions, investment committee papers, joint ventures with operating partners.",
+     "repe_reib"),
+    ("Real Estate Research Analyst",
+     "Produce the house view on UK commercial real estate, econometric forecasting models "
+     "for rents and yields, market outlook pieces. Stata or Python.",
+     "research_strategy"),
+    ("Graduate Surveyor - Investment Agency",
+     "RICS APC pathway, commercial investment agency, valuations and appraisals, rent roll "
+     "and ERV analysis, disposals for institutional landlords.",
+     "valuation_agency"),
+]:
+    a = assess(title, desc)
+    if want_in not in a.signals:
+        FAILURES.append(f"{title!r}: expected signal {want_in!r}, got {a.signals}")
+    if a.score < 5.0:
+        FAILURES.append(f"{title!r}: scored {a.score}, below the 5.0 shortlist threshold")
+print("  widened gate admits REPE, research and agency above threshold")
+
+# ...and still refuses what it refused before.
+for title, desc in [
+    ("Operations Coordinator", "Scheduling, office administration and diary management."),
+    ("High-Ticket B2C Sales Closer", "Inbound leads provided, 1st year OTE $150K commission."),
+    ("Information Security Manager", "SOC operations, incident response, vulnerability management."),
+]:
+    got = assess(title, desc).score
+    if got > 0:
+        FAILURES.append(f"{title!r}: scored {got}, should be 0.0 after widening")
+print("  widened gate still scores unrelated work at 0.0")
+
+# Routing: the two CVs are not interchangeable.
+check("research role routes to the research CV",
+      cv_track(["real_estate", "research_strategy"]), "research")
+check("quant signal alone routes to the research CV",
+      cv_track(["real_estate", "quantitative_research"]), "research")
+check("lending role routes to the lending CV",
+      cv_track(["real_estate", "lending", "credit_analysis"]), "lending")
+print("  CV routing sends research roles to resume-research.tex")
 
 # -------------------------------------------------------------------- summary
 print()

@@ -24,6 +24,7 @@ from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import tracker as tracker_mod  # noqa: E402
+from screening import CV_FILES  # noqa: E402
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
@@ -125,6 +126,7 @@ def card(index: int, rec: dict[str, Any], entry: Any | None) -> str:
         ("Fact-bank evidence", codes or "&mdash;"),
         ("Signals", ", ".join(a.get("signals", [])) or "&mdash;"),
         ("Bracket", a.get("target", "")),
+        ("Tailor from", CV_FILES.get(a.get("cv_track", "lending"), "resume.tex")),
         ("Employment", rec.get("employment_type") or "not stated"),
         ("Workplace", (rec.get("workplace") or "not stated").replace("_", " ")),
         ("Found via", rec.get("query") or rec.get("source", "")),
@@ -150,6 +152,7 @@ def card(index: int, rec: dict[str, Any], entry: Any | None) -> str:
         {f'<span class="chip">{html.escape(fresh)}</span>' if fresh else ''}
         {stale}
         {chase_chip}
+        <span class="chip">{html.escape(CV_FILES.get(a.get("cv_track", "lending"), "resume.tex"))}</span>
       </div>
 
       <div class="why">
