@@ -534,6 +534,18 @@ def rescore(day: str, min_score: float, limit: int, write: bool = False) -> int:
         DIGEST_DIR.mkdir(parents=True, exist_ok=True)
         (DIGEST_DIR / f"{day}.md").write_text(digest, encoding="utf-8")
         run_dir = POSTINGS_DIR / day
+        # A rescore can drop a posting out of the shortlist, and its record from
+        # the earlier scoring must go with it. Leaving it on disk means anything
+        # reading the folder - the page, in particular - shows a job the current
+        # scorer has already rejected, with no way to tell it apart.
+        keep = {f"{record_filename(p_.id)}.json" for p_, _, _ in shortlist}
+        pruned = 0
+        if run_dir.exists():
+            for stale in run_dir.glob("*.json"):
+                if stale.name.startswith("_") or stale.name in keep:
+                    continue
+                stale.unlink()
+                pruned += 1
         for posting, assessment, _ in shortlist:
             payload = posting.to_dict()
             payload["assessment"] = {
@@ -547,7 +559,8 @@ def rescore(day: str, min_score: float, limit: int, write: bool = False) -> int:
             (run_dir / f"{record_filename(posting.id)}.json").write_text(
                 json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
             )
-        print(f"\nRewrote {DIGEST_DIR / f'{day}.md'} and {len(shortlist)} records")
+        tail = f", pruned {pruned} that no longer qualify" if pruned else ""
+        print(f"\nRewrote {DIGEST_DIR / f'{day}.md'} and {len(shortlist)} records{tail}")
     return 0
 
 
