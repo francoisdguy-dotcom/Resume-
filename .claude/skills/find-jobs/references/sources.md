@@ -82,6 +82,17 @@ and finance names it knows. Most big property firms are **not** on these four sy
 the ones kept have UK or US property or lending roles. Code: `scripts/jobsources/ats.py`.
 Tests: `python3 scripts/test_ats.py`.
 
+**Finance firms (15 Dec 2026, after he widened the search).** A second pass asked the
+same four services about ~190 private equity, asset management, private credit,
+infrastructure, banking and ratings names. Kept: General Atlantic (Greenhouse),
+Pemberton Asset Management (Ashby; the board's own text confirms the firm) and Partners
+Group (SmartRecruiters). Dropped: Artemis, Antares, Quilter, Netwealth and Wealthsimple
+on Ashby are unrelated firms sharing the name; Evelyn Partners lists client admin and
+financial planning only. Lever knew none of the names. Greenhouse answered four names
+and then returned `429` three times, so the pass stopped asking it: the rest of the
+Greenhouse list (Advent, Hg and onward) was not checked. That is a refusal for the day,
+not something to work around; a later pass may ask again at a slower pace.
+
 ### Reed.co.uk API — dormant until a key is supplied
 
 ```
