@@ -1,0 +1,94 @@
+{
+ "answers": [
+  {
+   "q": "Full legal name",
+   "a": "Francois Guy"
+  },
+  {
+   "q": "Preferred name",
+   "a": "Francois"
+  },
+  {
+   "q": "Email",
+   "a": "francoisdguy@gmail.com"
+  },
+  {
+   "q": "Phone",
+   "a": "+44 7886 191376"
+  },
+  {
+   "q": "Address",
+   "a": "28 Martin Lane, London EC4R 0DR, United Kingdom"
+  },
+  {
+   "q": "LinkedIn",
+   "a": "linkedin.com/in/francoisdguy"
+  },
+  {
+   "q": "Do you have the right to work in the UK without sponsorship?",
+   "a": "Yes - British citizen, unrestricted right to work. No visa sponsorship needed now or in future."
+  },
+  {
+   "q": "University (current)",
+   "a": "London School of Economics and Political Science - MSc Real Estate Economics and Finance, September 2026 to 31 August 2027"
+  },
+  {
+   "q": "University (completed degree)",
+   "a": "Durham University (St Chad's College) - BSc Finance, First Class Honours, awarded 2 July 2026"
+  },
+  {
+   "q": "Dissertation",
+   "a": "Demand-Pull vs. Cost-Push Inflation and the Dynamic Inflation Beta of UK REITs, 2005-2024 (78%)"
+  },
+  {
+   "q": "When can you start?",
+   "a": "September 2027, on completion of the MSc"
+  },
+  {
+   "q": "Current employment",
+   "a": "Full-time postgraduate student at LSE - not currently employed"
+  },
+  {
+   "q": "Employment 1",
+   "a": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2026"
+  },
+  {
+   "q": "Employment 2",
+   "a": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2025"
+  },
+  {
+   "q": "Employment 3",
+   "a": "TCI Rent, Providenciales, TCI - Co-Founder (non-operational) - 2025 to 2026"
+  },
+  {
+   "q": "Employment 4",
+   "a": "Coriats HSMA, Providenciales, TCI - Compliance Assistant - July to September 2024"
+  },
+  {
+   "q": "Employment 5",
+   "a": "Baker Tilly, Providenciales, TCI - Accounting Intern - June to July 2022"
+  },
+  {
+   "q": "Professional memberships",
+   "a": "RICS Student Member (ID 0987507); NAIOP Student Member (ID 965337)"
+  },
+  {
+   "q": "Software",
+   "a": "Excel (advanced), Stata (advanced), Python (working knowledge)"
+  },
+  {
+   "q": "Salary expectation (if asked, text field)",
+   "a": "Open, and guided by the market for the role"
+  },
+  {
+   "q": "Why Fernhollow Property Partners? (max 200 words)",
+   "a": "Fernhollow lends against UK residential and commercial property, including development and bridging loans, and its graduate analysts monitor live loans through construction drawdowns. That is the part of lending I know best. At Meridian Financial Group, a private real estate mortgage fund whose book was weighted toward construction and development lending, I carried out site visits as part of ongoing monitoring, first alongside the Managing Director and then on my own. I tracked draw progress against budget, and where a build was at risk of running out of funds, I flagged the shortfall for additional funding and advised the borrower on phasing completion. I also owned the credit process end-to-end on 2 live loan applications totalling $400k, testing each against LTV, LTC and DSCR thresholds, and stressed deals in Excel against cost overrun, value decline and construction delay. Fernhollow's mix of senior and whole-loan finance would let me build on that across a wider range of loans, alongside my MSc in Real Estate Economics and Finance at LSE."
+  }
+ ],
+ "flags": [
+  "TEST PACK: made-up company. Nothing to send.",
+  "Date of birth: the form asks for it. Add it yourself.",
+  "Declaration: the form asks for one. That is yours to confirm.",
+  "No application address: the posting gives none."
+ ]
+}
