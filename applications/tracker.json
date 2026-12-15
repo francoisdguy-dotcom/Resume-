@@ -323,8 +323,8 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-15T20:25:41.621Z",
-        "status": "preparing"
+        "at": "2026-12-15T20:27:00+00:00",
+        "status": "shortlisted"
       }
     },
     {
@@ -404,6 +404,41 @@
       "events": [],
       "page": {
         "at": "2026-12-15T20:25:00Z",
+        "status": "preparing"
+      }
+    },
+    {
+      "id": "greenhouse:northmarq:5406134008",
+      "company": "Northmarq",
+      "role": "Insurance Intern, Summer 2027",
+      "url": "https://job-boards.greenhouse.io/northmarq/jobs/5406134008",
+      "location": "Minneapolis, United States",
+      "status": "tailored",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T20:27:40.732Z",
         "status": "preparing"
       }
     },

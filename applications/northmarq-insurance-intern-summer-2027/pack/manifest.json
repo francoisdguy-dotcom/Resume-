@@ -1,0 +1,37 @@
+[
+ {
+  "op": "set",
+  "path": "files/e68f25ecab2cf019-cv-0",
+  "file_path": "/home/user/Resume-/applications/northmarq-insurance-intern-summer-2027/pack/cv-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/e68f25ecab2cf019-cv-1",
+  "file_path": "/home/user/Resume-/applications/northmarq-insurance-intern-summer-2027/pack/cv-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/e68f25ecab2cf019-cvimg-0",
+  "file_path": "/home/user/Resume-/applications/northmarq-insurance-intern-summer-2027/pack/cvimg-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/e68f25ecab2cf019-cvimg-1",
+  "file_path": "/home/user/Resume-/applications/northmarq-insurance-intern-summer-2027/pack/cvimg-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/e68f25ecab2cf019-cvimg-2",
+  "file_path": "/home/user/Resume-/applications/northmarq-insurance-intern-summer-2027/pack/cvimg-2.json"
+ },
+ {
+  "op": "set",
+  "path": "files/e68f25ecab2cf019-letter-0",
+  "file_path": "/home/user/Resume-/applications/northmarq-insurance-intern-summer-2027/pack/letter-0.json"
+ },
+ {
+  "op": "set",
+  "path": "packs/e68f25ecab2cf019",
+  "file_path": "/home/user/Resume-/applications/northmarq-insurance-intern-summer-2027/pack/pack.json"
+ }
+]
