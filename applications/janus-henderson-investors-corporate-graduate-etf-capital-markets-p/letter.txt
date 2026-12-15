@@ -1,0 +1,14 @@
+Dear Hiring Team,
+
+I am applying for the Corporate Graduate - ETF Capital Markets & Product programme at Janus Henderson Investors in London, starting September 2027. I come to it from the credit side, having worked at a private real estate mortgage fund, and I am now studying for an MSc in Real Estate Economics and Finance at the London School of Economics.
+
+At Meridian Financial Group, a private real estate mortgage fund in the Turks and Caicos Islands, I owned the credit process end-to-end on 2 live loan applications totalling $400k, testing each against LTV, LTC and DSCR thresholds and presenting my analysis to the Managing Director ahead of the board's decision. After closing, I monitored construction draws against budget and escalated shortfalls for additional funding. That work taught me that most of the value in a process sits in the checks: a figure that does not reconcile is the one to chase before it reaches anyone else. At Coriats HSMA I managed and validated portfolio data for 30+ HNW clients, where the same habit mattered for client reporting.
+
+The numerate side comes from my Durham degree, a First in Finance. My dissertation, marked 78%, built a three-stage framework of SVAR, DCC-MGARCH and threshold regression in Stata and Python on WRDS data to estimate the inflation beta of UK REITs from 2005 to 2024. I work in Python (Pandas, NumPy) for data analysis, alongside advanced Excel.
+
+Your European range is what draws me to this team. Since the Tabula acquisition in 2024, Janus Henderson has launched its first active fixed income ETF in Europe, a EUR AAA CLO fund, brought its US AAA CLO strategy to the London Stock Exchange, and in May 2026 listed seven active UCITS ETFs there, with GBP-hedged share classes for UK investors. Lending taught me how credit is underwritten; seeing how a credit strategy is packaged, listed and traded through authorised participants and market makers is the part I want to learn, and a programme that includes fund launches and exchange listings is the place to learn it.
+
+I am a British citizen with full right to work in the UK. I complete my MSc on 31 August 2027 and am available to start in September 2027. Thank you for considering my application.
+
+Yours sincerely,
+Francois Guy

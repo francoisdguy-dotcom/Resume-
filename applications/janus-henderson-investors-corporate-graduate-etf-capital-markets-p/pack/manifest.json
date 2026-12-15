@@ -1,0 +1,37 @@
+[
+ {
+  "op": "set",
+  "path": "files/e47077d7346807a9-cv-0",
+  "file_path": "/home/user/Resume-/applications/janus-henderson-investors-corporate-graduate-etf-capital-markets-p/pack/cv-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/e47077d7346807a9-cv-1",
+  "file_path": "/home/user/Resume-/applications/janus-henderson-investors-corporate-graduate-etf-capital-markets-p/pack/cv-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/e47077d7346807a9-cvimg-0",
+  "file_path": "/home/user/Resume-/applications/janus-henderson-investors-corporate-graduate-etf-capital-markets-p/pack/cvimg-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/e47077d7346807a9-cvimg-1",
+  "file_path": "/home/user/Resume-/applications/janus-henderson-investors-corporate-graduate-etf-capital-markets-p/pack/cvimg-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/e47077d7346807a9-cvimg-2",
+  "file_path": "/home/user/Resume-/applications/janus-henderson-investors-corporate-graduate-etf-capital-markets-p/pack/cvimg-2.json"
+ },
+ {
+  "op": "set",
+  "path": "files/e47077d7346807a9-letter-0",
+  "file_path": "/home/user/Resume-/applications/janus-henderson-investors-corporate-graduate-etf-capital-markets-p/pack/letter-0.json"
+ },
+ {
+  "op": "set",
+  "path": "packs/e47077d7346807a9",
+  "file_path": "/home/user/Resume-/applications/janus-henderson-investors-corporate-graduate-etf-capital-markets-p/pack/pack.json"
+ }
+]

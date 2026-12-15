@@ -411,6 +411,41 @@
         "at": "2026-12-15T15:45:49+00:00",
         "status": "tailored"
       }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/corporate-graduate-etf-capital-markets-product-259489",
+      "company": "Janus Henderson Investors",
+      "role": "Corporate Graduate - ETF Capital Markets & Product",
+      "url": "https://targetjobs.co.uk/jobs/corporate-graduate-etf-capital-markets-product-259489",
+      "location": "London, United Kingdom",
+      "status": "tailored",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T17:49:59.348Z",
+        "status": "preparing"
+      }
     }
   ]
 }

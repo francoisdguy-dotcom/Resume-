@@ -1,0 +1,140 @@
+{
+ "answers": [
+  {
+   "q": "First name",
+   "a": "Francois"
+  },
+  {
+   "q": "Last name",
+   "a": "Guy"
+  },
+  {
+   "q": "Preferred name",
+   "a": "Francois"
+  },
+  {
+   "q": "Email",
+   "a": "francoisdguy@gmail.com"
+  },
+  {
+   "q": "Phone",
+   "a": "+44 7886 191376"
+  },
+  {
+   "q": "LinkedIn",
+   "a": "linkedin.com/in/francoisdguy"
+  },
+  {
+   "q": "Address",
+   "a": "28 Martin Lane, London EC4R 0DR, United Kingdom"
+  },
+  {
+   "q": "Location / city",
+   "a": "London, United Kingdom"
+  },
+  {
+   "q": "Are you legally authorised to work in the UK?",
+   "a": "Yes - British citizen, unrestricted"
+  },
+  {
+   "q": "Will you now or in the future require visa sponsorship to work in the UK?",
+   "a": "No"
+  },
+  {
+   "q": "Education (current)",
+   "a": "London School of Economics and Political Science - MSc Real Estate Economics and Finance, September 2026 to 31 August 2027"
+  },
+  {
+   "q": "Education (completed)",
+   "a": "Durham University (St Chad's College) - BSc Finance, First Class Honours, awarded 2 July 2026"
+  },
+  {
+   "q": "Dissertation",
+   "a": "Demand-Pull vs. Cost-Push Inflation and the Dynamic Inflation Beta of UK REITs, 2005-2024 (78%). Three-stage framework of SVAR, DCC-MGARCH and threshold regression, built in Stata and Python on WRDS data."
+  },
+  {
+   "q": "When can you start?",
+   "a": "September 2027, on completion of my MSc at LSE"
+  },
+  {
+   "q": "Notice period",
+   "a": "None - currently a student"
+  },
+  {
+   "q": "Current employment status",
+   "a": "Full-time postgraduate student at LSE - not currently employed"
+  },
+  {
+   "q": "Employment 1",
+   "a": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2026"
+  },
+  {
+   "q": "Employment 2",
+   "a": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2025"
+  },
+  {
+   "q": "Employment 3",
+   "a": "TCI Rent, Providenciales, TCI - Co-Founder (non-operational) - 2025 to 2026"
+  },
+  {
+   "q": "Employment 4",
+   "a": "Coriats HSMA, Providenciales, TCI - Compliance Assistant - July to September 2024"
+  },
+  {
+   "q": "Employment 5",
+   "a": "Baker Tilly, Providenciales, TCI - Accounting Intern - June to July 2022"
+  },
+  {
+   "q": "Professional memberships",
+   "a": "RICS Student Member (ID 0987507); NAIOP Student Member (ID 965337)"
+  },
+  {
+   "q": "Certifications",
+   "a": "A.CRE Real Estate Financial Modeling Accelerator"
+  },
+  {
+   "q": "Software",
+   "a": "Excel (advanced), Stata (advanced), Python (working knowledge)"
+  },
+  {
+   "q": "Salary expectations (text field only)",
+   "a": "Open, and guided by the market for the role"
+  },
+  {
+   "q": "How did you hear about this role?",
+   "a": "TargetJobs"
+  },
+  {
+   "q": "Why Janus Henderson?",
+   "a": "Since acquiring Tabula in 2024, Janus Henderson has built an active ETF range in Europe: its first active fixed income ETF, a EUR AAA CLO fund, in January 2025, a UCITS version of its US AAA CLO strategy on the London Stock Exchange, and seven active UCITS ETFs listed in London in May 2026 with GBP-hedged share classes. I come from credit, at a private real estate mortgage fund, and I want to learn how credit and other strategies are packaged, listed and traded as ETFs. A firm still building its European range is where a graduate sees launches and listings first-hand."
+  },
+  {
+   "q": "Why this role / programme?",
+   "a": "The programme covers the whole life of an ETF: operations and the trade lifecycle, creation and redemption with authorised participants and market makers, reporting on trading activity, operational checks, and fund launches and exchange listings. At Meridian I owned the credit process on 2 live loan applications totalling $400k and monitored construction draws against budget after closing, escalating shortfalls; at Coriats HSMA I validated portfolio data for 30+ HNW clients. Checking figures until they reconcile is work I have done and want to build on, and my dissertation, a three-stage SVAR, DCC-MGARCH and threshold regression framework built in Stata and Python, is the analytical side the role asks for."
+  },
+  {
+   "q": "Gender (if asked)",
+   "a": "Male"
+  },
+  {
+   "q": "Disability (if asked)",
+   "a": "No"
+  },
+  {
+   "q": "Ethnicity (if asked)",
+   "a": "Black Caribbean - pick 'Black or Black British - Caribbean' or the nearest option naming Black Caribbean"
+  }
+ ],
+ "flags": [
+  "Bloomberg and VBA: the posting lists both as must-haves. Bloomberg is university exposure only and VBA is not in your fact bank, so neither is claimed. If the form asks, answer it yourself.",
+  "AI tools / prompting: listed as a must-have. Nothing in your fact bank, so the CV and letter say nothing.",
+  "ETFs and credit derivatives: no direct experience; the letter says you come from loan credit and want to learn ETFs. Read up on creation/redemption before any interview.",
+  "Referees: if the form asks, add them yourself.",
+  "Declarations (criminal record, political contributions under their Code of Ethics, 'application is true'): yours to answer.",
+  "Salary: if the form forces a number, leave it to you.",
+  "Diversity questions beyond gender, disability and ethnicity: yours to answer or leave.",
+  "The CV leaves out Baker Tilly to make room. The form's work history still lists it (Employment 5).",
+  "Not confirmed open from the cloud: TargetJobs and Janus Henderson's careers site list it with no closing date. The fill on your Mac checks the live page.",
+  "Janus Henderson's website could not be read from here; the ETF facts in the letter come from search summaries of their press releases and trade press. Glance at their ETF news page before you send."
+ ]
+}
