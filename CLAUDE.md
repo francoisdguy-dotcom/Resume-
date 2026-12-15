@@ -34,6 +34,15 @@ The estimator is a heuristic â€” there is no LaTeX engine in this environment â€
 baseline delta and a margin of error rather than a verdict. Treat "roughly the same length as the
 baseline" as the pass condition. Final confirmation is always the Overleaf compile.
 
+**Where a LaTeX engine is installed, prove it instead of estimating:**
+
+```bash
+python3 scripts/build_pdf.py <file.tex> --out <file.pdf>
+```
+
+It compiles the file and counts the pages. Anything other than "One page. Compiled clean." is a
+failed output, and nothing built for an application goes out without that line.
+
 **Current headroom: none.** The baseline measures ~5pt inside a ~794pt page. Anything added must be
 paid for by something removed.
 

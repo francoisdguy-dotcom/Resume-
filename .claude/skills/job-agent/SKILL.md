@@ -163,6 +163,11 @@ python3 scripts/build_letter.py FOLDER/letter.txt --company "<Company>" --out FO
   (Black Caribbean where offered; else the mixed option naming Black Caribbean; else, on US lists,
   Black or African American); gender male; disability no. Anything else in that section goes to
   `flags`.
+- While `jobs/page.json` has `"lending_cv_approved": false`, any pack built from `resume.tex`
+  carries this flag first: "New CV wording in the Meridian section. Read it before you send."
+  He was promised a look at the rewritten lines before an application uses them; he sends every
+  application himself, so the flag is how that promise is kept. Remove it once he says the new
+  wording is fine, and set the value to true.
 - **Never an answer** for: referees, declarations, criminal record, passwords, identity or bank
   numbers, date of birth, a forced salary figure. Each becomes one short line in `flags`, saying
   what it is and that it is his.
@@ -294,6 +299,8 @@ from `jobs/page.json`, and `jobs/digests/page.html` as `index.html`. Omit the ti
   `preparing`, set it so (`track.py set <id> preparing`), then run the Apply queue.
 - "check my mail" - the Mail section.
 - "what's due" - `python3 scripts/reminders.py due` and `python3 scripts/track.py chase`.
-- A comment from the page that starts `APPLY` is the same as the Apply task firing.
+- A comment from the page that starts `APPLY` is the same as the Apply task firing. Once the
+  queue has been handled, reply to that comment in a few words ("On it" / "Ready") and resolve it,
+  so no stray comment is left sitting on his page.
 
 Answer him in short plain sentences. No long paragraphs.
