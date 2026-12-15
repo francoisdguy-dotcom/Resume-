@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "citi:institutional-credit-management-full-time-analyst-london-202",
+ "title": "Institutional Credit Management, Full Time Analyst, London 2027",
+ "company": "Citi",
+ "url": "https://jobs.citi.com/job/london/client-citi-institutional-credit-management-full-time-analyst-london-uk-2027/287/104173339504",
+ "description": "Citi - Institutional Credit Management, Full Time Analyst, London 2027. Found by the daily web search on 2026-12-15. Posted 4 Dec 2026, rolling. Leveraged finance underwriting (CLFU). Start month not stated.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Graduate programme",
+ "workplace": null,
+ "fetched_at": "2026-12-15T20:11:17+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-15"
+ },
+ "assessment": {
+  "score": 6.2,
+  "signals": [
+   "credit"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "graduate-2027",
+  "cv_track": "lending",
+  "notes": [
+   "Posted 4 Dec 2026, rolling. Leveraged finance underwriting (CLFU). Start month not stated."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Credit underwriting analyst scheme, London, posted this month."
+}

@@ -1,0 +1,37 @@
+{
+  "source": "workable_search",
+  "source_id": "59ed4372-bb08-4e0b-afc4-2b64ed6ce89b",
+  "title": "Graduate Animation Assistant",
+  "company": "Moonbug Entertainment",
+  "url": "https://jobs.workable.com/view/c74GaAPeYDRM9js7TBFRVe/graduate-animation-assistant-in-london-at-moonbug-entertainment",
+  "description": "ABOUT MOONBUG ENTERTAINMENT:\n\nMoonbug Entertainment is an award-winning global entertainment company behind some of the most popular kids’ titles in the world. Moonbug’s line-up includes global sensations CoComelon, Blippi, Little Angel, Little Baby Bum, Oddbods, Morphle, Gecko’s Garage, Supa Strikas, ARPO and many more. Moonbug’s shows are currently available in 32 languages and feature on more than 200 platforms globally, including YouTube, Netflix, Disney+, Amazon Prime Video, Sky, Super RTL, BBC, Vodafone, Tencent, Youku and many others. The company’s portfolio currently stands at 29 IPs and 100+ brand partners.\n\nMoonbug is a subsidiary of Candle Media, an independent, creator-friendly home for cutting-edge, high-quality, category-defining brands and franchises. By bringing together elite talent operating at the intersection of content, community, and commerce, it helps to position leading entertainment businesses for accelerated, sustainable growth in the current market and beyond. Candle is run by its Co-Chairmen and Co-CEOs, leading entertainment executives Kevin Mayer and Tom Staggs, and backed by investment capital from funds managed by Blackstone’s flagship private equity business.\n\nThe Role:\n\nWe are looking for an ambitious, tech-forward Animation Enthusiast to join our forward-thinking production team in London.\nThe animation landscape is evolving faster than ever, and at Moonbug, we are constantly testing next-generation workflows to empower our creative teams. In this role, you will play a hands-on part in researching, testing, and implementing cutting-edge visual tools, automation techniques, and modern digital pipelines. Working closely with animators, visual effects artists, and technical directors, you will help bridge the gap between creative storytelling and emerging technology ensuring our studio stays at the forefront of digital production.\n\nWhat You’ll Do:\n\n- Support Emerging Workflows: Assist in testing and implementing novel digital tools, pipeline enhancements, and automated processes to optimize production efficiency.\n- Cross-Functional Collaboration: Partner with artists, animators, and technical leaders to research new methods for concept development, asset generation, and look development.\n- R&D & Experimentation: Run structured experiments with emerging digital software, keeping detailed notes on visual quality, processing speed, and practical studio application.\n- Knowledge Sharing: Document pipeline discoveries, prepare visual benchmarks, and present findings to the wider creative and technical teams.\n- Creative Contribution: Participate actively in creative brainstorms, bringing fresh ideas on how modern tools can elevate our storytelling and visual style.\n- Production Support: Help maintain asset management, task tracking, and pipeline organization while maintaining Moonbug’s high standards of quality.\n\nWhat We’re Looking For:\n\n- Educational Background: A degree (or equivalent experience) in Animation, Computer Graphics, Visual Effects, Digital Arts, Game Design, Creative Technologies, or a related discipline.\n- Core Animation Knowledge: A clear understanding of core animation principles, layout, visual composition, and digital asset creation. With a strong interest in new or alternative technologies.\n- Software Proficiency: Hands-on experience with industry-standard creative packages such as Blender, Maya, Toon Boom Harmony, Unreal Engine, or Adobe Creative Cloud.\n- Technical Curiosity: An active interest in modern software solutions, procedural workflows, image-generation techniques, or script-assisted art pipelines.\n- Problem-Solving Mindset: Eager to learn complex visual toolsets quickly, troubleshoot pipeline roadblocks, and adapt to evolving technologies.\n- Collaborative Spirit: Excellent communication skills with the ability to articulate technical concepts clearly to non-technical creative teams.\n- Understanding storytelling for kids: The balance of developmentally appropriate content with genuine depth, pacing, using rich visuals, dynamic world-building, and subtle humor to engage both children and the adults watching with them.\n- Experience in the kids sector is also beneficial.\n\nWhat You’ll Gain:\n\n- Direct experience working inside a world-leading digital-first kids' entertainment studio.\n- Mentorship from seasoned animators, directors, and technical production pioneers.\n- Practical exposure to high-volume, real-world production environments and next-generation asset creation pipelines.\n- Dedicated space to experiment with groundbreaking visual technology in an active creative setting.\n- Portfolio-building opportunities and clear professional growth paths within a fast-moving, global business.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-10-19T08:26:56.244Z",
+  "closes": null,
+  "employment_type": "Contract",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-15T20:04:17+00:00",
+  "query": "real estate valuation graduate",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 4.45,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (private equity)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Scored 4.45, below the 4.5 threshold",
+    "starts_now": true
+  }
+}

@@ -12,13 +12,13 @@
   "closes": null,
   "employment_type": "Full-time",
   "workplace": "on_site",
-  "fetched_at": "2026-12-15T12:57:16+00:00",
+  "fetched_at": "2026-12-15T19:52:58+00:00",
   "query": "real estate credit",
   "extra": {
     "geo_weight": 1.0
   },
   "assessment": {
-    "score": 5.85,
+    "score": 6.35,
     "signals": [
       "lending",
       "finance"

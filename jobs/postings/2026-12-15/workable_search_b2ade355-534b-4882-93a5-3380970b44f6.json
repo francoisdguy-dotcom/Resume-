@@ -1,0 +1,38 @@
+{
+  "source": "workable_search",
+  "source_id": "b2ade355-534b-4882-93a5-3380970b44f6",
+  "title": "Private Credit Intern (London - 6 Months)",
+  "company": "Hayfin Capital Management",
+  "url": "https://jobs.workable.com/view/o4HxUHfrCZdW2dbsLpK3DC/private-credit-intern-(london---6-months)-in-london-at-hayfin-capital-management",
+  "description": "The internship is full-time, for six months, from March 2027. You will be based in Hayfin's London office.\nThe Private Credit off-cycle internship is an opportunity to experience the culture and atmosphere in the Private Credit Division by taking on some of the responsibilities and functions of a Full-time Analyst for a short period. You will spend your time working across the private credit strategies (Direct Lending and Special Opportunities), building basic skills in financial analysis, valuation, credit analysis while working on a wide range of international transactions across EMEA.\nYou will receive on-the-job training and benefit from working alongside experienced professionals on a variety of projects.\n\nResponsibilities\n- Gathering and synthesising financial and operating information about companies and industries\n- Gathering market data to analyse trends and help value companies and price transactions\n- Creating investment memoranda and financial models and presenting findings to senior management\n- Attending team discussions and client meetings\n\n- Minimum educational experience: Bachelor degree completed, or due to be completed at the point of commencing the Hayfin internship\n- Professional experience: prior experience of 3-6 months at a finance/investment related role (internships included)\n- Strong analytical and numerical skills that allow you to analyse financial data\n- Results-driven person capable of working under pressure and under tight deadlines\n- Strong communication skills and able to present complex ideas and summarise them efficiently\n- Team player with the ability to manage a wide range of responsibilities\n- Excellent academic background\n- Fluency in English; the ability to communicate effectively in other languages is an advantage\n- Commitment to excellence in your work and maintain high professional and ethical standards",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-15T16:51:17.951Z",
+  "closes": null,
+  "employment_type": "",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-15T19:52:58+00:00",
+  "query": "real estate credit",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 6.35,
+    "signals": [
+      "lending",
+      "credit_analysis",
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (private credit)"
+    ],
+    "verdict": "shortlist",
+    "flag_reason": "",
+    "starts_now": false
+  }
+}

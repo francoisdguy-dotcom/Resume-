@@ -1,0 +1,45 @@
+{
+  "source": "workable_search",
+  "source_id": "5fd7b77c-261f-40e8-ac05-e2f52723af47",
+  "title": "Property manager",
+  "company": "Cluttons",
+  "url": "https://jobs.workable.com/view/cQr8T14huKCHvgBM35HxMi/hybrid-property-manager-in-london-at-cluttons",
+  "description": "The Property Manager will be responsible for the operational management of a designated portfolio of high-value residential developments. Reporting to the Head of Residential Management, the role requires the delivery of an exceptional property management service, ensuring compliance with all statutory and regulatory requirements, RICS and TPI best practice guidance, and the firm's internal standards.\nThe successful candidate will have extensive experience managing complex residential portfolios, overseeing major works projects, service charge administration, lease compliance, resident engagement and financial performance. The role requires the ability to manage demanding stakeholders, including institutional landlords, resident management companies, directors, freeholders and high-net-worth leaseholders.\n\nResponsibilities\nLeasehold & Estate Management\n- Maintain expert knowledge of lease interpretation and ensure all estate management activities are undertaken in accordance with lease obligations, statutory requirements and best practice.\n- Manage all aspects of estate operations, maintenance and repair programmes across a complex portfolio.\n- Oversee contractor performance to ensure value for money and service excellence.\n- Oversee the management of major works projects from inception through to completion.\n- Administer statutory consultation requirements, including the preparation and service of Section 20 and Section 20B notices and associated leaseholder communications.\n- Ensure all insurance claims are managed effectively, including liaison with loss adjusters, insurers and contractors through to settlement.\n- Conduct regular property inspections and ensure all records, compliance documentation and asset data are maintained accurately.\n- Develop and oversee Planned Preventative Maintenance (PPM) programmes and long-term asset management strategies with the Facilities Manager.\n- Attend client meetings, AGMs, EGMs and directors' meetings, providing professional advice and recommendations.\n\nStakeholder & Relationship Management\n- Build and maintain strong relationships with clients, resident management companies, leaseholders, freeholders, developers and professional advisors.\n- Act as the senior point of escalation for complex resident, leaseholder and client matters.\n- Deliver exceptional customer service while balancing commercial objectives and lease obligations.\n- Manage sensitive communications relating to major works, service charge increases, building defects and compliance matters.\n- Prepare management reports.\n\nLeadership & Team Management\n- Provide guidance and mentoring to Property Managers, Assistant Property Managers and administrative support staff.\n- Support the Team Lead in managing team performance and operational delivery.\n- Assist in the onboarding and mobilisation of new instructions and developments.\n- Support business development activities, including client presentations, tenders and proposals.\n- Contribute to departmental strategy, continuous improvement initiatives and operational excellence programmes.\n\nHealth, Safety & Compliance\n- Ensure full compliance with all health and safety legislation and regulatory requirements.\n- Oversee compliance programmes including fire safety, asbestos management, water hygiene, lifts, electrical testing and building safety obligations.\n- Monitor appointed contractors and consultants to ensure compliance standards are maintained.\n- Maintain comprehensive compliance records and risk assessment programmes across the portfolio.\n- Support implementation of requirements arising from the Building Safety Act and associated regulations where applicable.\n\nFinancial & Service Charge Management\n- Take ownership of the financial performance of a designated portfolio, identifying opportunities to improve service delivery, efficiencies and profitability.\n- Prepare, review and manage detailed annual service charge budgets and long-term financial plans for each property.\n- Produce and present quarterly budget forecasts and expenditure reviews to clients, boards and resident management companies.\n- Monitor monthly and quarterly expenditure against approved budgets, investigating variances and implementing corrective actions where necessary.\n- Work closely with Client Accounting teams to ensure robust management of service charge income, expenditure, reserve funds and arrears recovery.\n- Lead the preparation and approval of annual service charge accounts, ensuring compliance with lease provisions and current legislation.\n- Manage complex service charge disputes, challenges and enquiries, providing clear lease-based justification and resolution strategies.\n- Oversee reserve fund forecasting and lifecycle planning to ensure adequate funding for future capital works and asset replacement programmes.\n- Authorise expenditure, contracts and invoices in accordance with company procedures and delegated authority levels.\n\n- MTPI (Member of The Property Institute).\n- Relevant Health & Safety qualification or training.\n- Strong understanding of current residential property management legislation and regulatory requirements.\n\nDesirable Qualifications\n- AssocRICS, MRICS or working towards professional accreditation.\n- IOSH Managing Safely or equivalent.\n- NEBOSH qualification.\n- Full UK Driving Licence.\n\nEssential Experience\n- Experience managing residential blocks, prime estates or mixed-use developments.\n- Proven experience managing high-value London residential portfolios on behalf of institutional and private clients.\n- Extensive experience preparing and managing annual and quarterly service charge budgets and forecasts.\n- Significant experience administering Section 20 consultations, Section 20B notices and major works recovery processes.\n- Demonstrable experience resolving complex service charge disputes and leaseholder challenges.\n- Strong understanding of lease interpretation and landlord and tenant legislation.\n- Experience delivering major works projects from procurement through to completion.\n- Proven track record managing resident management companies, boards and AGMs.\n- Experience managing reserve funds, lifecycle planning and long-term asset strategies.\n- Strong stakeholder management skills with the ability to engage effectively with senior clients and demanding leaseholders.\n- Previous people management and mentoring experience.\n- Excellent written, financial and presentation skills.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-10-19T12:33:25.498Z",
+  "closes": null,
+  "employment_type": "",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-15T19:59:17+00:00",
+  "query": "property economist",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 5.0,
+    "signals": [
+      "real_estate",
+      "valuation_agency",
+      "construction_development",
+      "private_client"
+    ],
+    "evidence": [
+      "M2/M4/M5 - construction and development lending, stress testing, site monitoring",
+      "C1/C2/C4 - trust and holding company administration, Viewpoint certified"
+    ],
+    "blockers": [
+      "Requires RICS chartered status - he holds Student Member (ID 0987507) only"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Requires RICS chartered status - he holds Student Member (ID 0987507) only",
+    "starts_now": true
+  }
+}

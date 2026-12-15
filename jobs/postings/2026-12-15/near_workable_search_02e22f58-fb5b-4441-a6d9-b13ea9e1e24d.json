@@ -1,0 +1,45 @@
+{
+  "source": "workable_search",
+  "source_id": "02e22f58-fb5b-4441-a6d9-b13ea9e1e24d",
+  "title": "Quantitative Research Analyst, Mortgages",
+  "company": "PIMCO",
+  "url": "https://jobs.workable.com/view/1mDPLd266o3rtzbDgiNiLi/quantitative-research-analyst%2C-mortgages-in-london-at-pimco",
+  "description": "PIMCO is a global leader in active fixed income with deep expertise across public and private markets. We invest our clients’ capital across a range of fixed income and credit opportunities, leveraging our decades of experience navigating complex debt markets. Our flexible capital base and deep relationships with issuers have helped us become one of the world’s largest providers of traditional and nontraditional solutions for companies that need financing and investors who seek strong risk-adjusted returns.\nSince 1971, our people have shaped our organization through a high-performance inclusive culture, in which we celebrate diverse thinking. We invest in our people and strive to imprint our CORE values of Collaboration, Openness, Responsibility and Excellence. We believe each of us is here to help others succeed and this has led to PIMCO being recognized as an innovator, industry thought leader and trusted advisor to our clients.\nJOB DESCRIPTION\nThe alternatives business at PIMCO continues to expand its fund offerings and remains a key growth area for the firm. We are seeking a quantitative analyst / desk quant to join our London front office trading mortgages analytics team to support this expansion and assist Portfolio Managers in their investment and asset management decisions.\nThe chosen candidate will be highly technical and have a good understanding of mortgage analytics / modelling. Ideally you will have a front office quant (sell or buy side) background and be proficient in developing new pricing models and implementing into Python code. An ability to develop new approaches to pricing bespoke transaction features is important, as is experience with working with, and contributing to, large coding infrastructures. Ability to work closely with Portfolio Managers and build strong relationships is highly desirable.\nRESPONSIBILITIES\n- Coverage includes RMBS and broader ABS markets across core and peripheral Europe (UK, Netherlands, Spain, Italy), spanning both liquid and illiquid opportunities\n\n- Focus on non-agency and complex structures, including mezzanine/equity tranches and legacy dislocated securitized assets\n\n- Significant exposure to non-performing and re-performing loan (NPL/RPL) securitizations and whole loan portfolios within private structures\n\n- Emphasis on loan-level and cashflow modelling across illiquid mortgage credit, including collateral analysis, recovery assumptions and structural waterfalls\n\nREQUIREMENTS\n- Masters degree or PhD in Mathematics, Physics (non-experimental), Probability/Statistics, Engineering, or (Mathematical) Finance\n\n- Must have a familiarity with mortgage products, Intex and data analysis or empirical modelling is a strong plus alongside asset-backed structured products\n\n- Minimum of 3 years of relevant professional experience at a top sell-side or buy-side institution in a front office quantitative role\n\n- Exceptional quant / analytical skills – knowledge of advanced pricing techniques (Monte Carlo, prepayment modelling and scenario engines), asset pricing theory, probability theory, and cash flow / bond maths (e.g. OAS calculations)\n\n- Experience designing, coding, and implementing pricing and surveillance frameworks for automation / streamlining of tasks\n\n- Strong coding skills in Python – candidates for whom Python experience is limited to occasional / hobby usage should not apply\n\n- Familiar with statistical coding packages and modelling in SAS, R or Python\n\n- Working knowledge of Linux/Unix/Bash and SQL would be a plus.\n\nEqual Employment Opportunity and Affirmative Action Statement\nPIMCO recruits and hires qualified candidates without regard to race, national origin, ancestry, religion (including religious dress and grooming practices), sex (including pregnancy, childbirth, breastfeeding, or related medical conditions), sexual orientation, gender (including gender identity and expression), age, military or veteran status, disability (physical or mental), any factor prohibited by law, and as such affirms in policy and practice to support and promote the concept of equal employment opportunity and affirmative action, in accordance with all applicable federal, state, provincial and municipal laws. The company also prohibits discrimination on other basis such as medical condition, or marital status under applicable laws.\nApplicants with Disabilities\nPIMCO is an Equal Employment Opportunity/Affirmative Action employer. We provide reasonable accommodation for qualified individuals with disabilities, including veterans, in job application procedures. If you have any difficulty using our online system due to a disability and you would like to request an accommodation, you may contact us at 949-720-7744 and leave a message. This is a dedicated line designed exclusively to assist job seekers with disabilities to apply online. Only messages left for this purpose will be considered. A response to your request may take up to two business days.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-10-23T13:55:21.611Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-15T19:58:17+00:00",
+  "query": "property investment analyst",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 5.26,
+    "signals": [
+      "lending",
+      "enforcement_workout",
+      "quantitative_research",
+      "technical_build"
+    ],
+    "evidence": [
+      "M7 - loan default taken through court to power of sale, and onward disposal",
+      "A3 - dissertation (78%): SVAR, DCC-MGARCH, threshold regression in Stata and Python",
+      "T1 - built and shipped a production Next.js/Supabase rental platform"
+    ],
+    "blockers": [
+      "States ~3+ years' experience - he has placement-level experience"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "research",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~3+ years' experience - he has placement-level experience",
+    "starts_now": true
+  }
+}

@@ -1,35 +1,37 @@
 {
- "source": "trackr_paste",
- "source_id": "jefferies:2027-private-credit-investment-analyst-programme",
- "title": "2027 Private Credit Investment Analyst Programme",
- "company": "Jefferies",
- "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-016c915b0a67/candidate/jobboard/vacancy/2/adv/",
- "description": "Jefferies - 2027 Private Credit Investment Analyst Programme. From the Trackr list he pasted on 15 Dec 2026.",
- "city": "London",
- "region": null,
- "country": "United Kingdom",
- "posted": null,
- "closes": null,
- "employment_type": "Graduate programme",
- "workplace": null,
- "fetched_at": "2026-12-15T15:00:04+00:00",
- "query": null,
- "extra": {
-  "from": "his Trackr paste, 15 Dec 2026"
- },
- "assessment": {
-  "score": 6.2,
-  "signals": [
-   "credit"
-  ],
-  "evidence": [],
-  "blockers": [],
-  "target": "graduate-2027",
-  "cv_track": "lending",
-  "notes": [],
-  "verdict": "shortlist",
-  "flag_reason": "",
-  "starts_now": false
- },
- "why": "Credit analyst graduate programme, from your Trackr list."
+  "source": "trackr_paste",
+  "source_id": "jefferies:2027-private-credit-investment-analyst-programme",
+  "title": "2027 Private Credit Investment Analyst Programme",
+  "company": "Jefferies",
+  "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-016c915b0a67/candidate/jobboard/vacancy/2/adv/",
+  "description": "Jefferies - 2027 Private Credit Investment Analyst Programme. From the Trackr list he pasted on 15 Dec 2026.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": null,
+  "closes": null,
+  "employment_type": "Graduate programme",
+  "workplace": null,
+  "fetched_at": "2026-12-15T15:00:04+00:00",
+  "query": null,
+  "extra": {
+    "from": "his Trackr paste, 15 Dec 2026"
+  },
+  "assessment": {
+    "score": 6.25,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (asset management, private credit)"
+    ],
+    "verdict": "shortlist",
+    "flag_reason": "",
+    "starts_now": false
+  },
+  "why": "Credit analyst graduate programme, from your Trackr list."
 }

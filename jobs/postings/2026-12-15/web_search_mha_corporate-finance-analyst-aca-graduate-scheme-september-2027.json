@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "mha:corporate-finance-analyst-aca-graduate-scheme-september-2027",
+ "title": "Corporate Finance Analyst ACA (Graduate Scheme) - September 2027 Start",
+ "company": "MHA",
+ "url": "https://www.mha.co.uk/careers/vacancies/corporate-finance-analyst-aca-graduate-scheme-september-2027-start-london-3052",
+ "description": "MHA - Corporate Finance Analyst ACA (Graduate Scheme) - September 2027 Start. Found by the daily web search on 2026-12-15. September 2027 start, London. Closing date 11 Jan 2027 per search listing; page not readable from here.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": "2027-01-11",
+ "employment_type": "Graduate programme",
+ "workplace": null,
+ "fetched_at": "2026-12-15T20:11:17+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-15"
+ },
+ "assessment": {
+  "score": 5.0,
+  "signals": [
+   "corporate_finance"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "graduate-2027",
+  "cv_track": "lending",
+  "notes": [
+   "September 2027 start, London. Closing date 11 Jan 2027 per search listing; page not readable from here."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Corporate finance graduate scheme, London, Sept 2027 start."
+}
