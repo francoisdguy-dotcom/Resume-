@@ -28,6 +28,11 @@ happens behind them. Treat every application as the one he wants most.
 - **Never submit an application. He presses submit.** Never press Next on a real form either.
 - Never create an account, type a password, or answer a declaration, criminal-record,
   referee or identity-number question. Those are flagged for him.
+  On 15 Dec 2026 he offered a password in chat so accounts could be made for him. Declined: he
+  makes accounts and signs in himself, then the form is filled in his signed-in browser. That
+  password is never written to any file, note, commit or message, and is never used.
+- Verification codes: when he asks, find the code in his inbox (read only) and tell him. Never
+  type one into a site.
 - Never send, draft, delete or label an email. Mail is read only.
 - Nothing goes on a CV, a letter or an answer that `profile/master.md` does not support. No
   Argus, CoStar, Yardi, Bloomberg, CFA, ACA, ACCA, CIMA; RICS is Student Member only.
