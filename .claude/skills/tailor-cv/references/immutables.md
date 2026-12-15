@@ -25,7 +25,7 @@ matches.
 
 | Employer | Title | Dates |
 |---|---|---|
-| Meridian Financial Group (Private Real Estate Mortgage Fund) | Credit Risk Analyst (Summer Placement) | June – Sept 2025; June 2026 – Present |
+| Meridian Financial Group (Private Real Estate Mortgage Fund) | Credit Risk Analyst (Summer Placement) | June – Sept 2025; June – Sept 2026 |
 | TCI Rent | Co-Founder (non-operational) | 2025 – 2026 |
 | Coriats HSMA | Compliance Assistant | July – Sept 2024 |
 | Baker Tilly | Accounting Intern | June – July 2022 |
@@ -40,7 +40,7 @@ make a role read as more senior or more hands-on than it was.
 ## Education
 
 - London School of Economics and Political Science — MSc Real Estate Economics and Finance,
-  commencing Sept 2026
+  Sept 2026 – Aug 2027 (completion 31 August 2027)
 - Durham University (St. Chad's College) — BSc Finance (Hons), First Class Honours, July 2026
   (degree awarded 2 July 2026)
 - Dissertation title and mark: *Demand-Pull vs. Cost-Push Inflation and the Dynamic Inflation Beta

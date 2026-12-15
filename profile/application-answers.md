@@ -21,7 +21,7 @@ blank and names it rather than guessing.
 
 | Field | Answer |
 |---|---|
-| Full legal name | TODO — as it appears on your passport, if it differs from "Francois D Guy" |
+| Full legal name | Francois Guy |
 | Preferred name | Francois |
 | Email | francoisdguy@gmail.com |
 | Phone | +44 7886 191376 |
@@ -56,7 +56,7 @@ left blank on a US form — it is frequently the first filter.
 | Institution (current) | London School of Economics and Political Science |
 | Qualification | MSc Real Estate Economics and Finance |
 | Started | September 2026 |
-| Expected completion | TODO — confirm the date on your LSE offer |
+| Expected completion | 31 August 2027 |
 
 Where a form has one education slot, give Durham: it is the completed, classified degree. Where it
 has two, LSE goes first as the current one.
@@ -71,7 +71,7 @@ below follows from that, and `/apply` does not offer deferral, hint at it, or le
 | When can you start? (permanent / graduate) | **September 2027**, on completion of the MSc |
 | When can you start? (internship / placement) | **Immediately**, alongside study |
 | Notice period | None — currently a student |
-| Current employment status | Full-time postgraduate student, LSE |
+| Current employment status | Full-time postgraduate student, LSE — not currently employed |
 
 This narrows what is worth applying for, and it should. A permanent role advertised for an
 immediate start is not a real option before September 2027, however well it matches on paper.
@@ -109,7 +109,7 @@ Taken from `resume.tex`, where employers, titles and dates are immutable per
 
 | Employer | Title | Location | Dates |
 |---|---|---|---|
-| Meridian Financial Group | Credit Risk Analyst (Summer Placement) | Providenciales, TCI | June 2026 – present |
+| Meridian Financial Group | Credit Risk Analyst (Summer Placement) | Providenciales, TCI | June – September 2026 |
 | Meridian Financial Group | Credit Risk Analyst (Summer Placement) | Providenciales, TCI | June – September 2025 |
 | TCI Rent | Co-Founder (non-operational) | Providenciales, TCI | 2025 – 2026 |
 | Coriats HSMA | Compliance Assistant | Providenciales, TCI | July – September 2024 |
@@ -119,9 +119,9 @@ Taken from `resume.tex`, where employers, titles and dates are immutable per
 first. Compressing it to "June 2025 – present" would be a false continuous-employment claim and is
 exactly the sort of thing a background check surfaces.
 
-**One still open (OQ-15).** The current Meridian stint shows as "present". If it has a contracted
-end date, say so — a form asking for an end date gets a cleaner answer than "current", and it also
-settles whether you are employed while at LSE.
+**Both Meridian stints have ended.** Nothing is current, so "are you currently employed?" is
+**No — full-time postgraduate student**. The CV said "Present" until 15 December 2026; that was
+stale and has been corrected.
 
 ## Referees
 

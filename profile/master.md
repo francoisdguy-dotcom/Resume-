@@ -434,7 +434,7 @@ rights, which is a real differentiator for transatlantic employers. Surface wher
 otherwise omitted, since UK employers generally assume eligibility from a London address.
 
 ### S2 — LSE and availability
-**Fact.** MSc Real Estate Economics and Finance, LSE, starting **September 2026**. **Would defer for
+**Fact.** MSc Real Estate Economics and Finance, LSE, **September 2026 – 31 August 2027**. **Would defer for
 the right opportunity.**
 **Tags.** availability, positioning
 **Note. `POSITIONING`.** As written, the CV tells an employer he starts a full-time master's within
@@ -451,8 +451,10 @@ framed. See OQ-14.
 as per the baseline CV. "Meridian Trust" in the interview headings was shorthand. No change.
 
 **R-2 — Meridian role framing.** Confirmed an **internship / summer placement**. The title carries
-the qualifier **"Credit Risk Analyst (Summer Placement)"**. Dates remain "June – Sept 2025; June 2026
-– Present" — "Present" is literally accurate while he is still in post, and the qualifier now conveys
+the qualifier **"Credit Risk Analyst (Summer Placement)"**. Dates are "June – Sept 2025; June – Sept
+2026" — corrected 15 December 2026, when Francois confirmed the second stint ended in September.
+The CV carried "Present" until then, which had become a false claim of current employment. The
+qualifier conveys
 the nature of the engagement, so nothing overstates continuity. See OQ-15 if a contracted end date is
 known.
 
@@ -512,8 +514,9 @@ weeks, which reads as unavailable for permanent roles — including the ones he 
 Deferral belongs in a cover note rather than the CV, but education ordering and framing should
 account for it.
 
-**OQ-15 — Placement end date.** If the current stint has a contracted end date, stating it is
-cleaner than "Present".
+**OQ-15 — RESOLVED 15 December 2026.** The second Meridian stint ended in **September 2026**.
+Both stints are closed; he is not currently employed. `resume.tex` and `immutables.md` corrected
+from "June 2026 – Present".
 
 **OQ-16 — Superlative evidence.** Per R-4, the backing for both superlatives has not yet been
 recorded. Needed for interview preparation, not for CV issuance.
