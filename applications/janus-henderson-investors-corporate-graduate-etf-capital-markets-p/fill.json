@@ -1,0 +1,148 @@
+{
+ "first_name": "Francois",
+ "last_name": "Guy",
+ "full_name": "Francois Guy",
+ "email": "francoisdguy@gmail.com",
+ "phone": "+44 7886 191376",
+ "address_line1": "28 Martin Lane",
+ "city": "London",
+ "postcode": "EC4R 0DR",
+ "country": "United Kingdom",
+ "linkedin": "linkedin.com/in/francoisdguy",
+ "right_to_work_uk": "yes",
+ "needs_sponsorship_uk": "no",
+ "right_to_work_us": "yes",
+ "needs_sponsorship_us": "no",
+ "university": "Durham University",
+ "degree": "BSc Finance",
+ "degree_class": "First",
+ "graduation_date": "2026-07-02",
+ "current_course": "MSc Real Estate Economics and Finance, London School of Economics and Political Science",
+ "current_course_end": "2027-08-31",
+ "availability": "September 2027, on completion of the MSc",
+ "notice_period": "None",
+ "salary_expectation": "",
+ "how_heard": null,
+ "gender": "Male",
+ "ethnicity": [
+  "Black Caribbean",
+  "Black or Black British - Caribbean",
+  "Black / African / Caribbean / Black British - Caribbean",
+  "/black.*caribbean|caribbean.*black/i",
+  "Mixed - White and Black Caribbean",
+  "/mixed.*black caribbean/i",
+  "Black or African American"
+ ],
+ "disability": "No",
+ "employment": [
+  {
+   "employer": "Meridian Financial Group",
+   "title": "Credit & Underwriting Analyst",
+   "start": "2026-06",
+   "end": "2026-09",
+   "description": "Private real estate mortgage fund, Providenciales, TCI."
+  },
+  {
+   "employer": "Meridian Financial Group",
+   "title": "Credit & Underwriting Analyst",
+   "start": "2025-06",
+   "end": "2025-09",
+   "description": "Private real estate mortgage fund, Providenciales, TCI."
+  },
+  {
+   "employer": "Coriats HSMA",
+   "title": "Compliance Assistant",
+   "start": "2024-07",
+   "end": "2024-09",
+   "description": "Providenciales, TCI."
+  },
+  {
+   "employer": "Baker Tilly",
+   "title": "Accounting Intern",
+   "start": "2022-06",
+   "end": "2022-07",
+   "description": "Providenciales, TCI."
+  }
+ ],
+ "custom": [
+  {
+   "match": "Education (current)",
+   "answer": "London School of Economics and Political Science - MSc Real Estate Economics and Finance, September 2026 to 31 August 2027"
+  },
+  {
+   "match": "Education (completed)",
+   "answer": "Durham University (St Chad's College) - BSc Finance, First Class Honours, awarded 2 July 2026"
+  },
+  {
+   "match": "Dissertation",
+   "answer": "Demand-Pull vs. Cost-Push Inflation and the Dynamic Inflation Beta of UK REITs, 2005-2024 (78%). Three-stage framework of SVAR, DCC-MGARCH and threshold regression, built in Stata and Python on WRDS data."
+  },
+  {
+   "match": "Employment 1",
+   "answer": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2026"
+  },
+  {
+   "match": "Employment 2",
+   "answer": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2025"
+  },
+  {
+   "match": "Employment 4",
+   "answer": "Coriats HSMA, Providenciales, TCI - Compliance Assistant - July to September 2024"
+  },
+  {
+   "match": "/why (do you want to |would you like to |are you )?(join|work (for|at|with)|apply (to|for)|choose|interested in) (us|our|the (firm|company|bank|fund|team|group))|why us\\b|why (this|our) (firm|company|organisation|organization)|why .*janus\\ henderson\\ investors/i",
+   "answer": "Since acquiring Tabula in 2024, Janus Henderson has built an active ETF range in Europe: its first active fixed income ETF, a EUR AAA CLO fund, in January 2025, a UCITS version of its US AAA CLO strategy on the London Stock Exchange, and seven active UCITS ETFs listed in London in May 2026 with GBP-hedged share classes. I come from credit, at a private real estate mortgage fund, and I want to learn how credit and other strategies are packaged, listed and traded as ETFs. A firm still building its European range is where a graduate sees launches and listings first-hand."
+  },
+  {
+   "match": "/why (this|the|our) (role|position|programme|program|scheme|internship)|why (are you|do you want to) appl(y|ying) for (this|the) (role|position|programme|scheme)/i",
+   "answer": "The programme covers the whole life of an ETF: operations and the trade lifecycle, creation and redemption with authorised participants and market makers, reporting on trading activity, operational checks, and fund launches and exchange listings. At Meridian I owned the credit process on 2 live loan applications totalling $400k and monitored construction draws against budget after closing, escalating shortfalls; at Coriats HSMA I validated portfolio data for 30+ HNW clients. Checking figures until they reconcile is work I have done and want to build on, and my dissertation, a three-stage SVAR, DCC-MGARCH and threshold regression framework built in Stata and Python, is the analytical side the role asks for."
+  },
+  {
+   "match": "Ethnicity (if asked)",
+   "answer": "Black Caribbean - pick 'Black or Black British - Caribbean' or the nearest option naming Black Caribbean"
+  },
+  {
+   "match": "/\\b(select|which|choose)\\b.{0,30}\\b(university|institution)\\b|\\buniversity you.{0,20}graduat/",
+   "answer": [
+    "London School of Economics",
+    "/london school of economics|\\bLSE\\b/",
+    "Durham University",
+    "/\\bdurham\\b/",
+    "Other – not listed",
+    "/other.{0,5}not listed|not listed|not in (the )?list/"
+   ],
+   "override": true
+  },
+  {
+   "match": "/\\b(faculty|field of study|area of study|subject area|degree subject|discipline|major)\\b/",
+   "answer": [
+    "Finance",
+    "/^finance\\b/",
+    "Economics",
+    "/^business\\b/"
+   ],
+   "override": true
+  },
+  {
+   "match": "/\\bavailable\\b.{0,30}\\b(full|whole|entire) (duration|length|programme|program)\\b/",
+   "answer": "Yes",
+   "override": true
+  },
+  {
+   "match": "/\\b(preferred|earliest|desired|intended)\\b.{0,15}\\bstart\\b|\\bwhen (can|could|would) you (start|join)\\b/",
+   "answer": [
+    "/sep\\w* 2027/",
+    "/(autumn|fall) 2027/",
+    "/late 2027|2027.{0,5}\\(?jul/",
+    "/^2027$/"
+   ],
+   "override": true
+  },
+  {
+   "match": "/\\b(previously|ever|before)\\b.{0,25}\\b(employed|worked)\\b.{0,10}\\b(by|for|at)\\b/",
+   "answer": "No",
+   "override": true
+  }
+ ],
+ "cover_letter": "Dear Hiring Team,\n\nI am applying for the Corporate Graduate - ETF Capital Markets & Product programme at Janus Henderson Investors in London, starting September 2027. I come to it from the credit side, having worked at a private real estate mortgage fund, and I am now studying for an MSc in Real Estate Economics and Finance at the London School of Economics.\n\nAt Meridian Financial Group, a private real estate mortgage fund in the Turks and Caicos Islands, I owned the credit process end-to-end on 2 live loan applications totalling $400k, testing each against LTV, LTC and DSCR thresholds and presenting my analysis to the Managing Director ahead of the board's decision. After closing, I monitored construction draws against budget and escalated shortfalls for additional funding. That work taught me that most of the value in a process sits in the checks: a figure that does not reconcile is the one to chase before it reaches anyone else. At Coriats HSMA I managed and validated portfolio data for 30+ HNW clients, where the same habit mattered for client reporting.\n\nThe numerate side comes from my Durham degree, a First in Finance. My dissertation, marked 78%, built a three-stage framework of SVAR, DCC-MGARCH and threshold regression in Stata and Python on WRDS data to estimate the inflation beta of UK REITs from 2005 to 2024. I work in Python (Pandas, NumPy) for data analysis, alongside advanced Excel.\n\nYour European range is what draws me to this team. Since the Tabula acquisition in 2024, Janus Henderson has launched its first active fixed income ETF in Europe, a EUR AAA CLO fund, brought its US AAA CLO strategy to the London Stock Exchange, and in May 2026 listed seven active UCITS ETFs there, with GBP-hedged share classes for UK investors. Lending taught me how credit is underwritten; seeing how a credit strategy is packaged, listed and traded through authorised participants and market makers is the part I want to learn, and a programme that includes fund launches and exchange listings is the place to learn it.\n\nI am a British citizen with full right to work in the UK. I complete my MSc on 31 August 2027 and am available to start in September 2027. Thank you for considering my application.\n\nYours sincerely,\nFrancois Guy"
+}
