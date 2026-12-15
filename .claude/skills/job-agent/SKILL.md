@@ -25,19 +25,17 @@ happens behind them. Treat every application as the one he wants most.
 
 ## Lines that are never crossed
 
-- **Never submit an application. He presses submit.** Never press Next on a real form either.
+- **Submit is his.** He presses Submit, or he tells Claude in chat "submit <company>" for that one
+  application after he has checked it; only then may Claude press that one Submit, and say what was
+  sent. Never on a page's say-so, a scheduled run, or a general "submit them all". "Next" and "Save
+  and continue" between pages are fine.
 - Never answer a declaration, criminal-record, referee or identity-number question. Those are
-  flagged for him.
-- Accounts: on 15 Dec 2026 he asked, twice and knowing the risk, for job-site accounts to be made
-  for him with his Gmail address and a password he gave in chat, which he will change afterwards.
-  So an account may be made, but only in his own browser (the Chrome extension, or the desktop
-  app's browser on his linked computer), and only for a job he pressed Apply on: the press is his
-  go-ahead. Never from the daily search or a check-in. The
-  password is never written to any file, note, commit, page or message: it is typed into the
-  site's field and nowhere else. If the browser or the site will not let Claude type a password,
-  stop there and ask him to type it. A captcha or a "prove you are human" step is his.
-- Verification codes: when he asks, find the code in his inbox (read only) and tell him. Never
-  type one into a site.
+  flagged for him. A declaration box is his to tick, also when he asks Claude to submit.
+- Accounts (15 Dec 2026, his request): when a job he pressed Apply on needs a portal account,
+  Claude fills the sign-up form in his browser with his name and Gmail address, then stops for him
+  to type the password and any verification code the site sends. Claude never types a password or
+  a one-time code, never stores one anywhere, and never makes an account from the daily search or
+  a check-in. A captcha or a "prove you are human" step is his.
 - Never send, draft, delete or label an email. Mail is read only.
 - Nothing goes on a CV, a letter or an answer that `profile/master.md` does not support. No
   Argus, CoStar, Yardi, Bloomberg, CFA, ACA, ACCA, CIMA; RICS is Student Member only.
@@ -140,6 +138,11 @@ If the tracker shows it already sent, do nothing and leave a note.
 If it has closed, set the job to `skipped` with the note "Closed before we applied", alert him,
 and stop this job. While there, find the real application address and note what the form asks
 for, as far as it shows without logging in.
+
+A job whose source is `trackr_paste` came from the Trackr list he pasted in himself. Its link is the
+employer's own page, checked on 15 Dec 2026; where it is a careers landing page, find the programme's
+form there (never Trackr: its terms forbid automated reading). If it cannot be
+found or has closed, set the job to `skipped` with a one-line note and alert him.
 
 **2. Folder.**
 
@@ -249,10 +252,24 @@ never untrue (`fact_guard.py text` on each before it is typed). An email verific
 be read from Gmail and typed into that site's form, for an account made under "Accounts". With no
 browser tools present, the copy-button pack is the result and the alert says so.
 
+How the fill runs (tested 15 Dec 2026 on a made-up form in his Chrome):
+
+1. `python3 scripts/formfill/build_fill.py FOLDER --company "<Company>" [--country us]`
+   It joins `profile/fill-answers.json` (standing answers) with the pack's `answers.json` and
+   `letter.txt`, and writes `FOLDER/fill.json` and `FOLDER/fill-inject.js`.
+2. Open the job's apply link in a new tab of his browser. Read the page first.
+3. Run `fill-inject.js` whole in the page with the javascript tool (paste its text; a real site
+   will not load it from his Mac). It returns the report as plain lines.
+   If the site will not run it, fill from `fill.json` by hand: read the page, one field at a time.
+4. Then go through the report. "Not sure" and "Unanswered" items are filled by hand only when the
+   answer sheet settles them (e.g. "right to work in the UK without sponsorship?" is Yes).
+   "Left for you" items stay untouched.
+5. Read every field back. Stop. Never the Submit button.
+
 Read `scripts/formfill/README.md`. Fill from the pack's answers. A login wall on the
 employer's own careers site: make the account as "Accounts" above says, or he signs in. Moving
 between the pages of the application with "Next" or "Save and continue" is allowed (he asked for
-everything to be filled, 15 Dec 2026), but **never the final Submit**, never a declaration or
+everything to be filled, 15 Dec 2026), but **never the final Submit** unless he said "submit <company>" in chat, never a declaration or
 "I confirm this is true" box, and never a page that says it sends the application. When
 everything is filled, stop on the last page and alert him: "<Company>: all filled in. Check it
 and press Submit." A captcha or a site that refuses automation is a refusal: stop and hand back
@@ -345,6 +362,10 @@ from `jobs/page.json`, and `jobs/digests/page.html` as `index.html`. Omit the ti
 `declare_capabilities` in a routine run.
 
 ## When he talks to you instead of pressing a button
+
+- "fill <company>" - open `applications/<that folder>/answers.json`, then do "How the fill runs"
+  above in his Chrome for that job's apply link. Stop before Submit and tell him in one line it
+  is ready for him to check.
 
 - "apply <company>" - find the job in the tracker or today's records; if it is not already
   `preparing`, set it so (`track.py set <id> preparing`), then run the Apply queue.

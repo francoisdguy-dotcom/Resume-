@@ -1,7 +1,8 @@
 {
   "artifact_slug": "3d23e013-d0b2-41b5-8745-19560a1b747e",
   "artifact_url": "https://claude.ai/artifact/8YtgLQq3HJVrB2q6wW8RYq",
-  "apply_trigger": "trig_01RpzpSSW2pjuRbVRRxq6nVU",
+  "apply_trigger": "trig_01NPVEfXTWYmaj7SCvq74Zoa",
   "mail": "on",
-  "lending_cv_approved": true
+  "lending_cv_approved": true,
+  "fill_trigger": ""
 }

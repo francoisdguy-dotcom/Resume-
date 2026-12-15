@@ -106,6 +106,19 @@ queries:
   - infrastructure investment analyst
   - corporate banking graduate
   - credit ratings analyst
+  # Wider finance, 15 Dec 2026: "it doesnt have to be exclusively real estate".
+  - investment banking analyst
+  - investment banking internship
+  - graduate analyst finance
+  - equity research analyst
+  - leveraged finance analyst
+  - debt capital markets analyst
+  - transaction services graduate
+  - corporate finance graduate
+  - fund analyst graduate
+  - economics graduate analyst
+  - summer analyst 2027
+  - off-cycle internship finance
 
 # Named employers on reachable boards. Reachability and terms for each are
 # recorded in references/sources.md with the date they were verified.
@@ -169,11 +182,11 @@ employer_names:
 
 limits:
   max_per_query: 100          # API page size ceiling
-  shortlist_size: 40          # how many reach his page from one day's search
+  shortlist_size: 90          # how many reach his page from one day's search
   # On employer boards, only titles matching this are read in full.
   employer_title_filter: "real estate|property|surveyor|valuation|analyst|graduate|intern|trainee|associate|credit|lending|underwrit|acquisition|asset manage|invest|research|capital markets|debt|mortgage|development|private equity|infrastructure|banking|rating|portfolio|fund|finance|M&A"
-  flagged_size: 25            # near misses listed; the rest are counted, not listed
-  min_score_for_shortlist: 5.0
+  flagged_size: 40            # near misses listed; the rest are counted, not listed
+  min_score_for_shortlist: 4.5
   request_delay_seconds: 1.5  # politeness; eFC's crawl-delay was 10, see sources.md
   max_description_chars: 20000
 
@@ -267,8 +280,8 @@ boards:
     order: newest
     country: United Kingdom
     weight: 0.95
-    max_detail_fetches: 40
-    time_budget_seconds: 240
+    max_detail_fetches: 120
+    time_budget_seconds: 600
     closed_pattern: "\\bExpired\\b\\s*Applications closed"
     closes_pattern: "Apply by:\\s*([0-9/]+)"
     starts_pattern: "Start date:\\s*([0-9/]+)"
@@ -280,7 +293,8 @@ boards:
                     development finance, investment analyst, investment graduate, investment intern, private equity,
                     asset management, capital markets, infrastructure, investment management, investment bank,
                     corporate bank, private bank, private credit, leveraged finance, credit rating, ratings, M&A,
-                    fund, portfolio, summer analyst, off-cycle]
+                    fund, portfolio, summer analyst, off-cycle, investment banking, corporate finance,
+                    equity research, transaction services, graduate analyst, finance graduate, economist]
     title_exclude: [quantity, building survey, engineer, software, apprentice, placement, solicitor, paralegal, " law",
                     compliance, intellectual property, sales development, fire survey, land survey, geomatics,
                     hong kong, singapore, insight, spring week]

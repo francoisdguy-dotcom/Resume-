@@ -287,17 +287,23 @@
         })
         .then(null, function () { return "queued"; });
     };
-    if (mcp && DATA.apply_trigger && typeof mcp.callTool === "function") {
+    // The connection may still be loading when he taps: wait for it rather than give up.
+    var ready = mcp ? Promise.resolve(mcp) : (S.mcpReady || Promise.resolve(null));
+    return ready.then(function (m) {
+      if (!(m && DATA.apply_trigger && typeof m.callTool === "function")) {
+        S.lastSignalError = m ? "no_trigger" : "mcp_unavailable";
+        return tryComments();
+      }
       return Promise.resolve()
-        .then(function () { return mcp.callTool(TRIGGER_SERVER, "fire_trigger", { trigger_id: DATA.apply_trigger, text: text }); })
-        .then(function () { return "fired"; }, function (err) {
+        .then(function () { return m.callTool(TRIGGER_SERVER, "fire_trigger", { trigger_id: DATA.apply_trigger, text: text }); })
+        .then(function () { S.lastSignalError = ""; return "fired"; }, function (err) {
           var code = err && err.code;
+          S.lastSignalError = String(code || (err && err.message) || "error").slice(0, 80);
           // These two mean the request may have gone through. Do not send it a second way.
           if (code === "server_unavailable" || code === "upstream_error") return "fired";
           return tryComments();
         });
-    }
-    return tryComments();
+    });
   }
 
   // When a card leaves the list the next one slides under his finger. A second
@@ -314,7 +320,7 @@
     setStatus(job, "preparing", { signal: "sending", requested_at: new Date().toISOString() }).then(function (ok) {
       if (!ok) return;
       signalClaude(job, cardEl).then(function (how) {
-        writeState(job, { signal: how });
+        writeState(job, { signal: how, signal_error: S.lastSignalError || "" });
         toast(how === "queued" ? "Saved. Claude starts at the next check." : "On it. You'll get an alert when it's ready.");
       });
     });
@@ -915,7 +921,7 @@
       if (db && typeof db.collection === "function") startDb(db);
       else { S.dbOff = true; setNote("Changes can't be saved in this view. Open the page in Claude to use the buttons."); renderAll(); }
     });
-    settle(use("mcp"), 75000).then(function (v) { S.caps.mcp = v; });
+    S.mcpReady = settle(use("mcp"), 75000).then(function (v) { S.caps.mcp = v; return v; });
     settle(use("comments"), 75000).then(function (v) { S.caps.comments = v; });
     settle(use("downloads"), 75000).then(function (v) { S.caps.downloads = v; renderAll(); });
     // Dates roll over at midnight; "Today" and "Tomorrow" must follow.

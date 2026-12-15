@@ -10,3 +10,6 @@ jobs/postings/*/_assessed.jsonl
 
 # The published page is built from the records; the build is not a record.
 jobs/digests/page.html
+jobs/filled.txt
+applications/*/fill-inject.js
+applications/*/fill.json

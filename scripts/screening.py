@@ -864,7 +864,7 @@ def assess(
     if result.finance_areas and not real_estate:
         # Real estate first, as he asked: a finance role ranks below an equally
         # good real estate one.
-        bonus -= 0.75
+        bonus -= 0.25  # 15 Dec 2026: he wants finance roles too, not only real estate
         result.notes.append(f"Finance, not real estate ({', '.join(result.finance_areas)})")
     if _matches(NO_SPONSORSHIP_TERMS, text):
         bonus += 0.5
