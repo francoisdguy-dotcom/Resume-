@@ -480,7 +480,43 @@ Excel.
 
 ## Open questions
 
-None blocking. The system may issue tailored CVs.
+**Blocking for `resume-research.tex`.** The research CV, added 15 December 2026, makes five claims
+this file does not support. Until they are resolved, that CV must not be sent and `/apply` must not
+tailor from it.
+
+**OQ-17 — Which phone number. `BLOCKING`.** `resume-research.tex` carries **+44 7795 915765**;
+Francois gave **+44 7886 191376** in conversation the same day. Both are on file, one is wrong, and
+an unreachable candidate is a wasted application.
+
+**OQ-18 — Development GDV: $50m or $38M. `BLOCKING`.** The research CV says "a 34-unit, c.$50m
+residential development". M8 states **GDV $38M**, price points $825k–$1.3M, and M8's own note calls
+$38M "the largest and most credible figure available anywhere in this file". c.$50m is roughly 32%
+higher with no supporting fact. Until confirmed, $38M stands.
+
+**OQ-19 — "2 live loan applications totalling $400k". `BLOCKING`.** M1 states ~1 deal per day with
+**ticket sizes $400k–$5M** — $400k is the bottom of the ticket range, not the sum of two deals. As
+written the line both contradicts M1 and dramatically understates the work. Note this cuts the
+opposite way to most CV errors: it is too modest, not too bold.
+
+**OQ-20 — Meridian job title. `BLOCKING`.** The research CV says "Credit & Underwriting Analyst" and
+drops "(Summer Placement)". `immutables.md` fixes the title as **Credit Risk Analyst (Summer
+Placement)**, and R-2 keeps the qualifier deliberately: without it, two four-month placements read
+as one continuous analyst role.
+
+**OQ-21 — "14 properties under management".** No fact in this file records a property count for TCI
+Rent. It also sits awkwardly beside `resume.tex`'s "largest long-term residential rental platform in
+TCI". Either could be true in a small market; neither is evidenced here.
+
+**OQ-22 — "RICS-accredited, IPF-recognised" (LSE MSc).** Plausible and probably correct, but not
+recorded anywhere in this file. Confirm from the LSE programme page before it ships.
+
+**OQ-10 — RESOLVED 15 December 2026, pending confirmation.** `resume-research.tex` states the
+headline finding: a structural tipping point at **4% annualised inflation**; below it UK REITs
+preserve real value, above it the monetary policy response neutralises the hedge — REITs as a
+regime-dependent monetary policy play rather than a linear inflation hedge. Also claims a
+**~40% drawdown** in the FTSE EPRA/NAREIT UK Index through the 2022 tightening cycle. This closes
+the INTERVIEW RISK gap **if accurate**, and it is now the single most interrogable line on either
+CV: any research interviewer will open with it.
 
 **OQ-3 — Pace figure scope and annualisation.** Does "roughly one deal per day" cover both stints?
 The implied 200–250 deals a year remains unconfirmed and unusable until it is.
