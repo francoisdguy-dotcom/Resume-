@@ -56,7 +56,7 @@ limits:
   max_per_query: 100          # API page size ceiling
   shortlist_size: 12          # how many reach the judgement pass
   flagged_size: 25            # near misses listed; the rest are counted, not listed
-  min_score_for_shortlist: 3.0
+  min_score_for_shortlist: 5.0
   request_delay_seconds: 1.5  # politeness; eFC's crawl-delay was 10, see sources.md
   max_description_chars: 20000
 

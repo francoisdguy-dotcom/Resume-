@@ -78,11 +78,34 @@ VERDICT_CASES = [
      "Clinical behaviour analysis in a paediatric setting. 3 years of experience.",
      1.0, "United States", "flagged"),
     ("Barista", "Make coffee. Friendly team.", 1.0, "United Kingdom", "flagged"),
+    # --- the cases a real run got wrong, kept as regressions -----------------
+    # This outranked every genuine posting in the first live digest. It is
+    # real-estate-adjacent SALES, so the sector gate legitimately passes: the body
+    # mentions property, lending, mortgages and underwriting. What promoted it was
+    # three coincidental substring matches plus no title weighting.
+    ("High-Ticket B2C Sales Closer. Inbound Leads Provided. 1st Year OTE $100K-150K",
+     "Speak with distressed homeowners about their property. Experience in real "
+     "estate lending, mortgage or underwriting is useful but traditional real "
+     "estate-agent experience is not automatically an advantage. Compensation: "
+     "base or recoverable draw plus performance-based commission. Inbound leads "
+     "provided, no cold-calling.",
+     1.0, "United States", "flagged"),
+    # Ranked second in that same digest, on "incident response" and T1 tech terms.
+    ("Information Security Manager - 12 month FTC",
+     "Lead information security for a property data business. Mortgage and "
+     "valuation platforms. ISO 27001, SIEM, incident response. Python and SQL "
+     "queries across the data estate.",
+     1.0, "United Kingdom", "flagged"),
+    # Title carries no role noun in his field, so body matches are coincidence.
+    ("Operations Coordinator",
+     "Support a real estate lending team. Credit files, underwriting packs, "
+     "drawdown schedules and covenant monitoring.",
+     1.0, "United Kingdom", "flagged"),
 ]
 
 for title, desc, geo, country, want in VERDICT_CASES:
     result = assess(title, desc, geo, country)
-    got = decide(result, 3.0)
+    got = decide(result, 5.0)
     check(f"verdict[{title[:38]}]", got, want)
     print(f"  {got:<10} score={result.score:<6} {title[:46]}")
 
@@ -203,6 +226,49 @@ check("html bullets",
 check("slugify", slugify("Credit Analyst, Development Finance!"),
       "credit-analyst-development-finance")
 print("  id / dir_name / location / dedup / html / slug: checked")
+
+
+# ------------------------------------------------- title gate and negatives
+section("Title gate and negative signals")
+
+from screening import title_relevance  # noqa: E402
+
+check("no role noun", title_relevance("High-Ticket B2C Sales Closer"), 0.0)
+check("one role noun", round(title_relevance("Credit Manager"), 1), 1.2)
+if title_relevance("Real Estate Lending Underwriter") <= title_relevance("Operations Coordinator"):
+    FAILURES.append("a title naming the actual role must outscore one that does not")
+
+sales = assess(
+    "High-Ticket Sales Closer OTE $150K",
+    "Real estate lending and mortgage underwriting exposure. Distressed homeowners. "
+    "Recoverable draw plus uncapped commission. Inbound leads.",
+    1.0, "United States",
+)
+underwriter = assess(
+    "Real Estate Lending Underwriter",
+    "Underwrite construction and development loans against LTV, LTC and DSCR. "
+    "Monitor drawdowns and covenant compliance.",
+    1.0, "United States",
+)
+print(f"  sales closer={sales.score}  real underwriter={underwriter.score}")
+if sales.score >= underwriter.score:
+    FAILURES.append(
+        "a commission sales role must NOT outrank a real underwriting role - "
+        "this is the exact inversion the first live digest produced"
+    )
+if sales.negative_score >= 0:
+    FAILURES.append("commission sales language should carry a negative score")
+
+# The tightened patterns must no longer fire on ordinary business prose.
+for phrase, signal in [
+    ("recoverable draw plus commission", "construction_development"),
+    ("speak with distressed homeowners", "enforcement_workout"),
+    ("not automatically an advantage", "technical_build"),
+]:
+    got = assess("Analyst", phrase).signals
+    if signal in got:
+        FAILURES.append(f"{signal!r} still fires on {phrase!r} - pattern too loose")
+print("  tightened patterns no longer fire on: draw / distressed homeowners / automatically")
 
 
 # -------------------------------------------------------------------- summary

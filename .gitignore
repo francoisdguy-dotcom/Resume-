@@ -4,3 +4,6 @@ jobs/.reed_key
 # Python bytecode
 __pycache__/
 *.pyc
+
+# Working corpus for offline scorer tuning, not a record.
+jobs/postings/*/_assessed.jsonl

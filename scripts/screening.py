@@ -42,60 +42,132 @@ SECTOR_SIGNALS: dict[str, tuple[float, list[str]]] = {
                               r"\bLTV\b", r"\bLTC\b", r"\bICR\b"]),
 }
 
+# Patterns must be unambiguous IN CONTEXT. A bare generic word matched anywhere in
+# a long description is how a sales job once outranked a real underwriting role:
+# "recoverable draw plus commission" matched a drawdown pattern, "distressed
+# homeowners" matched distressed debt, and "not automatically an advantage" matched
+# automation. Every pattern below is a multi-word phrase, a domain acronym, or a
+# word that does not occur in ordinary business prose.
+
 DIFFERENTIATOR_SIGNALS: dict[str, tuple[float, list[str], str]] = {
     # M2 + M4 + M5: construction/development is a distinct discipline, and the
     # fact bank is explicit that it should lead for these postings.
     "construction_development": (
         2.5,
-        [r"construction (lend|financ|loan|monitor|risk)", r"development (financ|lend|loan|exit)",
+        [r"construction (lend|financ|loan|monitor|risk|debt)",
+         r"development (financ|lend|loan|exit|appraisal)",
          r"\bGDV\b", r"residential development", r"build[- ]to[- ]rent", r"\bBTR\b",
-         r"development appraisal", r"\bdraw(down)?s?\b", r"cost overrun", r"\bJCT\b"],
+         r"\bdrawdown", r"loan draws?\b", r"cost overrun", r"\bJCT\b",
+         r"bridging (loan|financ)", r"\bmezzanine\b"],
         "M2/M4/M5 - construction and development lending, stress testing, site monitoring",
     ),
     # M7: the single most differentiating fact in the file.
     "enforcement_workout": (
         2.5,
-        [r"\benforcement\b", r"power of sale", r"\bworkout", r"distressed",
-         r"special situation", r"\brecover(y|ies)\b", r"non[- ]performing",
-         r"\bNPL\b", r"restructur", r"\bdefault(ed|s)?\b", r"receivership"],
+        [r"power of sale", r"\bworkouts?\b",
+         r"distressed (debt|credit|asset|real estate|propert|loan)",
+         r"special situations?\b", r"non[- ]performing", r"\bNPLs?\b",
+         r"(loan|debt|balance sheet) restructur", r"\breceivership\b",
+         r"loan (default|enforcement|recovery)",
+         r"(default|enforcement) (proceeding|process|action)", r"\bforeclosure\b"],
         "M7 - loan default taken through court to power of sale, and onward disposal",
     ),
     # M6: post-close asset management, which most graduate candidates lack entirely.
     "asset_management": (
         1.5,
-        [r"asset management", r"loan monitoring", r"portfolio monitoring",
-         r"\bcovenant", r"borrower relation", r"\bsurveillance\b"],
+        [r"loan (monitoring|servicing|administration)", r"portfolio monitoring",
+         r"covenant (monitor|compliance|test|breach)", r"borrower relation",
+         r"credit surveillance",
+         r"asset management.{0,30}(real estate|propert|credit|debt|loan)"],
         "M6 - live construction loan intervention and phased completion advice",
     ),
     # A3: the dissertation's named methods are the strongest quant evidence.
     "quantitative_research": (
         1.5,
-        [r"econometric", r"\bSVAR\b", r"\bGARCH\b", r"regression", r"\bStata\b",
-         r"time series", r"quantitative research", r"\bWRDS\b"],
+        [r"econometric", r"\bSVAR\b", r"\bGARCH\b", r"\bStata\b",
+         r"(time[- ]series|panel|threshold|regression) (analys|model|method)",
+         r"quantitative research", r"\bWRDS\b"],
         "A3 - dissertation (78%): SVAR, DCC-MGARCH, threshold regression in Stata and Python",
     ),
     # T1: a finance candidate who shipped production software is unusual.
     "technical_build": (
         1.2,
-        [r"\bPython\b", r"\bSQL\b", r"proptech", r"\bfintech\b", r"automat",
-         r"\bNext\.js\b", r"\bSupabase\b", r"data pipeline", r"dashboard"],
+        [r"\bproptech\b", r"\bNext\.js\b", r"\bSupabase\b", r"data pipeline",
+         r"\bPython\b.{0,40}(model|analys|data|financ)",
+         r"(model|analys|data|financ).{0,40}\bPython\b",
+         r"\bSQL\b.{0,40}(quer|data|report)"],
         "T1 - built and shipped a production Next.js/Supabase rental platform",
     ),
     # C3: named, regime-specific regulatory experience.
     "compliance_aml": (
         1.2,
         [r"\bAML\b", r"\bKYC\b", r"source of funds", r"financial crime",
-         r"\bCDD\b", r"onboarding", r"\bsanctions\b"],
+         r"customer due diligence", r"\bCDD\b", r"sanctions screening"],
         "C3 - AML/KYC and source-of-funds verification under the TCI AML/CFT regime",
     ),
     # C1/C2/C4: trust and private client work.
     "private_client": (
         1.0,
-        [r"\btrust(s|ee)\b", r"private client", r"fiduciar", r"holding compan",
-         r"\bfamily office\b", r"\bViewpoint\b"],
+        [r"\btrustees?\b", r"private client", r"fiduciar", r"holding compan",
+         r"\bfamily office\b", r"\bViewpoint\b", r"trust administration"],
         "C1/C2/C4 - trust and holding company administration, Viewpoint certified",
     ),
 }
+
+# --------------------------------------------------------------------------
+# Negative signals - roles that read as adjacent but are a different job
+# --------------------------------------------------------------------------
+# Real-estate-adjacent SALES is the main offender. It legitimately mentions
+# property, lending, mortgages and underwriting, so the sector gate passes and the
+# posting looks plausible. It is not a credit job.
+
+NEGATIVE_SIGNALS: dict[str, tuple[float, list[str]]] = {
+    "commission_sales": (
+        -6.0,
+        [r"\bOTE\b", r"on[- ]target earnings", r"\bcommission[- ]only\b",
+         r"uncapped commission", r"\bcold[- ]call", r"door[- ]knock",
+         r"\bclosers?\b", r"\bsales (closer|rep|agent|executive)\b",
+         r"\bSDR\b", r"inbound leads", r"\bquota\b", r"high[- ]ticket"],
+    ),
+    "infosec_it": (
+        -5.0,
+        [r"information security", r"\bcyber ?security\b", r"\bSOC 2\b",
+         r"penetration test", r"\bISO 27001\b", r"\bSIEM\b", r"incident response"],
+    ),
+    "clinical": (
+        -6.0,
+        [r"\bRN\b", r"\bLPN\b", r"\bBCBA\b", r"\bclinical\b", r"\bpatients?\b",
+         r"\bnursing\b", r"\btherap(y|ist)\b", r"\bpharmac"],
+    ),
+    "legal_practice": (
+        -4.0,
+        [r"\battorney\b", r"\bparalegal\b", r"bar admission",
+         r"\blaw (firm|school)\b", r"litigation associate"],
+    ),
+    "unrelated_trade": (
+        -5.0,
+        [r"\bbarista\b", r"\bdrivers?\b", r"\bwarehouse\b", r"retail associate",
+         r"customer service representative", r"\bcaregiver\b",
+         r"survey(s)? (for|and) (cash|money)", r"mystery shop"],
+    ),
+}
+
+# --------------------------------------------------------------------------
+# Title relevance - a role IS what its title says
+# --------------------------------------------------------------------------
+# Body text is context; the title is the claim. Weighting them equally let a
+# description full of coincidental matches outrank "Real Estate Lending
+# Underwriter". A posting whose title carries no relevant role noun does not
+# shortlist, however much its body happens to match.
+
+TITLE_ROLE_TERMS = [
+    r"\banalyst\b", r"\bunderwrit", r"\bcredit\b", r"\bassociate\b",
+    r"\bintern(ship)?\b", r"\bgraduate\b", r"\btrainee\b", r"\bplacement\b",
+    r"\bsurveyor\b", r"\binvestment\b", r"\basset manage", r"\bportfolio\b",
+    r"\bfinance\b", r"\blending\b", r"\bdebt\b", r"\breal estate\b",
+    r"\bpropert(y|ies)\b", r"\brisk\b", r"\bbanking\b", r"\btreasury\b",
+    r"\bvaluation\b", r"\bacquisitions?\b", r"\boriginations?\b", r"\bmortgage",
+]
 
 # --------------------------------------------------------------------------
 # Early-career fit
@@ -107,7 +179,7 @@ DIFFERENTIATOR_SIGNALS: dict[str, tuple[float, list[str], str]] = {
 GRADUATE_TERMS = [
     r"\bgraduate\b", r"\bgrad scheme\b", r"\bgraduate programme\b", r"\banalyst programme\b",
     r"\bentry[- ]level\b", r"\bjunior\b", r"\btrainee\b", r"\bearly careers?\b",
-    r"\bcampus\b", r"\bschool leaver\b", r"\bfirst[- ]year\b",
+    r"\bcampus\b", r"\bschool leaver\b",
 ]
 INTERNSHIP_TERMS = [
     r"\bintern(ship)?\b", r"\boff[- ]cycle\b", r"\bplacement\b", r"\bsummer analyst\b",
@@ -179,6 +251,8 @@ class Assessment:
     sector_score: float = 0.0
     differentiator_score: float = 0.0
     early_career_score: float = 0.0
+    title_score: float = 0.0
+    negative_score: float = 0.0
     geo_weight: float = 1.0
     signals: list[str] = field(default_factory=list)
     evidence: list[str] = field(default_factory=list)
@@ -194,6 +268,20 @@ def _matches(patterns: list[str], text: str) -> bool:
 
 def _count_matches(patterns: list[str], text: str) -> int:
     return sum(1 for p in patterns if re.search(p, text, re.I))
+
+
+def title_relevance(title: str) -> float:
+    """How strongly the title names a role in his field.
+
+    0.0 means the title carries no relevant role noun at all, which blocks
+    shortlisting outright - a body full of coincidental matches must not promote
+    a job that is not, by its own name, in his field.
+    """
+    low = (title or "").lower()
+    hits = sum(1 for p in TITLE_ROLE_TERMS if re.search(p, low))
+    if hits == 0:
+        return 0.0
+    return min(2.0, 0.8 + 0.4 * hits)
 
 
 def classify_target(title: str, text: str) -> str:
@@ -235,6 +323,21 @@ def assess(
         if _matches(patterns, text):
             result.sector_score += weight
             result.signals.append(name)
+
+    # --- title relevance --------------------------------------------------
+    # The title is the role's own claim about itself, so it is scored separately
+    # and gates the shortlist. See title_relevance().
+    result.title_score = title_relevance(title)
+    if result.title_score == 0.0:
+        result.notes.append(
+            "Title names no role in his field - body matches alone did not promote it"
+        )
+
+    # --- negative signals ---------------------------------------------------
+    for name, (penalty, patterns) in NEGATIVE_SIGNALS.items():
+        if _matches(patterns, text):
+            result.negative_score += penalty
+            result.signals.append(f"-{name}")
 
     # --- differentiators --------------------------------------------------
     for name, (weight, patterns, evidence) in DIFFERENTIATOR_SIGNALS.items():
@@ -289,6 +392,8 @@ def assess(
         result.sector_score
         + result.differentiator_score
         + result.early_career_score
+        + result.title_score
+        + result.negative_score
         + bonus
     )
     result.score = round(max(0.0, raw) * geo_weight, 2)
@@ -300,6 +405,13 @@ def decide(assessment: Assessment, min_score: float) -> str:
     if assessment.blockers:
         return "flagged"
     if assessment.sector_score <= 0:
+        return "flagged"
+    # A role is what its title says. Without a relevant role noun in the title,
+    # body matches are coincidence rather than evidence.
+    if assessment.title_score <= 0:
+        return "flagged"
+    # A negative signal that outweighs the positives is a different job.
+    if assessment.negative_score <= -4.0:
         return "flagged"
     if assessment.score < min_score:
         return "flagged"

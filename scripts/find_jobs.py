@@ -336,6 +336,24 @@ def run(config: dict, sources: set[str], args) -> int:
     # survives the posting being pulled before Francois gets to it.
     run_dir = POSTINGS_DIR / today
     run_dir.mkdir(parents=True, exist_ok=True)
+
+    # Everything assessed, not just the shortlist. Tuning the scorer means
+    # re-scoring the same corpus, and re-fetching it each time would be slow and
+    # discourteous to the sources. Gitignored - it is a working file, not a record.
+    with (run_dir / "_assessed.jsonl").open("w", encoding="utf-8") as handle:
+        for posting, assessment, verdict in scored:
+            handle.write(
+                json.dumps(
+                    {
+                        **posting.to_dict(),
+                        "_score": assessment.score,
+                        "_verdict": verdict,
+                        "_signals": assessment.signals,
+                    },
+                    ensure_ascii=False,
+                )
+                + "\n"
+            )
     for posting, assessment, _ in shortlist:
         payload = posting.to_dict()
         payload["assessment"] = {
@@ -462,6 +480,53 @@ def render_digest(day, shortlist, near_misses, irrelevant, warnings, sources, mi
 # Stub writer - the handoff into tailor-cv
 # --------------------------------------------------------------------------
 
+def rescore(day: str, min_score: float, limit: int) -> int:
+    """Re-score a saved corpus offline. For tuning the scorer, not for production.
+
+    Scoring is the part that needs iteration, and iterating it against the live
+    sources would mean thousands of requests per attempt. This replays a stored
+    run instead.
+    """
+    path = POSTINGS_DIR / day / "_assessed.jsonl"
+    if not path.is_file():
+        print(f"No saved corpus at {path}", file=sys.stderr)
+        return 1
+
+    rows = []
+    with path.open(encoding="utf-8") as handle:
+        for line in handle:
+            line = line.strip()
+            if not line:
+                continue
+            record = json.loads(line)
+            posting = Posting(
+                **{k: v for k, v in record.items() if k in Posting.__dataclass_fields__}
+            )
+            assessment = assess(
+                posting.title,
+                posting.description,
+                geo_weight=float(posting.extra.get("geo_weight", 1.0)),
+                country=posting.country,
+            )
+            rows.append((posting, assessment, decide(assessment, min_score)))
+
+    rows.sort(key=lambda r: r[1].score, reverse=True)
+    shortlist = [r for r in rows if r[2] == "shortlist"]
+    near = [r for r in rows if r[2] == "flagged" and r[1].sector_score > 0]
+    out = sum(1 for r in rows if r[2] == "flagged" and r[1].sector_score <= 0)
+
+    print(f"Corpus: {len(rows)}   Shortlist: {len(shortlist)}   "
+          f"Near misses: {len(near)}   Outside field: {out}\n")
+    print(f"{'score':>6}  {'target':<24} title / employer")
+    print("-" * 100)
+    for posting, assessment, _ in shortlist[:limit]:
+        print(f"{assessment.score:>6.2f}  {assessment.target:<24} "
+              f"{posting.title[:48]:50} {posting.company[:24]}")
+        if assessment.signals:
+            print(f"{'':>6}  {'':<24} signals: {', '.join(assessment.signals)}")
+    return 0
+
+
 def write_stub(posting_id: str) -> int:
     """Materialise applications/<company>-<role>/jd.md from a stored record."""
     matches = sorted(POSTINGS_DIR.glob("*/*.json"))
@@ -523,12 +588,18 @@ def main() -> int:
     parser.add_argument("--min-score", type=float, default=0.0, help="threshold override")
     parser.add_argument("--include-seen", action="store_true",
                         help="do not skip postings already in seen.jsonl")
+    parser.add_argument("--rescore", metavar="DATE",
+                        help="re-score a saved corpus offline (jobs/postings/<DATE>/"
+                             "_assessed.jsonl) and print the ranking; writes nothing")
     parser.add_argument("--stub", metavar="ID",
                         help="write applications/<company>-<role>/jd.md for a stored posting")
     args = parser.parse_args()
 
     if args.stub:
         return write_stub(args.stub)
+
+    if args.rescore:
+        return rescore(args.rescore, float(args.min_score or 3.0), int(args.limit or 15))
 
     config = load_config()
     if args.sources:
