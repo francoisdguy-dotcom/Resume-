@@ -801,7 +801,8 @@ _ACCOUNT = re.compile(
 
 _SENT_END = re.compile(r"[.!?](?=\s)|\n")
 _BENIGN_IF = re.compile(
-    r"\bif\s+(?:you\s+(?:have|need|require|would\s+like|wish|want)\s+(?:any|to|further|more|a|an|us)|"
+    r"\bif\s+(?:you\s+(?:have|need|require)\s+(?:any|further|more)|"
+    r"you\s+(?:would\s+like|wish|want)\s+(?:to\s+(?:discuss|know|speak|talk|ask|chat)|any|further|more)|"
     r"there\s+is\s+anything|that\s+(?:works|suits|is)|this\s+(?:works|suits|is)|convenient|possible|so)\b"
     r"[^,.;!?\n]{0,60}", re.I)
 _COND = re.compile(
@@ -863,7 +864,7 @@ def _scan(patterns: Iterable[re.Pattern], text: str, *, neg: bool = True, extra:
                 continue
             if neg:
                 clause = _CLAUSE.split(pre)[-1]
-                if _NEG.search(clause) or _NEG.search(pre[-25:]):
+                if _NEG.search(clause) or _NEG.search(pre[-25:]) or _NEG.search(m.group(0)):
                     negated += 1
                     continue
             live.append((m.start(), m.end()))
@@ -1005,6 +1006,7 @@ _ONDEMAND = _rx(
     r"record\w*|deadline|within\s+\d+|to\s+complete|be\s+completed|expires?)\b",
     r"\bvideo\s+(?:assessment|questionnaire)\b", r"\brecord\s+your\s+(?:answers|responses|video)\b",
 )
+_VIDEO_INTERVIEW = re.compile(r"\bvideo\s+interview\b", re.I)
 _TEST_DO = _rx(
     r"\b(?:complete|completing|take|taking|sit|sitting|undertake|finish|start|begin|access|attempt)\s+"
     r"(?:the\s+|an?\s+|our\s+|your\s+|this\s+|these\s+|two\s+|three\s+|both\s+|some\s+|\d+\s+)?(?:following\s+)?"
@@ -1042,6 +1044,7 @@ _INTERVIEW_DIRECT = _rx(
     r"(?:scheduled|confirmed|booked|arranged|set|held|conducted|taking\s+place|on|at|via|by|over|with)\b",
     r"\binterview\s+(?:confirmation|invitation|invite|booking|arrangements?|details\s+(?:are|below|as\s+follows))\b",
     r"\bconfirm\w*\s+(?:of\s+)?your\s+(?:\w+[\s-]+){0,2}?interview\b", r"\binvitation\s+to\s+interview\b",
+    r"\byour\s+(?:\w+[\s-]+){0,2}?interview\s+(?:on|at|tomorrow|today|this|next)\b",
     r"\bdetails\s+(?:of|for)\s+your\s+(?:\w+[\s-]+){0,2}?interview\b",
     r"\b(?:schedule|book|arrange|set\s+up|organi[sz]e)\s+(?:an?|your|the)\s+(?:\w+[\s-]+){0,3}?"
     r"(?:interview|phone\s+screen|screening\s+call|call|chat|conversation|slot|time\s+to\s+(?:speak|talk|chat|meet))\b",
@@ -1054,6 +1057,7 @@ _INTERVIEW_DIRECT = _rx(
     r"\boffer\s+you\s+(?:an?\s+|the\s+)(?:\w+[\s-]+){0,3}?(?:interview|place\s+(?:at|on)\s+(?:our\s+|the\s+|an?\s+)?"
     r"assessment\s+(?:centre|center|day))\b",
 )
+_HARD_STAGE = re.compile(r"interview|assessment|phone\s+screen|screening", re.I)
 _INTERVIEW_TOPIC = _rx(
     r"\b(?:phone|telephone|video|teams|zoom|face[- ]to[- ]face|in[- ]person|first[- ]round|second[- ]round|"
     r"final[- ]round|first|second|final|initial|panel|technical|competency|virtual|1st|2nd)\s+"
@@ -1146,6 +1150,7 @@ class _Sig:
     viewed: bool = False
     past_stage: bool = False
     they_will: bool = False
+    call_only: bool = False
     centre: bool = False
     phone: bool = False
     video: bool = False
@@ -1184,17 +1189,23 @@ def _signals(text: str, platform: bool = False) -> _Sig:
     sig.they_will = bool(_THEY_WILL.search(text))
 
     ondemand, _ = _scan(_ONDEMAND, work)
+    if ondemand or platform:
+        ondemand = ondemand + [(m.start(), m.end()) for m in _VIDEO_INTERVIEW.finditer(work)]
     sig.ondemand = bool(ondemand)
     work_i = _blank(work, ondemand)
 
     direct_i, denied = _scan(_INTERVIEW_DIRECT, work_i, generic=True)
     if denied:
         sig.soft_no += 1
+    # "Book a call with our consultants" is an invitation only in a personal mail.
+    sig.call_only = bool(direct_i) and not any(_HARD_STAGE.search(work_i[s:e]) for s, e in direct_i)
     centre, _ = _scan(_CENTRE, work_i)
     topics, _ = _scan(_INTERVIEW_TOPIC, work_i, generic=True)
     topics = topics + centre
     sig.centre = bool(centre)
-    sig.interview = bool(direct_i) or (bool(topics) and _near(work_i, topics, _EV_INTERVIEW))
+    evidenced = bool(topics) and _near(work_i, topics, _EV_INTERVIEW)
+    sig.interview = bool(direct_i) or evidenced
+    sig.call_only = sig.call_only and not evidenced
     sig.weak_interview = not sig.interview and (bool(topics) or bool(_GOOD_NEWS.search(work_i)))
     sig.phone = bool(_PHONE.search(work_i))
     sig.video = bool(_VIDEO.search(work_i))
@@ -1244,6 +1255,7 @@ def _judge(text: str, subject: str, rd: _Read) -> _Verdict:
     sig = _signals(text, platform=_test_platform(rd.host))
     v = _Verdict(sig=sig)
     strong = sig.reject or sig.offer or sig.interview or sig.test
+    personal = sig.reject or sig.offer or sig.test or (sig.interview and not sig.call_only)
 
     alert_phrases = sum(1 for p in _ALERT_BODY if p.search(text))
     listings = len(_ALERT_LISTING.findall(text[:MAX_TEXT]))
@@ -1256,7 +1268,7 @@ def _judge(text: str, subject: str, rd: _Read) -> _Verdict:
         else:
             v.kind, v.confidence, v.flags = "unrelated", "high", {"alert"}
         return v
-    if not strong:
+    if not personal:
         if _ACCOUNT.search(text) and not sig.ack:
             v.kind, v.confidence, v.flags = "unrelated", "high", {"account"}
             return v
@@ -1409,6 +1421,11 @@ _REQUEST = re.compile(
     r"\bplease\b|\bkindly\b|\byou\s+(?:must|need\s+to|should|will\s+need\s+to|are\s+required\s+to|have\s+to)\b|"
     r"\b(?:reply|respond|confirm|return|complete|send|submit|let\s+(?:me|us)\s+know|sign|accept)\b", re.I)
 
+_ASIDE = re.compile(
+    r"\b(?:closed|closure|holidays?|out\s+of\s+(?:the\s+)?office|annual\s+leave|on\s+leave|away|back\s+(?:on|in)|"
+    r"returns?|start(?:ing)?\s+date|closing\s+date|advert|applications?\s+(?:close|open|reopen)|posted|published|"
+    r"applied|joined|founded|programme\s+(?:starts|begins)|intake|reopens?)\b", re.I)
+_TEST_WORD = re.compile(r"\b(?:tests?|assessments?|sitting|exam|session)\b", re.I)
 _ISO_DATE = re.compile(r"(?<![\d-])(20\d\d)-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])(?:[T ]([01]\d|2[0-3]):([0-5]\d))?(?![\d-])")
 _DMY = re.compile(
     r"\b(?:(?P<wd>" + _WD + r")\b\.?,?\s+)?(?:the\s+)?(?P<d>\d{1,2})(?P<ord>st|nd|rd|th)?(?:\s+of)?\s+"
@@ -1552,6 +1569,8 @@ def _candidate(text: str, start: int, end: int, received: datetime, day: date | 
         "past": past,
         "theirs": _is_theirs(pre),
         "request": bool(_REQUEST.search(pre + " " + post)),
+        "aside": bool(_ASIDE.search(pre + " " + post)),
+        "near_test": bool(_TEST_WORD.search(pre + " " + post)),
         "pos": start,
     }
 
@@ -1624,9 +1643,6 @@ def _find_dates(text: str, received: datetime, uk: bool) -> list[dict]:
             lead = text[max(0, m.start() - 12):m.start()]
             if not _MAY_CUE.search(lead) or _MAY_VERB.match(text, m.end()):
                 return
-        if mon in ("mar", "sat", "sun", "dec", "jan") and m.group(0)[:1].islower() and wd is None and not year \
-                and not _MAY_CUE.search(text[max(0, m.start() - 12):m.start()]) and mon == "mar":
-            return
         state, days = _named_day(day, month, year, wd, received)
         if state == "none" or not claim(m.start(), m.end()):
             return
@@ -1756,7 +1772,7 @@ def _find_dates(text: str, received: datetime, uk: bool) -> list[dict]:
         if _WD_RANGE_AFTER.match(text, m.end()) or _WD_RANGE_BEFORE.search(text[max(0, m.start() - 16):m.start()]):
             continue    # "Monday to Friday" is office hours
         probe = _candidate(text, m.start(), m.end(), received, today)
-        if len(word) <= 5 and word not in ("monday", "friday") and not mod:
+        if len(word) <= 5 and not mod:
             continue    # a bare "wed" or "thu" is too easily something else
         if not mod and not probe["has_time"] and not _WD_LABEL_BEFORE.search(text[max(0, m.start() - 10):m.start()]):
             continue
@@ -1801,7 +1817,7 @@ def extract_when(msg: Message, received: datetime) -> list[dict]:
     """Every date, time and deadline the newest part of the mail states.
 
     Each candidate is a dict: when (ISO date or date-time, "" if ambiguous),
-    has_time, deadline, tz, time, ambiguous, readings, past, theirs, request.
+    has_time, deadline, tz, time, ambiguous, readings, past, theirs, request, aside.
     Relative dates resolve against `received`. Nothing is converted between
     time zones; the label is carried so a person can check it.
     """
@@ -1809,3 +1825,518 @@ def extract_when(msg: Message, received: datetime) -> list[dict]:
         return []
     rd = _read(_tidy(msg))
     return _find_dates(rd.text, received, _clearly_uk(rd, rd.text))
+
+
+# ------------------------------------------------------------ what he is shown
+
+_UNSAFE = re.compile(r"[<>`\x00-\x1f\x7f-\x9f​-‏‪-‮⁠-⁩﻿]")
+
+
+def _safe(text: str, cap: int = LIMIT) -> str:
+    """Plain text, one line, no markup, bounded."""
+    text = _UNSAFE.sub(" ", str(text or ""))
+    text = " ".join(text.split())
+    if len(text) > cap:
+        text = text[:cap - 3].rstrip() + "..."
+    return text
+
+
+def _human(when: str) -> str:
+    """2026-12-18T14:00 -> "Fri 18 Dec 14:00"."""
+    try:
+        if len(when) == 10:
+            d = date.fromisoformat(when)
+            return f"{d.strftime('%a')} {d.day} {d.strftime('%b')}"
+        dt = datetime.fromisoformat(when)
+        return f"{dt.strftime('%a')} {dt.day} {dt.strftime('%b')} {dt.strftime('%H:%M')}"
+    except (ValueError, TypeError):
+        return ""
+
+
+def _short_day(when: str) -> str:
+    """2026-12-18 -> "18 Dec"."""
+    try:
+        d = date.fromisoformat(when[:10])
+        return f"{d.day} {d.strftime('%b')}"
+    except (ValueError, TypeError):
+        return ""
+
+
+def _either(readings: list[str]) -> str:
+    days = [_human(r) for r in readings[:2] if _human(r)]
+    return " or ".join(days)
+
+
+_KIND_LABEL = {
+    "acknowledged": "a reply to an application",
+    "test": "a test invite",
+    "interview": "an interview invite",
+    "offer": "an offer",
+    "rejected": "a rejection",
+    "info": "a mail about an application",
+}
+
+
+def _plan(kind: str, v: _Verdict, cands: list[dict]) -> tuple[dict | None, str, bool, str]:
+    """(event, action needed, needs a look, a note on the date) for a confident finding."""
+    usable = [c for c in cands if not c["past"] and not c["theirs"]]
+    unsure = [c for c in usable if c["ambiguous"]]
+    fixed = [c for c in usable if not c["ambiguous"] and not c["deadline"] and not c["aside"]]
+    due = sorted((c for c in usable if not c["ambiguous"] and c["deadline"]), key=lambda c: c["when"])
+    sig = v.sig
+
+    def zone_note(c: dict) -> tuple[str, bool]:
+        bits = []
+        look = False
+        if c["has_time"] and c["tz"]:
+            if c["tz_home"]:
+                bits.append(f"{c['time']} {c['tz']}")
+            else:
+                bits.append(f"{c['time']} {c['tz']} - check the time zone")
+                look = True
+        if c["has_time"] and c["guessed_time"]:
+            bits.append("time not fully stated, check the mail")
+            look = True
+        return " - ".join(bits), look
+
+    if kind == "interview":
+        what = ("Assessment centre" if sig.centre else "Phone interview" if sig.phone
+                else "Video interview" if sig.video else "Interview")
+        unsure_fixed = [c for c in unsure if not c["deadline"] and not c["aside"]]
+        days = sorted({c["when"][:10] for c in fixed})
+        timed = sorted((c for c in fixed if c["has_time"]), key=lambda c: c["when"])
+        reply_by = f"Confirm by {_short_day(due[0]['when'])}" if due else ""
+        if unsure_fixed and not timed:
+            return None, "Check the date in the mail", True, f"date could be {_either(unsure_fixed[0]['readings'])}"
+        if len(days) == 1 and not unsure_fixed and (timed or not sig.book_slot):
+            pick = timed[0] if timed else fixed[0]
+            note, look = zone_note(pick)
+            detail = [what]
+            if note:
+                detail.append(note)
+            if not pick["has_time"]:
+                detail.append("no time given")
+            action = reply_by
+            if sig.availability:
+                detail.append("proposed, reply to confirm")
+                action = "Reply to confirm the time"
+            event = {"kind": "interview", "when": pick["when"], "detail": _safe(" - ".join(detail))}
+            return event, action, look, ""
+        if sig.book_slot:
+            event = None
+            if due:
+                event = {"kind": "deadline", "when": due[0]["when"], "detail": "Book the interview slot by then"}
+            return event, "Book a slot", False, ""
+        if len(days) > 1 or unsure_fixed:
+            return None, "Reply with the time that suits" if sig.availability else "Check the dates in the mail", \
+                True, "several dates in the mail"
+        if sig.availability:
+            return None, "Reply with your availability", False, ""
+        event = None
+        if due and due[0]["request"]:
+            event = {"kind": "deadline", "when": due[0]["when"], "detail": "Reply by then"}
+        return event, "Check the mail for the time", True, "no time found"
+
+    if kind == "test":
+        if due:
+            pick = due[0]
+            note, look = zone_note(pick)
+            detail = "Do it by then" + (f" - {note}" if note else "")
+            event = {"kind": "test", "when": pick["when"], "detail": _safe(detail)}
+            return event, f"Do the test by {_short_day(pick['when'])}", look, ""
+        unsure_due = [c for c in unsure if c["deadline"]] or unsure
+        if unsure_due:
+            return None, "Do the test - check the deadline", True, f"date could be {_either(unsure_due[0]['readings'])}"
+        timed = sorted((c for c in fixed if c["has_time"] and c["near_test"]), key=lambda c: c["when"])
+        if len({c["when"] for c in timed}) == 1:
+            note, look = zone_note(timed[0])
+            detail = "Test at a set time" + (f" - {note}" if note else "")
+            return {"kind": "test", "when": timed[0]["when"], "detail": _safe(detail)}, "", look, ""
+        if sig.book_slot:
+            return None, "Book a slot", False, ""
+        return None, "Do the test", False, ""
+
+    if kind == "offer":
+        if due:
+            event = {"kind": "deadline", "when": due[0]["when"], "detail": "Reply to the offer by then"}
+            return event, f"Reply to the offer by {_short_day(due[0]['when'])}", True, ""
+        return None, "Read the offer and reply", True, ""
+
+    if kind == "acknowledged":
+        asked = [c for c in due if c["request"]]
+        if asked:
+            event = {"kind": "deadline", "when": asked[0]["when"], "detail": "Reply by then"}
+            return event, f"Reply by {_short_day(asked[0]['when'])}", False, ""
+    return None, "", False, ""
+
+
+def _finding(msg: Message, entry_id: str | None, kind: str, new_status: str | None, event: dict | None,
+             confidence: str, needs_look: bool, reason: str, action: str = "") -> Finding:
+    return Finding(message_id=msg.id, entry_id=entry_id, kind=kind, new_status=new_status, event=event,
+                   confidence=confidence, needs_look=bool(needs_look), reason=_safe(reason),
+                   action_needed=_safe(action))
+
+
+_LOW_NOTE = {
+    "mixed": "mixed signals in one mail - read it yourself",
+    "conflict": "looks partly like a mailing, partly personal - read it yourself",
+    "reschedule": "an interview or call is being moved - read the mail and fix the date",
+    "cancelled": "an interview or test may have been cancelled - read the mail",
+    "incomplete": "they say the application is not finished",
+    "withdrawn": "they say the application was withdrawn",
+    "soft_no": "may be bad news, but not said outright - read the mail",
+    "unclear": "could not tell what this mail means - read it",
+    "weak": "mentions this, but not as a clear invitation - read the mail",
+    "secondhand": "a reply or forwarded mail - read it yourself",
+    "truncated": "very long mail, only the start was read - read it yourself",
+}
+
+
+def _assess_one(msg: Message, ents: dict[str, Any], keys: dict[str, _Key], status: dict[str, str],
+                me: set[str]) -> Finding:
+    rd = _read(msg)
+    if rd.addr and rd.addr in me:
+        return _finding(msg, None, "unrelated", None, None, "high", False, "Your own mail - ignored.")
+    v = _classify(rd)
+    if v.kind == "unrelated":
+        return _finding(msg, None, "unrelated", None, None, "high", False, "Newsletter, alert or account mail - ignored.")
+
+    m = _match(rd, ents, keys)
+    sender = _safe(_registrable(rd.host)[0] or "an unknown sender", 40)
+    flag = next((f for f in ("mixed", "conflict", "reschedule", "cancelled", "incomplete", "withdrawn",
+                             "soft_no", "truncated", "secondhand", "weak", "unclear") if f in v.flags), "")
+    label = _KIND_LABEL.get(v.kind, "a mail")
+    maybe = "possibly " if v.confidence == "low" and v.kind in MAIL_KINDS else ""
+
+    if m.strength == "ambiguous":
+        return _finding(msg, None, v.kind, None, None, "low", "quiet" not in v.flags,
+                        _cap(f"{maybe}{label}, but two applications fit: {m.how[11:]}."),
+                        "Check which application this is")
+
+    if m.entry_id is None:
+        if v.kind in MAIL_KINDS:
+            return _finding(msg, None, v.kind, None, None, "low", True,
+                            _cap(f"{maybe}{label} from {sender}, but no application matches it."),
+                            "Check which application this is")
+        if v.flags - {"quiet", "unclear"}:
+            return _finding(msg, None, "info", None, None, "low", True,
+                            _cap(f"mail from {sender}: {_LOW_NOTE.get(flag, 'read it yourself')}."))
+        return _finding(msg, None, "unrelated", None, None, "high", False, "Nothing about an application - ignored.")
+
+    entry = ents[m.entry_id]
+    name = _label(entry)
+    current = status.get(m.entry_id, getattr(entry, "status", ""))
+
+    if v.kind == "info":
+        if "quiet" in v.flags:
+            return _finding(msg, m.entry_id, "info", None, None, "low", False,
+                            f"{name}: they have what you sent - nothing to do.")
+        action = "Finish the application" if "incomplete" in v.flags else ""
+        note = _LOW_NOTE.get(flag, "could not tell what this mail means - read it")
+        return _finding(msg, m.entry_id, "info", None, None, "low", True, f"{name}: {note}.", action)
+
+    if m.strength != "strong":
+        return _finding(msg, m.entry_id, v.kind, None, None, "low", True,
+                        f"{name}: {maybe}{label}, matched on the role title only - check it is theirs.")
+
+    if v.confidence != "high":
+        note = _LOW_NOTE.get(flag, "not clear enough to act on - read the mail")
+        return _finding(msg, m.entry_id, v.kind, None, None, "low", True, f"{name}: {maybe}{label} - {note}.")
+
+    # A confident reading of a mail that clearly belongs to this entry.
+    received = _received(msg)
+    started = _parse_date(getattr(entry, "first_seen", "") or "")[0]
+    if received and started and received.date() < started.date() - timedelta(days=1):
+        return _finding(msg, m.entry_id, v.kind, None, None, "low", False,
+                        f"{name}: this mail is older than the application, so it was left alone.")
+
+    cands: list[dict] = []
+    no_date = received is None
+    if received is not None and v.kind != "rejected":
+        cands = _find_dates(rd.text, received, _clearly_uk(rd, rd.text))
+    event, action, look, date_note = _plan(v.kind, v, cands)
+    if no_date and v.kind in ("test", "interview", "offer"):
+        event, look, date_note = None, True, "the mail has no readable date, so no day was worked out"
+
+    new_status: str | None = None
+    tail = ""
+    if current == "rejected":
+        event = None
+        look = v.kind in ("test", "interview", "offer")
+        tail = "but this one is marked as a no - check" if look else "already marked as a no"
+        action = action if look else ""
+    elif current == "skipped":
+        event = None
+        look = v.kind != "rejected"
+        tail = "but you passed on this one - check" if look else "you had passed on it anyway"
+        action = action if look else ""
+    elif current not in RANK:
+        event, look, tail = None, True, "but its status on the tracker is not one I know"
+    elif v.kind == "rejected":
+        if current == "offer":
+            look, tail = True, "but an offer is on file - read the mail"
+        else:
+            new_status = "rejected"
+    elif RANK[v.kind] > RANK[current]:
+        new_status = v.kind
+    else:
+        tail = f"status stays at {T.STATUS_LABEL.get(current, current).lower()}"
+        if v.kind == "acknowledged":
+            action = action if event else ""
+
+    if new_status and current in PRE_SENT:
+        look = True
+        tail = "it was not marked as sent - check"
+
+    if v.kind == "acknowledged":
+        head = "confirmed they have your application"
+    elif v.kind == "rejected":
+        head = "said no"
+    elif v.kind == "offer":
+        head = "made an offer - read the mail yourself"
+    elif v.kind == "test":
+        head = "sent a test"
+        if event:
+            head += f", {'due' if event['detail'].startswith('Do it') else 'set for'} {_human(event['when'])}"
+    else:
+        head = "interview"
+        if event and event["kind"] == "interview":
+            head += f" on {_human(event['when'])}"
+        elif action == "Book a slot":
+            head += " invite - book a slot"
+        elif action.startswith("Reply with"):
+            head += " invite - they want your availability"
+        else:
+            head += " invite"
+        if "also_test" in v.flags:
+            head += ", and a test to do first"
+            look = True
+    if "unfortunately" in v.flags:
+        look = True
+        date_note = date_note or "has an 'unfortunately' in it, read it"
+    bits = [head] + [b for b in (date_note, tail) if b]
+    return _finding(msg, m.entry_id, v.kind, new_status, event, "high", look, f"{name}: {'; '.join(bits)}.", action)
+
+
+def _cap(text: str) -> str:
+    return text[:1].upper() + text[1:]
+
+
+def assess(messages: Any, entries: Any, seen_ids: Iterable[str] | None = None, *,
+           me: Iterable[str] = ()) -> list[Finding]:
+    """One Finding per new message, oldest mail first.
+
+    Messages whose id is in `seen_ids` are skipped. Nothing is changed here:
+    `entries` is only read. `me` is his own address(es); mail he sent himself
+    never counts as a reply.
+    """
+    ents = _entry_map(entries)
+    keys = {eid: _Key(e) for eid, e in ents.items()}
+    status = {eid: str(getattr(e, "status", "") or "") for eid, e in ents.items()}
+    done = {str(s) for s in (seen_ids or ())}
+    mine = {str(a).strip().lower() for a in (me or ()) if a}
+
+    batch: list[Message] = []
+    try:
+        iterable = list(messages or [])
+    except TypeError:
+        iterable = []
+    for item in iterable:
+        if isinstance(item, Message):
+            batch.append(_tidy(item))
+        elif isinstance(item, dict):
+            batch.extend(parse_messages([item]))
+    far = datetime(9999, 1, 1)
+    order = sorted(range(len(batch)), key=lambda i: (_received(batch[i]) or far, i))
+
+    findings: list[Finding] = []
+    for i in order:
+        msg = batch[i]
+        if msg.id in done:
+            continue
+        done.add(msg.id)
+        try:
+            finding = _assess_one(msg, ents, keys, status, mine)
+        except Exception:   # one unreadable mail must not stop the rest
+            finding = Finding(msg.id, None, "info", None, None, "low", True, CRASH_REASON, "")
+        findings.append(finding)
+        if finding.new_status and finding.entry_id:
+            status[finding.entry_id] = finding.new_status
+    return findings
+
+
+def _can_move(current: str, new: str) -> bool:
+    """A mail may only move an entry forward, and never out of a finished state."""
+    if new not in MAIL_KINDS or current not in RANK:
+        return False
+    if new == "rejected":
+        return current != "offer"
+    return RANK[new] > RANK[current]
+
+
+_NOTE = {
+    "acknowledged": "mail: they confirmed receipt",
+    "test": "mail: test invite",
+    "interview": "mail: interview invite",
+    "offer": "mail: offer",
+    "rejected": "mail: rejection",
+}
+
+
+def apply(findings: Iterable[Finding], entries: Any, *, on: str | None = None) -> list[str]:
+    """Write the findings onto the entries. Returns short lines saying what changed.
+
+    Only confident findings change anything. Running it again with the same
+    findings changes nothing: a status never moves twice and the tracker
+    refuses a duplicate event.
+    """
+    ents = _entry_map(entries)
+    lines: list[str] = []
+    for f in findings or ():
+        if not isinstance(f, Finding) or f.confidence != "high" or not f.entry_id:
+            continue
+        entry = ents.get(f.entry_id)
+        if entry is None:
+            continue
+        name = _label(entry)
+        current = str(getattr(entry, "status", "") or "")
+        if f.new_status and _can_move(current, f.new_status):
+            kept = getattr(entry, "note", "")
+            entry.touch(f.new_status, _NOTE[f.new_status], on)
+            if kept and not str(kept).startswith("mail:"):
+                entry.note = kept    # his own note outlives ours
+            before = T.STATUS_LABEL.get(current, current)
+            after = T.STATUS_LABEL.get(f.new_status, f.new_status)
+            lines.append(_safe(f"{name}: moved from {before} to {after}"))
+        ev = f.event
+        if isinstance(ev, dict) and str(getattr(entry, "status", "")) not in ("rejected", "skipped"):
+            kind, when = ev.get("kind"), ev.get("when")
+            if kind in T.EVENT_KINDS and isinstance(when, str):
+                try:
+                    added = entry.add_event(kind, when, _safe(ev.get("detail", "")), source=_safe(f"mail:{f.message_id}", 80))
+                except (ValueError, TypeError):
+                    added = False
+                if added:
+                    lines.append(_safe(f"{name}: {kind} added for {_human(when)}"))
+    return lines
+
+
+_SUMMARY_ORDER = ("offer", "interview", "test", "rejected", "acknowledged")
+_SUMMARY_LABEL = {"offer": "Offer", "interview": "Interview", "test": "Test", "rejected": "Rejected", "acknowledged": "Reply"}
+
+
+def summary_lines(findings: Iterable[Finding], entries: Any) -> list[str]:
+    """Short lines for a phone alert: offers, interviews, tests, rejections, replies, then what needs a look."""
+    ents = _entry_map(entries)
+    buckets: dict[str, list[str]] = {k: [] for k in _SUMMARY_ORDER + ("look",)}
+    for f in findings or ():
+        if not isinstance(f, Finding):
+            continue
+        entry = ents.get(f.entry_id) if f.entry_id else None
+        name = _label(entry) if entry is not None else ""
+        main = (entry is not None and f.confidence == "high" and f.kind in _SUMMARY_ORDER
+                and (f.new_status or f.event or f.action_needed))
+        if main:
+            bits = [_SUMMARY_LABEL[f.kind], name]
+            ev = f.event if isinstance(f.event, dict) else None
+            if ev and _human(str(ev.get("when", ""))):
+                when = _human(str(ev["when"]))
+                bits.append(when if ev.get("kind") == "interview" else f"by {when}")
+            elif f.action_needed:
+                bits.append(f.action_needed[:1].lower() + f.action_needed[1:])
+            if f.needs_look:
+                bits.append("check the mail")
+            buckets[f.kind].append(_safe(" - ".join(bits), 100))
+        elif f.needs_look:
+            reason = f.reason.rstrip(".")
+            if name and reason.startswith(name + ": "):
+                reason = reason[len(name) + 2:]
+            bits = ["Look"] + ([name] if name else []) + [_safe(reason, 70)]
+            buckets["look"].append(_safe(" - ".join(bits), 110))
+    out: list[str] = []
+    for key in _SUMMARY_ORDER + ("look",):
+        out.extend(buckets[key])
+    return out
+
+
+# ------------------------------------------------------------------------ CLI
+
+def load_seen(path: Path) -> set[str]:
+    try:
+        raw = json.loads(Path(path).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return set()
+    items = raw.get("seen") if isinstance(raw, dict) else raw
+    if not isinstance(items, list):
+        return set()
+    return {i for i in items if isinstance(i, str)}
+
+
+def save_seen(seen: Iterable[str], path: Path) -> None:
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    payload = {"version": 1, "seen": sorted(set(seen))}
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(json.dumps(payload, indent=2, ensure_ascii=True) + "\n", encoding="utf-8")
+    os.replace(tmp, path)
+
+
+def _say(line: str, out: Any) -> None:
+    enc = getattr(out, "encoding", None) or "utf-8"
+    out.write(line.encode(enc, "replace").decode(enc, "replace") + "\n")
+
+
+def main(argv: list[str] | None = None, *, tracker_path: Path | None = None, seen_path: Path | None = None,
+         out: Any = None) -> int:
+    parser = argparse.ArgumentParser(description="Say what fetched job mail means for the tracker.")
+    parser.add_argument("messages", help="JSON file: a list of message dicts (id, sender, subject, date, body)")
+    parser.add_argument("--apply", action="store_true", help="write the tracker and remember the mail as processed")
+    parser.add_argument("--tracker", default=None, help="tracker file (default: applications/tracker.json)")
+    parser.add_argument("--seen", default=None, help="processed-mail file (default: applications/mail_seen.json)")
+    parser.add_argument("--me", action="append", default=[], help="your own address; mail from it is ignored")
+    args = parser.parse_args(argv)
+    out = out or sys.stdout
+    tracker_file = Path(args.tracker) if args.tracker else Path(tracker_path or T.TRACKER_PATH)
+    seen_file = Path(args.seen) if args.seen else Path(seen_path or SEEN_PATH)
+
+    try:
+        raw = json.loads(Path(args.messages).read_text(encoding="utf-8", errors="replace"))
+    except (OSError, ValueError) as exc:
+        print(f"Could not read {args.messages}: {_safe(str(exc), 100)}", file=sys.stderr)
+        return 2
+    messages = parse_messages(raw)
+    try:
+        entries = T.load(tracker_file)
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        print(f"Could not read the tracker at {tracker_file}: {_safe(str(exc), 100)}", file=sys.stderr)
+        return 2
+    seen = load_seen(seen_file)
+
+    findings = assess(messages, entries, seen, me=args.me)
+    lines = summary_lines(findings, entries)
+    if not findings:
+        _say("No new mail to look at.", out)
+        return 0
+    if not lines:
+        _say(f"{len(findings)} new mail, nothing that changes anything.", out)
+    for line in lines:
+        _say(line, out)
+
+    if not args.apply:
+        pending = sum(1 for f in findings if f.new_status or f.event)
+        if pending:
+            _say(f"Nothing written. {pending} update(s) waiting - run again with --apply.", out)
+        return 0
+
+    changed = apply(findings, entries)
+    if changed:
+        T.save(entries, tracker_file)
+        _say("Tracker updated:", out)
+        for line in changed:
+            _say("  " + line, out)
+    save_seen(seen | {f.message_id for f in findings}, seen_file)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

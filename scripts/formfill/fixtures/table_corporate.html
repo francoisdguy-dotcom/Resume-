@@ -1,0 +1,108 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Fake corporate application form (test only)</title>
+<style>
+ body{font:13px Arial, sans-serif;margin:16px} table{border-collapse:collapse;width:760px;margin-bottom:14px}
+ td,th{border:1px solid #999;padding:4px 6px;vertical-align:top} th{background:#dde;text-align:left} td.l{width:260px;background:#f4f4f4}
+ input[type=text]{width:95%}
+</style>
+<script src="harness.js"></script></head>
+<body>
+<h1>FAKE HOLDINGS PLC - APPLICATION FOR EMPLOYMENT</h1>
+<form name="appform" id="appform" method="post" action="#">
+<input type="hidden" name="vacancy_id" id="vacancy_id" value="FH-0001">
+
+<table id="t-personal">
+ <tr><th colspan="2">Section 1 - Personal details</th></tr>
+ <tr><td class="l">Title</td><td><select name="title" id="title"><option value="">-- select --</option><option>Mr</option><option>Mrs</option><option>Ms</option><option>Dr</option></select></td></tr>
+ <tr><td class="l">Forename(s)</td><td><input type="text" name="fn" id="fn"></td></tr>
+ <tr><td class="l">Surname</td><td><input type="text" name="sn" id="sn"></td></tr>
+ <tr><td class="l">Date of birth</td><td>
+    <select name="dob_d" id="dob_d"><option value="">DD</option></select>
+    <select name="dob_m" id="dob_m"><option value="">MM</option></select>
+    <select name="dob_y" id="dob_y"><option value="">YYYY</option></select></td></tr>
+ <tr><td class="l">National Insurance number</td><td><input type="text" name="nino" id="nino"></td></tr>
+ <tr><td class="l">Passport number</td><td><input type="text" name="ppt" id="ppt"></td></tr>
+ <tr><td class="l">Home address</td><td><input type="text" name="addr1" id="addr1"></td></tr>
+ <tr><td class="l">Town / City</td><td><input type="text" name="town" id="town"></td></tr>
+ <tr><td class="l">Postcode</td><td><input type="text" name="pcode" id="pcode"></td></tr>
+ <tr><td class="l">Country</td><td><select name="ctry" id="ctry"><option value="">-- select --</option><option value="IE">Ireland</option><option value="GB">UK</option><option value="US">USA</option></select></td></tr>
+ <tr><td class="l">Daytime telephone</td><td><input type="text" name="tel1" id="tel1"></td></tr>
+ <tr><td class="l">E-mail address</td><td><input type="text" name="eml" id="eml"></td></tr>
+ <tr><td class="l">Confirm e-mail address</td><td><input type="text" name="eml2" id="eml2"></td></tr>
+ <tr><td class="l">Are you entitled to work in the UK?</td><td><input type="radio" name="rtw" id="rtw_y" value="Y"><label for="rtw_y">Yes</label> <input type="radio" name="rtw" id="rtw_n" value="N"><label for="rtw_n">No</label></td></tr>
+ <tr><td class="l">Date available to start (DD/MM/YYYY)</td><td><input type="text" name="avail" id="avail"></td></tr>
+ <tr><td class="l">Period of notice required</td><td><input type="text" name="notice" id="notice"></td></tr>
+ <tr><td class="l">Current salary</td><td><input type="text" name="cursal" id="cursal"></td></tr>
+ <tr><td class="l">Where did you see this vacancy advertised?</td><td><input type="text" name="src" id="src"></td></tr>
+</table>
+
+<table id="t-education">
+ <tr><th colspan="2">Section 2 - Education</th></tr>
+ <tr><td class="l">University / institution</td><td><input type="text" name="uni" id="uni"></td></tr>
+ <tr><td class="l">Qualification</td><td><input type="text" name="qual" id="qual"></td></tr>
+ <tr><td class="l">Classification</td><td><select name="cls" id="cls"><option value="">-- select --</option><option>1st</option><option>2:1</option><option>2:2</option><option>3rd</option><option>Pass</option></select></td></tr>
+ <tr><td class="l">Date of graduation (DD/MM/YYYY)</td><td><input type="text" name="grad" id="grad"></td></tr>
+</table>
+
+<table id="t-employment">
+ <tr><th colspan="5">Section 3 - Employment history (most recent first)</th></tr>
+ <tr><th>Employer</th><th>Job title</th><th>From (MM/YYYY)</th><th>To (MM/YYYY)</th><th>Main duties</th></tr>
+ <tr><td><input type="text" name="emp1_name" id="emp1_name"></td><td><input type="text" name="emp1_job" id="emp1_job"></td><td><input type="text" name="emp1_a" id="emp1_a"></td><td><input type="text" name="emp1_b" id="emp1_b"></td><td><input type="text" name="emp1_c" id="emp1_c"></td></tr>
+ <tr><td><input type="text" name="emp2_name" id="emp2_name"></td><td><input type="text" name="emp2_job" id="emp2_job"></td><td><input type="text" name="emp2_a" id="emp2_a"></td><td><input type="text" name="emp2_b" id="emp2_b"></td><td><input type="text" name="emp2_c" id="emp2_c"></td></tr>
+ <tr><td><input type="text" name="emp3_name" id="emp3_name"></td><td><input type="text" name="emp3_job" id="emp3_job"></td><td><input type="text" name="emp3_a" id="emp3_a"></td><td><input type="text" name="emp3_b" id="emp3_b"></td><td><input type="text" name="emp3_c" id="emp3_c"></td></tr>
+</table>
+
+<table id="t-referees">
+ <tr><th colspan="2">Section 4 - Referees</th></tr>
+ <tr><td class="l">Name</td><td><input type="text" name="r1n" id="r1n"></td></tr>
+ <tr><td class="l">Address</td><td><input type="text" name="r1a" id="r1a"></td></tr>
+ <tr><td class="l">Telephone</td><td><input type="text" name="r1t" id="r1t"></td></tr>
+ <tr><td class="l">E-mail</td><td><input type="text" name="r1e" id="r1e"></td></tr>
+ <tr><td class="l">May we contact this referee before interview?</td><td><input type="checkbox" name="r1ok" id="r1ok"></td></tr>
+</table>
+
+<table id="t-disclosure">
+ <tr><th colspan="2">Section 5 - Disclosure</th></tr>
+ <tr><td class="l">Do you have any unspent criminal convictions?</td><td><input type="radio" name="conv" id="conv_y" value="Y"><label for="conv_y">Yes</label> <input type="radio" name="conv" id="conv_n" value="N"><label for="conv_n">No</label></td></tr>
+ <tr><td class="l">Have you ever been declared bankrupt?</td><td><input type="radio" name="bkr" id="bkr_y" value="Y"><label for="bkr_y">Yes</label> <input type="radio" name="bkr" id="bkr_n" value="N"><label for="bkr_n">No</label></td></tr>
+ <tr><td class="l">Are you related to any employee or director of Fake Holdings?</td><td><input type="radio" name="rel" id="rel_y" value="Y"><label for="rel_y">Yes</label> <input type="radio" name="rel" id="rel_n" value="N"><label for="rel_n">No</label></td></tr>
+ <tr><td class="l">Days of sickness absence in the last two years</td><td><input type="text" name="sick" id="sick"></td></tr>
+</table>
+
+<table id="t-bank">
+ <tr><th colspan="2">Section 6 - Bank details (for expenses)</th></tr>
+ <tr><td class="l">Account name</td><td><input type="text" name="bnm" id="bnm"></td></tr>
+ <tr><td class="l">Sort code</td><td><input type="text" name="bsc" id="bsc"></td></tr>
+ <tr><td class="l">Account number</td><td><input type="text" name="bac" id="bac"></td></tr>
+</table>
+
+<table id="t-eo">
+ <tr><th colspan="2">Section 7 - Equal opportunities monitoring</th></tr>
+ <tr><td class="l">Gender</td><td><input type="radio" name="gen" id="gen_m" value="M"><label for="gen_m">Male</label> <input type="radio" name="gen" id="gen_f" value="F"><label for="gen_f">Female</label> <input type="radio" name="gen" id="gen_x" value="X"><label for="gen_x">Prefer not to say</label></td></tr>
+ <tr><td class="l">Ethnic origin</td><td><select name="eth" id="eth"><option value="">-- select --</option>
+    <option>White - British</option><option>White - Irish</option><option>Mixed - White and Black Caribbean</option><option>Mixed - White and Asian</option>
+    <option>Asian or Asian British - Indian</option><option>Black or Black British - Caribbean</option><option>Black or Black British - African</option>
+    <option>Chinese</option><option>Any other ethnic group</option><option>Prefer not to say</option></select></td></tr>
+ <tr><td class="l">Religion or belief</td><td><select name="rlg" id="rlg"><option value="">-- select --</option><option>No religion</option><option>Christian</option><option>Prefer not to say</option></select></td></tr>
+ <tr><td class="l">Sexual orientation</td><td><select name="so" id="so"><option value="">-- select --</option><option>Heterosexual</option><option>Gay or lesbian</option><option>Prefer not to say</option></select></td></tr>
+ <tr><td class="l">Age band</td><td><select name="ageb" id="ageb"><option value="">-- select --</option><option>16-24</option><option>25-34</option><option>Prefer not to say</option></select></td></tr>
+ <tr><td class="l">Do you consider yourself to have a disability?</td><td><input type="radio" name="dis" id="dis_y" value="Y"><label for="dis_y">Yes</label> <input type="radio" name="dis" id="dis_n" value="N"><label for="dis_n">No</label> <input type="radio" name="dis" id="dis_x" value="X"><label for="dis_x">Prefer not to say</label></td></tr>
+</table>
+
+<table id="t-declaration">
+ <tr><th colspan="2">Section 8 - Declaration</th></tr>
+ <tr><td colspan="2"><input type="checkbox" name="decl" id="decl"> I certify that the information given on this form is true and complete.</td></tr>
+ <tr><td class="l">Type your full name to sign</td><td><input type="text" name="sig" id="sig"></td></tr>
+ <tr><td class="l">Print name</td><td><input type="text" name="pname" id="pname"></td></tr>
+ <tr><td class="l">Date</td><td><input type="text" name="sigdate" id="sigdate"></td></tr>
+</table>
+
+<p><input type="submit" name="go" id="go" value="Submit Application"> <input type="reset" id="rst" value="Clear form"></p>
+</form>
+<script>
+  (function () {
+    function add(id, from, to) { var s = document.getElementById(id); for (var i = from; i <= to; i++) { var o = document.createElement('option'); o.textContent = String(i); s.appendChild(o); } }
+    add('dob_d', 1, 31); add('dob_m', 1, 12); add('dob_y', 1990, 2026);
+  })();
+</script>
+</body></html>

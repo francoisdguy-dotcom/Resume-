@@ -1,0 +1,114 @@
+[
+  {
+    "id": "w1",
+    "sender": "Cluttons <noreply@candidates.workablemail.com>",
+    "subject": "Thanks for applying to Cluttons",
+    "date": "2025-12-08T10:02",
+    "body": "Hi Francois,\n\nThanks for applying for the Graduate Surveyor role. We have received your application and our team will review it shortly. If your profile matches we will be in touch.\n\nCluttons Recruitment",
+    "expect": {
+      "entry": "t:clu",
+      "kind": "acknowledged",
+      "new_status": "acknowledged",
+      "needs_look": false
+    }
+  },
+  {
+    "id": "w2",
+    "sender": "Story Homes Recruitment <recruitment@storyhomes.co.uk>",
+    "subject": "Next step: online assessment",
+    "date": "2025-12-09T09:15",
+    "body": "Dear Francois,\n\nThank you for your application for the Land Analyst position. As the next step, please complete our online numerical reasoning test using the link below.\n\nThe deadline is Friday 12 December.\n\nGood luck,\nRecruitment Team",
+    "expect": {
+      "entry": "t:story",
+      "kind": "test",
+      "new_status": "test",
+      "needs_look": false,
+      "event_kind": "test",
+      "event_when": "2025-12-12",
+      "action": "Do the test by 12 Dec"
+    }
+  },
+  {
+    "id": "w3",
+    "sender": "Priya Nair <priya.nair@man.com>",
+    "subject": "Interview - Credit Analyst",
+    "date": "2025-12-10T14:30",
+    "body": "Hi Francois,\n\nWe were impressed by your application and would like to invite you to a first-round interview on Thursday 18 December at 2pm at our London office.\n\nPlease confirm by Friday 12 December.\n\nKind regards,\nPriya",
+    "expect": {
+      "entry": "t:man",
+      "kind": "interview",
+      "new_status": "interview",
+      "needs_look": false,
+      "event_kind": "interview",
+      "event_when": "2025-12-18T14:00",
+      "action": "Confirm by 12 Dec"
+    }
+  },
+  {
+    "id": "w4",
+    "sender": "Castle Trust Careers <no-reply@greenhouse-mail.io>",
+    "subject": "Your application to Castle Trust",
+    "date": "2025-12-11T08:00",
+    "body": "Dear Francois,\n\nThank you for your interest in the Real Estate Lending Underwriter role. After careful consideration, we have decided to move forward with other candidates.\n\nWe wish you every success in your search.",
+    "expect": {
+      "entry": "t:castle",
+      "kind": "rejected",
+      "new_status": "rejected",
+      "needs_look": true
+    }
+  },
+  {
+    "id": "w5",
+    "sender": "Man Group Careers <donotreply@myworkday.com>",
+    "subject": "Application received",
+    "date": "2025-12-12T07:00",
+    "body": "Thank you for applying. We have received your application for Credit Analyst and will review it.",
+    "expect": {
+      "entry": "t:man",
+      "kind": "acknowledged",
+      "new_status": null,
+      "needs_look": false
+    }
+  },
+  {
+    "id": "w6",
+    "sender": "Cluttons Insights <newsletter@cluttons.com>",
+    "subject": "Market update: Q4 commercial outlook",
+    "date": "2025-12-12T12:00",
+    "body": "Our latest research on the London office market is out now. Read more on our website.\n\nUnsubscribe",
+    "expect": {
+      "entry": null,
+      "kind": "unrelated",
+      "new_status": null,
+      "needs_look": false
+    }
+  },
+  {
+    "id": "w7",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>",
+    "subject": "30+ new jobs for real estate analyst",
+    "date": "2025-12-13T06:00",
+    "body": "Graduate Surveyor at Cluttons - Apply now\nCredit Analyst at Man Group - Apply now\nInterview Scheduler at Castle Trust - Apply now\nSee all jobs",
+    "expect": {
+      "entry": null,
+      "kind": "unrelated",
+      "new_status": null,
+      "needs_look": false
+    }
+  },
+  {
+    "id": "w8",
+    "sender": "Lumen Property Finance <notifications@teamtailor-mail.com>",
+    "subject": "Invitation to interview",
+    "date": "2025-12-14T16:45",
+    "body": "Hi Francois,\n\nWe'd like to invite you to a video interview for the Graduate Analyst, Lending role. Please use the link below to book a slot that suits you.\n\nThe Lumen team",
+    "expect": {
+      "entry": "t:lumen",
+      "kind": "interview",
+      "new_status": "interview",
+      "needs_look": false,
+      "event_kind": null,
+      "action": "Book a slot"
+    }
+  }
+]

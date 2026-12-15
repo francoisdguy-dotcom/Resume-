@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Fake Greenhouse-style application (test only)</title>
+<style>
+ body{font:15px/1.4 sans-serif;max-width:640px;margin:24px auto}
+ .field{margin:14px 0} label{display:block;font-weight:600} input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;padding:6px}
+ .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+<script src="harness.js"></script></head>
+<body>
+<div id="app_body">
+<h1 class="app-title">Analyst, Real Estate Credit</h1>
+<form id="application-form" class="application--form" action="#" method="post">
+ <div class="application--questions">
+  <div class="field"><label for="first_name">First Name<span class="required">*</span></label>
+    <input type="text" id="first_name" name="job_application[first_name]" autocomplete="given-name" aria-required="true"></div>
+  <div class="field"><label for="last_name">Last Name<span class="required">*</span></label>
+    <input type="text" id="last_name" name="job_application[last_name]" autocomplete="family-name" aria-required="true"></div>
+  <div class="field"><label for="email">Email<span class="required">*</span></label>
+    <input type="text" id="email" name="job_application[email]" autocomplete="email" aria-required="true"></div>
+  <div class="field"><label for="phone">Phone</label>
+    <input type="tel" id="phone" name="job_application[phone]" autocomplete="tel"></div>
+  <div class="field"><label for="country">Country<span class="required">*</span></label>
+    <select id="country" name="job_application[country]">
+      <option value="">Select...</option><option value="AE">United Arab Emirates</option><option value="GB">United Kingdom</option>
+      <option value="US">United States</option><option value="UM">United States Minor Outlying Islands</option><option value="UA">Ukraine</option><option value="UG">Uganda</option>
+    </select></div>
+  <div class="field"><label for="candidate-location">Location (City)</label>
+    <input type="text" id="candidate-location" role="combobox" aria-autocomplete="list" aria-expanded="false" name="job_application[location]"></div>
+  <div class="field"><div id="resume-label" class="label">Resume/CV<span class="required">*</span></div>
+    <div role="group" aria-labelledby="resume-label"><button type="button" id="resume-attach-btn">Attach</button>
+      <input type="file" id="resume" name="job_application[resume]" class="visually-hidden" aria-labelledby="resume-label"></div></div>
+  <div class="field"><div id="cl-label" class="label">Cover Letter</div>
+    <div role="group" aria-labelledby="cl-label"><button type="button" id="cl-attach-btn">Attach</button>
+      <input type="file" id="cover_letter_file" name="job_application[cover_letter]" class="visually-hidden" aria-labelledby="cl-label"></div></div>
+  <div class="field"><label for="question_1">LinkedIn Profile</label><input type="text" id="question_1" name="job_application[answers_attributes][0][text_value]"></div>
+  <div class="field"><label for="question_2">Website</label><input type="text" id="question_2" name="job_application[answers_attributes][1][text_value]"></div>
+  <div class="field"><label for="question_3">Are you legally authorized to work in the United States?<span class="required">*</span></label>
+    <select id="question_3" name="job_application[answers_attributes][2][boolean_value]"><option value="">Select...</option><option value="1">Yes</option><option value="0">No</option></select></div>
+  <div class="field"><label for="question_4">Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?<span class="required">*</span></label>
+    <select id="question_4" name="job_application[answers_attributes][3][boolean_value]"><option value="">Select...</option><option value="1">Yes</option><option value="0">No</option></select></div>
+  <div class="field"><label for="question_5">Are you related to, or do you know, anyone who works at Fake Capital?</label>
+    <select id="question_5" name="job_application[answers_attributes][4][boolean_value]"><option value="">Select...</option><option value="1">Yes</option><option value="0">No</option></select></div>
+  <div class="field"><label for="question_6">How did you hear about this job?</label><input type="text" id="question_6" name="job_application[answers_attributes][5][text_value]"></div>
+  <div class="field"><label for="question_7">Years of Excel modelling experience</label><input type="text" id="question_7" name="job_application[answers_attributes][6][text_value]"></div>
+ </div>
+
+ <div class="eeoc">
+  <h3>Voluntary Self-Identification</h3>
+  <p>Completion of this section is entirely voluntary.</p>
+  <div class="field"><label for="gender">Gender</label>
+    <select id="gender" name="job_application[gender]"><option value="">Select...</option><option value="1">Male</option><option value="2">Female</option><option value="3">Decline To Self Identify</option></select></div>
+  <div class="field"><label for="hispanic_ethnicity">Are you Hispanic/Latino?</label>
+    <select id="hispanic_ethnicity" name="job_application[hispanic_ethnicity]"><option value="">Select...</option><option>Yes</option><option>No</option><option>Decline To Self Identify</option></select></div>
+  <div class="field"><label for="race">Race</label>
+    <select id="race" name="job_application[race]"><option value="">Select...</option><option>American Indian or Alaska Native</option><option>Asian</option><option>Black or African American</option><option>Hispanic or Latino</option><option>White</option><option>Native Hawaiian or Other Pacific Islander</option><option>Two or More Races</option><option>Decline To Self Identify</option></select></div>
+  <div class="field"><label for="veteran_status">Veteran Status</label>
+    <select id="veteran_status" name="job_application[veteran_status]"><option value="">Select...</option><option>I am not a protected veteran</option><option>I identify as one or more of the classifications of a protected veteran</option><option>I don't wish to answer</option></select></div>
+  <div class="field"><label for="disability_status">Disability Status</label>
+    <select id="disability_status" name="job_application[disability_status]"><option value="">Select...</option><option>Yes, I have a disability, or have had one in the past</option><option>No, I do not have a disability and have not had one in the past</option><option>I do not want to answer</option></select></div>
+ </div>
+ <div class="application--submit"><button type="submit" id="gh-submit" class="btn btn--pill">Submit application</button></div>
+</form>
+</div>
+</body></html>

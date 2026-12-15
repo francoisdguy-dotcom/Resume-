@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Fake Lever-style application (test only)</title>
+<style>
+ body{font:15px/1.4 sans-serif;max-width:640px;margin:24px auto} ul{list-style:none;padding:0}
+ .application-question{margin:14px 0} .application-label{font-weight:600} input[type=text],input[type=email],textarea,select{width:100%;padding:6px}
+ .postings-btn{display:inline-block;padding:8px 14px;border:1px solid #333;cursor:pointer;text-decoration:none}
+</style>
+<script src="harness.js"></script></head>
+<body>
+<div class="section page-centered posting-header"><h2>Investment Analyst</h2></div>
+<a href="#" id="apply-with-linkedin" class="postings-btn" data-fake-submit>Apply with LinkedIn</a>
+<form id="application-form" action="#" method="post" enctype="multipart/form-data">
+ <h4>Submit your application</h4>
+ <ul>
+  <li class="application-question resume"><label><div class="application-label">Resume/CV <span class="required">✱</span></div>
+     <div class="application-field"><a class="postings-btn template-btn-utility visible-resume-upload">ATTACH RESUME/CV
+       <input id="resume-upload-input" type="file" name="resume" style="opacity:0;position:absolute;width:1px"></a></div></label></li>
+  <li class="application-question"><label><div class="application-label">Full name<span class="required">✱</span></div>
+     <div class="application-field"><input type="text" id="lv-name" name="name" required></div></label></li>
+  <li class="application-question"><label><div class="application-label">Email<span class="required">✱</span></div>
+     <div class="application-field"><input type="email" id="lv-email" name="email" required></div></label></li>
+  <li class="application-question"><label><div class="application-label">Phone</div>
+     <div class="application-field"><input type="text" id="lv-phone" name="phone"></div></label></li>
+  <li class="application-question"><label><div class="application-label">Current location</div>
+     <div class="application-field"><input type="text" id="lv-location" name="location"></div></label></li>
+  <li class="application-question"><label><div class="application-label">Current company</div>
+     <div class="application-field"><input type="text" id="lv-org" name="org"></div></label></li>
+ </ul>
+ <h4>Links</h4>
+ <ul>
+  <li class="application-question"><label><div class="application-label">LinkedIn URL</div>
+     <div class="application-field"><input type="text" id="lv-linkedin" name="urls[LinkedIn]"></div></label></li>
+  <li class="application-question"><label><div class="application-label">Portfolio URL</div>
+     <div class="application-field"><input type="text" id="lv-portfolio" name="urls[Portfolio]"></div></label></li>
+ </ul>
+ <h4>Questions</h4>
+ <ul>
+  <li class="application-question custom-question"><div class="application-label">Are you legally authorised to work in the UK?<span class="required">✱</span></div>
+     <div class="application-field"><ul data-qa="multiple-choice">
+       <li><label><input type="radio" id="card1_yes" name="cards[a1][field0]" value="Yes"><span class="application-answer-alternative">Yes</span></label></li>
+       <li><label><input type="radio" id="card1_no" name="cards[a1][field0]" value="No"><span class="application-answer-alternative">No</span></label></li></ul></div></li>
+  <li class="application-question custom-question"><div class="application-label">Will you now or in the future require visa sponsorship to work in the UK?</div>
+     <div class="application-field"><ul data-qa="multiple-choice">
+       <li><label><input type="radio" id="card2_yes" name="cards[a1][field1]" value="Yes"><span class="application-answer-alternative">Yes</span></label></li>
+       <li><label><input type="radio" id="card2_no" name="cards[a1][field1]" value="No"><span class="application-answer-alternative">No</span></label></li></ul></div></li>
+  <li class="application-question custom-question"><div class="application-label">How did you hear about this role?</div>
+     <div class="application-field"><ul data-qa="checkboxes">
+       <li><label><input type="checkbox" id="card3_a" name="cards[a1][field2]" value="Careers page"><span class="application-answer-alternative">Careers page</span></label></li>
+       <li><label><input type="checkbox" id="card3_b" name="cards[a1][field2]" value="LinkedIn"><span class="application-answer-alternative">LinkedIn</span></label></li>
+       <li><label><input type="checkbox" id="card3_c" name="cards[a1][field2]" value="A friend"><span class="application-answer-alternative">A friend</span></label></li></ul></div></li>
+  <li class="application-question custom-question"><div class="application-label">Why do you want to work at Fake Partners?</div>
+     <div class="application-field"><textarea id="card4" name="cards[a1][field3]" rows="4"></textarea></div></li>
+  <li class="application-question custom-question"><div class="application-label">What is your notice period?</div>
+     <div class="application-field"><input type="text" id="card5" name="cards[a1][field4]"></div></li>
+ </ul>
+ <h4>Additional information</h4>
+ <div class="application-question"><textarea id="lv-comments" name="comments" aria-label="Additional information" placeholder="Add a cover letter or anything else you want to share." rows="5"></textarea></div>
+
+ <h4>Demographic survey (optional)</h4>
+ <ul>
+  <li class="application-question"><label><div class="application-label">Gender</div>
+    <div class="application-field"><select id="eeo-gender" name="eeo[gender]"><option value="">Select ...</option><option>Male</option><option>Female</option><option>Non-binary</option><option>Prefer not to say</option></select></div></label></li>
+  <li class="application-question"><label><div class="application-label">Age</div>
+    <div class="application-field"><select id="eeo-age" name="eeo[age]"><option value="">Select ...</option><option>18-24</option><option>25-34</option><option>35+</option><option>Prefer not to say</option></select></div></label></li>
+  <li class="application-question"><label><div class="application-label">Race</div>
+    <div class="application-field"><select id="eeo-race" name="eeo[race]"><option value="">Select ...</option><option>Asian</option><option>Black or African American</option><option>White</option><option>Two or more races</option><option>Prefer not to say</option></select></div></label></li>
+  <li class="application-question"><label><div class="application-label">Veteran status</div>
+    <div class="application-field"><select id="eeo-veteran" name="eeo[veteran]"><option value="">Select ...</option><option>I am a veteran</option><option>I am not a veteran</option><option>Prefer not to say</option></select></div></label></li>
+ </ul>
+
+ <div class="application-question"><label><input type="checkbox" id="consent-store" name="consent[store]" value="1">
+   <span>I consent to Fake Partners retaining my application data in line with its privacy notice.</span></label></div>
+ <div class="application-question"><label><input type="checkbox" id="consent-marketing" name="consent[marketing]" value="1">
+   <span>Yes, contact me about future opportunities.</span></label></div>
+
+ <div class="application-question"><label for="captcha-text">Type the characters shown in the picture</label>
+   <input type="text" id="captcha-text" name="captcha_answer"></div>
+ <textarea id="h-captcha-response" name="h-captcha-response" style="display:none"></textarea>
+
+ <button type="submit" id="btn-submit" class="postings-btn template-btn-submit">Submit application</button>
+</form>
+</body></html>

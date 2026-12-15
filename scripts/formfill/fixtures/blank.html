@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Fake form bench (test only)</title>
+<style>body{font:14px sans-serif;margin:16px} label{display:block;margin:4px 0} .row{margin:6px 0}</style>
+<script src="harness.js"></script>
+<script>
+  /* The test runner puts generated fake forms here. */
+  window.__mount = function (html) {
+    window.__submitted = false; window.__submitLog = [];
+    document.getElementById('bench').innerHTML = html;
+  };
+</script></head>
+<body><div id="bench"></div></body></html>

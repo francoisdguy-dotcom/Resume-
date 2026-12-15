@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Fake Teamtailor-style application (test only)</title>
+<style>
+ body{font:15px/1.4 sans-serif;max-width:620px;margin:24px auto}
+ .form-row{margin:14px 0} .form-row>label{display:block;font-weight:600} input[type=text],input[type=email],input[type=tel],textarea,select{width:100%;padding:6px}
+ /* styled tick-boxes: the real input is invisible, the label draws the box */
+ .styled{position:relative;display:block;padding-left:26px;margin:6px 0}
+ .styled input{position:absolute;opacity:0;left:0;top:2px;width:16px;height:16px}
+ .styled::before{content:"";position:absolute;left:0;top:2px;width:14px;height:14px;border:1px solid #333}
+</style>
+<script src="harness.js"></script></head>
+<body>
+<h1>Apply for Analyst, Fake Lending</h1>
+<form id="new_candidate" class="new_candidate" action="#" method="post" enctype="multipart/form-data">
+ <div class="form-row"><label for="candidate_first_name">First name</label><input type="text" id="candidate_first_name" name="candidate[first_name]" required></div>
+ <div class="form-row"><label for="candidate_last_name">Last name</label><input type="text" id="candidate_last_name" name="candidate[last_name]" required></div>
+ <div class="form-row"><label for="candidate_email">Email</label><input type="email" id="candidate_email" name="candidate[email]" required></div>
+ <div class="form-row"><label for="candidate_phone">Phone</label><input type="tel" id="candidate_phone" name="candidate[phone]"></div>
+ <div class="form-row"><label for="candidate_resume">Upload your CV</label><input type="file" id="candidate_resume" name="candidate[resume]"></div>
+ <div class="form-row"><label for="candidate_pitch">Cover letter</label><textarea id="candidate_pitch" name="candidate[pitch]" rows="6"></textarea></div>
+ <div class="form-row"><label for="candidate_linkedin">LinkedIn profile</label><input type="text" id="candidate_linkedin" name="candidate[linkedin_url]"></div>
+
+ <h2>Questions</h2>
+ <fieldset class="form-row"><legend>Do you have the right to work in the United Kingdom?</legend>
+   <label class="styled"><input type="radio" id="a1_yes" name="candidate[answers][1]" value="true">Yes</label>
+   <label class="styled"><input type="radio" id="a1_no" name="candidate[answers][1]" value="false">No</label></fieldset>
+ <div class="form-row"><label for="a2">Which city would you prefer to be based in?</label>
+   <select id="a2" name="candidate[answers][2]"><option value="">Choose an option</option><option>London</option><option>Manchester</option><option>Leeds</option></select></div>
+ <div class="form-row"><label for="a3">Salary expectations</label><input type="text" id="a3" name="candidate[answers][3]"></div>
+ <div class="form-row"><label for="a4">Notice period</label><input type="text" id="a4" name="candidate[answers][4]"></div>
+ <div class="form-row"><label for="a5">When can you start?</label><input type="text" id="a5" name="candidate[answers][5]"></div>
+ <div class="form-row"><label for="a6">Degree classification</label>
+   <select id="a6" name="candidate[answers][6]"><option value="">Choose an option</option><option>First class honours (1st)</option><option>Upper second class honours (2:1)</option><option>Lower second class honours (2:2)</option><option>Third class honours (3rd)</option></select></div>
+ <div class="form-row"><label for="a7">Do you require any adjustments for the interview process?</label><textarea id="a7" name="candidate[answers][7]" rows="2"></textarea></div>
+
+ <h2>Privacy</h2>
+ <label class="styled"><input type="checkbox" id="consent_given" name="candidate[consent_given]" value="1">I have read and agree to the Privacy Policy</label>
+ <label class="styled"><input type="checkbox" id="consent_future" name="candidate[consent_future_jobs]" value="1">Yes, Fake Lending can contact me about future job opportunities</label>
+ <div class="form-row"><button type="submit" id="tt-submit" class="button">Send application</button></div>
+</form>
+</body></html>

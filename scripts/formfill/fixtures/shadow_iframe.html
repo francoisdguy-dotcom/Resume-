@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Fake form in shadow DOM and an iframe (test only)</title>
+<style>body{font:15px/1.4 sans-serif;max-width:640px;margin:24px auto} iframe{width:100%;height:330px;border:1px solid #999}</style>
+<script src="harness.js"></script></head>
+<body>
+<h1>Apply - Fake Property Partners</h1>
+<fake-apply-form id="host"></fake-apply-form>
+
+<h2>More about you</h2>
+<iframe id="inner" title="More questions" srcdoc='<!doctype html><html><head><meta charset="utf-8"><script src="harness.js"></script></head><body style="font:15px sans-serif">
+  <form id="if-form">
+   <p><label for="if-notice">Notice period</label><br><input type="text" id="if-notice" name="notice"></p>
+   <p><label for="if-source">How did you hear about us?</label><br>
+      <select id="if-source" name="source"><option value="">Select</option><option>Recruiter</option><option>Linked In</option><option>Other</option></select></p>
+   <p><label for="if-letter">Cover letter</label><br><textarea id="if-letter" name="letter" rows="3"></textarea></p>
+   <p><label for="if-ni">NI number</label><br><input type="text" id="if-ni" name="ni_no"></p>
+   <p><label><input type="checkbox" id="if-declare" name="declare"> I declare that the above is correct</label></p>
+   <p><input type="submit" id="if-submit" value="Send"></p>
+  </form></body></html>'></iframe>
+
+<h2>Video introduction</h2>
+<iframe id="foreign" title="Unreachable frame" style="height:80px" src="data:text/html,<p>This frame is on another origin.</p><input name='email'>"></iframe>
+
+<script>
+(function () {
+  class FakePhone extends HTMLElement {
+    connectedCallback() {
+      var r = this.attachShadow({ mode: 'open' });
+      r.innerHTML = '<label for="ph">Phone number</label><br><input type="tel" id="ph" name="phone">';
+    }
+  }
+  customElements.define('fake-phone', FakePhone);
+  class FakeApplyForm extends HTMLElement {
+    connectedCallback() {
+      var r = this.attachShadow({ mode: 'open' });
+      r.innerHTML =
+        '<style>p{margin:10px 0} input[type=text],select{width:100%;padding:6px}</style>' +
+        '<form id="sh-form">' +
+        '<p><label for="sh-first">First name</label><input type="text" id="sh-first" name="first"></p>' +
+        '<p><label for="sh-last">Surname</label><input type="text" id="sh-last" name="last"></p>' +
+        '<p><span id="sh-email-l">Email</span><input type="text" id="sh-email" aria-labelledby="sh-email-l"></p>' +
+        '<fake-phone id="sh-phone-host"></fake-phone>' +
+        '<p><label for="sh-country">Country</label><select id="sh-country"><option value="">Select</option><option>Ukraine</option><option>United Kingdom</option><option>United States</option></select></p>' +
+        '<fieldset><legend>Do you have the right to work in the UK?</legend>' +
+        '<label><input type="radio" id="sh-rtw-yes" name="rtw" value="y"> Yes</label> <label><input type="radio" id="sh-rtw-no" name="rtw" value="n"> No</label></fieldset>' +
+        '<p><label for="sh-dob">Date of birth</label><input type="date" id="sh-dob" name="dob"></p>' +
+        '<p><label><input type="checkbox" id="sh-terms"> I agree to the terms</label></p>' +
+        '<button type="submit" id="sh-submit">Apply now</button>' +
+        '</form>';
+      window.__wire(r);          /* submit events do not leave a shadow root, so listen inside it */
+    }
+  }
+  customElements.define('fake-apply-form', FakeApplyForm);
+})();
+</script>
+</body></html>

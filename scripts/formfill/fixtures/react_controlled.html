@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Fake React-style controlled form (test only)</title>
+<style>
+ body{font:15px/1.4 sans-serif;max-width:600px;margin:24px auto} .f{margin:12px 0} .f>label{display:block;font-weight:600}
+ input[type=text],textarea,select{width:100%;padding:6px} [role=button]{display:inline-block;padding:8px 16px;background:#234;color:#fff;cursor:pointer}
+</style>
+<script src="harness.js"></script></head>
+<body>
+<div id="root">
+ <h1>Apply - Fake Asset Management</h1>
+ <!-- no <form>: the page handles Enter and the "button" itself, as single-page apps do -->
+ <div class="f"><label for="rc-first">First name</label><input type="text" id="rc-first"></div>
+ <div class="f"><label for="rc-last">Last name</label><input type="text" id="rc-last"></div>
+ <div class="f"><label for="rc-email">Email address</label><input type="text" id="rc-email"></div>
+ <div class="f"><label for="rc-phone">Mobile number</label><input type="text" id="rc-phone"></div>
+ <div class="f"><label for="rc-postcode">Postcode</label><input type="text" id="rc-postcode"></div>
+ <div class="f"><label for="rc-country">Country of residence</label>
+   <select id="rc-country"><option value="">Please select</option><option value="fr">France</option><option value="gb">Great Britain</option><option value="us">United States</option></select></div>
+ <div class="f"><label for="rc-letter">Covering letter</label><textarea id="rc-letter" rows="5"></textarea></div>
+ <div class="f" role="radiogroup" aria-labelledby="rc-rtw-q"><div id="rc-rtw-q">Do you have the right to work in the UK?</div>
+   <label><input type="radio" id="rc-rtw-yes" name="rc-rtw" value="yes"> Yes</label>
+   <label><input type="radio" id="rc-rtw-no" name="rc-rtw" value="no"> No</label></div>
+ <div class="f"><label><input type="checkbox" id="rc-sponsor"> I will require sponsorship to work in the UK</label></div>
+ <div class="f"><label><input type="checkbox" id="rc-rtw-tick"> I am legally entitled to work in the United States</label></div>
+ <div class="f"><label><input type="checkbox" id="rc-terms"> I accept the terms of use</label></div>
+ <div id="rc-send" role="button" tabindex="0">Send application</div>
+</div>
+<script>
+(function () {
+  /* A small imitation of how React keeps inputs "controlled":
+     - the component state is the truth; every render writes state back into the DOM
+     - a change is only noticed if the DOM value differs from the value React last saw,
+       and writing el.value = x from script updates that "last seen" value, so a plain
+       assignment followed by an input event is ignored and the next render wipes it. */
+  var state = window.__reactState = { first: '', last: '', email: '', phone: '', postcode: '', country: '', letter: '', rtw: '', sponsor: false, rtwTick: false, terms: false };
+  var renders = [];
+  function controlText(id, key, transform) {
+    var el = document.getElementById(id), proto = Object.getPrototypeOf(el), d = Object.getOwnPropertyDescriptor(proto, 'value'), tracked = d.get.call(el);
+    Object.defineProperty(el, 'value', { configurable: true, get: function () { return d.get.call(el); }, set: function (v) { tracked = String(v); d.set.call(el, v); } });
+    function render() { if (d.get.call(el) !== state[key]) d.set.call(el, state[key]); tracked = state[key]; }
+    function onEvent() { var now = d.get.call(el); if (now !== tracked) { tracked = now; state[key] = transform ? transform(now) : now; } renderAll(); }
+    el.addEventListener('input', onEvent); el.addEventListener('change', onEvent);
+    renders.push(render);
+  }
+  function controlTick(id, key, group) {
+    var el = document.getElementById(id), d = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'checked'), tracked = d.get.call(el);
+    Object.defineProperty(el, 'checked', { configurable: true, get: function () { return d.get.call(el); }, set: function (v) { tracked = !!v; d.set.call(el, v); } });
+    function want() { return group ? state[key] === el.value : state[key]; }
+    function render() { if (d.get.call(el) !== want()) d.set.call(el, want()); tracked = want(); }
+    el.addEventListener('click', function () {
+      var now = d.get.call(el);
+      if (now !== tracked) { tracked = now; if (group) { if (now) state[key] = el.value; } else state[key] = now; }
+      setTimeout(renderAll, 0);
+    });
+    renders.push(render);
+  }
+  function controlSelect(id, key) {
+    var el = document.getElementById(id);
+    el.addEventListener('change', function () { state[key] = el.value; renderAll(); });
+    renders.push(function () { if (el.value !== state[key]) el.value = state[key]; });
+  }
+  function renderAll() { renders.forEach(function (r) { r(); }); }
+  controlText('rc-first', 'first'); controlText('rc-last', 'last'); controlText('rc-email', 'email');
+  controlText('rc-phone', 'phone', function (v) { return v.replace(/\s+/g, ''); });   /* this one reformats what is typed */
+  controlText('rc-postcode', 'postcode'); controlText('rc-letter', 'letter');
+  controlSelect('rc-country', 'country');
+  controlTick('rc-rtw-yes', 'rtw', true); controlTick('rc-rtw-no', 'rtw', true);
+  controlTick('rc-sponsor', 'sponsor'); controlTick('rc-rtw-tick', 'rtwTick'); controlTick('rc-terms', 'terms');
+  renderAll();
+  setInterval(renderAll, 25);                       /* re-renders happen all the time */
+  document.getElementById('rc-send').addEventListener('click', function () { window.__markSubmitted('div button'); });
+})();
+</script>
+</body></html>

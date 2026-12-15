@@ -1,0 +1,119 @@
+[
+  {
+    "id": "a1",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>",
+    "subject": "30+ new jobs for real estate analyst",
+    "date": "2025-12-15T09:00",
+    "body": "Cluttons - Graduate Surveyor - Apply now\nMan Group is hiring: Credit Analyst - interviewing now\nStory Homes - Land Analyst - competitive offer - Apply now",
+    "expect": {
+      "entry": null,
+      "kind": "unrelated",
+      "new_status": null,
+      "needs_look": false
+    }
+  },
+  {
+    "id": "a2",
+    "sender": "Jobsite Picks <picks@jobs.examplejobsite.co.uk>",
+    "subject": "Francois, jobs you may like",
+    "date": "2025-12-15T09:00",
+    "body": "Castle Trust: Real Estate Lending Underwriter. We are pleased to offer you the position of your dreams - browse 12 roles today.",
+    "expect": {
+      "entry": null,
+      "kind": "unrelated",
+      "new_status": null,
+      "needs_look": false
+    }
+  },
+  {
+    "id": "a3",
+    "sender": "Reedy Jobs <noreply@reed.co.uk>",
+    "subject": "Your Monday update",
+    "date": "2025-12-15T09:00",
+    "body": "Recommended jobs based on your profile\nAnalyst, Cluttons - View job\nUnderwriter, Castle Trust - View job\nSurveyor, Story Homes - View job\nSee all jobs",
+    "expect": {
+      "entry": null,
+      "kind": "unrelated",
+      "new_status": null,
+      "needs_look": false
+    }
+  },
+  {
+    "id": "a4",
+    "sender": "Man Group Careers <no-reply@myworkday.com>",
+    "subject": "Reset your password",
+    "date": "2025-12-15T09:00",
+    "body": "We received a request to reset your password for your Man Group candidate account. If this was not you, ignore this email.",
+    "expect": {
+      "entry": null,
+      "kind": "unrelated",
+      "new_status": null,
+      "needs_look": false
+    }
+  },
+  {
+    "id": "a5",
+    "sender": "Cluttons <hello@cluttons.com>",
+    "subject": "Cluttons winter newsletter",
+    "date": "2025-12-15T09:00",
+    "body": "Welcome to our winter newsletter. We interview our head of research about the year ahead. Unsubscribe here.",
+    "expect": {
+      "entry": null,
+      "kind": "unrelated",
+      "new_status": null,
+      "needs_look": false
+    }
+  },
+  {
+    "id": "a6",
+    "sender": "Marlowe Recruitment <consultants@marlowerecruit.example>",
+    "subject": "Exciting roles in real estate finance",
+    "date": "2025-12-15T09:00",
+    "body": "Hi Francois, we have exciting roles in real estate finance this month. Book a call with one of our consultants to hear more.\n\nUnsubscribe | Email preferences",
+    "expect": {
+      "entry": null,
+      "kind": "unrelated",
+      "new_status": null,
+      "needs_look": false
+    }
+  },
+  {
+    "id": "a7",
+    "sender": "Job Board <digest@boardmail.example>",
+    "subject": "12 new jobs matching your search",
+    "date": "2025-12-15T09:00",
+    "body": "1. Analyst - 'we are pleased to offer you the position' could be your next email! Apply now\n2. Surveyor at Cluttons - your interview is on Thursday 18 December at 2pm if you apply today\nApply now",
+    "expect": {
+      "entry": null,
+      "kind": "unrelated",
+      "new_status": null,
+      "needs_look": false
+    }
+  },
+  {
+    "id": "a8",
+    "sender": "Career Coach <hello@careertips.example>",
+    "subject": "How to ace it",
+    "date": "2025-12-15T09:00",
+    "body": "Five tips for your next phone interview. Read more on our blog.\n\nUnsubscribe",
+    "expect": {
+      "entry": null,
+      "kind": "unrelated",
+      "new_status": null,
+      "needs_look": false
+    }
+  },
+  {
+    "id": "a9",
+    "sender": "Castle Trust <marketing@castletrust.example>",
+    "subject": "Fixed rate savings: our best offer yet",
+    "date": "2025-12-15T09:00",
+    "body": "Open a fixed rate bond today. This offer of 5% is available for a limited time. View in browser.",
+    "expect": {
+      "entry": null,
+      "kind": "unrelated",
+      "new_status": null,
+      "needs_look": false
+    }
+  }
+]

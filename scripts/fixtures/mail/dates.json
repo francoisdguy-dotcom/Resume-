@@ -1,0 +1,218 @@
+[
+  {
+    "id": "d-dmy",
+    "sender": "HR <hr@cluttons.com>",
+    "subject": "Interview",
+    "date": "2025-12-15T09:00",
+    "body": "Your interview is on Thursday 18 December at 2pm.",
+    "expect": {
+      "entry": "t:clu",
+      "kind": "interview",
+      "new_status": "interview",
+      "event_when": "2025-12-18T14:00",
+      "needs_look": false
+    }
+  },
+  {
+    "id": "d-numeric-uk",
+    "sender": "HR <hr@storyhomes.co.uk>",
+    "subject": "Interview",
+    "date": "2026-12-01T09:00",
+    "body": "Your interview is on 18/12/2026 14:00.",
+    "expect": {
+      "entry": "t:story",
+      "kind": "interview",
+      "new_status": "interview",
+      "event_when": "2026-12-18T14:00",
+      "needs_look": false
+    }
+  },
+  {
+    "id": "d-us-tz",
+    "sender": "HR <hr@cluttons.com>",
+    "subject": "Interview",
+    "date": "2026-12-01T09:00",
+    "body": "Your interview is scheduled for December 18, 2026 2:00 PM EST.",
+    "expect": {
+      "entry": "t:clu",
+      "kind": "interview",
+      "new_status": "interview",
+      "event_when": "2026-12-18T14:00",
+      "needs_look": true,
+      "detail_has": "2:00 PM EST - check the time zone"
+    }
+  },
+  {
+    "id": "d-tomorrow",
+    "sender": "HR <hr@cluttons.com>",
+    "subject": "Phone interview",
+    "date": "2025-12-15T09:00",
+    "body": "We would like to invite you to a phone interview tomorrow at 10am.",
+    "expect": {
+      "entry": "t:clu",
+      "kind": "interview",
+      "new_status": "interview",
+      "event_when": "2025-12-16T10:00",
+      "needs_look": false
+    }
+  },
+  {
+    "id": "d-next-tuesday",
+    "sender": "HR <hr@cluttons.com>",
+    "subject": "Interview",
+    "date": "2026-12-30T09:00",
+    "body": "We would like to invite you to an interview next Tuesday at 11am.",
+    "expect": {
+      "entry": "t:clu",
+      "kind": "interview",
+      "new_status": "interview",
+      "event_when": "2027-01-05T11:00",
+      "needs_look": false
+    }
+  },
+  {
+    "id": "d-january",
+    "sender": "HR <hr@cluttons.com>",
+    "subject": "Interview",
+    "date": "2026-12-30T09:00",
+    "body": "We would like to invite you to an interview on 5 January at 3pm.",
+    "expect": {
+      "entry": "t:clu",
+      "kind": "interview",
+      "new_status": "interview",
+      "event_when": "2027-01-05T15:00",
+      "needs_look": false
+    }
+  },
+  {
+    "id": "d-next-friday",
+    "sender": "HR <hr@cluttons.com>",
+    "subject": "Interview",
+    "date": "2026-12-30T09:00",
+    "body": "We would like to invite you to an interview next Friday at 3pm.",
+    "expect": {
+      "entry": "t:clu",
+      "kind": "interview",
+      "new_status": "interview",
+      "event_kind": null,
+      "needs_look": true
+    }
+  },
+  {
+    "id": "d-ambiguous",
+    "sender": "HR <hr@cluttons.com>",
+    "subject": "Interview",
+    "date": "2026-03-01T09:00",
+    "body": "Your interview is on 03/04/2026 at 3pm.",
+    "expect": {
+      "entry": "t:clu",
+      "kind": "interview",
+      "new_status": "interview",
+      "event_kind": null,
+      "needs_look": true
+    }
+  },
+  {
+    "id": "d-london",
+    "sender": "HR <hr@cluttons.com>",
+    "subject": "Interview",
+    "date": "2026-03-01T09:00",
+    "body": "Your interview is on 03/04/2026 at 3pm at our London office.",
+    "expect": {
+      "entry": "t:clu",
+      "kind": "interview",
+      "new_status": "interview",
+      "event_when": "2026-04-03T15:00",
+      "needs_look": false
+    }
+  },
+  {
+    "id": "d-past",
+    "sender": "HR <hr@cluttons.com>",
+    "subject": "Interview",
+    "date": "2025-12-15T09:00",
+    "body": "Your interview is on 10 December 2025 at 3pm.",
+    "expect": {
+      "entry": "t:clu",
+      "kind": "interview",
+      "new_status": "interview",
+      "event_kind": null,
+      "needs_look": true
+    }
+  },
+  {
+    "id": "d-within",
+    "sender": "Assessments <hr@cluttons.com>",
+    "subject": "Online test",
+    "date": "2025-12-15T09:00",
+    "body": "Please complete the online numerical test within 5 days using the link below.",
+    "expect": {
+      "entry": "t:clu",
+      "kind": "test",
+      "new_status": "test",
+      "event_kind": "test",
+      "event_when": "2025-12-20",
+      "needs_look": false
+    }
+  },
+  {
+    "id": "d-by-friday",
+    "sender": "Assessments <hr@cluttons.com>",
+    "subject": "Online test",
+    "date": "2025-12-15T09:00",
+    "body": "Please complete the online numerical test by Friday using the link below.",
+    "expect": {
+      "entry": "t:clu",
+      "kind": "test",
+      "new_status": "test",
+      "event_kind": "test",
+      "event_when": "2025-12-19",
+      "needs_look": false
+    }
+  },
+  {
+    "id": "d-deadline",
+    "sender": "Assessments <hr@cluttons.com>",
+    "subject": "Online test",
+    "date": "2025-12-15T09:00",
+    "body": "Please complete the online numerical test using the link below. Deadline: 20 Dec.",
+    "expect": {
+      "entry": "t:clu",
+      "kind": "test",
+      "new_status": "test",
+      "event_kind": "test",
+      "event_when": "2025-12-20",
+      "needs_look": false
+    }
+  },
+  {
+    "id": "d-72h",
+    "sender": "Assessments <hr@cluttons.com>",
+    "subject": "Online test",
+    "date": "2025-12-15T09:00",
+    "body": "You have been invited to an online assessment. Please complete within 72 hours.",
+    "expect": {
+      "entry": "t:clu",
+      "kind": "test",
+      "new_status": "test",
+      "event_kind": "test",
+      "event_when": "2025-12-18",
+      "needs_look": false
+    }
+  },
+  {
+    "id": "d-gmt",
+    "sender": "HR <hr@cluttons.com>",
+    "subject": "Interview",
+    "date": "2025-12-15T09:00",
+    "body": "Date: Thursday 18 December\nTime: 14:00 - 15:00 (GMT)\nWe look forward to meeting you at your interview. Your interview is confirmed.",
+    "expect": {
+      "entry": "t:clu",
+      "kind": "interview",
+      "new_status": "interview",
+      "event_when": "2025-12-18T14:00",
+      "needs_look": false,
+      "detail_has": "14:00 GMT"
+    }
+  }
+]

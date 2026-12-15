@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Fake Workable-style application (test only)</title>
+<style>
+ body{font:15px/1.4 sans-serif;max-width:680px;margin:24px auto}
+ .field{margin:12px 0} .field label{display:block;font-weight:600} input[type=text],input[type=email],input[type=tel],textarea,select{width:100%;padding:6px}
+ fieldset{margin:14px 0}
+</style>
+<script src="harness.js"></script></head>
+<body>
+<main data-ui="application-form">
+<h1>Graduate Analyst, Fake Estates Ltd</h1>
+<form id="wk-form" novalidate>
+ <section data-ui="personal-information">
+  <h2>Personal information</h2>
+  <div class="field"><label for="firstname"><span>First name</span> <span aria-hidden="true">*</span></label>
+    <input id="firstname" name="firstname" data-ui="firstname" type="text" required></div>
+  <div class="field"><label for="lastname"><span>Last name</span> <span aria-hidden="true">*</span></label>
+    <input id="lastname" name="lastname" data-ui="lastname" type="text" required></div>
+  <div class="field"><label for="email"><span>Email</span> <span aria-hidden="true">*</span></label>
+    <input id="email" name="email" data-ui="email" type="email" required></div>
+  <div class="field"><label for="headline">Headline</label><input id="headline" name="headline" type="text"></div>
+  <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" data-ui="phone" type="tel"></div>
+  <div class="field"><label for="address">Address</label><input id="address" name="address" data-ui="address" type="text"></div>
+  <div class="field"><label for="resume">Resume</label>
+    <div data-ui="resume"><input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx"></div></div>
+ </section>
+
+ <section data-ui="profile">
+  <h2>Profile</h2>
+  <fieldset data-ui="education"><legend>Education</legend>
+   <div class="field"><label for="edu_school">School</label><input id="edu_school" type="text" name="education_school"></div>
+   <div class="field"><label for="edu_field">Field of study</label><input id="edu_field" type="text" name="education_field"></div>
+   <div class="field"><label for="edu_degree">Degree</label><input id="edu_degree" type="text" name="education_degree"></div>
+   <div class="field"><label for="edu_end">End date</label><input id="edu_end" type="month" name="education_end"></div>
+  </fieldset>
+  <fieldset data-ui="experience"><legend>Experience</legend>
+   <div class="field"><label for="exp_title">Title</label><input id="exp_title" type="text" name="experience_title"></div>
+   <div class="field"><label for="exp_company">Company</label><input id="exp_company" type="text" name="experience_company"></div>
+   <div class="field"><label for="exp_start">Start date</label><input id="exp_start" type="text" placeholder="MM/YYYY" name="experience_start"></div>
+   <div class="field"><label for="exp_end">End date</label><input id="exp_end" type="text" placeholder="MM/YYYY" name="experience_end"></div>
+   <div class="field"><label for="exp_summary">Summary</label><textarea id="exp_summary" name="experience_summary" rows="3"></textarea></div>
+  </fieldset>
+  <div class="field"><label for="cover_letter">Cover letter</label><textarea id="cover_letter" name="cover_letter" rows="6"></textarea></div>
+ </section>
+
+ <section data-ui="details">
+  <h2>Details</h2>
+  <fieldset data-ui="QA_1"><legend>Do you have the right to work in the UK?</legend>
+    <label><input type="radio" id="q1_yes" name="QA_1" value="1"> Yes</label>
+    <label><input type="radio" id="q1_no" name="QA_1" value="0"> No</label></fieldset>
+  <fieldset data-ui="QA_2"><legend>Will you now or in the future require sponsorship to work in the UK?</legend>
+    <label><input type="radio" id="q2_yes" name="QA_2" value="1"> Yes</label>
+    <label><input type="radio" id="q2_no" name="QA_2" value="0"> No</label></fieldset>
+  <div class="field"><label for="q3">Why do you want to work here?</label><textarea id="q3" name="QA_3" rows="4"></textarea></div>
+  <div class="field"><label for="q4">How did you hear about us?</label>
+    <select id="q4" name="QA_4"><option value="">Select...</option><option>Company website</option><option>LinkedIn</option><option>Indeed</option><option>Employee referral</option><option>Other</option></select></div>
+  <div class="field"><label for="q5">What are your salary expectations?</label><input id="q5" type="text" name="QA_5"></div>
+  <div class="field"><label for="q6">When can you start?</label><input id="q6" type="date" name="QA_6"></div>
+  <fieldset data-ui="QA_7"><legend>Have you ever been convicted of a criminal offence?</legend>
+    <label><input type="radio" id="q7_yes" name="QA_7" value="1"> Yes</label>
+    <label><input type="radio" id="q7_no" name="QA_7" value="0"> No</label></fieldset>
+  <div class="field"><label><input type="checkbox" id="gdpr" name="gdpr"> I agree to the privacy policy and to Fake Estates storing my data</label></div>
+ </section>
+ <button type="submit" id="wk-submit" data-ui="apply-button">Submit application</button>
+</form>
+</main>
+</body></html>

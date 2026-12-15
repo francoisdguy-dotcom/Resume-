@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Fake Workday-style application (test only)</title>
+<style>
+ body{font:15px/1.4 sans-serif;max-width:700px;margin:24px auto}
+ [data-automation-id^="formField"]{margin:12px 0} label{display:block;font-weight:600}
+ input[type=text],textarea{width:100%;padding:6px} button[aria-haspopup]{min-width:240px;text-align:left;padding:6px}
+ .wd-popup{position:absolute;left:40px;top:120px;background:#fff;border:1px solid #333;z-index:9;min-width:240px}
+ .wd-popup [role=option]{padding:4px 8px;cursor:pointer}
+ .date-wrap input{width:70px}
+ ol.progress{display:flex;gap:12px;list-style:none;padding:0}
+</style>
+<script src="harness.js"></script></head>
+<body>
+<header data-automation-id="signInContent">
+  <h2>Sign In</h2>
+  <form id="wd-signin">
+    <div><label for="si-email">Email Address</label><input type="text" id="si-email" data-automation-id="email"></div>
+    <div><label for="si-pass">Password</label><input type="password" id="si-pass" data-automation-id="password"></div>
+    <button type="submit" id="si-go" data-automation-id="signInSubmitButton">Sign In</button>
+  </form>
+</header>
+
+<main data-automation-id="applyFlowPage">
+ <ol class="progress" data-automation-id="progressBar">
+   <li id="pb1" aria-current="step">My Information</li><li id="pb2">My Experience</li><li id="pb3">Application Questions</li><li id="pb4">Voluntary Disclosures</li><li id="pb5">Self Identify</li>
+ </ol>
+
+ <div id="step1" data-automation-id="myInformationPage">
+  <h2>My Information</h2>
+  <div data-automation-id="formField-sourcePrompt"><label id="src-l" for="src">How Did You Hear About Us?</label>
+    <button type="button" id="src" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="src-l src-v"><span id="src-v">Select One</span></button></div>
+  <fieldset data-automation-id="formField-candidateIsPreviousWorker"><legend>Have you previously worked for Fake Corp as an employee or contractor?</legend>
+    <label><input type="radio" id="prev_yes" name="candidateIsPreviousWorker" value="true"> Yes</label>
+    <label><input type="radio" id="prev_no" name="candidateIsPreviousWorker" value="false"> No</label></fieldset>
+  <div data-automation-id="formField-country"><label id="ctry-l" for="ctry">Country</label>
+    <button type="button" id="ctry" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="ctry-l ctry-v"><span id="ctry-v">Select One</span></button></div>
+  <h3>Legal Name</h3>
+  <div data-automation-id="formField-legalName--firstName"><label for="fn">Given Name(s)</label><input type="text" id="fn" data-automation-id="legalNameSection_firstName"></div>
+  <div data-automation-id="formField-legalName--lastName"><label for="ln">Family Name</label><input type="text" id="ln" data-automation-id="legalNameSection_lastName"></div>
+  <div data-automation-id="formField-preferredCheck"><label><input type="checkbox" id="pref" data-automation-id="preferredNameCheckbox"> I have a preferred name</label></div>
+  <h3>Address</h3>
+  <div data-automation-id="formField-addressLine1"><label for="a1">Address Line 1</label><input type="text" id="a1" data-automation-id="addressSection_addressLine1"></div>
+  <div data-automation-id="formField-city"><label for="cty">City</label><input type="text" id="cty" data-automation-id="addressSection_city"></div>
+  <div data-automation-id="formField-postalCode"><label for="pc">Postal Code</label><input type="text" id="pc" data-automation-id="addressSection_postalCode"></div>
+  <h3>Email Address</h3>
+  <div data-automation-id="formField-email"><label for="em">Email Address</label><input type="text" id="em" data-automation-id="email"></div>
+  <h3>Phone</h3>
+  <div data-automation-id="formField-phoneType"><label id="pt-l" for="pt">Phone Device Type</label>
+    <button type="button" id="pt" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="pt-l pt-v"><span id="pt-v">Select One</span></button></div>
+  <div data-automation-id="formField-countryPhoneCode"><label id="cpc-l" for="cpc">Country Phone Code</label>
+    <button type="button" id="cpc" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="cpc-l cpc-v"><span id="cpc-v">Select One</span></button></div>
+  <div data-automation-id="formField-phoneNumber"><label for="pn">Phone Number</label><input type="text" id="pn" data-automation-id="phone-number"></div>
+  <div data-automation-id="formField-extension"><label for="px">Phone Extension</label><input type="text" id="px" data-automation-id="phone-extension"></div>
+ </div>
+
+ <div id="step2" data-automation-id="myExperiencePage" hidden>
+  <h2>My Experience</h2>
+  <div data-automation-id="workExperienceSection">
+   <h3>Work Experience</h3>
+   <div data-automation-id="workExperience-1">
+    <h4>Work Experience 1</h4>
+    <div data-automation-id="formField-jobTitle"><label for="w1t">Job Title</label><input type="text" id="w1t" data-automation-id="jobTitle"></div>
+    <div data-automation-id="formField-company"><label for="w1c">Company</label><input type="text" id="w1c" data-automation-id="company"></div>
+    <div data-automation-id="formField-location"><label for="w1l">Location</label><input type="text" id="w1l" data-automation-id="location"></div>
+    <div data-automation-id="formField-currentlyWorkHere"><label><input type="checkbox" id="w1cur" data-automation-id="currentlyWorkHere"> I currently work here</label></div>
+    <div data-automation-id="formField-startDate"><label id="w1f-l">From</label>
+      <div class="date-wrap" data-automation-id="dateInputWrapper"><input type="text" id="w1fm" data-automation-id="dateSectionMonth-input" aria-label="Month" placeholder="MM" maxlength="2"> / <input type="text" id="w1fy" data-automation-id="dateSectionYear-input" aria-label="Year" placeholder="YYYY" maxlength="4"></div></div>
+    <div data-automation-id="formField-endDate"><label id="w1t-l">To</label>
+      <div class="date-wrap" data-automation-id="dateInputWrapper"><input type="text" id="w1tm" data-automation-id="dateSectionMonth-input" aria-label="Month" placeholder="MM" maxlength="2"> / <input type="text" id="w1ty" data-automation-id="dateSectionYear-input" aria-label="Year" placeholder="YYYY" maxlength="4"></div></div>
+    <div data-automation-id="formField-description"><label for="w1d">Role Description</label><textarea id="w1d" data-automation-id="description" rows="3"></textarea></div>
+   </div>
+   <div data-automation-id="workExperience-2">
+    <h4>Work Experience 2</h4>
+    <div data-automation-id="formField-jobTitle"><label for="w2t">Job Title</label><input type="text" id="w2t" data-automation-id="jobTitle"></div>
+    <div data-automation-id="formField-company"><label for="w2c">Company</label><input type="text" id="w2c" data-automation-id="company"></div>
+    <div data-automation-id="formField-startDate"><label id="w2f-l">From</label>
+      <div class="date-wrap" data-automation-id="dateInputWrapper"><input type="text" id="w2fm" data-automation-id="dateSectionMonth-input" aria-label="Month" placeholder="MM" maxlength="2"> / <input type="text" id="w2fy" data-automation-id="dateSectionYear-input" aria-label="Year" placeholder="YYYY" maxlength="4"></div></div>
+    <div data-automation-id="formField-endDate"><label id="w2t-l">To</label>
+      <div class="date-wrap" data-automation-id="dateInputWrapper"><input type="text" id="w2tm" data-automation-id="dateSectionMonth-input" aria-label="Month" placeholder="MM" maxlength="2"> / <input type="text" id="w2ty" data-automation-id="dateSectionYear-input" aria-label="Year" placeholder="YYYY" maxlength="4"></div></div>
+    <div data-automation-id="formField-description"><label for="w2d">Role Description</label><textarea id="w2d" data-automation-id="description" rows="3"></textarea></div>
+   </div>
+   <button type="button" id="add-work" data-automation-id="add-button">Add Another</button>
+  </div>
+  <div data-automation-id="educationSection">
+   <h3>Education</h3>
+   <div data-automation-id="education-1">
+    <div data-automation-id="formField-schoolName"><label for="e1s">School or University</label><input type="text" id="e1s" data-automation-id="schoolName"></div>
+    <div data-automation-id="formField-degree"><label id="e1d-l" for="e1d">Degree</label>
+      <button type="button" id="e1d" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="e1d-l e1d-v"><span id="e1d-v">Select One</span></button></div>
+    <div data-automation-id="formField-fieldOfStudy"><label for="e1f">Field of Study</label><input type="text" id="e1f" data-automation-id="fieldOfStudy"></div>
+    <div data-automation-id="formField-gradeAverage"><label for="e1g">Overall Result (GPA)</label><input type="text" id="e1g" data-automation-id="gradeAverage"></div>
+    <div data-automation-id="formField-lastYearAttended"><label id="e1y-l">Year of graduation</label>
+      <div class="date-wrap" data-automation-id="dateInputWrapper"><input type="text" id="e1y" data-automation-id="dateSectionYear-input" aria-label="Year" placeholder="YYYY" maxlength="4"></div></div>
+   </div>
+  </div>
+  <div data-automation-id="resumeSection">
+   <h3>Resume/CV</h3>
+   <div data-automation-id="file-upload-drop-zone"><span>Drop files here or</span>
+     <button type="button" id="select-files" data-automation-id="select-files">Select files</button>
+     <input type="file" id="wd-file" data-automation-id="file-upload-input-ref" style="display:none"></div>
+  </div>
+  <div data-automation-id="formField-linkedin"><label for="lnk">LinkedIn</label><input type="text" id="lnk" data-automation-id="linkedinQuestion"></div>
+ </div>
+
+ <div id="step3" data-automation-id="primaryQuestionnairePage" hidden>
+  <h2>Application Questions</h2>
+  <div data-automation-id="formField-q1"><label id="aq1-l" for="aq1">Are you legally permitted to work in the country in which this job is located?</label>
+    <button type="button" id="aq1" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="aq1-l aq1-v"><span id="aq1-v">Select One</span></button></div>
+  <div data-automation-id="formField-q2"><label id="aq2-l" for="aq2">Will you now or in the future require sponsorship to work in the United Kingdom?</label>
+    <button type="button" id="aq2" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="aq2-l aq2-v"><span id="aq2-v">Select One</span></button></div>
+  <div data-automation-id="formField-q3"><label for="aq3">What are your salary expectations?</label><input type="text" id="aq3"></div>
+  <div data-automation-id="formField-q4"><label id="aq4-l" for="aq4">Have you ever been subject to disciplinary action by a regulator?</label>
+    <button type="button" id="aq4" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="aq4-l aq4-v"><span id="aq4-v">Select One</span></button></div>
+ </div>
+
+ <div id="step4" data-automation-id="voluntaryDisclosuresPage" hidden>
+  <h2>Voluntary Disclosures</h2>
+  <div data-automation-id="formField-gender"><label id="vg-l" for="vg">Gender</label>
+    <button type="button" id="vg" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="vg-l vg-v"><span id="vg-v">Select One</span></button></div>
+  <div data-automation-id="formField-ethnicity"><label id="ve-l" for="ve">Ethnicity</label>
+    <button type="button" id="ve" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="ve-l ve-v"><span id="ve-v">Select One</span></button></div>
+  <h3>Terms and Conditions</h3>
+  <div data-automation-id="formField-agreement"><label><input type="checkbox" id="terms" data-automation-id="agreementCheckbox"> Yes, I have read and consent to the terms and conditions</label></div>
+ </div>
+
+ <div id="step5" data-automation-id="selfIdentificationPage" hidden>
+  <h2>Voluntary Self-Identification of Disability</h2>
+  <div data-automation-id="formField-name"><label for="sid-name">Name</label><input type="text" id="sid-name" data-automation-id="name"></div>
+  <div data-automation-id="formField-dateSignedOn"><label for="sid-date">Date</label><input type="text" id="sid-date" placeholder="DD/MM/YYYY" data-automation-id="dateSignedOn"></div>
+  <fieldset data-automation-id="disabilityStatus"><legend>Please check one of the boxes below</legend>
+    <label><input type="checkbox" id="dis_yes" data-automation-id="dis-1"> Yes, I have a disability, or have had one in the past</label>
+    <label><input type="checkbox" id="dis_no" data-automation-id="dis-2"> No, I do not have a disability and have not had one in the past</label>
+    <label><input type="checkbox" id="dis_na" data-automation-id="dis-3"> I do not want to answer</label></fieldset>
+ </div>
+
+ <footer><button type="button" id="wd-next" data-automation-id="bottom-navigation-next-button">Save and Continue</button></footer>
+</main>
+
+<script>
+(function () {
+  var WD = window.__wd = { step: 1, values: {}, nextClicks: 0 };
+  var LISTS = {
+    src: ['Company Website', 'Job Board', 'LinkedIn', 'University', 'Other'],
+    ctry: ['Uganda', 'Ukraine', 'United Arab Emirates', 'United Kingdom', 'United States of America'],
+    pt: ['Home', 'Mobile', 'Work'],
+    cpc: ['United Kingdom (+44)', 'United States of America (+1)'],
+    e1d: ['Bachelor of Science (BSc)', 'Master of Science (MSc)', 'Doctorate (PhD)'],
+    aq1: ['Yes', 'No'], aq2: ['Yes', 'No'], aq4: ['Yes', 'No'],
+    vg: ['Female', 'Male', 'Non-binary', 'I do not wish to answer'],
+    ve: ['Asian or Asian British - Indian', 'Black or Black British - African', 'Black or Black British - Caribbean',
+         'Mixed - White and Black Caribbean', 'White - British', 'Any other ethnic group', 'Prefer not to say']
+  };
+  var SLOW = { ctry: 120 };                       /* this list renders late, like a real one */
+  Object.keys(LISTS).forEach(function (id) {
+    var btn = document.getElementById(id), shown = btn.querySelector('span');
+    btn.addEventListener('click', function () {
+      var open = document.getElementById(id + '-list');
+      if (open) { open.remove(); btn.setAttribute('aria-expanded', 'false'); return; }
+      btn.setAttribute('aria-expanded', 'true');
+      var list = document.createElement('div');
+      list.id = id + '-list'; list.className = 'wd-popup'; list.setAttribute('role', 'listbox');
+      document.body.appendChild(list);
+      function render() {
+        LISTS[id].forEach(function (text) {
+          var o = document.createElement('div');
+          o.setAttribute('role', 'option'); o.tabIndex = -1; o.textContent = text;
+          o.addEventListener('click', function () {
+            shown.textContent = text; WD.values[id] = text; list.remove(); btn.setAttribute('aria-expanded', 'false');
+          });
+          list.appendChild(o);
+        });
+      }
+      if (SLOW[id]) setTimeout(render, SLOW[id]); else render();
+    });
+  });
+  /* Only the test (standing in for the person) moves between steps. */
+  window.__gotoStep = function (n) {
+    WD.step = n;
+    for (var i = 1; i <= 5; i++) {
+      document.getElementById('step' + i).hidden = i !== n;
+      var pb = document.getElementById('pb' + i);
+      if (i === n) pb.setAttribute('aria-current', 'step'); else pb.removeAttribute('aria-current');
+    }
+    document.getElementById('wd-next').textContent = n === 5 ? 'Submit' : 'Save and Continue';
+  };
+  document.getElementById('wd-next').addEventListener('click', function () {
+    WD.nextClicks++;
+    if (WD.step === 5) window.__markSubmitted('workday submit'); else window.__gotoStep(WD.step + 1);
+  });
+  document.getElementById('add-work').addEventListener('click', function () { WD.addClicks = (WD.addClicks || 0) + 1; });
+  document.getElementById('select-files').addEventListener('click', function () { WD.fileClicks = (WD.fileClicks || 0) + 1; });
+})();
+</script>
+</body></html>
