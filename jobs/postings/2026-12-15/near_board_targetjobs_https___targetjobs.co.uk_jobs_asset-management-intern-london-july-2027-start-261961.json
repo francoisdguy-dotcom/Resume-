@@ -19,10 +19,11 @@
     "geo_weight": 0.95
   },
   "assessment": {
-    "score": 7.3,
+    "score": 8.3,
     "signals": [
       "real_estate",
       "asset_and_development",
+      "finance",
       "asset_management"
     ],
     "evidence": [

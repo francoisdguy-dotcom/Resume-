@@ -1,0 +1,39 @@
+{
+  "source": "smartrecruiters",
+  "source_id": "partnersgroupag:744000166413869",
+  "title": "Intern - Liquid Credit Research (6-12 months)",
+  "company": "Partners Group AG",
+  "url": "https://jobs.smartrecruiters.com/PartnersGroupAG/744000166413869-intern-liquid-credit-research-6-12-months-",
+  "description": "\n\nWe are seeking an intern to join Partners Group’s Liquid Credit investment team in London. The team invests in European leveraged loans and high-yield bonds across CLOs and other credit strategies, within a global private markets investment platform.\nYou will work closely with credit researchers and portfolio managers, supporting new investment analysis and ongoing portfolio monitoring. The internship offers practical experience in credit investing, exposure to live transactions and participation in investment discussions.\n\nYour responsibilities will include:\nNew investment analysis\n- Support the evaluation of primary and secondary leveraged loan and high-yield bond investments through company and sector research, examining business models, competitive positioning, industry dynamics and key risks.\n- Assist with financial modelling and downside analysis to assess cash flow generation, leverage, liquidity and downside protection, under the guidance of credit researchers.\n- Contribute research and analysis to investment committee papers, developing an understanding of how fundamental credit analysis and relative value inform investment recommendations. Participate in management presentations, lender calls and investment discussions.\nPortfolio monitoring\n- Assist with quarterly results analysis, financial model updates and research for credit reviews.\n- Track company and industry developments, highlighting relevant findings to credit researchers and contributing to assessments of performance against the investment thesis and whether investments remain attractive.\nBroader team responsibilities\n- Contribute to ad hoc research and portfolio analysis, assist with investment committee minutes and investment documentation, and support team processes and administration as required.\n\n- A candidate completing, or who has recently completed, a bachelor’s or master’s degree, with a strong academic record.\n- Relevant internship experience in investment banking, leveraged finance, restructuring, corporate finance or credit investing is preferred.\n- Intellectual curiosity and a questioning approach, with a willingness to investigate uncertainties, ask thoughtful questions and learn from feedback.\n- Strong attention to detail and the ability to communicate findings clearly and concisely.\n- A proactive, collaborative approach, taking ownership of assigned tasks and managing deadlines with guidance.\n- A sound grounding in accounting and corporate finance, alongside good Excel and financial modelling skills.\n- Prior knowledge of leveraged credit markets is helpful. A demonstrated interest in credit investing and willingness to learn are essential.\n\nWhat we offer:\n- Direct exposure to live investments and experienced credit investors within a global private markets firm.\n- Practical experience across company research, financial modelling, credit underwriting and portfolio monitoring.\n- Close mentorship, regular feedback and opportunities to contribute to investment discussions.\n- Increasing responsibility based on demonstrated capability.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-12-10T10:26:28.632Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-15T13:20:32+00:00",
+  "query": null,
+  "extra": {
+    "tenant": "partnersgroupag"
+  },
+  "assessment": {
+    "score": 6.8,
+    "signals": [
+      "lending",
+      "credit_analysis",
+      "asset_management"
+    ],
+    "evidence": [
+      "M6 - live construction loan intervention and phased completion advice"
+    ],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [],
+    "verdict": "flagged",
+    "flag_reason": "Not real estate or a finance area you picked - it matched only on lending, credit_analysis, asset_management",
+    "starts_now": false
+  },
+  "why": "6-12 month credit research internship, London; held back only because it is liquid, not private, credit"
+}

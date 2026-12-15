@@ -19,10 +19,11 @@
     "geo_weight": 0.95
   },
   "assessment": {
-    "score": 6.1,
+    "score": 7.1,
     "signals": [
       "real_estate",
-      "lending"
+      "lending",
+      "finance"
     ],
     "evidence": [],
     "blockers": [

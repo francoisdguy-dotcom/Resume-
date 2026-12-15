@@ -12,16 +12,17 @@
   "closes": null,
   "employment_type": "",
   "workplace": "on_site",
-  "fetched_at": "2026-12-15T02:21:18+00:00",
+  "fetched_at": "2026-12-15T12:57:21+00:00",
   "query": "real estate credit",
   "extra": {
     "geo_weight": 1.0
   },
   "assessment": {
-    "score": 7.6,
+    "score": 7.85,
     "signals": [
       "lending",
       "credit_analysis",
+      "finance",
       "enforcement_workout"
     ],
     "evidence": [
@@ -31,10 +32,11 @@
     "target": "graduate-2027",
     "cv_track": "lending",
     "notes": [
+      "Finance, not real estate (private credit)",
       "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
     ],
     "verdict": "flagged",
-    "flag_reason": "Nothing in it names real estate - it matched only on lending, credit_analysis, enforcement_workout, which is the same language a corporate credit or commodities desk uses",
+    "flag_reason": "Starts now - your MSc runs to August 2027",
     "starts_now": true
   }
 }

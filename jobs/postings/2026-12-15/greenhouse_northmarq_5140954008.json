@@ -12,7 +12,7 @@
   "closes": null,
   "employment_type": null,
   "workplace": null,
-  "fetched_at": "2026-12-15T12:02:37+00:00",
+  "fetched_at": "2026-12-15T13:18:18+00:00",
   "query": null,
   "extra": {
     "tenant": "northmarq",
@@ -28,6 +28,7 @@
       "asset_and_development",
       "valuation_agency",
       "research_strategy",
+      "finance",
       "construction_development",
       "asset_management"
     ],
