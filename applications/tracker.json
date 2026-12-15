@@ -156,46 +156,6 @@
       }
     },
     {
-      "id": "workable_search:8c6c79a2-7bf1-4a29-84b0-adc7d4e27238",
-      "company": "Nomura",
-      "role": "Credit structuring, asset side",
-      "url": "https://jobs.workable.com/view/ikJaFvsz5C8qw3mAnbtuPJ/credit-structuring%2C-asset-side-in-london-at-nomura",
-      "location": "London, England, United Kingdom",
-      "status": "shortlisted",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "tailored",
-          "note": ""
-        },
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": ""
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-15T15:45:49+00:00",
-        "status": "tailored"
-      }
-    },
-    {
       "id": "greenhouse:northmarq:5140954008",
       "company": "Northmarq",
       "role": "2027 Internship Pipeline",
@@ -238,46 +198,6 @@
       "page": {
         "at": "2026-12-15T15:00:55.444Z",
         "status": "skipped"
-      }
-    },
-    {
-      "id": "ashby:pemberton:b494ee05-e739-4a83-acf0-be6ca138d5c5",
-      "company": "Pemberton Asset Management",
-      "role": "Analyst, Product Strategy & Development",
-      "url": "https://jobs.ashbyhq.com/Pemberton/b494ee05-e739-4a83-acf0-be6ca138d5c5",
-      "location": "London, United Kingdom",
-      "status": "shortlisted",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "tailored",
-          "note": ""
-        },
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": ""
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-15T18:05:00Z",
-        "status": "preparing"
       }
     },
     {
@@ -443,7 +363,107 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-15T17:49:59.348Z",
+        "at": "2026-12-15T18:48:18+00:00",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "workable_search:8c6c79a2-7bf1-4a29-84b0-adc7d4e27238",
+      "company": "Nomura",
+      "role": "Credit structuring, asset side",
+      "url": "https://jobs.workable.com/view/ikJaFvsz5C8qw3mAnbtuPJ/credit-structuring%2C-asset-side-in-london-at-nomura",
+      "location": "London, England, United Kingdom",
+      "status": "tailored",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": ""
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T19:05:36.935Z",
+        "status": "preparing"
+      }
+    },
+    {
+      "id": "ashby:pemberton:b494ee05-e739-4a83-acf0-be6ca138d5c5",
+      "company": "Pemberton Asset Management",
+      "role": "Analyst, Product Strategy & Development",
+      "url": "https://jobs.ashbyhq.com/Pemberton/b494ee05-e739-4a83-acf0-be6ca138d5c5",
+      "location": "London, United Kingdom",
+      "status": "tailored",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": ""
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": ""
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T19:05:24.391Z",
         "status": "preparing"
       }
     }

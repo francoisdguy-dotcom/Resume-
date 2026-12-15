@@ -69,3 +69,5 @@ Meridian bullets 1-3 untouched. 4 of 14 bullets altered, 1 cut. No layout, font 
 - Start date: be ready to say September 2027 plainly.
 - Background only: a GlobalCapital item says Nomura's EMEA head of credit structuring has left; date
   unknown, do not raise it.
+
+Open check, 15 Dec 2026 (re-run): Workable API shows state "published" (posted 7 Dec 2026). Confirmed open.

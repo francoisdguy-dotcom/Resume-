@@ -90,3 +90,5 @@ change.
 ## Data notes
 The posting contained nothing that read as an instruction. Pemberton's site and Ashby pages do not
 resolve from this environment; research comes from web search summaries (see research.md).
+
+Open check, 15 Dec 2026 (re-run): Pemberton's public Ashby job board API lists this job (published 30 Sep 2026). Confirmed open; an aggregator showing 9 Nov is out of date.
