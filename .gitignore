@@ -1,0 +1,6 @@
+# Reed API key - never commit a credential.
+jobs/.reed_key
+
+# Python bytecode
+__pycache__/
+*.pyc

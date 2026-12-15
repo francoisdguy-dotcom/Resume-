@@ -1,0 +1,172 @@
+# Sources
+
+Every source this system uses, what permits its use, and when that was last checked.
+
+**Verify before designing around a source, not after.** A source that cannot be reached,
+or whose terms forbid automated access, is not a source — and discovering that after
+building an adapter wastes the build. The eFinancialCareers entry below is the cautionary
+case: it is the single most relevant board for his sector, it is on the proxy allowlist,
+and it still cannot be used.
+
+Verification date on every entry: **15 December 2026.**
+
+---
+
+## Two independent constraints
+
+A source must clear both. They are unrelated, and clearing one says nothing about the other.
+
+1. **Reachability.** Outbound HTTPS goes through an agent proxy enforcing a host
+   allowlist. A host not on it returns 403/407 and cannot be reached. Probing for
+   alternative hosts is not a workaround; a refusal is final.
+2. **Terms and robots.** Reachable is not the same as permitted. Check `robots.txt` and
+   whether the site's terms allow programmatic access. A bot check, login wall, paywall,
+   or rate limit is the site saying no.
+
+---
+
+## In use
+
+### Workable search API — primary source
+
+```
+GET https://jobs.workable.com/api/v1/jobs?query=<terms>&location=<place>
+```
+
+Unauthenticated cross-employer search. Returns full descriptions and a
+`requirementsSection`, which is where the hard gates live. Paginates by `nextPageToken`.
+
+**Permitted.** `jobs.workable.com/robots.txt` carries
+`Content-Signal: search=yes, ai-input=yes, ai-train=no` and disallows the HTML search
+pages (`/search`, `/search*?*`) but not `/api/`. We read the API and do not train on it.
+
+**Coverage, as measured.** London: 89 hits for `real estate credit`, 37 for
+`development finance`, 23 for `credit risk`. New York: 118 for `real estate credit`.
+US coverage is stronger than UK. Employers surfaced include BlackRock, Nomura, Fasanara,
+and Hayfin — his sector, not an approximation of it.
+
+**Known limitation.** No seniority or experience field. Seniority is inferred from title
+and description text, which is why a seniority mismatch is flagged rather than dropped.
+
+### Workable employer boards — watchlist
+
+```
+GET https://apply.workable.com/api/v1/widget/accounts/<tenant>
+```
+
+A single employer's board. Confirmed live on `lendinvest`. Returns `404` for a tenant
+that does not exist and `429` under repeated probing, so do not enumerate tenants —
+add one only when it is known to be correct.
+
+### Teamtailor feeds — watchlist
+
+```
+GET https://<tenant>.teamtailor.com/jobs.json
+```
+
+JSON Feed 1.1, published for machine consumption. The cleanest employer-board route —
+no HTML parsing. Confirmed on `savillsgraduates` (currently zero items; graduate schemes
+are seasonal, so an empty feed is normal rather than broken).
+
+### Reed.co.uk API — dormant until a key is supplied
+
+```
+GET https://www.reed.co.uk/api/1.0/search?keywords=&locationName=
+Authorization: Basic base64(<key>:)
+```
+
+Officially licensed jobseeker API; keys are free from
+<https://www.reed.co.uk/developers>. `robots.txt` permits all bots except
+`/linkclicked.html`.
+
+**Status.** Returns `401` with no key and with a dummy key, which confirms the host is
+reachable and the auth scheme correct. Set `REED_API_KEY` or write the key to
+`jobs/.reed_key` (gitignored). Until then the adapter reports itself dormant once per run
+and the pipeline continues.
+
+**Note.** Reed's search payload truncates descriptions; `fetch_full_descriptions=True`
+pulls the complete record per posting at the cost of one extra request each.
+
+### HTML boards — generic adapter
+
+No API, so `scripts/jobsources/htmlboard.py` handles them with three discovery
+strategies. Adding one is normally a config entry under `boards:` in `jobs/config.yml`.
+
+| Board | Host | Strategy | Verified | Notes |
+|---|---|---|---|---|
+| Shawbrook | `careers.shawbrook.co.uk` | `jsonld_itemlist` | Working | Publishes a complete schema.org `ItemList` of every vacancy. Detail pages carry **no** `JobPosting` JSON-LD, so descriptions come from text extraction. Specialist property and SME lender — directly relevant. |
+| Selby Jennings | `www.selbyjennings.com` | `sitemap` | Working, fragile | Six job sitemaps. Finance recruiter, highly relevant. **Rate-limits hard** — `429` after a handful of detail fetches, so `max_detail_fetches` is deliberately low. |
+| StudentJob | `www.studentjob.co.uk` | `sitemap` | Working, low quality | 5,069 openings, but heavily survey spam. The `title_exclude` filter carries real weight here. |
+| Legal & General | `careers.legalandgeneral.com` | `links` | Partial | Root page exposes only ~9 `/job/` links; the real search is paginated. Yields some postings, not comprehensive coverage. |
+| Citi | `jobs.citi.com` | `links` | Partial | `/job/<city>/<title>/<id>` pattern. Heavily international, so the exclude filter matters. |
+| TargetJobs | `targetjobs.co.uk` | `links` | Partial | `robots.txt` allows everything. Graduate schemes and internships under `/graduate-jobs/` and `/internships/`. Its advertised `sitemap.xml` returns 404, so discovery is link-based. |
+
+---
+
+## Checked and rejected
+
+### eFinancialCareers — blocked, and it matters
+
+The obvious source for real estate finance and credit roles. **On the allowlist. Still
+unusable.**
+
+`robots.txt` disallows `/search` for generic agents but publishes two job sitemaps, which
+would have been a clean, sanctioned route. Both return **HTTP 405 with an AWS WAF
+"Human Verification" captcha page** — the site blocks automated access to its own
+published sitemap.
+
+A bot check is a refusal. There is no legitimate route round it, and this should be
+stated plainly rather than quietly substituted. If eFC coverage matters, the realistic
+answer is that he searches it himself in a browser and pastes a posting into
+`/tailor-cv` directly, which the skill still supports.
+
+### Indeed — prohibited
+
+`uk.indeed.com` is reachable, but `robots.txt` disallows `/jobs/GB/` (and every other
+country path) for all generic agents, and Indeed's terms prohibit automated access.
+Out on both counts.
+
+### LinkedIn — prohibited
+
+`www.linkedin.com` is reachable. Scraping it breaches its terms of service. Not used,
+whatever is technically possible.
+
+### Greenhouse — mostly unreachable
+
+`boards-api.greenhouse.io`, the public JSON API host, is **not** on the allowlist.
+`boards.greenhouse.io` is, but `301`-redirects to `job-boards.greenhouse.io`, which is
+also not allowlisted. Only `job-boards.eu.greenhouse.io` is reachable, so EU-tenant
+boards work if the tenant token is known. No current target employer was found on one.
+
+### Unreachable hosts
+
+These do not resolve through the proxy (`502` on CONNECT) despite appearing on the
+allowlist, so the names are presumably stale:
+
+- `careers.jobs.blackstone.com`
+- `careers.oaknorth.com`
+- `careers.togethermoney.com`
+
+### Blocked by CDN
+
+Return `403` to this agent on `robots.txt` itself, so nothing can be read:
+
+- `www.brightnetwork.co.uk`
+- `www.cbre.co.uk`
+- `jobs.natwestgroup.com`
+- `jobs.garp.org`
+
+### Needs authentication
+
+- `app.joinhandshake.com` — requires a university login. Out of scope for an unattended run.
+
+---
+
+## Politeness
+
+- Default delay 1.5s per host, doubling to a 5s floor after any `429` or `503`.
+- A `403` or `407` from the proxy is a policy denial and is **never** retried.
+- Titles are filtered before any detail page is fetched, so a board with thousands of
+  postings costs a handful of requests.
+- User agent is honest and generic: `cv-job-finder/1.0`. It does not impersonate a browser
+  or a named crawler whose permissions it does not hold.

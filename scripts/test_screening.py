@@ -1,0 +1,215 @@
+#!/usr/bin/env python3
+"""Regression tests for screening and normalisation.
+
+    python3 scripts/test_screening.py
+
+The gates are regex-based and will need tuning as real postings expose cases they
+get wrong. These tests exist so tuning one pattern does not silently break
+another - particularly the hard gates, where a false negative puts an unsupported
+claim within reach of the CV.
+
+No network access. Pure functions only.
+"""
+
+from __future__ import annotations
+
+import pathlib
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+
+from jobsources.posting import Posting, html_to_text, slugify  # noqa: E402
+from screening import assess, classify_target, decide, required_years  # noqa: E402
+
+FAILURES: list[str] = []
+
+
+def check(label: str, got, want) -> None:
+    if got != want:
+        FAILURES.append(f"{label}: got {got!r}, wanted {want!r}")
+
+
+def section(name: str) -> None:
+    print(f"\n{name}")
+    print("-" * len(name))
+
+
+# ---------------------------------------------------------------- verdicts
+section("Verdicts")
+
+VERDICT_CASES = [
+    # (title, description, geo_weight, country, expected verdict)
+    ("Graduate Analyst, Development Finance",
+     "Underwrite construction loans, test LTV and DSCR, monitor drawdowns against "
+     "budget, assess cost overrun risk on residential development. Graduate programme.",
+     1.0, "United Kingdom", "shortlist"),
+    ("Off-Cycle Intern, Real Estate Debt",
+     "Six-month off-cycle placement supporting underwriting of development finance "
+     "transactions. Must be authorised to work in the UK; no sponsorship available.",
+     1.0, "United Kingdom", "shortlist"),
+    ("Analyst, Special Situations",
+     "Distressed real estate debt, workouts, enforcement and recovery on "
+     "non-performing loans. Assess restructuring options and covenants.",
+     1.0, "United Kingdom", "shortlist"),
+    # Generic credit work is real but undifferentiated - below threshold.
+    ("Credit Analyst",
+     "Corporate credit analysis for mid-market lending. Prepare credit papers.",
+     1.0, "United Kingdom", "flagged"),
+    # Hard gates must flag regardless of how good the rest of the match is.
+    ("Real Estate Credit Analyst",
+     "Underwrite CRE development loans, construction monitoring, enforcement work. "
+     "Argus Enterprise cash flow modelling essential.",
+     1.0, "United Kingdom", "flagged"),
+    ("Real Estate Analyst",
+     "Development finance underwriting. CFA charterholder or Level II candidate required.",
+     1.0, "United Kingdom", "flagged"),
+    ("Property Analyst",
+     "Construction lending and development appraisal. MRICS required.",
+     1.0, "United Kingdom", "flagged"),
+    ("Finance Analyst",
+     "Real estate lending team. Qualified accountant (ACA or ACCA) essential.",
+     1.0, "United Kingdom", "flagged"),
+    # Seniority above analyst level.
+    ("Vice President, Real Estate Credit",
+     "Lead CRE debt underwriting. 8 years of experience required.",
+     1.0, "United Kingdom", "flagged"),
+    # Outside his field entirely.
+    ("Board Certified Behavior Analyst",
+     "Clinical behaviour analysis in a paediatric setting. 3 years of experience.",
+     1.0, "United States", "flagged"),
+    ("Barista", "Make coffee. Friendly team.", 1.0, "United Kingdom", "flagged"),
+]
+
+for title, desc, geo, country, want in VERDICT_CASES:
+    result = assess(title, desc, geo, country)
+    got = decide(result, 3.0)
+    check(f"verdict[{title[:38]}]", got, want)
+    print(f"  {got:<10} score={result.score:<6} {title[:46]}")
+
+
+# ------------------------------------------------- sector gate separates noise
+section("Sector gate")
+
+# A posting with no sector signal must score zero sector, so the digest counts it
+# as outside his field rather than listing it as a near miss.
+check("barista sector", assess("Barista", "Make coffee.").sector_score, 0.0)
+check(
+    "clinical sector",
+    assess("Board Certified Behavior Analyst", "Clinical behaviour analysis.").sector_score,
+    0.0,
+)
+nonzero = assess("Credit Analyst", "Mid-market lending credit papers.").sector_score
+print(f"  barista=0.0  clinical=0.0  generic credit={nonzero}")
+if nonzero <= 0:
+    FAILURES.append("generic credit posting should carry a non-zero sector score")
+
+
+# -------------------------------------------- differentiators outrank generics
+section("Differentiators outrank generic sector matches")
+
+generic = assess(
+    "Credit Analyst",
+    "Real estate lending. Underwrite loans and prepare credit papers for committee.",
+    1.0, "United Kingdom",
+)
+specific = assess(
+    "Credit Analyst",
+    "Real estate lending. Underwrite construction and development loans, monitor "
+    "drawdowns against budget, stress cost overrun and programme delay.",
+    1.0, "United Kingdom",
+)
+print(f"  generic={generic.score}  construction-specific={specific.score}")
+if specific.score <= generic.score:
+    FAILURES.append(
+        "a construction/development posting must outrank an otherwise identical "
+        "generic one - that ordering is the whole point of the weighting"
+    )
+
+
+# ---------------------------------------------------------- target classifier
+section("Target classification")
+
+check("grad", classify_target("Graduate Analyst", "Our graduate programme."), "graduate-2027")
+check("intern", classify_target("Summer Analyst", "Off-cycle placement."), "off-cycle-internship")
+check("neither", classify_target("Credit Analyst", "Underwrite loans."), "experienced-or-unclear")
+# Internship wins when a posting mentions both, since it is the more specific signal.
+check("both", classify_target("Graduate Internship", "Graduate internship programme."),
+      "off-cycle-internship")
+print("  graduate / internship / neither / both-prefers-internship: checked")
+
+
+# -------------------------------------------------------------- years parsing
+section("Years-of-experience parsing")
+
+for text, want in [
+    ("8 years of experience", 8),
+    ("3-5 years experience", 3),
+    ("7+ years PQE", 7),
+    ("minimum 2 years' experience", 2),
+    ("in 2024 we grew the book", None),
+    ("no experience necessary", None),
+    ("", None),
+]:
+    got = required_years(text)
+    check(f"years[{text[:28]}]", got, want)
+print("  7 cases checked, including the 2024-is-not-a-requirement case")
+
+
+# ------------------------------------------------------- right-to-work bonus
+section("Right-to-work inversion (S1)")
+
+plain = assess("Analyst, Real Estate Debt", "Underwrite CRE loans.", 1.0, "United States")
+no_sponsor = assess(
+    "Analyst, Real Estate Debt",
+    "Underwrite CRE loans. Must be legally authorized to work in the United States; "
+    "no sponsorship available.",
+    1.0, "United States",
+)
+print(f"  plain={plain.score}  rules-out-sponsorship={no_sponsor.score}")
+if no_sponsor.score <= plain.score:
+    FAILURES.append(
+        "ruling out sponsorship must score HIGHER - he holds both citizenships, so it "
+        "thins the field without excluding him (S1)"
+    )
+if not any("sponsorship" in n for n in no_sponsor.notes):
+    FAILURES.append("the sponsorship inversion should be explained in the notes")
+
+
+# -------------------------------------------------------------- normalisation
+section("Normalisation")
+
+post = Posting(
+    source="workable_search", source_id="abc", title="Credit Analyst, Development Finance",
+    company="Example Debt Partners", url="https://example.com",
+    city="London", region="England", country="United Kingdom",
+)
+check("id", post.id, "workable_search:abc")
+check("dir_name", post.dir_name, "example-debt-partners-credit-analyst-development-finance")
+check("location", post.location_label, "London, England, United Kingdom")
+# A region that merely repeats the city should not be printed twice.
+check("dup city/region",
+      Posting(source="s", source_id="i", title="T", company="C", url="u",
+              city="London", region="London", country="United Kingdom").location_label,
+      "London, United Kingdom")
+# Same role, same place, different source ids - must share a fingerprint.
+a = Posting(source="workable_search", source_id="1", title="Credit Analyst",
+            company="Acme", url="u1", city="London", country="United Kingdom")
+b = Posting(source="reed", source_id="999", title="Credit Analyst",
+            company="Acme", url="u2", city="London", country="United Kingdom")
+check("cross-source fingerprint", a.fingerprint, b.fingerprint)
+check("html bullets",
+      html_to_text("<p>Lead <b>underwriting</b></p><ul><li>LTV &amp; DSCR</li></ul>"),
+      "Lead underwriting\n- LTV & DSCR")
+check("slugify", slugify("Credit Analyst, Development Finance!"),
+      "credit-analyst-development-finance")
+print("  id / dir_name / location / dedup / html / slug: checked")
+
+
+# -------------------------------------------------------------------- summary
+print()
+if FAILURES:
+    print(f"FAILED ({len(FAILURES)}):")
+    for failure in FAILURES:
+        print(f"  - {failure}")
+    raise SystemExit(1)
+print("All checks passed.")

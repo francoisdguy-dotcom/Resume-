@@ -1,0 +1,142 @@
+# Job finder configuration.
+#
+# Edit this file, not the code, to change what gets searched. Every value here is
+# read at run time by scripts/find_jobs.py.
+#
+# Agreed targets: Graduate 2027 and off-cycle internships, UK and US.
+
+profile:
+  # Availability model. The LSE MSc Real Estate Economics and Finance completes
+  # around September 2027, which is what makes "Graduate 2027" the right bucket.
+  msc_completes: 2027-09-01
+  # Off-cycle placements can run alongside LSE terms rather than after them.
+  offcycle_available_from: 2027-01-05
+  # Unrestricted right to work in both. Drives the no-sponsorship bonus - see
+  # references/screening.md. Fact bank: S1.
+  work_rights: [United Kingdom, United States]
+
+targets:
+  - graduate-2027
+  - off-cycle-internship
+
+# Searched in order. Weight multiplies the final score, so a London posting
+# outranks an equivalent one elsewhere.
+geographies:
+  - { name: "London, United Kingdom",  country: "United Kingdom", weight: 1.00 }
+  - { name: "United Kingdom",          country: "United Kingdom", weight: 0.90 }
+  - { name: "New York, United States", country: "United States",  weight: 0.85 }
+  - { name: "United States",           country: "United States",  weight: 0.75 }
+
+# Core specialism first. These carry the differentiators from the fact bank
+# (M2 construction/development, M7 enforcement) rather than generic finance terms.
+queries:
+  - real estate credit
+  - development finance
+  - construction lending
+  - commercial real estate debt
+  - real estate finance
+  - credit risk analyst
+  - real estate underwriter
+  - debt fund analyst
+  # Early-career shapes.
+  - graduate analyst real estate
+  - real estate analyst graduate
+  - credit analyst intern
+  - real estate internship
+
+# Named employers on reachable boards. Reachability and terms for each are
+# recorded in references/sources.md with the date they were verified.
+watchlist:
+  workable_accounts:
+    - lendinvest
+  teamtailor:
+    - savillsgraduates
+
+limits:
+  max_per_query: 100          # API page size ceiling
+  shortlist_size: 12          # how many reach the judgement pass
+  flagged_size: 25            # near misses listed; the rest are counted, not listed
+  min_score_for_shortlist: 3.0
+  request_delay_seconds: 1.5  # politeness; eFC's crawl-delay was 10, see sources.md
+  max_description_chars: 20000
+
+# HTML career sites with no JSON API, handled by the generic adapter in
+# scripts/jobsources/htmlboard.py. Each was reachability- and robots-checked;
+# see .claude/skills/find-jobs/references/sources.md for the verification record.
+#
+# title_include filters BEFORE any detail page is fetched, which is what keeps a
+# board with thousands of postings down to a handful of requests.
+boards:
+  - name: shawbrook
+    company: Shawbrook Bank
+    enabled: true
+    strategy: jsonld_itemlist
+    listing_url: https://careers.shawbrook.co.uk/en/jobs
+    country: United Kingdom
+    weight: 0.95
+    max_detail_fetches: 8
+    title_include: [credit, risk, property, real estate, lending, analyst, underwrit, surveyor, mortgage]
+    title_exclude: [customer service, representative, receptionist]
+
+  - name: selbyjennings
+    company: Selby Jennings
+    enabled: true
+    strategy: sitemap
+    sitemap_url: https://www.selbyjennings.com/sitemap.xml
+    sitemap_child_pattern: "sitemap-job-\\d+\\.xml"
+    url_pattern: "/job/"
+    max_child_sitemaps: 2
+    country: United Kingdom
+    weight: 0.85
+    # Rate-limits hard (429 after a handful of requests), so keep this low.
+    max_detail_fetches: 6
+    title_include: [real estate, credit, debt, lending, underwrit, property, structured]
+    title_exclude: [engineer, developer, hr , technology, quant developer]
+
+  - name: studentjob
+    company: StudentJob UK
+    enabled: true
+    strategy: sitemap
+    sitemap_url: https://www.studentjob.co.uk/sitemap/job_openings.xml
+    url_pattern: "/vacancies/"
+    country: United Kingdom
+    weight: 0.70
+    max_detail_fetches: 6
+    # Feed is survey-spam heavy, so the include filter has to carry real weight.
+    title_include: [finance, real estate, property, credit, investment, analyst, graduate scheme]
+    title_exclude: [survey, surveys, earn money, paid research, mystery shop, delivery, driver]
+
+  - name: legalandgeneral
+    company: Legal & General
+    enabled: true
+    strategy: links
+    listing_url: https://careers.legalandgeneral.com/
+    url_pattern: "/job/"
+    country: United Kingdom
+    weight: 0.90
+    max_detail_fetches: 6
+    title_include: [real estate, property, credit, investment, analyst, graduate, intern, risk]
+    title_exclude: [actuarial nurse, customer service]
+
+  - name: citi
+    company: Citi
+    enabled: true
+    strategy: links
+    listing_url: https://jobs.citi.com/search-jobs
+    url_pattern: "/job/"
+    weight: 0.80
+    max_detail_fetches: 6
+    title_include: [real estate, credit, analyst, graduate, intern, risk, lending]
+    title_exclude: [banquero, patrimonial, cajero, operations lead]
+
+  - name: targetjobs
+    company: TargetJobs
+    enabled: true
+    strategy: links
+    listing_url: https://targetjobs.co.uk/
+    url_pattern: "/(graduate-jobs|internships)/"
+    country: United Kingdom
+    weight: 0.85
+    max_detail_fetches: 6
+    title_include: [finance, real estate, property, investment, banking, graduate, internship]
+    title_exclude: [engineering, law, teaching, nursing, retail]
