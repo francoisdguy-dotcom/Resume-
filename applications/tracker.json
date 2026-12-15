@@ -21,7 +21,8 @@
           "note": "found by the job finder"
         }
       ],
-      "events": []
+      "events": [],
+      "page": {}
     },
     {
       "id": "workable_search:98a2b7f2-4830-4a0b-9afc-878622cbdd5b",
@@ -42,7 +43,8 @@
           "note": "found by the job finder"
         }
       ],
-      "events": []
+      "events": [],
+      "page": {}
     },
     {
       "id": "workable_search:af89ad74-9c83-4ce7-963e-9f16ce949b16",
@@ -63,7 +65,8 @@
           "note": "found by the job finder"
         }
       ],
-      "events": []
+      "events": [],
+      "page": {}
     },
     {
       "id": "workable_search:a93686a6-581c-49de-8faa-1a66c3f07ae4",
@@ -84,7 +87,8 @@
           "note": "found by the job finder"
         }
       ],
-      "events": []
+      "events": [],
+      "page": {}
     },
     {
       "id": "workable_search:2c8b88b5-34ef-4d26-854f-45a88520cb5b",
@@ -105,7 +109,8 @@
           "note": "found by the job finder"
         }
       ],
-      "events": []
+      "events": [],
+      "page": {}
     },
     {
       "id": "workable_search:e92c564f-45af-4523-9f91-8e1f381ebe57",
@@ -126,7 +131,8 @@
           "note": "found by the job finder"
         }
       ],
-      "events": []
+      "events": [],
+      "page": {}
     },
     {
       "id": "workable_search:f5c049ed-d441-4744-b804-d5e5e527927b",
@@ -147,7 +153,8 @@
           "note": "found by the job finder"
         }
       ],
-      "events": []
+      "events": [],
+      "page": {}
     }
   ]
 }
