@@ -1,0 +1,37 @@
+[
+ {
+  "op": "set",
+  "path": "files/7c17303ed1937bf3-cv-0",
+  "file_path": "/home/user/Resume-/applications/northmarq-2027-internship-pipeline/pack/cv-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/7c17303ed1937bf3-cv-1",
+  "file_path": "/home/user/Resume-/applications/northmarq-2027-internship-pipeline/pack/cv-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/7c17303ed1937bf3-cvimg-0",
+  "file_path": "/home/user/Resume-/applications/northmarq-2027-internship-pipeline/pack/cvimg-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/7c17303ed1937bf3-cvimg-1",
+  "file_path": "/home/user/Resume-/applications/northmarq-2027-internship-pipeline/pack/cvimg-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/7c17303ed1937bf3-cvimg-2",
+  "file_path": "/home/user/Resume-/applications/northmarq-2027-internship-pipeline/pack/cvimg-2.json"
+ },
+ {
+  "op": "set",
+  "path": "files/7c17303ed1937bf3-letter-0",
+  "file_path": "/home/user/Resume-/applications/northmarq-2027-internship-pipeline/pack/letter-0.json"
+ },
+ {
+  "op": "set",
+  "path": "packs/7c17303ed1937bf3",
+  "file_path": "/home/user/Resume-/applications/northmarq-2027-internship-pipeline/pack/pack.json"
+ }
+]

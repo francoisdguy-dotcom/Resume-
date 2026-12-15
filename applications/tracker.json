@@ -69,28 +69,6 @@
       "page": {}
     },
     {
-      "id": "workable_search:f5c049ed-d441-4744-b804-d5e5e527927b",
-      "company": "Merchants Mortgage & Trust Corporation",
-      "role": "Draws Coordinator",
-      "url": "https://jobs.workable.com/view/wm6hd7SbVgEEku74x7L2sk/hybrid-draws-coordinator-in-tampa-at-merchants-mortgage-%26-trust-corporation",
-      "location": "Tampa, Florida, United States",
-      "status": "shortlisted",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        }
-      ],
-      "events": [],
-      "page": {}
-    },
-    {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/latimer-clarion-housing-group-construction-delivery-graduate-programme-2027-259571",
       "company": "Latimer (Clarion Housing Group)",
       "role": "Latimer by Clarion Housing Group Construction Delivery Graduate Programme 2027",
@@ -121,7 +99,42 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-15T12:46:06.163Z",
+        "at": "2026-12-15T12:53:56+00:00",
+        "status": "tailored"
+      }
+    },
+    {
+      "id": "greenhouse:northmarq:5140954008",
+      "company": "Northmarq",
+      "role": "2027 Internship Pipeline",
+      "url": "https://job-boards.greenhouse.io/northmarq/jobs/5140954008",
+      "location": "Atlanta, United States",
+      "status": "tailored",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T14:02:52.319Z",
         "status": "preparing"
       }
     }
