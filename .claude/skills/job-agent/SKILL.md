@@ -30,8 +30,9 @@ happens behind them. Treat every application as the one he wants most.
   flagged for him.
 - Accounts: on 15 Dec 2026 he asked, twice and knowing the risk, for job-site accounts to be made
   for him with his Gmail address and a password he gave in chat, which he will change afterwards.
-  So an account may be made, but only in his own Chrome (the extension, below), only for a job he
-  pressed Apply on, and only while he is in the conversation. Never from a scheduled run. The
+  So an account may be made, but only in his own browser (the Chrome extension, or the desktop
+  app's browser on his linked computer), and only for a job he pressed Apply on: the press is his
+  go-ahead. Never from the daily search or a check-in. The
   password is never written to any file, note, commit, page or message: it is typed into the
   site's field and nowhere else. If the browser or the site will not let Claude type a password,
   stop there and ask him to type it. A captcha or a "prove you are human" step is his.
@@ -236,10 +237,19 @@ left for him, e.g. "Needs 2 referees."
 If he cancelled or changed the job while you worked (its saved status is no longer `preparing`),
 his choice stands: still save the pack, do not change his status, send no alert.
 
-### With the Chrome extension at his computer
+### Filling the form in his browser
 
-Only when he asks in chat for the form to be filled and the `mcp__claude-in-chrome__*` tools are
-present. Read `scripts/formfill/README.md`. Fill from the pack's answers. A login wall on the
+He asked on 15 Dec 2026 for Apply to be hands-off: press Apply, everything is filled, he presses
+Submit. So after step 9, when browser tools for his own computer are present
+(`mcp__claude-in-chrome__*`, or `mcp__remote-devices__Claude_Browser__*` when this session is
+linked to his computer), fill the form for that job. Read the `chrome-browser` or `built-in-browser`
+skill first. Questions the pack does not answer are written fresh from `profile/master.md` and
+`research.md`, angled to what the posting asks for and tied to his real experience: persuasive,
+never untrue (`fact_guard.py text` on each before it is typed). An email verification code may
+be read from Gmail and typed into that site's form, for an account made under "Accounts". With no
+browser tools present, the copy-button pack is the result and the alert says so.
+
+Read `scripts/formfill/README.md`. Fill from the pack's answers. A login wall on the
 employer's own careers site: make the account as "Accounts" above says, or he signs in. Moving
 between the pages of the application with "Next" or "Save and continue" is allowed (he asked for
 everything to be filled, 15 Dec 2026), but **never the final Submit**, never a declaration or
