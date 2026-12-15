@@ -113,7 +113,7 @@ strategies. Adding one is normally a config entry under `boards:` in `jobs/confi
 | StudentJob | `www.studentjob.co.uk` | `sitemap` | Working, low quality | 5,069 openings, but heavily survey spam. The `title_exclude` filter carries real weight here. |
 | Legal & General | `careers.legalandgeneral.com` | `links` | Partial | Root page exposes only ~9 `/job/` links; the real search is paginated. Yields some postings, not comprehensive coverage. |
 | Citi | `jobs.citi.com` | `links` | Partial | `/job/<city>/<title>/<id>` pattern. Heavily international, so the exclude filter matters. |
-| TargetJobs | `targetjobs.co.uk` | `sitemap` | Working (15 Dec 2026) | `robots.txt` is `Allow: /`. The sitemap it advertises 404s, but `/sitemap-index.xml` works and lists ~12,800 job pages. Each job page carries `JobPosting` JSON-LD. The sitemap keeps closed jobs: a closed page reads "Expired / Applications closed: dd/mm/yyyy" and an open one "Apply by: dd/mm/yyyy", so closed pages are dropped and remembered in `jobs/skip_urls.txt`. Carries the 2027 graduate schemes of JLL, Savills, Knight Frank, Cushman & Wakefield, Montagu Evans and others. **Terms not read:** they are hosted on `groupgti.com`, which is not on the allowlist. Until 15 Dec the board was pointed at the homepage and matched section pages, not jobs, which is why it found nothing. |
+| TargetJobs | `targetjobs.co.uk` | `sitemap` | Working (15 Dec 2026) | `robots.txt` is `Allow: /`. The sitemap it advertises 404s, but `/sitemap-index.xml` works and lists ~12,800 job pages. Each job page carries `JobPosting` JSON-LD. The sitemap keeps closed jobs: a closed page reads "Expired / Applications closed: dd/mm/yyyy" and an open one "Apply by: dd/mm/yyyy", so closed pages are dropped and remembered in `jobs/skip_urls.txt`. Carries the 2027 graduate schemes of JLL, Savills, Knight Frank, Cushman & Wakefield, Montagu Evans and others. **Terms read 15 Dec 2026** (`www.groupgti.com/terms/students`): clause 4.1 grants "a non-exclusive licence to access and use the content in any of GTI's Sites for your personal purposes" and forbids reproducing or distributing it "for commercial purposes"; clause 6.2 forbids interfering with or disrupting the sites. Nothing forbids automated reading. This use is one person's own job search, on a page only he can open, at 40 pages a day. Until 15 Dec the board was pointed at the homepage and matched section pages, not jobs, which is why it found nothing. |
 | Cushman & Wakefield | `careers.cushmanwakefield.com` | `sitemap` | Working (15 Dec 2026) | `robots.txt` is `Allow: /` and names the sitemap (~2,100 job pages, worldwide). Job pages carry `JobPosting` JSON-LD with the country, written with the plus sign as an entity (`application/ld&#x2B;json`). Jobs outside the UK and US are dropped and remembered. |
 
 ### Selby Jennings — rate-limited to uselessness
@@ -173,6 +173,22 @@ to every request, including a single one made much later. The adapter is written
 tested (`ats.workday`) and the two entries sit in `watchlist.workday` with
 `enabled: false`. JLL's graduate roles reach the list through TargetJobs. Knight Frank,
 Cushman & Wakefield and Lloyds are on Workday hosts that are not on the allowlist.
+
+### More sites checked on 15 Dec 2026 (hosts he approved that day)
+
+- `findajob.dwp.gov.uk` (the government's Find a Job) — `robots.txt` timed out and the
+  search page returned its "Something went wrong" error page with a block reference.
+  A refusal; not used.
+- `higherin.com` — `robots.txt` allows job pages and its terms say nothing against
+  automated reading, but the job list is drawn by script from `/ajax/` and `/api/`
+  (both disallowed) and the job sitemap lives on `cdn-production.higherin.com`, which is
+  not on the allowlist. Usable only if that one host is added. It mostly repeats
+  TargetJobs.
+- `jobs.greystar.com` — `robots.txt` disallows only `/search-jobs/`; the sitemap lists
+  about 500 job pages with `JobPosting` JSON-LD. On the day there was no investment,
+  analyst or graduate role in the UK or US, and its terms are on `www.greystar.com`
+  (not on the allowlist), so it is not added. Worth another look in the spring; the
+  board reader would need to take the title from the third-from-last part of the URL.
 
 ### Other employer sites tried on 15 Dec 2026
 
