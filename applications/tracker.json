@@ -288,6 +288,46 @@
       }
     },
     {
+      "id": "greenhouse:stepstone:8112319",
+      "company": "StepStone Group",
+      "role": "2027 Private Equity Analyst",
+      "url": "https://www.stepstonegroup.com/current-opportunities/?gh_jid=8112319",
+      "location": "New York, United States",
+      "status": "shortlisted",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "Paused: undergrads graduating by Jun 2027 only, start Aug 2027. Tell Claude if you still want it.",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "Paused: for undergrads graduating Dec 2026-Jun 2027, start Aug 2027. Your BSc was July 2026, LSE ends Aug 2027. Tell Claude if you still want it."
+        },
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "Paused: undergrads graduating by Jun 2027 only, start Aug 2027. Tell Claude if you still want it."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T20:25:41.621Z",
+        "status": "preparing"
+      }
+    },
+    {
       "id": "trackr_paste:tristan-capital-partners:2027-analyst-programme",
       "company": "Tristan Capital Partners",
       "role": "2027 Analyst Programme",
@@ -363,7 +403,7 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-15T20:05:51.788Z",
+        "at": "2026-12-15T20:25:00Z",
         "status": "preparing"
       }
     },
