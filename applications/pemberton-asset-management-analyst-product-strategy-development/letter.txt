@@ -1,0 +1,14 @@
+Dear Hiring Team,
+
+I am applying for the Analyst, Product Strategy & Development role at Pemberton Asset Management in London. I have worked on the lending side of private credit at a real estate mortgage fund, and I am now studying for an MSc in Real Estate Economics and Finance at the London School of Economics.
+
+At Meridian Financial Group, a private real estate mortgage fund in the Turks and Caicos Islands, I owned the credit process end-to-end on 2 live loan applications totalling $400k. I sized debt against collateral, tested each loan against LTV, LTC and DSCR thresholds, and presented my analysis and recommendation to the Managing Director ahead of the board's decision. I adapted the fund's Excel credit and cash flow models to each deal and stress-tested them against cost overruns, value decline and construction delays. After closing, I monitored live construction loans, flagged budget shortfalls and advised borrowers on phased completion. It taught me that a financing is only as sound as the downside case it has been tested against, and that the work goes on after the loan closes.
+
+My Durham dissertation, marked 78%, estimated the dynamic inflation beta of UK REITs from 2005 to 2024 with a three-stage framework of SVAR, DCC-MGARCH and threshold regression, built in Stata and Python on WRDS data. It found a tipping point at 4% annualised inflation, above which the hedge stops working, which made me careful about results that hold only in one regime.
+
+Your team's work is where I want to take this: turning a credit strategy into something an institutional investor can hold. Pemberton has grown its Indigo CLO platform from a €357.1m first deal in 2023 to four CLOs and €1.6bn, and closed its first NAV Financing Core Fund I at $1.7bn in 2025. Building the cash flow models behind CLOs, NAV financings and rated note feeders, and sizing tranches against stress cases, is the investor-side version of what I did as a lender. A flat team where the analyst works with both Managing Directors from day one is the training I am looking for.
+
+I am a British citizen with full right to work in the UK. I complete my MSc on 31 August 2027 and am available to start in September 2027. Thank you for considering my application.
+
+Yours sincerely,
+Francois Guy

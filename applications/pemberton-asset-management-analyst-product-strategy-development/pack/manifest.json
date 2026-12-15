@@ -1,0 +1,37 @@
+[
+ {
+  "op": "set",
+  "path": "files/821000a7f94364af-cv-0",
+  "file_path": "/home/user/Resume-/applications/pemberton-asset-management-analyst-product-strategy-development/pack/cv-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/821000a7f94364af-cv-1",
+  "file_path": "/home/user/Resume-/applications/pemberton-asset-management-analyst-product-strategy-development/pack/cv-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/821000a7f94364af-cvimg-0",
+  "file_path": "/home/user/Resume-/applications/pemberton-asset-management-analyst-product-strategy-development/pack/cvimg-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/821000a7f94364af-cvimg-1",
+  "file_path": "/home/user/Resume-/applications/pemberton-asset-management-analyst-product-strategy-development/pack/cvimg-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/821000a7f94364af-cvimg-2",
+  "file_path": "/home/user/Resume-/applications/pemberton-asset-management-analyst-product-strategy-development/pack/cvimg-2.json"
+ },
+ {
+  "op": "set",
+  "path": "files/821000a7f94364af-letter-0",
+  "file_path": "/home/user/Resume-/applications/pemberton-asset-management-analyst-product-strategy-development/pack/letter-0.json"
+ },
+ {
+  "op": "set",
+  "path": "packs/821000a7f94364af",
+  "file_path": "/home/user/Resume-/applications/pemberton-asset-management-analyst-product-strategy-development/pack/pack.json"
+ }
+]
