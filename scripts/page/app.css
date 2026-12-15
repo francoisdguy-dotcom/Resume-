@@ -82,7 +82,7 @@ h1 { font: 700 28px/1.1 var(--font-display); margin: 0; letter-spacing: -0.01em;
 
 /* Cards */
 .list { display: flex; flex-direction: column; gap: 10px; }
-.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+.card { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
 .card h3 { font: 700 18px/1.25 var(--font-display); margin: 0; overflow-wrap: anywhere; text-wrap: balance; }
 .card .where { color: var(--muted); font-size: 14px; overflow-wrap: anywhere; }
 .card .why { font-size: 15px; overflow-wrap: anywhere; }
@@ -135,3 +135,10 @@ details.held > summary { font-size: 15px; padding: 10px 2px; }
   h1 { font-size: 24px; }
   .btn.primary { flex: 1 1 100%; }
 }
+
+/* Remove (x) in the corner of a To do card */
+.card .xbtn { position: absolute; top: 8px; right: 8px; width: 32px; height: 32px; border: 0; border-radius: 50%;
+  background: transparent; color: var(--muted); font: 400 22px/1 var(--font-body, inherit); cursor: pointer; }
+.card .xbtn:hover:not(:disabled) { background: var(--line); color: inherit; }
+.card .xbtn:disabled { opacity: 0.4; cursor: default; }
+.card:has(> .xbtn) > h3 { padding-right: 36px; }

@@ -470,6 +470,20 @@
     return kids;
   }
 
+  // The x in a card's corner: same as "Not for me", one tap, with Undo.
+  function removeX(j, was) {
+    return h("button", {
+      type: "button", class: "xbtn", "aria-label": "Remove this job", title: "Remove (Not for me)", text: "\u00d7",
+      disabled: !canWrite(),
+      onclick: function () {
+        if (tooSoon()) return;
+        setStatus(j, "skipped").then(function (ok) {
+          if (ok) toast("Removed.", "Undo", function () { setStatus(j, (!was || was === "skipped") ? "shortlisted" : was); });
+        });
+      }
+    });
+  }
+
   function todoCard(e, held) {
     var j = e.job, kids = head(e);
     var card;
@@ -494,6 +508,7 @@
       }
     });
     kids.push(h("div", { class: "row" }, [apply, held ? null : pass, viewLink(j)]));
+    kids.unshift(removeX(j, e.status));
     card = h("article", { class: "card", "data-key": j.key }, kids);
     return card;
   }
