@@ -23,9 +23,9 @@ targets:
 # outranks an equivalent one elsewhere.
 geographies:
   - { name: "London, United Kingdom",  country: "United Kingdom", weight: 1.00 }
-  - { name: "United Kingdom",          country: "United Kingdom", weight: 0.90 }
-  - { name: "New York, United States", country: "United States",  weight: 0.85 }
-  - { name: "United States",           country: "United States",  weight: 0.75 }
+  - { name: "United Kingdom",          country: "United Kingdom", weight: 0.95 }
+  - { name: "New York, United States", country: "United States",  weight: 0.95 }
+  - { name: "United States",           country: "United States",  weight: 0.85 }
 
 # Core specialism first. These carry the differentiators from the fact bank
 # (M2 construction/development, M7 enforcement) rather than generic finance terms.

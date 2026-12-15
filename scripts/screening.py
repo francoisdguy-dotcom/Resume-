@@ -186,10 +186,14 @@ INTERNSHIP_TERMS = [
     r"\bspring (week|insight)\b", r"\binsight (week|programme)\b", r"\bindustrial placement\b",
     r"\bwork experience\b", r"\bsandwich (year|placement)\b",
 ]
+# Hard seniority: well above analyst entry level.
 SENIOR_TERMS = [
     r"\bvice president\b", r"\bVP\b", r"\bdirector\b", r"\bhead of\b", r"\bprincipal\b",
-    r"\bsenior manager\b", r"\bpartner\b", r"\bchief\b", r"\bmanaging\b", r"\blead\b",
+    r"\bsenior manager\b", r"\bpartner\b", r"\bchief\b", r"\bmanaging\b",
 ]
+# Soft seniority: still analyst-track, but a stretch for a 2027 graduate. Worth
+# flagging rather than burying - he can judge whether to try.
+MID_TERMS = [r"\bsenior\b", r"\blead\b", r"\bmanager\b", r"\bspecialist\b"]
 _YEARS_RE = re.compile(
     r"\b(\d{1,2})\s*(?:\+|or more|plus)?\s*(?:-|to)?\s*(\d{1,2})?\s*years?[^.]{0,40}?"
     r"(?:experience|exp\b|track record|PQE)",
@@ -350,16 +354,33 @@ def assess(
 
     # --- early-career fit -------------------------------------------------
     result.target = classify_target(title, description)
-    if result.target == "off-cycle-internship":
-        result.early_career_score += 2.0
-    elif result.target == "graduate-2027":
-        result.early_career_score += 2.0
-
     title_low = title.lower()
-    if _matches(SENIOR_TERMS, title_low):
+    senior_title = _matches(SENIOR_TERMS, title_low)
+    mid_title = _matches(MID_TERMS, title_low)
+
+    # The graduate/internship bonus is only earned when the TITLE does not contradict
+    # it. A "Senior KYC Analyst" whose body happens to mention a graduate scheme is
+    # not a graduate role, and awarding it the bonus once ranked it above a Nomura
+    # financing associate.
+    if result.target in ("off-cycle-internship", "graduate-2027"):
+        if senior_title or mid_title:
+            result.notes.append(
+                f"Body reads as {result.target} but the title does not - "
+                "early-career bonus withheld"
+            )
+            result.target = "experienced-or-unclear"
+        else:
+            result.early_career_score += 2.0
+
+    if senior_title:
         result.early_career_score -= 3.0
         result.blockers.append(
             "Title implies seniority above analyst level - inferred from wording, verify"
+        )
+    elif mid_title:
+        result.early_career_score -= 1.0
+        result.notes.append(
+            "Title suggests a step above entry level - a stretch, not a bar"
         )
 
     years = required_years(description)

@@ -492,6 +492,11 @@ def rescore(day: str, min_score: float, limit: int) -> int:
         print(f"No saved corpus at {path}", file=sys.stderr)
         return 1
 
+    # Recompute geography weight from the CURRENT config rather than the value
+    # stored at collection time - otherwise tuning the weights has no effect on a
+    # rescore, which is exactly what a rescore is for.
+    config = load_config()
+
     rows = []
     with path.open(encoding="utf-8") as handle:
         for line in handle:
@@ -505,7 +510,7 @@ def rescore(day: str, min_score: float, limit: int) -> int:
             assessment = assess(
                 posting.title,
                 posting.description,
-                geo_weight=float(posting.extra.get("geo_weight", 1.0)),
+                geo_weight=geo_weight_for(posting, config),
                 country=posting.country,
             )
             rows.append((posting, assessment, decide(assessment, min_score)))
