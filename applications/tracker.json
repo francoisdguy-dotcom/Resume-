@@ -69,6 +69,96 @@
       "page": {}
     },
     {
+      "id": "workable_search:8c6c79a2-7bf1-4a29-84b0-adc7d4e27238",
+      "company": "Nomura",
+      "role": "Credit structuring, asset side",
+      "url": "https://jobs.workable.com/view/ikJaFvsz5C8qw3mAnbtuPJ/credit-structuring%2C-asset-side-in-london-at-nomura",
+      "location": "London, England, United Kingdom",
+      "status": "preparing",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T14:59:56.504Z",
+        "status": "preparing"
+      }
+    },
+    {
+      "id": "trackr_paste:pwc:deals-graduate-2027",
+      "company": "PwC",
+      "role": "Deals Graduate 2027",
+      "url": "https://www.pwc.co.uk/careers/early-careers/our-programmes/graduate-opportunities/deals.html",
+      "location": "London, United Kingdom",
+      "status": "preparing",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T15:00:08.828Z",
+        "status": "preparing"
+      }
+    },
+    {
+      "id": "trackr_paste:revolut:graduate-programme-2027",
+      "company": "Revolut",
+      "role": "Graduate Programme 2027",
+      "url": "https://www.revolut.com/graduate-programme/",
+      "location": "London, United Kingdom",
+      "status": "preparing",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T14:59:51.326Z",
+        "status": "preparing"
+      }
+    },
+    {
       "id": "trackr_paste:tristan-capital-partners:2027-analyst-programme",
       "company": "Tristan Capital Partners",
       "role": "2027 Analyst Programme",
@@ -99,22 +189,22 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-15T14:58:30.672Z",
+        "at": "2026-12-15T15:00:31+00:00",
         "status": "preparing"
       }
     },
     {
-      "id": "greenhouse:northmarq:5140954008",
-      "company": "Northmarq",
-      "role": "2027 Internship Pipeline",
-      "url": "https://job-boards.greenhouse.io/northmarq/jobs/5140954008",
-      "location": "Atlanta, United States",
-      "status": "tailored",
+      "id": "trackr_paste:alvarez-marsal:2027-graduate-restructuring",
+      "company": "Alvarez & Marsal",
+      "role": "2027 Graduate - Restructuring",
+      "url": "https://careers.alvarezandmarsal.com/search/job-requisition-type/campus-recruiting/jobs?ns_category=undergraduates",
+      "location": "London, United Kingdom",
+      "status": "skipped",
       "first_seen": "2026-12-15",
       "updated": "2026-12-15",
       "applied_on": "",
       "folder": "",
-      "note": "",
+      "note": "Closed 6 Nov 2026 (per search). Check the link on your Mac if unsure.",
       "history": [
         {
           "date": "2026-12-15",
@@ -128,14 +218,14 @@
         },
         {
           "date": "2026-12-15",
-          "status": "tailored",
-          "note": ""
+          "status": "skipped",
+          "note": "Closed 6 Nov 2026 (per search). Check the link on your Mac if unsure."
         }
       ],
       "events": [],
       "page": {
-        "at": "2026-12-15T14:07:48+00:00",
-        "status": "tailored"
+        "at": "2026-12-15T15:00:00.868Z",
+        "status": "preparing"
       }
     },
     {
@@ -175,6 +265,46 @@
       "events": [],
       "page": {
         "at": "2026-12-15T14:58:42.019Z",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "greenhouse:northmarq:5140954008",
+      "company": "Northmarq",
+      "role": "2027 Internship Pipeline",
+      "url": "https://job-boards.greenhouse.io/northmarq/jobs/5140954008",
+      "location": "Atlanta, United States",
+      "status": "skipped",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "from the page"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T15:00:55.444Z",
         "status": "skipped"
       }
     }
