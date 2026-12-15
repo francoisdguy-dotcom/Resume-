@@ -116,6 +116,8 @@ select, input[type="date"], input[type="time"] { border: 1px solid var(--line); 
 .answers .q { font-size: 12px; color: var(--muted); grid-column: 1 / -1; overflow-wrap: anywhere; }
 .answers .a { font-size: 15px; overflow-wrap: anywhere; white-space: pre-wrap; min-width: 0; }
 .letter { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 14px; border: 1px solid var(--line); border-radius: 10px; padding: 10px; max-height: 260px; overflow: auto; }
+.cvview { font-size: 14px; color: var(--muted); padding: 4px 0; }
+.cvimg { display: block; width: 100%; max-width: 640px; height: auto; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
 details > summary { cursor: pointer; font-weight: 600; color: var(--muted); padding: 6px 0; list-style-position: inside; }
 details.held > summary { font-size: 15px; padding: 10px 2px; }
 .events { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; font-size: 14px; }

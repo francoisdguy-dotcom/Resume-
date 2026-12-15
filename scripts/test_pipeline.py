@@ -356,7 +356,20 @@ def main() -> int:
               and pack["flags"] == ["Referees: the form asks for two. Add them yourself."] and len(pack["answers"]) == 3 and pack["id"] == "fix:pack")
         check("pack: paths are ones the store accepts", all(__import__("re").fullmatch(r"(files|packs)/[A-Za-z0-9_\-.~:@+]+", m["path"]) for m in manifest))
         again = PP.build(e, cv_pdf, good, None, answers, "https://example.invalid/apply", out, [])
-        check("pack: rebuilding clears old pieces", not list(out.glob("letter-*.json")) and again["documents"] == pack["cv_parts"] + 1)
+        check("pack: rebuilding clears old pieces", not list(out.glob("letter-*.json")) and again["documents"] == pack["cv_parts"] + pack["cv_preview_parts"] + 1)
+        pack = json.loads((out / "pack.json").read_text())
+        img = b"".join(base64.b64decode(json.loads((out / f"cvimg-{i}.json").read_text())["b64"]) for i in range(pack["cv_preview_parts"]))
+        check("pack: the CV picture is a JPEG of the page", pack["cv_preview_parts"] >= 1 and img[:2] == b"\xff\xd8" and len(img) == pack["cv_preview_bytes"])
+        idocs = [json.loads((out / f"cvimg-{i}.json").read_text()) for i in range(pack["cv_preview_parts"])]
+        check("pack: picture pieces carry the build stamp", all(d["built_at"] == pack["built_at"] and d["n"] == pack["cv_preview_parts"] for d in idocs))
+        real_preview = PP.cv_preview
+        PP.cv_preview = lambda pdf: b""
+        try:
+            bare = PP.build(e, cv_pdf, good, None, answers, "https://example.invalid/apply", out, [])
+        finally:
+            PP.cv_preview = real_preview
+        pack = json.loads((out / "pack.json").read_text())
+        check("pack: no renderer, no picture, pack still built", pack["cv_preview_parts"] == 0 and not list(out.glob("cvimg-*.json")) and bare["documents"] == pack["cv_parts"] + 1)
 
         check("pack: http link refused", "https" in refused(link="http://example.invalid/apply"))
         check("pack: script link refused", "https" in refused(link="javascript:alert(1)"))

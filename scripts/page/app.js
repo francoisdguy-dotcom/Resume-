@@ -64,6 +64,8 @@
     saved: {},            // key -> the last copy the store itself confirmed
     adding: {},           // key -> true while the "add a date" form is open
     openAnswers: {},      // key -> true while answers are expanded
+    openCv: {},           // key -> true while the CV picture is open
+    cvImages: {},         // key -> {built, url} once loaded
     dirty: {},            // key -> card needs a redraw once focus leaves it
     toastTimer: null,
     lastMove: 0,          // when a card last left a list
@@ -353,20 +355,17 @@
     for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
     return out;
   }
-  function downloadFile(job, kind, filename, parts, btn, built, size) {
-    var dl = S.caps.downloads;
-    if (!dl || !S.db) { toast("Downloads don't work here. Open this page in Claude."); return; }
+  // Stitch a file back together from its pieces. Every piece must belong to
+  // this build: a piece left from an older one is refused.
+  function fetchParts(job, kind, parts, built, size) {
     var n = Math.max(1, Math.min(20, parts | 0));
-    var was = btn.textContent;
-    btn.disabled = true; btn.textContent = "Getting file…";
     var gets = [];
     for (var i = 0; i < n; i++) gets.push(S.db.doc("files/" + job.key + "-" + kind + "-" + i).get());
-    Promise.all(gets).then(function (snaps) {
+    return Promise.all(gets).then(function (snaps) {
       var chunks = [], total = 0;
       for (var j = 0; j < snaps.length; j++) {
         var d = snaps[j] && snaps[j].exists ? snaps[j].data() : null;
         if (!d || typeof d.b64 !== "string") throw new Error("missing");
-        // Every piece must belong to this build. A piece left from an older one is refused.
         if (typeof d.n === "number" && d.n !== n) throw new Error("mixed");
         if (typeof d.i === "number" && d.i !== j) throw new Error("mixed");
         if (built && typeof d.built_at === "string" && d.built_at !== built) throw new Error("mixed");
@@ -376,6 +375,15 @@
       if (typeof size === "number" && size > 0 && total !== size) throw new Error("mixed");
       var all = new Uint8Array(total), at = 0;
       for (var c = 0; c < chunks.length; c++) { all.set(chunks[c], at); at += chunks[c].length; }
+      return all;
+    });
+  }
+  function downloadFile(job, kind, filename, parts, btn, built, size) {
+    var dl = S.caps.downloads;
+    if (!dl || !S.db) { toast("Downloads don't work here. Open this page in Claude."); return; }
+    var was = btn.textContent;
+    btn.disabled = true; btn.textContent = "Getting file…";
+    fetchParts(job, kind, parts, built, size).then(function (all) {
       return dl.save({ filename: filename, data: all });
     }).then(function () {
       btn.disabled = false; btn.textContent = was;
@@ -388,6 +396,39 @@
         : err && err.message === "mixed" ? "The file isn't complete. Try again in a minute."
         : "Couldn't save the file. Try again.");
     });
+  }
+  // The CV as a picture, loaded the first time it is opened and kept after.
+  function cvPreview(e) {
+    var j = e.job, p = e.pack;
+    var box = h("div", { class: "cvview", text: "Loading your CV…" });
+    var det = h("details", { class: "cvdetails", open: !!S.openCv[j.key] }, [h("summary", { text: "See CV" }), box]);
+    function load() {
+      if (!S.db) { box.textContent = "Open this page in Claude to see the CV."; return; }
+      var cached = S.cvImages[j.key];
+      if (cached && cached.built === p.built_at) { show(cached.url); return; }
+      fetchParts(j, "cvimg", p.cv_preview_parts, p.built_at, p.cv_preview_bytes).then(function (all) {
+        var url = "data:image/jpeg;base64," + bytesToB64(all);
+        S.cvImages[j.key] = { built: p.built_at, url: url };
+        show(url);
+      }, function (err) {
+        box.textContent = err && err.message === "missing" ? "The CV picture isn't there yet. Use Download CV."
+          : "Couldn't show the CV. Use Download CV.";
+      });
+    }
+    function show(url) {
+      box.textContent = "";
+      box.appendChild(h("img", { class: "cvimg", src: url, alt: "Your tailored CV for " + str(j.company, 100) }));
+    }
+    det.addEventListener("toggle", function () {
+      if (det.open) { S.openCv[j.key] = true; load(); } else delete S.openCv[j.key];
+    });
+    if (det.open) load();
+    return det;
+  }
+  function bytesToB64(bytes) {
+    var bin = "", step = 0x8000;
+    for (var i = 0; i < bytes.length; i += step) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + step));
+    return btoa(bin);
   }
   function fileName(base, ext) {
     var s = str(base, 80).replace(/[^A-Za-z0-9 _.-]+/g, " ").replace(/\s+/g, " ").trim().replace(/ /g, "_");
@@ -517,6 +558,7 @@
       var cvBtn = h("button", { type: "button", class: "btn small", text: "Download CV", disabled: !canDl });
       cvBtn.addEventListener("click", function () { downloadFile(j, "cv", fileName(p.cv_name || ("Francois Guy CV " + j.company), "pdf"), p.cv_parts, cvBtn, p.built_at, p.cv_bytes); });
       steps.push(h("div", { class: "step" }, [h("span", { class: "n", text: String(n++) }), cvBtn]));
+      if (p.cv_preview_parts) steps.push(cvPreview(e));
     }
     if (typeof p.letter_text === "string" && p.letter_text) {
       var copyBtn = h("button", { type: "button", class: "btn small", text: "Copy cover letter" });
@@ -652,7 +694,7 @@
 
   // What a card shows, as a string: if it has not changed, the card is left alone.
   function sig(e, kind) {
-    return JSON.stringify([kind, e.status, e.events, e.applied_on, e.signal, e.note, e.pack ? [e.pack.built_at, e.pack.cv_parts, e.pack.letter_parts, (e.pack.answers || []).length] : 0,
+    return JSON.stringify([kind, e.status, e.events, e.applied_on, e.signal, e.note, e.pack ? [e.pack.built_at, e.pack.cv_parts, e.pack.letter_parts, e.pack.cv_preview_parts, e.pack.cv_preview_bytes, (e.pack.answers || []).length] : 0,
       canWrite(), !!S.caps.downloads, !!S.adding[e.job.key], todayIso()]);
   }
   function holdsFocus(el) {

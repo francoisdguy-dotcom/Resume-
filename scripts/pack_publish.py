@@ -29,6 +29,9 @@ from __future__ import annotations
 
 import argparse
 import base64
+import shutil
+import subprocess
+import tempfile
 import json
 import re
 import sys
@@ -42,6 +45,7 @@ import fact_guard  # noqa: E402
 import tracker as T  # noqa: E402
 from render_page import job_key  # noqa: E402
 
+PREVIEW_DPI = 130        # sharp enough to read on a phone, about 300 KB
 CHUNK = 150_000          # bytes of PDF per document; base64 of this stays under the 256 KiB cap
 MAX_PDF = 3_000_000
 MAX_ANSWERS = 120
@@ -119,6 +123,25 @@ def chunks(data: bytes) -> list[str]:
     return [base64.b64encode(data[i:i + CHUNK]).decode("ascii") for i in range(0, len(data), CHUNK)] or [""]
 
 
+def cv_preview(pdf: Path) -> bytes:
+    """A picture of the CV's page, so the page can show it without a download.
+
+    Empty when the renderer is not installed: the CV still downloads, it just
+    cannot be previewed, and that is no reason to refuse the pack.
+    """
+    tool = shutil.which("pdftoppm")
+    if not tool:
+        return b""
+    with tempfile.TemporaryDirectory() as tmp:
+        stem = Path(tmp) / "preview"
+        try:
+            subprocess.run([tool, "-jpeg", "-jpegopt", "quality=80", "-r", str(PREVIEW_DPI), "-singlefile",
+                            str(pdf), str(stem)], check=True, capture_output=True, timeout=60)
+            return (stem.with_suffix(".jpg")).read_bytes()
+        except (OSError, subprocess.SubprocessError):
+            return b""
+
+
 def safe_name(text: str) -> str:
     return re.sub(r"[^A-Za-z0-9 .&'()-]", "", text).strip()[:60] or "application"
 
@@ -179,7 +202,7 @@ def build(entry: T.Entry, cv: Path, letter: Path, letter_pdf: Path | None, answe
     key = job_key(entry.id)
     have = have or {}
     out.mkdir(parents=True, exist_ok=True)
-    for old in list(out.glob("cv-*.json")) + list(out.glob("letter-*.json")) + list(out.glob("pack.json")) + list(out.glob("manifest.json")):
+    for old in list(out.glob("cv-*.json")) + list(out.glob("cvimg-*.json")) + list(out.glob("letter-*.json")) + list(out.glob("pack.json")) + list(out.glob("manifest.json")):
         old.unlink()
 
     manifest: list[dict[str, Any]] = []
@@ -199,6 +222,10 @@ def build(entry: T.Entry, cv: Path, letter: Path, letter_pdf: Path | None, answe
     cv_parts = chunks(cv_bytes)
     for i, b64 in enumerate(cv_parts):
         add(f"files/{key}-cv-{i}", out / f"cv-{i}.json", {"i": i, "n": len(cv_parts), "built_at": built_at, "b64": b64})
+    preview = cv_preview(cv)
+    preview_parts = chunks(preview) if preview else []
+    for i, b64 in enumerate(preview_parts):
+        add(f"files/{key}-cvimg-{i}", out / f"cvimg-{i}.json", {"i": i, "n": len(preview_parts), "built_at": built_at, "b64": b64})
     letter_parts = chunks(letter_bytes) if letter_bytes else []
     for i, b64 in enumerate(letter_parts):
         add(f"files/{key}-letter-{i}", out / f"letter-{i}.json", {"i": i, "n": len(letter_parts), "built_at": built_at, "b64": b64})
@@ -210,6 +237,8 @@ def build(entry: T.Entry, cv: Path, letter: Path, letter_pdf: Path | None, answe
         "cv_name": f"Francois Guy CV - {company}",
         "cv_parts": len(cv_parts),
         "cv_bytes": len(cv_bytes),
+        "cv_preview_parts": len(preview_parts),
+        "cv_preview_bytes": len(preview),
         "letter_bytes": len(letter_bytes),
         "letter_text": letter_text,
         "letter_name": f"Francois Guy Cover Letter - {company}",

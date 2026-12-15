@@ -153,6 +153,48 @@ async function main() {
   check("download saves one pdf", f.length === 1 && f[0].filename === "Francois_Guy_CV_-_Firm_1.pdf", f[0] && f[0].filename);
   check("download joins the parts byte for byte", f[0] && f[0].size === 700 && f[0].bytes.every((b, i) => b === pdfBytes[i]));
   check("answers stay open after another change", await page.locator("#list-doing .steps details", { hasText: "Form answers" }).evaluate((d) => d.open));
+  check("no CV picture in the pack: no See CV", (await count(page, "#list-doing .cvdetails")) === 0);
+
+  // ------------------------------------------------- 3b. see the CV on the page
+  const jpg = "/9j/4AAQSkZJRgABAQEABAAEAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAAvACIDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD1/UvF1hpt/LZT2+pPJHjJg025lU5AIw6RlT17Gqa+MtLlYbrbxBleyaPe/riIVY1a48Qx6lItjpukzWw27HuNSkiduBnKiFgOc/xH19hCt94oYcaDoZ9f+JzN/wDI1AEq+K9KXpD4h/HRL4/+0qmt/F2mT3MNslvrIeVxGpl0e7Rck45ZowFHuSAO9Vvtvikn/kAaH/4Opf8A5GqW2ufEjXcIn0PRo4i6iR49XkdlXPJCm3G4gdBkZ9RQB0dFFFAFK4H+kHOTwOADTMoMZEmfXJ5/SnzKftW4ALgDDlc1KHkYgCRSfp/9agCBTGCMCTk9yf8ACpl2Fxt2gZ96dmX+/wD+O/8A1qT5vMXO88jnZgUAWKKKKAOF8QXxi165i/tnxLbfd/dWWiieIfIPuv8AZX3e/wAxwcjjGBTj1Zjw/ibxuD/s+Hh/8hV30lu8kjN5pUcYAA4oFs4/5bZ+qCgDhP7UGf8AkbPG2PT/AIRz/wC4qs2GpK+o2qDxL4xm3SoPLn0Hy435HDt9jXap7ncMDPI612YgI/jB+qCnLEQRllOPRQKAJaKKKAP/2Q==";
+  await fake(page, (a) => {
+    __fake.put("files/k0001-cvimg-0", { i: 0, n: 2, built_at: "2026-12-15T08:00:00Z", b64: a.jpg.slice(0, 600) });
+    __fake.put("files/k0001-cvimg-1", { i: 1, n: 2, built_at: "2026-12-15T08:00:00Z", b64: a.jpg.slice(600) });
+    __fake.put("packs/k0001", Object.assign({}, __fake.docs["packs/k0001"], { cv_preview_parts: 2, cv_preview_bytes: a.size }));
+  }, { jpg, size: Buffer.from(jpg, "base64").length });
+  await settle(page);
+  check("See CV appears once the pack has a picture", (await count(page, "#list-doing .cvdetails summary")) === 1);
+  check("the picture is not fetched until asked", (await count(page, "#list-doing .cvimg")) === 0);
+  await page.locator("#list-doing .cvdetails summary", { hasText: "See CV" }).click();
+  await page.waitForSelector("#list-doing .cvimg", { timeout: 5000 }).catch(() => {});
+  check("See CV shows the picture", (await count(page, "#list-doing .cvimg")) === 1);
+  check("the picture decodes", await page.locator("#list-doing .cvimg").evaluate((im) => im.complete && im.naturalWidth > 0).catch(() => false));
+  check("the picture is a data image, not a link out", /^data:image\/jpeg;base64,/.test(await page.locator("#list-doing .cvimg").getAttribute("src") || ""));
+  await fake(page, () => __fake.put("state/k0001", Object.assign({}, __fake.docs["state/k0001"], { at: "2026-12-15T09:00:00Z" })));
+  await settle(page);
+  check("the CV stays open after another change", (await count(page, "#list-doing .cvimg")) === 1);
+  await page.locator("#list-doing .cvdetails").evaluate((d) => { if (d.open) d.querySelector("summary").click(); });
+  await fake(page, (a) => {
+    __fake.put("files/k0001-cvimg-1", { i: 1, n: 2, built_at: "OLD", b64: a.jpg.slice(600) });
+    __fake.put("packs/k0001", Object.assign({}, __fake.docs["packs/k0001"], { built_at: "B9", cv_preview_parts: 2, cv_preview_bytes: a.size }));
+  }, { jpg, size: Buffer.from(jpg, "base64").length });
+  await settle(page);
+  await page.locator("#list-doing .cvdetails").evaluate((d) => { if (!d.open) d.querySelector("summary").click(); });
+  await settle(page);
+  check("pieces from an older build are not shown", (await count(page, "#list-doing .cvimg")) === 0 && /Couldn.t show the CV/.test(await page.innerText("#list-doing .cvview")), await page.innerText("#list-doing .cvdetails").catch(() => "none") + " open=" + await page.locator("#list-doing .cvdetails").evaluate((d) => d.open).catch(() => "?"));
+  await page.locator("#list-doing .cvdetails").evaluate((d) => { if (d.open) d.querySelector("summary").click(); });
+  await fake(page, (a) => {
+    __fake.put("files/k0001-cvimg-0", { i: 0, n: 2, built_at: "B10", b64: a.jpg.slice(0, 600) });
+    __fake.del("files/k0001-cvimg-1");
+    __fake.put("packs/k0001", Object.assign({}, __fake.docs["packs/k0001"], { built_at: "B10", cv_preview_parts: 2 }));
+  }, { jpg });
+  await settle(page);
+  await page.locator("#list-doing .cvdetails").evaluate((d) => { if (!d.open) d.querySelector("summary").click(); });
+  await settle(page);
+  check("a missing piece says so", /isn't there yet/.test(await page.innerText("#list-doing .cvview")), await page.innerText("#list-doing .cvdetails").catch(() => "none"));
+  await page.locator("#list-doing .cvdetails").evaluate((d) => { if (d.open) d.querySelector("summary").click(); });
+  await fake(page, () => { const p = Object.assign({}, __fake.docs["packs/k0001"]); delete p.cv_preview_parts; delete p.cv_preview_bytes; __fake.put("packs/k0001", p); });
+  await settle(page);
 
   // ------------------------------------------------------------ 4. I sent it
   await pastGuard(page);
