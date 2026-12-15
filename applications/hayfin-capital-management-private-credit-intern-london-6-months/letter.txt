@@ -1,0 +1,14 @@
+Dear Hiring Team,
+
+I am applying for the Private Credit Intern (London - 6 Months) role at Hayfin Capital Management, starting in March 2027. I have worked on the credit side of a private real estate mortgage fund, hold a First in Finance from Durham, and am studying for an MSc in Real Estate Economics and Finance at the London School of Economics.
+
+At Meridian Financial Group, I owned the credit process end-to-end on 2 live loan applications totalling $400k. I sized debt against collateral, tested each loan against LTV, LTC and DSCR thresholds, and stress-tested deals against cost overruns, value decline and construction delays. I then presented my analysis and recommendation to the Managing Director ahead of the board's decision, which is close to the memo-and-present cycle your posting describes. The credit models ran on the fund's Excel templates, which I adapted to the structure of each deal.
+
+I have also seen a loan go wrong. I supported a default that went through court proceedings to obtain power of sale, and then worked on the sale of the property. It taught me that the protections written in at the start, and the value of the security, decide what is recovered at the end. That is the reason the Special Opportunities side of your division interests me as much as Direct Lending.
+
+Hayfin offers the chance to see both strategies on EMEA transactions in a single internship. The close of Direct Lending Fund V in July 2026 at more than €15bn, providing senior secured financing to European mid-market companies, means a steady flow of new deals to analyse, and I would like to learn how a lender of that size prices and structures them. My undergraduate dissertation, marked 78%, used a structural VAR, DCC-MGARCH and threshold regression in Stata and Python, so gathering and analysing market data is work I am used to.
+
+I am available for the internship from March 2027, alongside my MSc, which I complete on 31 August 2027. I am a British citizen with full right to work in the UK. Thank you for considering my application.
+
+Yours sincerely,
+Francois Guy

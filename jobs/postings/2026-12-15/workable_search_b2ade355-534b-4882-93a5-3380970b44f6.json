@@ -12,27 +12,8 @@
   "closes": null,
   "employment_type": "",
   "workplace": "on_site",
-  "fetched_at": "2026-12-15T19:52:58+00:00",
-  "query": "real estate credit",
-  "extra": {
-    "geo_weight": 1.0
-  },
-  "assessment": {
-    "score": 6.35,
-    "signals": [
-      "lending",
-      "credit_analysis",
-      "finance"
-    ],
-    "evidence": [],
-    "blockers": [],
-    "target": "off-cycle-internship",
-    "cv_track": "lending",
-    "notes": [
-      "Finance, not real estate (private credit)"
-    ],
-    "verdict": "shortlist",
-    "flag_reason": "",
-    "starts_now": false
-  }
+  "fetched_at": "2026-12-15T20:06:46+00:00",
+  "query": "hayfin private credit intern",
+  "extra": {},
+  "id": "workable_search:b2ade355-534b-4882-93a5-3380970b44f6"
 }
