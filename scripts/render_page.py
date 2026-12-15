@@ -146,6 +146,7 @@ def short_reason(reason: str) -> str:
         (r"^Scored ([\d.]+), below.*", r"Weak match (\1)"),
         (r"^Reads as a different job.*", "A different kind of job"),
         (r"^Outside his field.*", "Outside your field"),
+        (r"^Building or quantity surveying.*", "Wants a Building Surveying degree"),
     ]
     first = reason.split(";")[0].strip()
     for pattern, repl in swaps:

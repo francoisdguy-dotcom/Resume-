@@ -388,6 +388,9 @@ class Assessment:
     starts_now: bool = False
     # An agent or broker role at a firm that is not on the top-firms list.
     agency_off_list: bool = False
+    # A construction discipline (building or quantity surveying): real estate in
+    # name, but it asks for that degree and leads to a different career.
+    construction_surveying: bool = False
     # Set by decide(), so the digest reports the gate that actually fired.
     flag_reason: str = ""
 
@@ -556,6 +559,15 @@ NOT_AGENCY_TITLE_TERMS = [
 ]
 
 
+# Titles for the construction side of surveying. "Surveyor" alone, or a
+# valuation, commercial or general practice surveyor, is his field and stays.
+CONSTRUCTION_SURVEYING_TITLE = re.compile(
+    r"\b(building|quantity|party wall|land|hydrographic|setting[- ]out|measured|site)\s+survey(or|ing)\b"
+    r"|\bbuilding\s+control\b|\bclerk of works\b",
+    re.I,
+)
+
+
 def is_agency_title(title: str) -> bool:
     title = title or ""
     if _matches(NOT_AGENCY_TITLE_TERMS, title):
@@ -692,6 +704,9 @@ def assess(
         result.notes.append(
             "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
         )
+    if CONSTRUCTION_SURVEYING_TITLE.search(title or ""):
+        result.construction_surveying = True
+        result.notes.append("Building or quantity surveying - a construction discipline with its own degree")
     # Agency work counts only at a firm on the list. With no company given the
     # check cannot be made, so it is skipped rather than guessed.
     if company is not None and is_agency_title(title) and not is_top_agency_firm(company, agency_firms):
@@ -763,6 +778,9 @@ def decide(assessment: Assessment, min_score: float) -> str:
     # From here down the role is a real fit. These two hold it back for reasons
     # that are about him, not about the match - so they come last, and the page
     # can say "good fit, wrong timing" rather than burying it under a weaker reason.
+    if assessment.construction_surveying:
+        assessment.flag_reason = "Building or quantity surveying - asks for that degree"
+        return "flagged"
     if assessment.agency_off_list:
         assessment.flag_reason = "Agent role, and the firm is not on your top-firms list"
         return "flagged"

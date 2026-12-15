@@ -458,6 +458,21 @@ _l = assess("Account Executive", "Own the land and expand strategy for enterpris
 check("'land and expand strategy' is not real estate research", "research_strategy" in _l.signals, False)
 print("  research patterns match what they were written to match")
 
+# Building and quantity surveying are construction disciplines with their own
+# degree. A valuation or general practice surveyor is his field and must stay.
+_gd = ("Graduate programme starting 2027. Real estate consultancy. You will work on commercial "
+       "property valuation, loan security valuations for lenders, and investment advice. APC support.")
+for _t in ["Graduate Building Surveyor", "Assistant Quantity Surveyor", "Graduate Building Surveying Programme",
+           "Party Wall Surveyor", "Land Surveyor (Graduate)", "Building Control Surveyor"]:
+    _a = assess(_t, _gd, company="Savills")
+    _decide(_a, 0.0)
+    check(f"{_t!r} is held back as construction surveying", _a.construction_surveying and "that degree" in _a.flag_reason, True)
+for _t in ["Graduate Surveyor", "Graduate Valuation Surveyor", "Commercial Surveyor (Graduate)",
+           "Graduate General Practice Surveyor", "Investment Surveyor", "Rural Surveyor"]:
+    _a = assess(_t, _gd, company="Savills")
+    check(f"{_t!r} is not treated as construction surveying", _a.construction_surveying, False)
+print("  construction surveying is held back; valuation and general practice are not")
+
 # -------------------------------------------------------------------- summary
 print()
 if FAILURES:

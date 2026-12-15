@@ -27,9 +27,11 @@
     "blockers": [],
     "target": "off-cycle-internship",
     "cv_track": "lending",
-    "notes": [],
-    "verdict": "shortlist",
-    "flag_reason": "",
+    "notes": [
+      "Building or quantity surveying - a construction discipline with its own degree"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Building or quantity surveying - asks for that degree",
     "starts_now": false
   }
 }
