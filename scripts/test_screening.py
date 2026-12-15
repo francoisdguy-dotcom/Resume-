@@ -19,7 +19,9 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 from jobsources.posting import Posting, html_to_text, slugify  # noqa: E402
-from screening import assess, classify_target, decide, required_years  # noqa: E402
+from screening import (  # noqa: E402
+    assess, classify_target, decide, required_years, starts_immediately,
+)
 
 FAILURES: list[str] = []
 
@@ -300,6 +302,36 @@ for phrase, signal in [
         FAILURES.append(f"{signal!r} still fires on {phrase!r} - pattern too loose")
 print("  tightened patterns no longer fire on: draw / distressed homeowners / automatically")
 
+
+
+# Negation. Found live: High Rise Capital's posting says "This is not an
+# entry-level position" and was bucketed graduate-2027, because the phrase
+# contains "entry-level". Negation is where a keyword matcher reads a posting
+# exactly backwards, and it started to matter once availability was fixed to
+# September 2027 - a mislabelled intake makes an impossible role look open.
+check(
+    "negation: 'not an entry-level position'",
+    classify_target("Commercial Finance Advisor", "This is not an entry-level position. 5+ years required."),
+    "experienced-or-unclear",
+)
+check(
+    "negation: 'not suitable for recent graduates'",
+    classify_target("Analyst", "We are not suitable for recent graduates."),
+    "experienced-or-unclear",
+)
+check(
+    "a real entry-level posting still classifies",
+    classify_target("Draws Coordinator", "Draws Coordinator (Entry-Level). This entry-level role supports..."),
+    "graduate-2027",
+)
+print("  negation guard holds; a genuine entry-level posting still classifies")
+
+# Availability. The MSc runs to summer 2027, so an undated permanent role is
+# only reachable as an internship or if the employer holds the seat.
+check("undated permanent role reads as immediate", starts_immediately("Associate", "Support the financing desk."), True)
+check("dated 2027 intake does not", starts_immediately("Analyst", "Our 2027 graduate intake opens now."), False)
+check("internship does not", starts_immediately("Summer Intern", "Summer internship programme."), False)
+print("  availability flags immediate starts, not dated intakes or internships")
 
 # -------------------------------------------------------------------- summary
 print()

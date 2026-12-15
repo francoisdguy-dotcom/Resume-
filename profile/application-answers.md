@@ -24,11 +24,12 @@ blank and names it rather than guessing.
 | Full legal name | TODO — as it appears on your passport, if it differs from "Francois D Guy" |
 | Preferred name | Francois |
 | Email | francoisdguy@gmail.com |
-| Phone | TODO — mobile, with country code, e.g. +44 7… |
+| Phone | +44 7886 191376 |
 | LinkedIn | linkedin.com/in/francoisdguy |
-| Current city | TODO — London? portals ask for city and postcode |
-| Postcode | TODO |
-| Pronouns | TODO — only if you want it stated; forms rarely require it |
+| Address | 28 Martin Lane, London EC4R 0DR, United Kingdom |
+| City | London |
+| Postcode | EC4R 0DR |
+| Pronouns | Not stated — forms rarely require it |
 
 ## Right to work
 
@@ -62,55 +63,75 @@ has two, LSE goes first as the current one.
 
 ## Availability
 
+**Decided: LSE is fixed.** The MSc runs to summer 2027 and is not being deferred. Every answer
+below follows from that, and `/apply` does not offer deferral, hint at it, or leave it ambiguous.
+
 | Question as asked | Answer |
 |---|---|
-| When can you start? | TODO — see the note below |
-| Notice period | TODO — does the current placement have a contracted end date? (OQ-15) |
+| When can you start? (permanent / graduate) | **September 2027**, on completion of the MSc |
+| When can you start? (internship / placement) | **Immediately**, alongside study |
+| Notice period | None — currently a student |
+| Current employment status | Full-time postgraduate student, LSE |
 
-**This needs a decision from you, and it changes how `/apply` answers.** S2 records that you would
-defer LSE for the right opportunity. A form that asks "when can you start" gets a date; it does not
-get a conditional. So pick one and I will use it consistently:
+This narrows what is worth applying for, and it should. A permanent role advertised for an
+immediate start is not a real option before September 2027, however well it matches on paper.
+`/apply` will say so rather than produce a tailored CV for something you cannot take.
 
-- *"Immediately"* / a near date — treats the right permanent role as the priority, and the deferral
-  as already decided in principle.
-- *"From September 2027"* — treats LSE as fixed and targets internships and 2027 graduate intakes.
+What stays open: an off-cycle internship, a spring or summer placement, and any 2027 graduate
+intake — which is exactly what the finder is configured to look for.
 
-Deferral itself belongs in a cover note or a conversation, never in a form field. Saying "I would
-defer my master's for this" unprompted on an application reads as over-eager; saying it when they
-ask reads as committed.
+S2 records that you *would* defer for the right opportunity. That stays in the fact bank for a
+conversation, not a form. Volunteering "I'd drop my master's for this" on an application reads as
+over-eager; saying it when someone asks reads as committed.
 
 ## Compensation
 
-| Field | Answer |
+**Position: no floor.** Francois would accept any salary for the right role, and would rather have
+a good one. Those two things point in opposite directions on a form, so the rule is:
+
+| Situation | What `/apply` enters |
 |---|---|
-| Salary expectation | TODO — a range, e.g. "£35,000 – £45,000" |
-| US equivalent | TODO — US postings ask in USD; the #1 match advertises $50,000–$90,000 |
+| Field is optional | Leave blank |
+| Field takes text | "Open, and guided by the market for the role" |
+| Posting advertises a range | The advertised range, unchanged |
+| Field forces a number, no range given | Leave blank and flag it for you |
 | Current salary | Leave blank. Illegal to require in several US states, and never to your advantage |
 
-Where a form forces a number, the honest and safe answer is the bottom of your range, not the top.
-Where it allows text, "open, and guided by the market for the role" passes most validators.
+The reason `/apply` will not invent a low figure despite "any salary is fine": a number on a form is
+an anchor that follows you to the offer. Being genuinely flexible is a good position to hold in a
+conversation and a bad one to write down first. Where a form will not submit without a figure,
+you get asked rather than defaulted.
 
 ## Current and past employment
 
-| Employer | Title | Dates |
-|---|---|---|
-| Meridian | Credit Risk Analyst | TODO — confirm start date and whether there is an end date |
-| TCI Rent | Co-Founder (non-operational) | TODO — confirm dates |
-| Coriats HSMA | Compliance Assistant | TODO — confirm dates |
-| Baker Tilly | Accounting Intern | TODO — confirm dates |
+Taken from `resume.tex`, where employers, titles and dates are immutable per
+`.claude/skills/tailor-cv/references/immutables.md`.
 
-Dates are the one thing a background check verifies line by line, so these must come from you rather
-than be inferred from the CV.
+| Employer | Title | Location | Dates |
+|---|---|---|---|
+| Meridian Financial Group | Credit Risk Analyst (Summer Placement) | Providenciales, TCI | June 2026 – present |
+| Meridian Financial Group | Credit Risk Analyst (Summer Placement) | Providenciales, TCI | June – September 2025 |
+| TCI Rent | Co-Founder (non-operational) | Providenciales, TCI | 2025 – 2026 |
+| Coriats HSMA | Compliance Assistant | Providenciales, TCI | July – September 2024 |
+| Baker Tilly | Accounting Intern | Providenciales, TCI | June – July 2022 |
+
+**Meridian is two stints, not one.** Forms want one row per period, so it goes in twice, most recent
+first. Compressing it to "June 2025 – present" would be a false continuous-employment claim and is
+exactly the sort of thing a background check surfaces.
+
+**One still open (OQ-15).** The current Meridian stint shows as "present". If it has a contracted
+end date, say so — a form asking for an end date gets a cleaner answer than "current", and it also
+settles whether you are employed while at LSE.
 
 ## Referees
 
-| Field | Answer |
-|---|---|
-| Referee 1 | TODO — name, title, employer, email, relationship |
-| Referee 2 | TODO — same |
-| May we contact them before an offer? | TODO — usually "not until offer stage" |
+**Francois handles these himself.** `/apply` never fills a referee field, never guesses a name from
+the fact bank, and never ticks a box permitting contact.
 
-Ask them before listing them. A referee contacted cold is a worse reference than no referee.
+Where a form asks for referees, `/apply` leaves the fields empty and tells you — with the company,
+how many are wanted, and whether the form will submit without them. You supply them directly.
+
+Ask a referee before listing them. One contacted cold is worse than no referee at all.
 
 ## Memberships and certifications
 

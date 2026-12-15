@@ -501,7 +501,13 @@ invites "what did you find?", and having no answer is worse than omitting it.
 use in a TCI Rent bullet is unaffected — describing what was built is a statement of fact, not a
 proficiency claim.
 
-**OQ-14 — LSE framing. `POSITIONING`.** The CV tells employers a full-time master's begins within
+**OQ-14 — RESOLVED 15 December 2026. LSE is fixed.** Francois confirmed the MSc is not being
+deferred. Permanent and graduate roles are available from **September 2027**; internships and
+placements are available immediately, alongside study. S2's "would defer for the right opportunity"
+stays on file for a conversation, not for an application form. Superseded framing below kept for
+history.
+
+**OQ-14 (superseded) — LSE framing. `POSITIONING`.** The CV tells employers a full-time master's begins within
 weeks, which reads as unavailable for permanent roles — including the ones he would defer for.
 Deferral belongs in a cover note rather than the CV, but education ordering and framing should
 account for it.

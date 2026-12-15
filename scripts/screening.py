@@ -193,6 +193,17 @@ GRADUATE_TERMS = [
     r"\bentry[- ]level\b", r"\bjunior\b", r"\btrainee\b", r"\bearly careers?\b",
     r"\bcampus\b", r"\bschool leaver\b",
 ]
+# Phrases that REFUSE the graduate bucket, however many graduate words follow.
+# "This is not an entry-level position" contains "entry-level", and matching it
+# as a graduate role is the exact opposite of what the posting says. Negation is
+# the one place a keyword matcher reliably reads a posting backwards.
+NOT_GRADUATE_TERMS = [
+    r"\bnot an entry[- ]level\b", r"\bnot entry[- ]level\b",
+    r"\bno(t suitable for)? (recent )?graduates?\b",
+    r"\bnot a (graduate|junior|trainee)\b",
+    r"\bthis is not an? (entry|junior|graduate)\b",
+    r"\bnot a junior\b", r"\bnon[- ]graduate\b",
+]
 INTERNSHIP_TERMS = [
     r"\bintern(ship)?\b", r"\boff[- ]cycle\b", r"\bplacement\b", r"\bsummer analyst\b",
     r"\bspring (week|insight)\b", r"\binsight (week|programme)\b", r"\bindustrial placement\b",
@@ -224,6 +235,13 @@ BLOCKERS: list[tuple[str, str, list[str]]] = [
         "software",
         "Requires Argus/CoStar - hard bucket-C gap (M12: no exposure, hard boundary)",
         [r"\bargus\b", r"\bcostar\b", r"\byardi\b", r"\bMRI (software|real estate)\b"],
+    ),
+    (
+        "mba-only",
+        "Open only to MBA candidates - the LSE course is an MSc, so this is an eligibility "
+        "gate rather than a gap that a good application can argue past",
+        [r"pursuing an MBA", r"\bMBA (candidate|student)s?\b",
+         r"enrolled in an MBA", r"\bMBA programme?\b[^.]{0,30}\brequired\b"],
     ),
     (
         "cfa",
@@ -303,13 +321,36 @@ def title_relevance(title: str) -> float:
 
 
 def classify_target(title: str, text: str) -> str:
-    """Which agreed target bucket this posting fits, if any."""
+    """Which agreed target bucket this posting fits, if any.
+
+    "experienced-or-unclear" is the honest default: it means the posting said
+    nothing about an intake, not that it is an experienced hire. Keeping those
+    two cases in one bucket is deliberate - the only thing that separates them
+    is reading the posting, which is the judgement pass's job, not this one's.
+    """
     blob = f"{title}\n{text}"
     if _matches(INTERNSHIP_TERMS, blob):
         return "off-cycle-internship"
-    if _matches(GRADUATE_TERMS, blob):
+    if _matches(GRADUATE_TERMS, blob) and not _matches(NOT_GRADUATE_TERMS, blob):
         return "graduate-2027"
     return "experienced-or-unclear"
+
+
+def starts_immediately(title: str, text: str) -> bool:
+    """True when the posting reads as a role someone fills now.
+
+    Matters because the MSc runs to summer 2027: a permanent role wanting
+    somebody at a desk this quarter is not an option, however well it scores.
+    An intake-dated or internship posting is not caught here.
+    """
+    blob = f"{title}\n{text}"
+    if _matches(INTERNSHIP_TERMS, blob):
+        return False
+    if re.search(r"\b202[789]\b.{0,40}\b(intake|cohort|start|programme|program)\b", blob, re.I):
+        return False
+    if re.search(r"\b(intake|cohort|programme|program)\b.{0,40}\b202[789]\b", blob, re.I):
+        return False
+    return True
 
 
 def required_years(text: str) -> int | None:
@@ -421,6 +462,11 @@ def assess(
         )
     if country and "united states" in country.lower():
         result.notes.append("US role - US citizenship is a genuine differentiator here (S1)")
+    if starts_immediately(title, description):
+        result.notes.append(
+            "Reads as an immediate start - the MSc runs to summer 2027, so this is only "
+            "an option as an internship, or if they would hold the seat"
+        )
 
     # --- total ------------------------------------------------------------
     raw = (
