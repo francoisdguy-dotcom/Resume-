@@ -1,0 +1,41 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/2027-investments-summer-internship-251811",
+  "title": "2027 Investments Summer Internship",
+  "company": "Madison International Realty",
+  "url": "https://targetjobs.co.uk/jobs/2027-investments-summer-internship-251811",
+  "description": "About Madison\n\nFounded in 2002, Madison International Realty is a leading global real estate investment firm specializing in the acquisition of partial ownership interests in high-quality real estate properties and portfolios. Through its direct secondary investment strategy, Madison acquires limited partnership interests, closed-end and open-end fund interests, private REIT interests, joint venture stakes, listed property company shares, and structured equity positions in Class A assets across the United States, United Kingdom, and Western Europe.\n\nMadison has assets under management of more than $5.7 billion and is actively deploying capital on behalf of multiple private equity vehicles. The firm maintains offices in New York, London, Frankfurt, Luxembourg, Singapore, and Seoul, reflecting its global investment footprint and investor base.\n\nInternship Overview\n\nMadison International Realty is seeking a motivated and analytical Investments Intern to join its investment team in our London office. The Intern will gain hands-on experience across the investment lifecycle, including financial analysis, underwriting, valuation, asset management, financing, and disposition activities.\n\nWorking closely with the investments team, the Intern will analyze existing investments, prepare financial models and sensitivity analyses, assist with potential transactions, and develop an understanding of leasing, budgeting, reforecasting, and waterfall structures.\n\nThe ideal candidate will have strong academic credentials in finance, economics, real estate, or a related field, excellent analytical and Excel skills, and a demonstrated interest in real estate investment and finance.\n\nKey Responsibilities\n\n- Assist with cash flow modeling and valuation of individual assets and portfolios\n\n- Develop an understanding of financial, legal, and transaction documents and their impact on valuation and projected investment returns\n\n- Support research and due diligence efforts for potential acquisitions\n\n- Gain exposure to communication with internal and external stakeholders throughout the transaction process\n\n- Assist in preparing investment committee memoranda and gain exposure to Investment Committee presentations\n\n- Learn how investment opportunities, transaction structures, and deal terms are evaluated\n\n- Build knowledge of economic and real estate market trends and their impact on investment decisions\n\n- Participate in select real estate industry seminars and conferences, as appropriate\n\nQualified Candidates Must Possess\n\n- Rising Second-year status in an undergraduate program, preferably pursuing a degree in finance, economics, real estate, or a related field\n\n- Strong academic credentials and demonstrated analytical capabilities\n\n- Intermediate to advanced Excel skills, with familiarity with Microsoft Office and financial or real estate applications such as Argus preferred\n\n- Strong interest in real estate, finance, and investment management, demonstrated through coursework, internships, or other relevant experience\n\n- Strong attention to detail, communication, and organizational skills\n\n- Ability to work effectively both independently and collaboratively in a team environment\n\nWhat You’ll Gain\n\n- Hands-on experience preparing financial analyses to support the firm’s due diligence of potential investment opportunities\n\n- Mentorship and exposure to senior professionals in the industry.\n\nCompensation + Benefits\n\n- £25 Hourly\n\n- £25 Daily in-office lunch + £35 on Fridays\n\nStart and End Date\n\n- Start – June 8, 2027\n\n- End – August 13, 2027",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-10-14T19:04:31.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-15T21:03:18+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "from": "picked from TargetJobs search, 2026-12-15"
+  },
+  "assessment": {
+    "score": 5.89,
+    "signals": [
+      "real_estate",
+      "credit_analysis",
+      "valuation_agency",
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [
+      "Requires Argus/CoStar - hard bucket-C gap (M12: no exposure, hard boundary)"
+    ],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [],
+    "verdict": "shortlist",
+    "flag_reason": "",
+    "starts_now": false
+  },
+  "why": "Real estate secondaries investor, summer 2027 internship. Clashes with the MSc's"
+}

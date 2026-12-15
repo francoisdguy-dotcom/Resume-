@@ -1,0 +1,34 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/finance-shell-graduate-programme-2027-247719",
+  "title": "Finance - Shell Graduate Programme 2027",
+  "company": "Shell",
+  "url": "https://targetjobs.co.uk/jobs/finance-shell-graduate-programme-2027-247719",
+  "description": "Programme Overview\n\nThe Shell Finance Graduate Programme develops graduates through structured rotations in finance. Finance supports strategic decisions, value creation, risk management, investment decisions and sustainable business performance.\n\nDevelopment\n\n- Complete two 18-month rotations.\n\n- Build capability across accounting and reporting, business partnering, financial planning, financial controls, risk management, direct tax and treasury.\n\n- Develop commercial understanding through varied finance assignments.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-09-30T19:01:29.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-15T21:03:14+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "from": "picked from TargetJobs search, 2026-12-15"
+  },
+  "assessment": {
+    "score": 3.42,
+    "signals": [],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [],
+    "verdict": "shortlist",
+    "flag_reason": "",
+    "starts_now": false
+  },
+  "why": "Finance graduate programme 2027, London."
+}
