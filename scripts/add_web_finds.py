@@ -1,0 +1,73 @@
+#!/usr/bin/env python3
+"""Add graduate programmes found by the daily run's web search (not the scripted boards).
+
+Each entry was read on its own page or found in search results on the day given. Nothing
+here applies or opens a form. Openness is recorded separately with scripts/openness.py.
+
+    python3 scripts/add_web_finds.py [--day 2026-12-15]
+"""
+import argparse
+import json
+import re
+import sys
+from datetime import date, datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from find_jobs import record_filename  # noqa: E402
+
+# Found 15 Dec 2026. (company, programme, area, closes or "", note, link, why)
+FINDS = {
+    "2026-12-15": [
+        ("Citi", "Institutional Credit Management, Full Time Analyst, London 2027", "credit", "",
+         "Posted 4 Dec 2026, rolling. Leveraged finance underwriting (CLFU). Start month not stated.",
+         "https://jobs.citi.com/job/london/client-citi-institutional-credit-management-full-time-analyst-london-uk-2027/287/104173339504",
+         "Credit underwriting analyst scheme, London, posted this month."),
+        ("MHA", "Corporate Finance Analyst ACA (Graduate Scheme) - September 2027 Start", "corporate_finance", "2027-01-11",
+         "September 2027 start, London. Closing date 11 Jan 2027 per search listing; page not readable from here.",
+         "https://www.mha.co.uk/careers/vacancies/corporate-finance-analyst-aca-graduate-scheme-september-2027-start-london-3052",
+         "Corporate finance graduate scheme, London, Sept 2027 start."),
+        ("DC Advisory", "Graduate Analyst 2027 Programme - Capital Advisory Group (Debt Advisory & Restructuring)", "advisory", "",
+         "Listing found; no dates shown and the page could not be read from here.",
+         "https://apptrkr.io/dc-advisory/dc-advisory-intern-and-graduate-programmes-2027/graduate-analyst-2027-programme-capital-advisory-group-debt-advisory-restructuring",
+         "Debt advisory and restructuring graduate analyst, London."),
+    ],
+}
+AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
+              "advisory": 5.2, "corporate_finance": 5.0}
+
+
+def slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:60]
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--day", default=date.today().isoformat())
+    args = ap.parse_args()
+    folder = ROOT / "jobs" / "postings" / args.day
+    folder.mkdir(parents=True, exist_ok=True)
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    rows = FINDS.get(args.day, [])
+    for company, role, area, closes, note, link, why in rows:
+        sid = slug(company) + ":" + slug(role)
+        rec = {
+            "source": "web_search", "source_id": sid, "title": role, "company": company, "url": link,
+            "description": f"{company} - {role}. Found by the daily web search on {args.day}. {note}",
+            "city": "London", "region": None, "country": "United Kingdom", "posted": None,
+            "closes": closes or None, "employment_type": "Graduate programme", "workplace": None,
+            "fetched_at": now, "query": None, "extra": {"from": f"daily web search, {args.day}"},
+            "assessment": {
+                "score": AREA_SCORE[area], "signals": [area], "evidence": [], "blockers": [],
+                "target": "graduate-2027", "cv_track": "lending", "notes": [note],
+                "verdict": "shortlist", "flag_reason": "", "starts_now": False,
+            },
+            "why": why[:80],
+        }
+        (folder / (record_filename(f"web_search:{sid}") + ".json")).write_text(json.dumps(rec, indent=1) + "\n")
+    print(f"Added {len(rows)} web finds to {folder}.")
+
+
+if __name__ == "__main__":
+    main()
