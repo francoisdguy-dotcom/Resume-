@@ -373,6 +373,41 @@
       }
     },
     {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/property-graduates-256739",
+      "company": "Clarion Housing Group",
+      "role": "Property Graduates",
+      "url": "https://targetjobs.co.uk/jobs/property-graduates-256739",
+      "location": "London, United Kingdom",
+      "status": "tailored",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T20:37:58.379Z",
+        "status": "preparing"
+      }
+    },
+    {
       "id": "workable_search:b2ade355-534b-4882-93a5-3380970b44f6",
       "company": "Hayfin Capital Management",
       "role": "Private Credit Intern (London - 6 Months)",
@@ -413,10 +448,10 @@
       "role": "Insurance Intern, Summer 2027",
       "url": "https://job-boards.greenhouse.io/northmarq/jobs/5406134008",
       "location": "Minneapolis, United States",
-      "status": "tailored",
+      "status": "submitted",
       "first_seen": "2026-12-15",
       "updated": "2026-12-15",
-      "applied_on": "",
+      "applied_on": "2026-12-15",
       "folder": "",
       "note": "",
       "history": [
@@ -434,12 +469,18 @@
           "date": "2026-12-15",
           "status": "tailored",
           "note": ""
+        },
+        {
+          "date": "2026-12-15",
+          "status": "submitted",
+          "note": "from the page"
         }
       ],
       "events": [],
       "page": {
-        "at": "2026-12-15T20:27:40.732Z",
-        "status": "preparing"
+        "at": "2026-12-15T20:37:25.334Z",
+        "status": "submitted",
+        "applied_on": "2026-12-15"
       }
     },
     {
