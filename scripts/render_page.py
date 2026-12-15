@@ -158,6 +158,7 @@ def short_reason(reason: str) -> str:
         return "Held back"
     swaps = [
         (r"^Nothing in it names real estate.*", "Not real estate"),
+        (r"^Not real estate or a finance area.*", "Not your field"),
         (r"^Requires RICS chartered status.*", "Needs a chartered surveyor"),
         (r"^Requires CFA.*", "Needs CFA"),
         (r"^Requires Argus/CoStar.*", "Needs Argus or CoStar"),

@@ -318,7 +318,8 @@ for title, desc, want_fragment in [
     # than one sector among several, this posting stopped being "a bit short" and
     # became "not his field". The new reason names the real blocker - mid-market
     # corporate credit is the exact case the anchor rule was written for.
-    ("Credit Analyst", "Mid-market corporate credit papers.", "names real estate"),
+    # Reason updated again the same day, when the finance areas he picked came in.
+    ("Credit Analyst", "Mid-market corporate credit papers.", "finance area you picked"),
 ]:
     a = assess(title, desc, 1.0, "United Kingdom")
     decide(a, 5.0)
@@ -523,6 +524,62 @@ for _t in ["Graduate Surveyor", "Graduate Valuation Surveyor", "Commercial Surve
     _a = assess(_t, _gd, company="Savills")
     check(f"{_t!r} is not treated as construction surveying", _a.construction_surveying, False)
 print("  construction surveying is held back; valuation and general practice are not")
+
+# ------------------------------------------------- finance outside real estate
+section("Finance areas he picked (15 Dec 2026)")
+from screening import finance_areas  # noqa: E402
+_PE_FIRM = ("Fixture Partners is a leading private equity firm and asset management business with "
+            "investments across infrastructure and private credit. ")
+for _t, _d, _want in [
+    ("Private Equity Off-Cycle Intern 2027",
+     "Six-month off-cycle internship in our private equity team: screening deals, building LBO models "
+     "and supporting due diligence on buyouts.", "shortlist"),
+    ("Investment Analyst - Graduate Programme 2027",
+     "Join our asset management division on the September 2027 graduate programme, covering multi-asset "
+     "portfolios and fund analysis.", "shortlist"),
+    ("Infrastructure Investment Summer Intern 2027",
+     "Ten-week summer internship in the infrastructure equity team: project finance models and asset "
+     "valuation for renewable and transport assets.", "shortlist"),
+    ("Credit Ratings Analyst - Graduate 2027",
+     "Join our structured finance ratings team on the September 2027 graduate programme, analysing "
+     "credit risk for rating committee.", "shortlist"),
+    ("Corporate Banking Graduate Programme 2027",
+     "Two-year graduate programme starting September 2027 in corporate banking, supporting relationship "
+     "managers with credit papers for lending to mid-market companies.", "shortlist"),
+    ("Private Credit Summer Analyst 2027",
+     "Summer internship in our direct lending team, supporting underwriting of senior loans to "
+     "sponsor-backed companies.", "shortlist"),
+    # A support job at a finance firm is not a finance job.
+    ("Data Engineer Intern 2027", _PE_FIRM + "Ten-week internship building data pipelines in Python and SQL.", "flagged"),
+    ("Technology Summer Analyst 2027", _PE_FIRM + "Summer internship in our technology division writing software.", "flagged"),
+    ("Fund Accounting Graduate 2027", _PE_FIRM + "Graduate programme starting September 2027 in fund accounting.", "flagged"),
+    ("Investor Relations Intern 2027", _PE_FIRM + "Summer internship preparing investor reporting packs.", "flagged"),
+    ("Compliance Analyst Graduate 2027", _PE_FIRM + "Graduate programme in compliance: KYC and AML reviews.", "flagged"),
+    # The firm's blurb alone does not make a vague title a finance role.
+    ("Graduate Analyst 2027", _PE_FIRM + "Graduate programme starting September 2027 supporting the office team.", "flagged"),
+]:
+    _a = assess(_t, _d, 1.0, "United Kingdom")
+    check(f"finance: {_t!r}", (decide(_a, 5.0), _a.finance_areas, _a.flag_reason)[0], _want)
+check("finance areas named from the title", finance_areas("Private Credit Analyst", ""), ["private credit"])
+check("finance areas from the team the role sits in", "asset management" in finance_areas("Analyst", "You will join our asset management team."), True)
+check("finance areas: boilerplate alone does not count", finance_areas("Analyst", "We are a global private equity firm."), [])
+check("finance areas: a support title ignores the body", finance_areas("Software Engineer", "Join our private equity team."), [])
+check("finance areas: a support title ignores a division in the title too", finance_areas("Asset Management: COO Internship", ""), [])
+check("finance areas: client group and product is not investment work", finance_areas("Asset Management: Client Group & Product Internship", ""), [])
+# Real estate first.
+_re = assess("Real Estate Private Equity Off-Cycle Intern 2027",
+             "Six-month off-cycle internship in our real estate private equity team: screening deals, building "
+             "models and supporting due diligence on acquisitions.", 1.0, "United Kingdom")
+_pe = assess("Private Equity Off-Cycle Intern 2027",
+             "Six-month off-cycle internship in our private equity team: screening deals, building "
+             "models and supporting due diligence on buyouts.", 1.0, "United Kingdom")
+check("real estate outranks the same role in general private equity", _re.score > _pe.score, True)
+check("a finance-only role says so", any("Finance, not real estate" in n for n in _pe.notes), True)
+# Compliance stays out, wherever it sits.
+_c = assess("Private Equity Compliance Analyst", "Join our private equity compliance team: KYC, AML and "
+            "financial crime monitoring.", 1.0, "United Kingdom")
+check("compliance in a private equity firm is still held back", decide(_c, 5.0), "flagged")
+print("  finance areas count; support jobs at finance firms do not; real estate ranks first")
 
 # -------------------------------------------------------------------- summary
 print()

@@ -96,6 +96,16 @@ queries:
   - real estate analyst graduate
   - credit analyst intern
   - real estate internship
+  # Finance areas he picked on 15 Dec 2026 (his Trackr interests). Real estate
+  # still ranks first: the scorer takes 0.75 off a finance-only role.
+  - private equity analyst
+  - private equity internship
+  - asset management graduate
+  - investment management graduate
+  - private credit analyst
+  - infrastructure investment analyst
+  - corporate banking graduate
+  - credit ratings analyst
 
 # Named employers on reachable boards. Reachability and terms for each are
 # recorded in references/sources.md with the date they were verified.
@@ -114,11 +124,13 @@ watchlist:
     - rxr              # RXR, New York owner and developer
     - roofstock        # US single-family investment
     - rothesaylife     # Rothesay; mortgage and property lending
+    - generalatlantic  # General Atlantic; growth equity, London and New York (finance area)
   lever:
     - harrisonst       # Harrison Street; real estate investment, London and Chicago
     - bellwetheram-2   # Bellwether; real estate equity and debt, London and US
   ashby:
     - oaknorth         # OakNorth Bank; property lending, London
+    - pemberton        # Pemberton Asset Management; private credit, London (finance area)
   smartrecruiters:
     - legalandgeneral  # L&G; graduate schemes, asset management
     - shawbrook        # Shawbrook Bank; property lending, London
@@ -127,6 +139,7 @@ watchlist:
     - heitman          # Heitman; real estate investment, Chicago
     - streamrealty     # Stream Realty; US commercial property
     - colliers         # Colliers (the entries on this service are mostly Australia)
+    - partnersgroupag  # Partners Group; private markets, London and New York (finance area)
   # Employers on Workday. JLL and LaSalle answered every request on 15 Dec 2026
   # with "too many requests", so they are off; the same jobs reach the list
   # through TargetJobs. Turn one on to try it again - a refusal ends that
@@ -148,12 +161,17 @@ employer_names:
   roofstock: Roofstock
   rothesaylife: Rothesay
   LegalAndGeneral: Legal & General
+  generalatlantic: General Atlantic
+  pemberton: Pemberton Asset Management
+  partnersgroupag: Partners Group
+  PartnersGroupAG: Partners Group
+  PartnersGroup: Partners Group
 
 limits:
   max_per_query: 100          # API page size ceiling
   shortlist_size: 40          # how many reach his page from one day's search
   # On employer boards, only titles matching this are read in full.
-  employer_title_filter: "real estate|property|surveyor|valuation|analyst|graduate|intern|trainee|associate|credit|lending|underwrit|acquisition|asset manage|invest|research|capital markets|debt|mortgage|development"
+  employer_title_filter: "real estate|property|surveyor|valuation|analyst|graduate|intern|trainee|associate|credit|lending|underwrit|acquisition|asset manage|invest|research|capital markets|debt|mortgage|development|private equity|infrastructure|banking|rating|portfolio|fund|finance|M&A"
   flagged_size: 25            # near misses listed; the rest are counted, not listed
   min_score_for_shortlist: 5.0
   request_delay_seconds: 1.5  # politeness; eFC's crawl-delay was 10, see sources.md
@@ -260,7 +278,9 @@ boards:
     body_pattern: "Add to 'My Jobs'\\n(.*?)(?:\\nSimilar jobs|\\nRelated jobs|\\nEmployer info|$)"
     title_include: [real estate, property, surveyor, surveying, valuation, estates, " land", housing, lending, credit,
                     development finance, investment analyst, investment graduate, investment intern, private equity,
-                    asset management, capital markets]
+                    asset management, capital markets, infrastructure, investment management, investment bank,
+                    corporate bank, private bank, private credit, leveraged finance, credit rating, ratings, M&A,
+                    fund, portfolio, summer analyst, off-cycle]
     title_exclude: [quantity, building survey, engineer, software, apprentice, placement, solicitor, paralegal, " law",
                     compliance, intellectual property, sales development, fire survey, land survey, geomatics,
                     hong kong, singapore, insight, spring week]

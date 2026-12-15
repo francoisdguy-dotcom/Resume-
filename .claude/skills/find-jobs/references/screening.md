@@ -34,6 +34,17 @@ question failed.
 | `lending` | 1.0 | lending, loan, mortgage, debt, origination |
 | `credit_analysis` | 1.0 | underwriting, credit analysis/risk, DSCR, LTV, LTC, ICR |
 
+**Finance areas (added 15 Dec 2026).** He widened the search beyond real estate to the
+areas he picked on Trackr: private equity, asset management, private credit,
+infrastructure, corporate and private banking, and credit ratings
+(`FINANCE_AREAS`, `finance_areas()`). An area counts only when the title names it
+(+2.5) or the body names it as the team or desk the role sits in (+1.5). A firm's
+blurb does not count, and a support title (technology, operations, compliance, HR,
+sales and the like) never counts, wherever it sits. A finance role with no real estate
+signal takes 0.75 off its score, so real estate still ranks first, and carries the
+note "Finance, not real estate (…)". The real-estate gate in `decide()` lets a role
+through on either a real estate signal or a finance area.
+
 A posting scoring **zero** here is not a near miss. It is a different job, and the digest
 counts it rather than listing it — otherwise the near-miss section fills with clinical
 and legal roles that happen to contain the word "analyst".

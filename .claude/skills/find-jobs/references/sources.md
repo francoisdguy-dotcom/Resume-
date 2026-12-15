@@ -166,6 +166,17 @@ whatever is technically possible.
 scrape, reverse-engineer, or extract data from the platform." That is a refusal, so it
 is not used. He can browse it himself and paste a link.
 
+### Trackr — terms forbid it (checked 15 Dec 2026)
+
+`the-trackr.com` is where he keeps his finance interests (asset management, real
+estate, private credit, infrastructure, corporate and private banking, credit ratings;
+UK and New York). Its terms, clause 11.3(a), forbid users to "scrape, crawl, harvest,
+copy or extract Platform content or data by automated or systematic means without our
+written permission", and 11.3(g) forbids automated applications. That is a refusal, so
+it is not used, and both its hosts were taken off the allowlist again. Trackr lists
+employers' own vacancies, so the same employers are reached on their own boards
+instead. He can still paste any Trackr link onto his page and press Apply.
+
 ### Workday (JLL, LaSalle) — refused on 15 Dec 2026
 
 `jll.wd1.myworkdayjobs.com` answered one search, then returned `429 Too Many Requests`

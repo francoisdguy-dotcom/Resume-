@@ -268,6 +268,10 @@ TITLE_ROLE_TERMS = [
     r"\bforeclosure\b", r"\bbridging\b", r"\bdevelopment financ",
     r"\bconstruction (financ|lend|loan)", r"\brecover(y|ies)\b",
     r"\bloan[s]?\b", r"\bfund[s]?\b", r"\bREIT", r"\bCRE\b", r"\bvaluations?\b",
+    # The finance areas he picked on 15 Dec 2026 (see FINANCE_AREAS).
+    r"\bprivate equity\b", r"\bbuy[- ]?outs?\b", r"\binfrastructure (investment|fund|equity|debt|finance)",
+    r"\bproject finance\b", r"\bcredit ratings?\b", r"\bratings analyst\b", r"\bM&A\b",
+    r"\bcapital markets\b", r"\bleveraged finance\b", r"\bdirect lending\b",
 ]
 
 # --------------------------------------------------------------------------
@@ -438,8 +442,80 @@ class Assessment:
     # A construction discipline (building or quantity surveying): real estate in
     # name, but it asks for that degree and leads to a different career.
     construction_surveying: bool = False
+    # Finance areas outside real estate that the role itself is in.
+    finance_areas: list[str] = field(default_factory=list)
     # Set by decide(), so the digest reports the gate that actually fired.
     flag_reason: str = ""
+
+
+# --------------------------------------------------------------------------
+# Finance areas outside real estate
+# --------------------------------------------------------------------------
+# Widened 15 December 2026, his words: "it doesnt need to be exclusively real
+# estate, but ideally real estate, finance rolls ... private equity, asset
+# management etc." His Trackr interests name the rest: private credit,
+# infrastructure, corporate and private banking, credit ratings.
+#
+# A firm's boilerplate names its business in every posting it writes, so a
+# "Data Engineer" at a private equity firm would read as private equity. An area
+# therefore counts only when the TITLE names it, or the body names it as the
+# team or desk the role sits in.
+FINANCE_AREAS: dict[str, list[str]] = {
+    "private equity": [r"private equity", r"\bbuy[- ]?outs?\b", r"growth equity", r"\bsecondaries\b",
+                       r"co-?investments?\b", r"\bPE (fund|firm|team|associate|analyst)"],
+    "asset management": [r"asset management", r"investment management", r"portfolio management",
+                         r"fund management", r"wealth management", r"\binvestments? (team|analyst|associate|graduate|intern)"],
+    "private credit": [r"private (credit|debt)", r"direct lending", r"leveraged finance", r"structured (credit|finance)",
+                       r"asset[- ]based (finance|lending)", r"specialty financ", r"credit (fund|investing|investments|strateg)",
+                       r"debt (fund|advisory|capital markets)", r"special situations"],
+    "infrastructure": [r"infrastructure (investment|fund|equity|debt|finance|private|team|group|asset)",
+                       r"project finance", r"real assets", r"infrastructure"],
+    "banking": [r"corporate (banking|finance)", r"private bank(ing)?", r"commercial banking", r"relationship (manager|banking)",
+                r"investment bank(ing)?", r"\bM&A\b", r"mergers (and|&) acquisitions", r"capital markets", r"\b(DCM|ECM)\b",
+                r"transaction (services|advisory)", r"financial sponsors?", r"global banking", r"lending (team|analyst|graduate)"],
+    "credit ratings": [r"credit ratings?", r"ratings? agenc", r"ratings? (analyst|associate|intern|team|group)",
+                       r"\bratings\b"],
+}
+# The wording that puts an area in the role rather than the firm's blurb.
+_AREA_ROLE = (r"[^.;\n]{0,40}\b(team|division|group|desk|business|function|department|analyst|associate|"
+              r"intern|internship|programme|program|rotation|graduate|placement)\b")
+_ROLE_AREA = r"\b(join|within|in|on|support|supporting|across) (our|the|a)\b[^.;\n]{0,30}"
+# Titles naming a job that is not investment work, wherever it sits.
+NON_FINANCE_FUNCTION_TITLE = re.compile(
+    r"\b(technology|software|engineer(ing)?|developer|data (engineer|scientist|platform)|devops|cyber|"
+    r"\bIT\b|it support|infrastructure engineer|cloud|network|desktop|operations|ops|middle office|back office|"
+    r"fund accounting|accountant|payroll|tax|audit|legal|counsel|paralegal|compliance|kyc|aml|"
+    r"hr|human resources|people|talent|recruit\w*|marketing|communications|design|events?|"
+    r"sales|business development|client (service|services|relations)|investor relations|"
+    r"office manager|executive assistant|receptionist|facilities|procurement|product manager|"
+    r"COO|chief operating|client group|distribution|product specialist)\b",
+    re.I,
+)
+
+
+def finance_areas(title: str, description: str) -> list[str]:
+    """The finance areas this role itself is in, real estate aside."""
+    title = title or ""
+    body = description or ""
+    found: list[str] = []
+    title_function_elsewhere = bool(NON_FINANCE_FUNCTION_TITLE.search(title))
+    if title_function_elsewhere:
+        # A support job at a finance firm, even when the title also names the
+        # division ("Asset Management: COO Internship").
+        return []
+    for area, patterns in FINANCE_AREAS.items():
+        in_title = any(re.search(p, title, re.I) for p in patterns)
+        if in_title:
+            found.append(area)
+            continue
+        for p in patterns:
+            if re.search(f"(?:{p}){_AREA_ROLE}", body, re.I) or re.search(f"{_ROLE_AREA}(?:{p})", body, re.I):
+                found.append(area)
+                break
+    # A bare "ratings" or "infrastructure" in a body is too loose to stand alone.
+    if "credit ratings" in found and not re.search(r"credit ratings?|ratings? agenc|ratings? analyst", f"{title}\n{body}", re.I):
+        found.remove("credit ratings")
+    return found
 
 
 # Sector signals that actually say "real estate". lending and credit_analysis
@@ -480,7 +556,7 @@ def title_relevance(title: str) -> float:
     a job that is not, by its own name, in his field.
     """
     low = (title or "").lower()
-    hits = sum(1 for p in TITLE_ROLE_TERMS if re.search(p, low))
+    hits = sum(1 for p in TITLE_ROLE_TERMS if re.search(p, low, re.I))
     if hits == 0:
         return 0.0
     return min(2.0, 0.8 + 0.4 * hits)
@@ -694,6 +770,16 @@ def assess(
             result.sector_score += weight
             result.signals.append(name)
 
+    # --- finance areas outside real estate -------------------------------
+    areas = finance_areas(title, description)
+    if areas:
+        result.finance_areas = areas
+        # A title that names the area is the role's own claim; a body mention
+        # of the team it sits in is weaker evidence.
+        named_in_title = any(re.search(p, title or "", re.I) for a in areas for p in FINANCE_AREAS[a])
+        result.sector_score += 2.5 if named_in_title else 1.5
+        result.signals.append("finance")
+
     # --- title relevance --------------------------------------------------
     # The title is the role's own claim about itself, so it is scored separately
     # and gates the shortlist. See title_relevance().
@@ -774,6 +860,12 @@ def assess(
 
     # --- right-to-work bonus (S1) ----------------------------------------
     bonus = 0.0
+    real_estate = bool(RE_ANCHORED_SIGNALS & set(result.signals))
+    if result.finance_areas and not real_estate:
+        # Real estate first, as he asked: a finance role ranks below an equally
+        # good real estate one.
+        bonus -= 0.75
+        result.notes.append(f"Finance, not real estate ({', '.join(result.finance_areas)})")
     if _matches(NO_SPONSORSHIP_TERMS, text):
         bonus += 0.5
         result.notes.append(
@@ -829,12 +921,14 @@ def decide(assessment: Assessment, min_score: float) -> str:
     # Real estate is the common thread across every track he wants - REPE, REIB,
     # research, agency, lending. Matching "lending" and "credit" alone describes
     # a corporate credit or commodities financing desk, which is not the ask.
-    if not (RE_ANCHORED_SIGNALS & set(assessment.signals)):
+    # Real estate first; since 15 December 2026 the finance areas he chose
+    # (private equity, asset management, private credit, infrastructure,
+    # corporate and private banking, credit ratings) count too.
+    if not (RE_ANCHORED_SIGNALS & set(assessment.signals)) and not assessment.finance_areas:
         others = [s for s in assessment.signals if not s.startswith("-")]
         assessment.flag_reason = (
-            "Nothing in it names real estate - it matched only on "
-            f"{', '.join(others) or 'general finance language'}, which is the same "
-            "language a corporate credit or commodities desk uses"
+            "Not real estate or a finance area you picked - it matched only on "
+            f"{', '.join(others) or 'general finance language'}"
         )
         return "flagged"
     # A role is what its title says. Without a relevant role noun in the title,
