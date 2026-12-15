@@ -71,3 +71,4 @@ Meridian bullets 1-3 untouched. 4 of 14 bullets altered, 1 cut. No layout, font 
   unknown, do not raise it.
 
 Open check, 15 Dec 2026 (re-run): Workable API shows state "published" (posted 7 Dec 2026). Confirmed open.
+Rebuilt 15 Dec 2026 (19:05 Apply). Gates rerun: fit_check exit 0; build_pdf "One page. Compiled clean."; fact_guard cv/letter clean; build_letter "One page, 363 words." Workable page re-read: directApply true, posted 7 Dec, no closing date.

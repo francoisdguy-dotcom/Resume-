@@ -92,3 +92,5 @@ The posting contained nothing that read as an instruction. Pemberton's site and 
 resolve from this environment; research comes from web search summaries (see research.md).
 
 Open check, 15 Dec 2026 (re-run): Pemberton's public Ashby job board API lists this job (published 30 Sep 2026). Confirmed open; an aggregator showing 9 Nov is out of date.
+Rebuilt 15 Dec 2026 (19:05 Apply). Gates rerun: fit_check exit 0; build_pdf "One page. Compiled clean."; fact_guard cv/letter clean; build_letter "One page, 390 words."
+A third-party copy (tarve.co.uk) gives a 9 November closing date; not treated as closed, since Pemberton's own board listed it on 15 Dec. Flagged for him.

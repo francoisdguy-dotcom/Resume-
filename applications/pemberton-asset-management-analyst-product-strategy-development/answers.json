@@ -1,140 +1,141 @@
 {
- "answers": [
-  {
-   "q": "First name",
-   "a": "Francois"
-  },
-  {
-   "q": "Last name",
-   "a": "Guy"
-  },
-  {
-   "q": "Preferred name",
-   "a": "Francois"
-  },
-  {
-   "q": "Email",
-   "a": "francoisdguy@gmail.com"
-  },
-  {
-   "q": "Phone",
-   "a": "+44 7886 191376"
-  },
-  {
-   "q": "LinkedIn",
-   "a": "linkedin.com/in/francoisdguy"
-  },
-  {
-   "q": "Address",
-   "a": "28 Martin Lane, London EC4R 0DR, United Kingdom"
-  },
-  {
-   "q": "Location / city",
-   "a": "London, United Kingdom"
-  },
-  {
-   "q": "Are you legally authorised to work in the UK?",
-   "a": "Yes - British citizen, unrestricted"
-  },
-  {
-   "q": "Will you now or in the future require visa sponsorship to work in the UK?",
-   "a": "No"
-  },
-  {
-   "q": "Education (current)",
-   "a": "London School of Economics and Political Science - MSc Real Estate Economics and Finance, September 2026 to 31 August 2027"
-  },
-  {
-   "q": "Education (completed)",
-   "a": "Durham University (St Chad's College) - BSc Finance, First Class Honours, awarded 2 July 2026"
-  },
-  {
-   "q": "Dissertation",
-   "a": "Demand-Pull vs. Cost-Push Inflation and the Dynamic Inflation Beta of UK REITs, 2005-2024 (78%). Three-stage framework of SVAR, DCC-MGARCH and threshold regression, built in Stata and Python on WRDS data."
-  },
-  {
-   "q": "When can you start?",
-   "a": "September 2027, on completion of my MSc at LSE"
-  },
-  {
-   "q": "Notice period",
-   "a": "None - currently a student"
-  },
-  {
-   "q": "Current employment status",
-   "a": "Full-time postgraduate student at LSE - not currently employed"
-  },
-  {
-   "q": "Employment 1",
-   "a": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2026"
-  },
-  {
-   "q": "Employment 2",
-   "a": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2025"
-  },
-  {
-   "q": "Employment 3",
-   "a": "TCI Rent, Providenciales, TCI - Co-Founder (non-operational) - 2025 to 2026"
-  },
-  {
-   "q": "Employment 4",
-   "a": "Coriats HSMA, Providenciales, TCI - Compliance Assistant - July to September 2024"
-  },
-  {
-   "q": "Employment 5",
-   "a": "Baker Tilly, Providenciales, TCI - Accounting Intern - June to July 2022"
-  },
-  {
-   "q": "Professional memberships",
-   "a": "RICS Student Member (ID 0987507); NAIOP Student Member (ID 965337)"
-  },
-  {
-   "q": "Certifications",
-   "a": "A.CRE Real Estate Financial Modeling Accelerator"
-  },
-  {
-   "q": "Software",
-   "a": "Excel (advanced), Stata (advanced), Python (working knowledge)"
-  },
-  {
-   "q": "Salary expectations (text field only)",
-   "a": "Open, and guided by the market for the role"
-  },
-  {
-   "q": "How did you hear about this role?",
-   "a": "Pemberton careers page"
-  },
-  {
-   "q": "Why Pemberton?",
-   "a": "Pemberton has grown its Indigo CLO platform from a €357.1m first deal in 2023 to four CLOs and €1.6bn, and closed its first NAV Financing Core Fund I at $1.7bn in 2025. I have worked on the lending side at a private real estate mortgage fund, and I want to learn how a credit manager turns its strategies into products institutional investors can hold, which is what the Product Strategy & Development team does across CLOs, NAV financings and rated note feeders."
-  },
-  {
-   "q": "Why this role?",
-   "a": "The analyst builds the cash flow models, scenario and stress analysis and tranche sizing behind each structure, then takes the work to investors and committees. At Meridian I adapted the fund's Excel credit and cash flow models to each deal, stress-tested them against cost overruns, value decline and construction delays, and presented my recommendations to the Managing Director ahead of the board's decision. My dissertation built a three-stage SVAR, DCC-MGARCH and threshold regression framework in Stata and Python. The role uses both, and a flat team where the analyst works with both Managing Directors from day one is how I want to learn securitisation."
-  },
-  {
-   "q": "Gender (if asked)",
-   "a": "Male"
-  },
-  {
-   "q": "Disability (if asked)",
-   "a": "No"
-  },
-  {
-   "q": "Ethnicity (if asked)",
-   "a": "Black Caribbean - pick 'Black or Black British - Caribbean' or the nearest option naming Black Caribbean"
-  }
- ],
- "flags": [
-  "Start date: this is a full-time hire and the posting gives no start date. You can start September 2027 at the earliest (MSc ends 31 Aug 2027). If they want someone sooner, this will not work. Worth checking with their recruiter before you put time in. The letter and answers say September 2027 plainly.",
-  "AI tools: the posting wants a regular user of ChatGPT, Copilot or similar. Your fact bank has nothing on this, so the CV and letter say nothing. If the form asks, answer it yourself.",
-  "VBA: not in your fact bank, so not claimed. Python is listed as working knowledge.",
-  "Referees: if the form asks, add them yourself.",
-  "Declarations (criminal record, regulatory fitness, FCA conduct, 'application is true'): yours to answer.",
-  "Salary: if the form forces a number, leave it to you. No range was advertised.",
-  "Diversity questions beyond gender, disability and ethnicity: yours to answer or leave.",
-  "The CV leaves out Baker Tilly to make room. The form's work history still lists it (Employment 5).",
-  "Not confirmed open from the cloud: Pemberton's public job board listed it on 15 Dec 2026, but the live page could not be opened here. The fill on your Mac checks it.",
-  "Pemberton's own website could not be read from here; the CLO and NAV figures in the letter came from search summaries of their press releases. Glance at pembertonam.com/news before you send."
- ]
+  "answers": [
+    {
+      "q": "First name",
+      "a": "Francois"
+    },
+    {
+      "q": "Last name",
+      "a": "Guy"
+    },
+    {
+      "q": "Preferred name",
+      "a": "Francois"
+    },
+    {
+      "q": "Email",
+      "a": "francoisdguy@gmail.com"
+    },
+    {
+      "q": "Phone",
+      "a": "+44 7886 191376"
+    },
+    {
+      "q": "LinkedIn",
+      "a": "linkedin.com/in/francoisdguy"
+    },
+    {
+      "q": "Address",
+      "a": "28 Martin Lane, London EC4R 0DR, United Kingdom"
+    },
+    {
+      "q": "Location / city",
+      "a": "London, United Kingdom"
+    },
+    {
+      "q": "Are you legally authorised to work in the UK?",
+      "a": "Yes - British citizen, unrestricted"
+    },
+    {
+      "q": "Will you now or in the future require visa sponsorship to work in the UK?",
+      "a": "No"
+    },
+    {
+      "q": "Education (current)",
+      "a": "London School of Economics and Political Science - MSc Real Estate Economics and Finance, September 2026 to 31 August 2027"
+    },
+    {
+      "q": "Education (completed)",
+      "a": "Durham University (St Chad's College) - BSc Finance, First Class Honours, awarded 2 July 2026"
+    },
+    {
+      "q": "Dissertation",
+      "a": "Demand-Pull vs. Cost-Push Inflation and the Dynamic Inflation Beta of UK REITs, 2005-2024 (78%). Three-stage framework of SVAR, DCC-MGARCH and threshold regression, built in Stata and Python on WRDS data."
+    },
+    {
+      "q": "When can you start?",
+      "a": "September 2027, on completion of my MSc at LSE"
+    },
+    {
+      "q": "Notice period",
+      "a": "None - currently a student"
+    },
+    {
+      "q": "Current employment status",
+      "a": "Full-time postgraduate student at LSE - not currently employed"
+    },
+    {
+      "q": "Employment 1",
+      "a": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2026"
+    },
+    {
+      "q": "Employment 2",
+      "a": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2025"
+    },
+    {
+      "q": "Employment 3",
+      "a": "TCI Rent, Providenciales, TCI - Co-Founder (non-operational) - 2025 to 2026"
+    },
+    {
+      "q": "Employment 4",
+      "a": "Coriats HSMA, Providenciales, TCI - Compliance Assistant - July to September 2024"
+    },
+    {
+      "q": "Employment 5",
+      "a": "Baker Tilly, Providenciales, TCI - Accounting Intern - June to July 2022"
+    },
+    {
+      "q": "Professional memberships",
+      "a": "RICS Student Member (ID 0987507); NAIOP Student Member (ID 965337)"
+    },
+    {
+      "q": "Certifications",
+      "a": "A.CRE Real Estate Financial Modeling Accelerator"
+    },
+    {
+      "q": "Software",
+      "a": "Excel (advanced), Stata (advanced), Python (working knowledge)"
+    },
+    {
+      "q": "Salary expectations (text field only)",
+      "a": "Open, and guided by the market for the role"
+    },
+    {
+      "q": "How did you hear about this role?",
+      "a": "Pemberton careers page"
+    },
+    {
+      "q": "Why Pemberton?",
+      "a": "Pemberton has grown its Indigo CLO platform from a €357.1m first deal in 2023 to four CLOs and €1.6bn, and closed its first NAV Financing Core Fund I at $1.7bn in 2025. I have worked on the lending side at a private real estate mortgage fund, and I want to learn how a credit manager turns its strategies into products institutional investors can hold, which is what the Product Strategy & Development team does across CLOs, NAV financings and rated note feeders."
+    },
+    {
+      "q": "Why this role?",
+      "a": "The analyst builds the cash flow models, scenario and stress analysis and tranche sizing behind each structure, then takes the work to investors and committees. At Meridian I adapted the fund's Excel credit and cash flow models to each deal, stress-tested them against cost overruns, value decline and construction delays, and presented my recommendations to the Managing Director ahead of the board's decision. My dissertation built a three-stage SVAR, DCC-MGARCH and threshold regression framework in Stata and Python. The role uses both, and a flat team where the analyst works with both Managing Directors from day one is how I want to learn securitisation."
+    },
+    {
+      "q": "Gender (if asked)",
+      "a": "Male"
+    },
+    {
+      "q": "Disability (if asked)",
+      "a": "No"
+    },
+    {
+      "q": "Ethnicity (if asked)",
+      "a": "Black Caribbean - pick 'Black or Black British - Caribbean' or the nearest option naming Black Caribbean"
+    }
+  ],
+  "flags": [
+    "Start date: this is a full-time hire and the posting gives no start date. You can start September 2027 at the earliest (MSc ends 31 Aug 2027). If they want someone sooner, this will not work. Worth checking with their recruiter before you put time in. The letter and answers say September 2027 plainly.",
+    "Closing date: one job-board copy (tarve.co.uk) shows a 9 November closing date; Pemberton's own board still listed it on 15 Dec. If the live page says closed, don't send.",
+    "AI tools: the posting wants a regular user of ChatGPT, Copilot or similar. Your fact bank has nothing on this, so the CV and letter say nothing. If the form asks, answer it yourself.",
+    "VBA: not in your fact bank, so not claimed. Python is listed as working knowledge.",
+    "Referees: if the form asks, add them yourself.",
+    "Declarations (criminal record, regulatory fitness, FCA conduct, 'application is true'): yours to answer.",
+    "Salary: if the form forces a number, leave it to you. No range was advertised.",
+    "Diversity questions beyond gender, disability and ethnicity: yours to answer or leave.",
+    "The CV leaves out Baker Tilly to make room. The form's work history still lists it (Employment 5).",
+    "Not confirmed open from the cloud: Pemberton's public job board listed it on 15 Dec 2026, but the live page could not be opened here. The fill on your Mac checks it.",
+    "Pemberton's own website could not be read from here; the CLO and NAV figures in the letter came from search summaries of their press releases. Glance at pembertonam.com/news before you send."
+  ]
 }
