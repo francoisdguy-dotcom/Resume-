@@ -31,10 +31,9 @@
     ],
     "target": "graduate-2027",
     "cv_track": "research",
-    "notes": [
-      "Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat"
-    ],
+    "notes": [],
     "verdict": "flagged",
-    "flag_reason": "Requires RICS chartered status - he holds Student Member (ID 0987507) only"
+    "flag_reason": "Requires RICS chartered status - he holds Student Member (ID 0987507) only",
+    "starts_now": false
   }
 }

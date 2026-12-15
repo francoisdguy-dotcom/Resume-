@@ -32,6 +32,7 @@
     "cv_track": "lending",
     "notes": [],
     "verdict": "flagged",
-    "flag_reason": "Requires CFA progress - fact bank is explicit there is no CFA and no exam sat"
+    "flag_reason": "Requires CFA progress - fact bank is explicit there is no CFA and no exam sat",
+    "starts_now": false
   }
 }

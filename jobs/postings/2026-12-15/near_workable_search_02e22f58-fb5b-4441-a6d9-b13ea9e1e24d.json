@@ -36,9 +36,10 @@
     "target": "experienced-or-unclear",
     "cv_track": "research",
     "notes": [
-      "Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat"
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
     ],
     "verdict": "flagged",
-    "flag_reason": "States ~3+ years' experience - he has placement-level experience"
+    "flag_reason": "States ~3+ years' experience - he has placement-level experience",
+    "starts_now": true
   }
 }

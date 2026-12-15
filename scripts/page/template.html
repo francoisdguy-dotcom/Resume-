@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job search</title>
+<meta name="claude:search" content="A personal job search tracker. It lists real estate jobs found each day, with an Apply button that asks Claude to prepare a tailored CV, cover letter and form answers. Three tabs show jobs to do, applications in progress and finished ones, with upcoming tests and interviews at the top.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <h1>Job search</h1>
+    <div class="meta" id="meta"></div>
+  </header>
+  <div class="note" id="note" role="status" hidden></div>
+  <section class="next" id="next" aria-labelledby="next-h" hidden>
+    <h2 id="next-h">Next up</h2>
+    <ul id="next-list"></ul>
+  </section>
+  <div class="tabs" role="tablist" aria-label="Jobs">
+    <button type="button" role="tab" id="tab-todo" aria-controls="panel-todo" aria-selected="true">To do <span class="count">0</span></button>
+    <button type="button" role="tab" id="tab-doing" aria-controls="panel-doing" aria-selected="false" tabindex="-1">Doing <span class="count">0</span></button>
+    <button type="button" role="tab" id="tab-done" aria-controls="panel-done" aria-selected="false" tabindex="-1">Done <span class="count">0</span></button>
+  </div>
+  <section id="panel-todo" role="tabpanel" aria-labelledby="tab-todo">
+    <div class="list" id="list-todo"></div>
+    <div class="empty" id="empty-todo" hidden>Nothing new today.</div>
+    <details class="held" id="held" hidden>
+      <summary id="held-count">Held back</summary>
+      <div class="list" id="list-held"></div>
+    </details>
+  </section>
+  <section id="panel-doing" role="tabpanel" aria-labelledby="tab-doing" hidden>
+    <div class="list" id="list-doing"></div>
+    <div class="empty" id="empty-doing" hidden>Nothing in progress. Press Apply on a job.</div>
+  </section>
+  <section id="panel-done" role="tabpanel" aria-labelledby="tab-done" hidden>
+    <div class="list" id="list-done"></div>
+    <div class="empty" id="empty-done" hidden>Nothing here yet.</div>
+  </section>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script type="application/json" id="data">/*__DATA__*/</script>
+<script>
+/*__JS__*/
+</script>
+</body>
+</html>

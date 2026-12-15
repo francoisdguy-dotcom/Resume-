@@ -246,6 +246,50 @@ def collapse_multi_city(postings: list[Posting]) -> list[Posting]:
     return collapsed
 
 
+def save_records(run_dir: Path, shortlist: list, near_misses: list) -> int:
+    """Write one record per shortlisted and held-back posting; remove the rest.
+
+    One function for the live run and for --rescore, because they drifted: the
+    rescore path once saved only the shortlist, so re-scoring emptied the
+    "held back" section of the page. Returns how many stale records it removed.
+
+    Stale records are cleared because a posting this scoring rejected must not
+    stay on disk to be read as current.
+    """
+    run_dir.mkdir(parents=True, exist_ok=True)
+    rows = [(p, a, "shortlist") for p, a, _ in shortlist] + [(p, a, "flagged") for p, a, _ in near_misses]
+    keep = set()
+    for posting, _, verdict in rows:
+        name = record_filename(posting.id)
+        keep.add(f"{'' if verdict == 'shortlist' else 'near_'}{name}.json")
+    pruned = 0
+    for stale in run_dir.glob("*.json"):
+        if not stale.name.startswith("_") and stale.name not in keep:
+            stale.unlink()
+            pruned += 1
+    for posting, assessment, verdict in rows:
+        payload = posting.to_dict()
+        payload["assessment"] = {
+            "score": assessment.score,
+            "signals": assessment.signals,
+            "evidence": assessment.evidence,
+            "blockers": assessment.blockers,
+            "target": assessment.target,
+            "cv_track": assessment.cv_track,
+            "notes": assessment.notes,
+            "verdict": verdict,
+            "flag_reason": assessment.flag_reason,
+            "starts_now": assessment.starts_now,
+        }
+        name = record_filename(posting.id)
+        if verdict != "shortlist":
+            name = f"near_{name}"
+        (run_dir / f"{name}.json").write_text(
+            json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
+    return pruned
+
+
 def run(config: dict, sources: set[str], args) -> int:
     limits = config.get("limits") or {}
     min_score = float(args.min_score or limits.get("min_score_for_shortlist", 3.0))
@@ -365,34 +409,7 @@ def run(config: dict, sources: set[str], args) -> int:
     # write over the ones it still found and leave the rest behind, so a posting
     # this run rejected stayed on disk and was read as current - the same fault
     # that --rescore --write had, in the live path.
-    keep = set()
-    for posting, _, verdict in list(shortlist) + list(near_misses):
-        name = record_filename(posting.id)
-        keep.add(f"{'' if verdict == 'shortlist' else 'near_'}{name}.json")
-    if run_dir.exists():
-        for stale in run_dir.glob("*.json"):
-            if not stale.name.startswith("_") and stale.name not in keep:
-                stale.unlink()
-
-    for posting, assessment, verdict in list(shortlist) + list(near_misses):
-        payload = posting.to_dict()
-        payload["assessment"] = {
-            "score": assessment.score,
-            "signals": assessment.signals,
-            "evidence": assessment.evidence,
-            "blockers": assessment.blockers,
-            "target": assessment.target,
-            "cv_track": assessment.cv_track,
-            "notes": assessment.notes,
-            "verdict": verdict,
-            "flag_reason": assessment.flag_reason,
-        }
-        name = record_filename(posting.id)
-        if verdict != "shortlist":
-            name = f"near_{name}"
-        (run_dir / f"{name}.json").write_text(
-            json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
-        )
+    save_records(run_dir, shortlist, near_misses)
 
     append_seen(deduped, datetime.now(timezone.utc).isoformat(timespec="seconds"))
 
@@ -566,30 +583,9 @@ def rescore(day: str, min_score: float, limit: int, write: bool = False) -> int:
         # the earlier scoring must go with it. Leaving it on disk means anything
         # reading the folder - the page, in particular - shows a job the current
         # scorer has already rejected, with no way to tell it apart.
-        keep = {f"{record_filename(p_.id)}.json" for p_, _, _ in shortlist}
-        pruned = 0
-        if run_dir.exists():
-            for stale in run_dir.glob("*.json"):
-                if stale.name.startswith("_") or stale.name in keep:
-                    continue
-                stale.unlink()
-                pruned += 1
-        for posting, assessment, _ in shortlist:
-            payload = posting.to_dict()
-            payload["assessment"] = {
-                "score": assessment.score,
-                "signals": assessment.signals,
-                "evidence": assessment.evidence,
-                "blockers": assessment.blockers,
-                "target": assessment.target,
-                "cv_track": assessment.cv_track,
-                "notes": assessment.notes,
-            }
-            (run_dir / f"{record_filename(posting.id)}.json").write_text(
-                json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
-            )
+        pruned = save_records(run_dir, shortlist, near)
         tail = f", pruned {pruned} that no longer qualify" if pruned else ""
-        print(f"\nRewrote {DIGEST_DIR / f'{day}.md'} and {len(shortlist)} records{tail}")
+        print(f"\nRewrote {DIGEST_DIR / f'{day}.md'}, {len(shortlist)} shortlist and {len(near)} held-back records{tail}")
     return 0
 
 

@@ -35,9 +35,10 @@
     "target": "experienced-or-unclear",
     "cv_track": "lending",
     "notes": [
-      "Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat"
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
     ],
-    "verdict": "shortlist",
-    "flag_reason": ""
+    "verdict": "flagged",
+    "flag_reason": "Starts now - your MSc runs to August 2027",
+    "starts_now": true
   }
 }

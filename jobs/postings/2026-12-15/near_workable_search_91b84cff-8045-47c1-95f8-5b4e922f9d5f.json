@@ -1,0 +1,36 @@
+{
+  "source": "workable_search",
+  "source_id": "91b84cff-8045-47c1-95f8-5b4e922f9d5f",
+  "title": "Graduate Operations Analyst - London Market Insurance",
+  "company": "G MASS",
+  "url": "https://jobs.workable.com/view/iZEdgr6YiW9u6TAxw8JHBM/hybrid-graduate-operations-analyst---london-market-insurance-in-london-at-g-mass",
+  "description": "This role is a graduate opportunity to join the central operations team of a leading London Market insurance syndicate, supporting the smooth running of core processes that underpin underwriting and policy administration.\nYou will sit at the heart of the operation, helping to coordinate and quality‑check critical data and documentation flows between internal teams and external market stakeholders, ensuring work moves through the lifecycle accurately, consistently and on time.\nThis is a highly operational role: you will develop a strong understanding of how a London Market syndicate runs day to day, and how well‑designed processes, controls and data discipline enable effective underwriting and client service.\nWhat you’ll be doing\n- Supporting the central operations team with day‑to‑day processing and control activities, helping to keep core workflows moving efficiently across the syndicate.\n- Reviewing and validating key operational data and documentation, ensuring information is complete, consistent and correctly captured in line with internal standards.\n- Monitoring the status of ongoing tasks and submissions, escalating delays or issues, and helping stakeholders stay on top of upcoming actions and deadlines.\n- Assisting with the investigation and resolution of operational queries from internal teams and market counterparties, maintaining clear, professional communication throughout.\n- Contributing to internal reporting and control checks, helping the team evidence data quality, operational discipline and adherence to agreed procedures.\n- Identifying patterns in recurring issues and suggesting pragmatic improvements to simplify, standardise or de‑risk existing ways of working.\n\n- Strong aptitude for learning and genuine interest in how complex operational environments work.\n- Confident working with data in Excel (e.g. lookups, pivots, basic reconciliation logic) and comfortable learning new systems quickly.\n- Methodical, detail‑oriented and reliable, with pride in producing accurate work first time.\n- Able to manage your own workload, juggle multiple tasks and deliver to fixed monthly and quarterly deadlines.\n- Clear, professional communicator who can build effective working relationships with colleagues across operations, underwriting and other central functions.\nFor a graduate who enjoys structure, problem‑solving and making complex processes run better, this role offers a strong entry point into London Market operations with clear potential to grow into more senior operational, change or leadership positions over time.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-08-13T08:13:05.517Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-15T02:22:25+00:00",
+  "query": "real estate valuation graduate",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 4.6,
+    "signals": [
+      "credit_analysis"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Nothing in it names real estate - it matched only on credit_analysis, which is the same language a corporate credit or commodities desk uses",
+    "starts_now": true
+  }
+}

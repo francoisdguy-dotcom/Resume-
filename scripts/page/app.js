@@ -1,0 +1,831 @@
+/* Job search page.
+ *
+ * What is baked in at publish: the jobs (role, company, link, why).
+ * What lives in the saved data: what he did with each one (status, dates),
+ * and the pack Claude builds when he presses Apply.
+ *
+ * Rules this file keeps:
+ *  - Nothing here sends anything to an employer. Apply asks Claude to build a
+ *    pack. "I sent it" only records that HE pressed submit on their site.
+ *  - Every value from the jobs data or the saved data is set as text, never
+ *    as markup. Links are used only when they start with https://.
+ *  - No button writes until the saved data has answered once, so a slow
+ *    connection can never overwrite what is already stored.
+ */
+(function () {
+  "use strict";
+
+  var DATA;
+  try {
+    DATA = JSON.parse(document.getElementById("data").textContent);
+  } catch (e) {
+    DATA = { jobs: [], day: "", generated: "", apply_trigger: "", mail: "off" };
+  }
+  if (!DATA || typeof DATA !== "object") DATA = { jobs: [] };
+  if (!Array.isArray(DATA.jobs)) DATA.jobs = [];
+  // Drop anything that is not a job with a usable key; one bad row must not take the page down.
+  (function () {
+    var seen = {};
+    DATA.jobs = DATA.jobs.filter(function (j) {
+      if (!j || typeof j !== "object" || typeof j.key !== "string" || !j.key || seen[j.key]) return false;
+      seen[j.key] = true;
+      return true;
+    });
+  })();
+
+  var STATUS_LABEL = {
+    shortlisted: "New",
+    preparing: "Getting ready",
+    tailored: "Ready to send",
+    submitted: "Sent",
+    acknowledged: "They replied",
+    test: "Test",
+    interview: "Interview",
+    offer: "Offer",
+    rejected: "No",
+    skipped: "Passed"
+  };
+  var DOING = ["preparing", "tailored", "submitted", "acknowledged", "test", "interview"];
+  var DONE = ["offer", "rejected", "skipped"];
+  var EVENT_LABEL = { interview: "Interview", test: "Test", deadline: "Deadline" };
+  var CHASE_DAYS = 14;
+  var TRIGGER_SERVER = "Claude Code Remote";
+
+  var S = {
+    tab: "todo",
+    db: null,
+    dbLive: false,        // a confirmed (not cached) answer has arrived
+    dbOff: false,         // saved data is not available in this view
+    overlay: {},          // key -> saved state doc
+    packs: {},            // key -> pack doc
+    caps: { mcp: undefined, comments: undefined, downloads: undefined },
+    chains: {},           // key -> promise, one write at a time per job
+    adding: {},           // key -> true while the "add a date" form is open
+    openAnswers: {},      // key -> true while answers are expanded
+    dirty: {},            // key -> card needs a redraw once focus leaves it
+    toastTimer: null,
+    lastMove: 0,          // when a card last left a list
+    loadTimer: null
+  };
+
+  // ------------------------------------------------------------------ helpers
+  function h(tag, attrs, children) {
+    var el = document.createElement(tag);
+    if (attrs) {
+      for (var k in attrs) {
+        if (!Object.prototype.hasOwnProperty.call(attrs, k)) continue;
+        var v = attrs[k];
+        if (v === null || v === undefined || v === false) continue;
+        if (k === "class") el.className = v;
+        else if (k === "text") el.textContent = String(v);
+        else if (k.slice(0, 2) === "on" && typeof v === "function") el.addEventListener(k.slice(2), v);
+        else if (v === true) el.setAttribute(k, "");
+        else el.setAttribute(k, String(v));
+      }
+    }
+    if (children) {
+      for (var i = 0; i < children.length; i++) {
+        var c = children[i];
+        if (c === null || c === undefined || c === false) continue;
+        el.appendChild(typeof c === "string" ? document.createTextNode(c) : c);
+      }
+    }
+    return el;
+  }
+  function str(v, max) {
+    if (v === null || v === undefined) return "";
+    var s = String(v);
+    if (max && s.length > max) s = s.slice(0, max - 1) + "…";
+    return s;
+  }
+  function safeUrl(u) {
+    return typeof u === "string" && /^https:\/\//i.test(u) ? u : "";
+  }
+  function pad(n) { return n < 10 ? "0" + n : "" + n; }
+  function todayIso() {
+    var d = new Date();
+    return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+  }
+  // "2026-12-18" or "2026-12-18T14:00" -> {date: Date at local midnight, time: "14:00"|""}
+  function parseWhen(when) {
+    if (typeof when !== "string") return null;
+    var m = /^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/.exec(when.trim());
+    if (!m) return null;
+    var y = +m[1], mo = +m[2], d = +m[3];
+    if (mo < 1 || mo > 12 || d < 1 || d > 31) return null;
+    var date = new Date(y, mo - 1, d);
+    if (date.getMonth() !== mo - 1 || date.getDate() !== d) return null;
+    var time = "";
+    if (m[4] !== undefined) {
+      if (+m[4] > 23 || +m[5] > 59) return null;
+      time = m[4] + ":" + m[5];
+    }
+    return { date: date, time: time };
+  }
+  function daysFromToday(date) {
+    var now = new Date();
+    var a = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    return Math.round((date.getTime() - a.getTime()) / 86400000);
+  }
+  var DAY = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+  var MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function niceDate(date) {
+    var n = daysFromToday(date);
+    if (n === 0) return "Today";
+    if (n === 1) return "Tomorrow";
+    return DAY[date.getDay()] + " " + date.getDate() + " " + MON[date.getMonth()];
+  }
+  function shortDate(iso) {
+    var p = parseWhen(iso);
+    return p ? p.date.getDate() + " " + MON[p.date.getMonth()] : "";
+  }
+  function cleanEvents(list) {
+    var out = [];
+    if (!Array.isArray(list)) return out;
+    for (var i = 0; i < list.length; i++) {
+      var ev = list[i];
+      if (!ev || typeof ev !== "object") continue;
+      if (!EVENT_LABEL[ev.kind] || !parseWhen(ev.when)) continue;
+      out.push({ kind: ev.kind, when: String(ev.when).trim().slice(0, 16), detail: str(ev.detail, 140), source: str(ev.source, 40) });
+    }
+    out.sort(function (a, b) { return a.when < b.when ? -1 : a.when > b.when ? 1 : 0; });
+    return out;
+  }
+
+  // The job as it stands now: baked facts, with the saved state on top.
+  function eff(job) {
+    var o = S.overlay[job.key];
+    var status = job.status, events = job.events, applied = job.applied_on || "", signal = "", at = "";
+    if (o && typeof o === "object") {
+      if (typeof o.status === "string" && STATUS_LABEL[o.status]) status = o.status;
+      if (Array.isArray(o.events)) events = o.events;
+      if (typeof o.applied_on === "string") applied = o.applied_on;
+      if (typeof o.signal === "string") signal = o.signal;
+      if (typeof o.at === "string") at = o.at;
+    }
+    if (!STATUS_LABEL[status]) status = "shortlisted";
+    var pack = S.packs[job.key] || null;
+    // A pack that has arrived means it is ready, even if the status has not caught up.
+    if (pack && status === "preparing") status = "tailored";
+    return { job: job, status: status, events: cleanEvents(events), applied_on: applied, signal: signal, at: at, pack: pack };
+  }
+  function tabOf(e) {
+    if (DONE.indexOf(e.status) >= 0) return "done";
+    if (DOING.indexOf(e.status) >= 0) return "doing";
+    return "todo";
+  }
+  function canWrite() { return !!S.db && S.dbLive && !S.dbOff; }
+
+  // -------------------------------------------------------------------- toast
+  function toast(message, undoLabel, undoFn) {
+    var box = document.getElementById("toast");
+    if (!box) return;
+    box.textContent = "";
+    box.appendChild(h("span", { text: message }));
+    if (undoLabel && undoFn) {
+      box.appendChild(h("button", { type: "button", text: undoLabel, onclick: function () { hideToast(); undoFn(); } }));
+    }
+    box.hidden = false;
+    if (S.toastTimer) clearTimeout(S.toastTimer);
+    S.toastTimer = setTimeout(hideToast, undoFn ? 7000 : 4000);
+  }
+  function hideToast() {
+    var box = document.getElementById("toast");
+    if (box) box.hidden = true;
+    if (S.toastTimer) { clearTimeout(S.toastTimer); S.toastTimer = null; }
+  }
+  function setNote(text) {
+    var n = document.getElementById("note");
+    if (!n) return;
+    n.textContent = text || "";
+    n.hidden = !text;
+  }
+
+  // ------------------------------------------------------------------- writes
+  // One write at a time per job. Returns a promise of true/false.
+  function writeState(job, fields, okMessage) {
+    if (!canWrite()) {
+      toast(S.dbOff ? "Can't save here. Open this page in Claude." : "Still loading. Try again in a moment.");
+      return Promise.resolve(false);
+    }
+    var key = job.key;
+    var before = S.overlay[key];
+    var exists = !!before;
+    var stamp = new Date().toISOString();
+    var next = {};
+    var k;
+    if (before) for (k in before) if (Object.prototype.hasOwnProperty.call(before, k)) next[k] = before[k];
+    for (k in fields) if (Object.prototype.hasOwnProperty.call(fields, k)) next[k] = fields[k];
+    next.id = job.id; next.at = stamp; next.by = "you";
+    S.overlay[key] = next;           // show it straight away
+    renderAll();
+
+    var run = function () {
+      var ref = S.db.doc("state/" + key);
+      var patch = {};
+      for (var f in fields) if (Object.prototype.hasOwnProperty.call(fields, f)) patch[f] = fields[f];
+      patch.id = job.id; patch.at = stamp; patch.by = "you";
+      return exists ? ref.update(patch) : ref.set(next);
+    };
+    var chain = (S.chains[key] || Promise.resolve()).then(run, run);
+    S.chains[key] = chain.then(function () {}, function () {});
+    return chain.then(function () {
+      if (okMessage) toast(okMessage);
+      return true;
+    }, function () {
+      // Put back what was there, unless something newer has arrived since.
+      if (S.overlay[key] === next) {
+        if (before) S.overlay[key] = before; else delete S.overlay[key];
+      }
+      renderAll();
+      toast("That didn't save. Try again.");
+      return false;
+    });
+  }
+
+  function setStatus(job, status, extra, okMessage) {
+    var fields = { status: status };
+    if (extra) for (var k in extra) if (Object.prototype.hasOwnProperty.call(extra, k)) fields[k] = extra[k];
+    return writeState(job, fields, okMessage);
+  }
+
+  // Tell Claude to start. Three routes, best first. Returns "fired", "commented" or "queued".
+  function signalClaude(job, cardEl) {
+    var text = "APPLY " + job.key + " | " + str(job.company, 80) + " | " + str(job.role, 120);
+    var mcp = S.caps.mcp, comments = S.caps.comments;
+    var tryComments = function () {
+      if (!comments || typeof comments.canSendToClaude !== "function") return Promise.resolve("queued");
+      return Promise.resolve()
+        .then(function () { return comments.canSendToClaude(); })
+        .then(function (can) {
+          if (can !== "available") return "queued";
+          return comments.anchorFor(cardEl).then(function (anchor) {
+            return comments.sendToClaude({ anchor: anchor, text: "Apply to this job. " + text });
+          }).then(function () { return "commented"; });
+        })
+        .then(null, function () { return "queued"; });
+    };
+    if (mcp && DATA.apply_trigger && typeof mcp.callTool === "function") {
+      return Promise.resolve()
+        .then(function () { return mcp.callTool(TRIGGER_SERVER, "fire_trigger", { trigger_id: DATA.apply_trigger, text: text }); })
+        .then(function () { return "fired"; }, function (err) {
+          var code = err && err.code;
+          // These two mean the request may have gone through. Do not send it a second way.
+          if (code === "server_unavailable" || code === "upstream_error") return "fired";
+          return tryComments();
+        });
+    }
+    return tryComments();
+  }
+
+  // When a card leaves the list the next one slides under his finger. A second
+  // tap in that moment must not land on a different job.
+  function tooSoon() {
+    var now = Date.now();
+    if (S.lastMove && now - S.lastMove < 700) return true;
+    S.lastMove = now;
+    return false;
+  }
+
+  function onApply(job, cardEl) {
+    if (tooSoon()) return;
+    setStatus(job, "preparing", { signal: "sending", requested_at: new Date().toISOString() }).then(function (ok) {
+      if (!ok) return;
+      signalClaude(job, cardEl).then(function (how) {
+        writeState(job, { signal: how });
+        toast(how === "queued" ? "Saved. Claude starts at the next check." : "On it. You'll get an alert when it's ready.");
+      });
+    });
+  }
+
+  // ---------------------------------------------------------------- clipboard
+  function copyText(text, btn) {
+    var done = function () {
+      if (!btn) return;
+      var was = btn.textContent;
+      btn.textContent = "Copied";
+      setTimeout(function () { btn.textContent = was; }, 1500);
+    };
+    var fallback = function () {
+      try {
+        var ta = h("textarea", { readonly: true, "aria-hidden": "true", style: "position:fixed;top:0;left:0;opacity:0;" });
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = document.execCommand && document.execCommand("copy");
+        document.body.removeChild(ta);
+        if (ok) done(); else toast("Couldn't copy. Press and hold the text to copy it.");
+      } catch (e) {
+        toast("Couldn't copy. Press and hold the text to copy it.");
+      }
+    };
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else fallback();
+    } catch (e) { fallback(); }
+  }
+
+  // ---------------------------------------------------------------- downloads
+  function b64ToBytes(b64) {
+    var bin = atob(b64);
+    var out = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+  function downloadFile(job, kind, filename, parts, btn) {
+    var dl = S.caps.downloads;
+    if (!dl || !S.db) { toast("Downloads don't work here. Open this page in Claude."); return; }
+    var n = Math.max(1, Math.min(20, parts | 0));
+    var was = btn.textContent;
+    btn.disabled = true; btn.textContent = "Getting file…";
+    var gets = [];
+    for (var i = 0; i < n; i++) gets.push(S.db.doc("files/" + job.key + "-" + kind + "-" + i).get());
+    Promise.all(gets).then(function (snaps) {
+      var chunks = [], total = 0;
+      for (var j = 0; j < snaps.length; j++) {
+        var d = snaps[j] && snaps[j].exists ? snaps[j].data() : null;
+        if (!d || typeof d.b64 !== "string") throw new Error("missing");
+        var bytes = b64ToBytes(d.b64);
+        chunks.push(bytes); total += bytes.length;
+      }
+      var all = new Uint8Array(total), at = 0;
+      for (var c = 0; c < chunks.length; c++) { all.set(chunks[c], at); at += chunks[c].length; }
+      return dl.save({ filename: filename, data: all });
+    }).then(function () {
+      btn.disabled = false; btn.textContent = was;
+    }, function (err) {
+      btn.disabled = false; btn.textContent = was;
+      var code = err && err.code;
+      if (code === "declined") return;
+      toast(code === "host_unavailable" ? "This app can't save files. Open the page in a browser."
+        : err && err.message === "missing" ? "The file isn't there yet. Ask Claude to rebuild it."
+        : "Couldn't save the file. Try again.");
+    });
+  }
+  function fileName(base, ext) {
+    var s = str(base, 80).replace(/[^A-Za-z0-9 _.-]+/g, " ").replace(/\s+/g, " ").trim().replace(/ /g, "_");
+    return (s || "file") + "." + ext;
+  }
+
+  // -------------------------------------------------------------------- cards
+  function chipsFor(e) {
+    var j = e.job, out = [];
+    if (j.score !== undefined && j.score !== null && isFinite(+j.score)) out.push(h("span", { class: "chip", text: "Match " + (+j.score).toFixed(1) }));
+    if (j.fresh) out.push(h("span", { class: "chip plain", text: str(j.fresh, 24) }));
+    if (j.stale) out.push(h("span", { class: "chip warn", text: "May be filled" }));
+    return out;
+  }
+  function viewLink(j) {
+    var url = safeUrl(j.url);
+    return url ? h("a", { class: "link", href: url, target: "_blank", rel: "noopener noreferrer", text: "View job" }) : null;
+  }
+  function head(e) {
+    var j = e.job;
+    return [
+      h("h3", { text: str(j.role, 160) || "Untitled role" }),
+      h("div", { class: "where", text: [str(j.company, 100), str(j.place, 100)].filter(Boolean).join(" · ") })
+    ];
+  }
+
+  function todoCard(e, held) {
+    var j = e.job, kids = head(e);
+    var card;
+    if (held && j.held_reason) kids.push(h("div", { class: "chips" }, [h("span", { class: "chip warn", text: str(j.held_reason, 90) })]));
+    else {
+      if (j.why) kids.push(h("div", { class: "why", text: str(j.why, 140) }));
+      var chips = chipsFor(e);
+      if (chips.length) kids.push(h("div", { class: "chips" }, chips));
+    }
+    var ready = canWrite();
+    var apply = h("button", {
+      type: "button", class: "btn " + (held ? "" : "primary"), text: held ? "Apply anyway" : "Apply",
+      disabled: !ready, onclick: function () { onApply(j, card); }
+    });
+    var pass = h("button", {
+      type: "button", class: "btn quiet", text: "Not for me", disabled: !ready,
+      onclick: function () {
+        if (tooSoon()) return;
+        setStatus(j, "skipped").then(function (ok) {
+          if (ok) toast("Moved to Done.", "Undo", function () { setStatus(j, "shortlisted"); });
+        });
+      }
+    });
+    kids.push(h("div", { class: "row" }, [apply, held ? null : pass, viewLink(j)]));
+    card = h("article", { class: "card", "data-key": j.key }, kids);
+    return card;
+  }
+
+  function eventsBlock(e) {
+    var j = e.job;
+    var items = e.events.map(function (ev, idx) {
+      var p = parseWhen(ev.when);
+      var label = EVENT_LABEL[ev.kind] + " · " + niceDate(p.date) + (p.time ? ", " + p.time : "");
+      return h("li", null, [
+        h("span", { text: label }),
+        ev.detail ? h("span", { class: "meta", text: ev.detail }) : null,
+        h("button", {
+          type: "button", class: "btn quiet small", text: "Remove", disabled: !canWrite(), "aria-label": "Remove " + label,
+          onclick: function () {
+            var rest = e.events.filter(function (_, i) { return i !== idx; });
+            writeState(j, { events: rest });
+          }
+        })
+      ]);
+    });
+    var block = [];
+    if (items.length) block.push(h("ul", { class: "events" }, items));
+    if (S.adding[j.key]) {
+      var kindId = "kind-" + j.key, dateId = "date-" + j.key, timeId = "time-" + j.key;
+      var kindSel = h("select", { id: kindId, "aria-label": "What is it" }, [
+        h("option", { value: "interview", text: "Interview" }),
+        h("option", { value: "test", text: "Test" }),
+        h("option", { value: "deadline", text: "Deadline" })
+      ]);
+      var dateIn = h("input", { id: dateId, type: "date", "aria-label": "Date", min: todayIso() });
+      var timeIn = h("input", { id: timeId, type: "time", "aria-label": "Time, if known" });
+      block.push(h("form", {
+        class: "addform",
+        onsubmit: function (evt) {
+          evt.preventDefault();
+          var d = dateIn.value, t = timeIn.value;
+          var when = d ? (t ? d + "T" + t : d) : "";
+          if (!parseWhen(when)) { toast("Pick a date first."); return; }
+          var next = e.events.concat([{ kind: kindSel.value, when: when, detail: "", source: "you" }]);
+          delete S.adding[j.key];
+          var fields = { events: cleanEvents(next) };
+          // A date for a test or interview moves the job to that stage if it is behind it.
+          var order = ["preparing", "tailored", "submitted", "acknowledged", "test", "interview"];
+          if ((kindSel.value === "test" || kindSel.value === "interview") &&
+              order.indexOf(e.status) >= 0 && order.indexOf(e.status) < order.indexOf(kindSel.value)) {
+            fields.status = kindSel.value;
+          }
+          writeState(j, fields, "Date saved.");
+        }
+      }, [kindSel, dateIn, timeIn,
+        h("button", { type: "submit", class: "btn small", text: "Save" }),
+        h("button", { type: "button", class: "btn quiet small", text: "Cancel", onclick: function () { delete S.adding[j.key]; delete S.dirty[j.key]; renderAll(true); } })
+      ]));
+    } else {
+      block.push(h("button", {
+        type: "button", class: "btn quiet small", text: "Add a date", disabled: !canWrite(),
+        onclick: function () { S.adding[j.key] = true; renderAll(); var f = document.getElementById("date-" + j.key); if (f) f.focus(); }
+      }));
+    }
+    return block;
+  }
+
+  function packBlock(e) {
+    var j = e.job, p = e.pack, steps = [], n = 1;
+    var canDl = !!S.caps.downloads && !!S.db;
+    if (p.cv_parts) {
+      var cvBtn = h("button", { type: "button", class: "btn small", text: "Download CV", disabled: !canDl });
+      cvBtn.addEventListener("click", function () { downloadFile(j, "cv", fileName(p.cv_name || ("Francois Guy CV " + j.company), "pdf"), p.cv_parts, cvBtn); });
+      steps.push(h("div", { class: "step" }, [h("span", { class: "n", text: String(n++) }), cvBtn]));
+    }
+    if (typeof p.letter_text === "string" && p.letter_text) {
+      var copyBtn = h("button", { type: "button", class: "btn small", text: "Copy cover letter" });
+      copyBtn.addEventListener("click", function () { copyText(p.letter_text, copyBtn); });
+      var row = [h("span", { class: "n", text: String(n++) }), copyBtn];
+      if (p.letter_parts) {
+        var lBtn = h("button", { type: "button", class: "btn small", text: "Download letter", disabled: !canDl });
+        lBtn.addEventListener("click", function () { downloadFile(j, "letter", fileName(p.letter_name || ("Francois Guy Cover Letter " + j.company), "pdf"), p.letter_parts, lBtn); });
+        row.push(lBtn);
+      }
+      steps.push(h("div", { class: "step" }, row));
+      steps.push(h("details", null, [h("summary", { text: "Read the letter" }), h("div", { class: "letter", text: str(p.letter_text, 8000) })]));
+    }
+    var answers = Array.isArray(p.answers) ? p.answers.filter(function (a) { return a && typeof a === "object" && a.q; }).slice(0, 80) : [];
+    if (answers.length) {
+      var det = h("details", { open: !!S.openAnswers[j.key] }, [
+        h("summary", { text: "Form answers (" + answers.length + ")" }),
+        h("div", { class: "answers" }, answers.map(function (a) {
+          var val = str(a.a, 4000);
+          var b = h("button", { type: "button", class: "btn small", text: "Copy" });
+          b.addEventListener("click", function () { copyText(val, b); });
+          return h("div", { class: "qa" }, [h("div", { class: "q", text: str(a.q, 200) }), h("div", { class: "a", text: val }), b]);
+        }))
+      ]);
+      det.addEventListener("toggle", function () { if (det.open) S.openAnswers[j.key] = true; else delete S.openAnswers[j.key]; });
+      steps.push(h("div", { class: "step" }, [h("span", { class: "n", text: String(n++) }), det]));
+    }
+    var flags = Array.isArray(p.flags) ? p.flags.filter(function (f) { return typeof f === "string" && f; }).slice(0, 12) : [];
+    if (flags.length) {
+      steps.push(h("div", null, [h("div", { class: "status", text: "Left for you" }), h("ul", { class: "flags" }, flags.map(function (f) { return h("li", { text: str(f, 160) }); }))]));
+    }
+    var link = safeUrl(p.link) || safeUrl(j.url);
+    if (link) {
+      steps.push(h("div", { class: "step" }, [h("span", { class: "n", text: String(n++) }),
+        h("a", { class: "btn small", href: link, target: "_blank", rel: "noopener noreferrer", text: "Open the application" })]));
+    }
+    return h("div", { class: "steps" }, steps);
+  }
+
+  function doingCard(e) {
+    var j = e.job, kids = head(e), card;
+    var line = STATUS_LABEL[e.status];
+    if (e.status === "submitted" && e.applied_on) {
+      line = "Sent " + shortDate(e.applied_on);
+      var p = parseWhen(e.applied_on);
+      if (p && -daysFromToday(p.date) >= CHASE_DAYS) kids.push(h("div", { class: "chips" }, [h("span", { class: "chip warn", text: "No reply in " + (-daysFromToday(p.date)) + " days. Chase?" })]));
+    }
+    kids.splice(0, 0, h("div", { class: "status live", text: line }));
+
+    if (e.status === "preparing") {
+      var msg = e.signal === "queued" ? "Saved. Claude starts at the next check (7am, 1pm, 7pm)."
+        : e.signal === "sending" ? "Asking Claude…"
+        : "Building your CV, letter and answers. You'll get an alert.";
+      kids.push(h("div", { class: "why", text: msg }));
+      var row = [];
+      if (e.signal === "queued") {
+        var cmd = "apply " + str(j.company, 60);
+        var cb = h("button", { type: "button", class: "btn small", text: "Copy: “" + cmd + "”" });
+        cb.addEventListener("click", function () { copyText(cmd, cb); });
+        kids.push(h("div", { class: "meta", text: "Want it now? Send this to Claude in chat." }));
+        row.push(cb);
+      }
+      row.push(h("button", { type: "button", class: "btn quiet small", text: "Cancel", disabled: !canWrite(), onclick: function () { setStatus(j, "shortlisted", { signal: "" }); } }));
+      row.push(viewLink(j));
+      kids.push(h("div", { class: "row" }, row));
+    } else if (e.status === "tailored") {
+      if (e.pack) kids.push(packBlock(e));
+      else kids.push(h("div", { class: "why", text: "Pack is ready. Ask Claude if you can't see it here." }));
+      kids.push(h("div", { class: "row" }, [
+        h("button", {
+          type: "button", class: "btn primary", text: "I sent it", disabled: !canWrite(),
+          onclick: function () {
+            setStatus(j, "submitted", { applied_on: todayIso() }).then(function (ok) {
+              if (ok) toast("Marked as sent.", "Undo", function () { setStatus(j, "tailored", { applied_on: "" }); });
+            });
+          }
+        }),
+        h("button", { type: "button", class: "btn quiet", text: "Not for me", disabled: !canWrite(), onclick: function () { setStatus(j, "skipped"); } })
+      ]));
+    } else {
+      var sel = h("select", { id: "move-" + j.key, "aria-label": "Update " + str(j.company, 60), disabled: !canWrite() }, [
+        h("option", { value: "", text: "Update…" }),
+        h("option", { value: "acknowledged", text: "They replied" }),
+        h("option", { value: "test", text: "Test" }),
+        h("option", { value: "interview", text: "Interview" }),
+        h("option", { value: "offer", text: "Offer" }),
+        h("option", { value: "rejected", text: "They said no" }),
+        h("option", { value: "submitted", text: "Back to Sent" })
+      ]);
+      sel.addEventListener("change", function () {
+        var v = sel.value; sel.value = "";
+        if (!v || v === e.status) return;
+        var was = e.status;
+        setStatus(j, v).then(function (ok) { if (ok) toast("Updated.", "Undo", function () { setStatus(j, was); }); });
+      });
+      kids.push.apply(kids, eventsBlock(e));
+      kids.push(h("div", { class: "row" }, [sel, e.pack ? null : viewLink(j)]));
+      if (e.pack) {
+        kids.push(h("details", null, [h("summary", { text: "What I sent" }), packBlock(e)]));
+      }
+    }
+    card = h("article", { class: "card", "data-key": j.key }, kids);
+    return card;
+  }
+
+  function doneCard(e) {
+    var j = e.job, kids = head(e);
+    var cls = e.status === "offer" ? "status live" : e.status === "rejected" ? "status bad" : "status";
+    kids.splice(0, 0, h("div", { class: cls, text: STATUS_LABEL[e.status] }));
+    var back = e.status === "skipped" ? "shortlisted" : "submitted";
+    kids.push(h("div", { class: "row" }, [
+      h("button", { type: "button", class: "btn quiet small", text: e.status === "skipped" ? "Put it back" : "Undo", disabled: !canWrite(), onclick: function () { setStatus(j, back); } }),
+      viewLink(j)
+    ]));
+    return h("article", { class: "card", "data-key": j.key }, kids);
+  }
+
+  // What a card shows, as a string: if it has not changed, the card is left alone.
+  function sig(e, kind) {
+    return JSON.stringify([kind, e.status, e.events, e.applied_on, e.signal, e.pack ? [e.pack.built_at, e.pack.cv_parts, e.pack.letter_parts, (e.pack.answers || []).length] : 0,
+      canWrite(), !!S.caps.downloads, !!S.adding[e.job.key], todayIso()]);
+  }
+  function holdsFocus(el) {
+    var a = document.activeElement;
+    return !!a && el.contains(a) && /^(INPUT|SELECT|TEXTAREA)$/.test(a.tagName);
+  }
+  // Bring a list's children in line with `items`, keeping cards that have not changed
+  // and never rebuilding one that holds a field he is typing in.
+  function reconcile(box, items, force) {
+    var have = {};
+    var kids = Array.prototype.slice.call(box.children);
+    for (var i = 0; i < kids.length; i++) {
+      var k = kids[i].getAttribute("data-key");
+      if (k) have[k] = kids[i]; else box.removeChild(kids[i]);
+    }
+    var prev = null;
+    for (var n = 0; n < items.length; n++) {
+      var it = items[n], key = it.e.job.key, old = have[key], el = old;
+      delete have[key];
+      var s = sig(it.e, it.kind);
+      if (!old || old._sig !== s) {
+        if (old && !force && holdsFocus(old)) {
+          S.dirty[key] = true;
+        } else {
+          el = it.build(it.e);
+          el._sig = s;
+          if (old) box.replaceChild(el, old); else box.appendChild(el);
+          delete S.dirty[key];
+        }
+      }
+      var want = prev ? prev.nextSibling : box.firstChild;
+      if (el !== want) box.insertBefore(el, want);
+      prev = el;
+    }
+    for (var gone in have) if (Object.prototype.hasOwnProperty.call(have, gone)) box.removeChild(have[gone]);
+  }
+
+  function renderNext(all) {
+    var box = document.getElementById("next"), list = document.getElementById("next-list");
+    if (!box || !list) return;
+    var rows = [];
+    all.forEach(function (e) {
+      if (e.status === "rejected" || e.status === "skipped") return;
+      e.events.forEach(function (ev) {
+        var p = parseWhen(ev.when);
+        var n = daysFromToday(p.date);
+        if (n >= 0 && n <= 14) rows.push({ when: ev.when, n: n, p: p, ev: ev, e: e });
+      });
+    });
+    rows.sort(function (a, b) { return a.when < b.when ? -1 : a.when > b.when ? 1 : 0; });
+    list.textContent = "";
+    rows.slice(0, 8).forEach(function (r) {
+      list.appendChild(h("li", { class: r.n === 0 ? "today" : "" }, [
+        h("span", { class: "when", text: niceDate(r.p.date) + (r.p.time ? " " + r.p.time : "") }),
+        h("span", { class: "what", text: EVENT_LABEL[r.ev.kind] + " · " + str(r.e.job.company, 60) })
+      ]));
+    });
+    box.hidden = rows.length === 0;
+  }
+
+  function renderAll(force) {
+    var all = DATA.jobs.map(eff);
+    var todo = [], held = [], doing = [], done = [];
+    all.forEach(function (e) {
+      var t = tabOf(e);
+      if (t === "doing") doing.push(e);
+      else if (t === "done") done.push(e);
+      else if (e.job.tier === "held") held.push(e);
+      else if (e.job.listed !== false) todo.push(e);
+    });
+    var rank = function (a, b) { return (+b.job.score || 0) - (+a.job.score || 0); };
+    todo.sort(rank); held.sort(rank);
+    var order = { interview: 0, test: 1, tailored: 2, acknowledged: 3, preparing: 4, submitted: 5 };
+    doing.sort(function (a, b) { return (order[a.status] - order[b.status]) || rank(a, b); });
+    var dorder = { offer: 0, rejected: 1, skipped: 2 };
+    done.sort(function (a, b) { return (dorder[a.status] - dorder[b.status]) || rank(a, b); });
+
+    renderNext(all);
+    var counts = { todo: todo.length, doing: doing.length, done: done.length };
+    ["todo", "doing", "done"].forEach(function (t) {
+      var b = document.getElementById("tab-" + t);
+      if (!b) return;
+      b.setAttribute("aria-selected", S.tab === t ? "true" : "false");
+      b.tabIndex = S.tab === t ? 0 : -1;
+      var c = b.querySelector(".count");
+      if (c) c.textContent = String(counts[t]);
+      var panel = document.getElementById("panel-" + t);
+      if (panel) panel.hidden = S.tab !== t;
+    });
+
+    reconcile(document.getElementById("list-todo"), todo.map(function (e) { return { e: e, kind: "todo", build: function (x) { return todoCard(x, false); } }; }), force);
+    reconcile(document.getElementById("list-held"), held.map(function (e) { return { e: e, kind: "held", build: function (x) { return todoCard(x, true); } }; }), force);
+    reconcile(document.getElementById("list-doing"), doing.map(function (e) { return { e: e, kind: "doing", build: doingCard }; }), force);
+    reconcile(document.getElementById("list-done"), done.map(function (e) { return { e: e, kind: "done", build: doneCard }; }), force);
+
+    var heldBox = document.getElementById("held");
+    if (heldBox) {
+      heldBox.hidden = held.length === 0;
+      var hs = document.getElementById("held-count");
+      if (hs) hs.textContent = "Held back · " + held.length;
+    }
+    var show = function (id, on) { var el = document.getElementById(id); if (el) el.hidden = !on; };
+    show("empty-todo", todo.length === 0);
+    show("empty-doing", doing.length === 0);
+    show("empty-done", done.length === 0);
+  }
+
+  // --------------------------------------------------------------------- tabs
+  function selectTab(t, focus) {
+    if (["todo", "doing", "done"].indexOf(t) < 0) t = "todo";
+    S.tab = t;
+    try { localStorage.setItem("jobsearch.tab", t); } catch (e) { /* fine without it */ }
+    renderAll();
+    if (focus) { var b = document.getElementById("tab-" + t); if (b) b.focus(); }
+  }
+  function wireTabs() {
+    var names = ["todo", "doing", "done"];
+    names.forEach(function (t, i) {
+      var b = document.getElementById("tab-" + t);
+      if (!b) return;
+      b.addEventListener("click", function () { selectTab(t); });
+      b.addEventListener("keydown", function (evt) {
+        if (evt.key === "ArrowRight") { evt.preventDefault(); selectTab(names[(i + 1) % 3], true); }
+        if (evt.key === "ArrowLeft") { evt.preventDefault(); selectTab(names[(i + 2) % 3], true); }
+      });
+    });
+    try { var saved = localStorage.getItem("jobsearch.tab"); if (names.indexOf(saved) >= 0) S.tab = saved; } catch (e) { /* fine */ }
+  }
+
+  // ---------------------------------------------------------------- saved data
+  function settle(p, ms) {
+    // Resolve to the capability, or null if it does not answer in time or throws.
+    return new Promise(function (resolve) {
+      var done = false;
+      var t = setTimeout(function () { if (!done) { done = true; resolve(null); } }, ms);
+      Promise.resolve().then(function () { return p(); }).then(function (v) {
+        if (!done) { done = true; clearTimeout(t); resolve(v || null); }
+      }, function () {
+        if (!done) { done = true; clearTimeout(t); resolve(null); }
+      });
+    });
+  }
+  function use(name) {
+    return function () {
+      if (!window.claude || typeof window.claude.use !== "function") return null;
+      return window.claude.use(name);
+    };
+  }
+  function takeDocs(snap, into) {
+    var seen = {};
+    var docs = snap && Array.isArray(snap.docs) ? snap.docs : [];
+    for (var i = 0; i < docs.length; i++) {
+      var d = docs[i];
+      if (!d || !d.exists || typeof d.id !== "string") continue;
+      var body = d.data();
+      if (body && typeof body === "object") { into[d.id] = body; seen[d.id] = true; }
+    }
+    return seen;
+  }
+  function startDb(db) {
+    S.db = db;
+    S.loadTimer = setTimeout(function () {
+      if (!S.dbLive) setNote("Can't reach your saved data yet. Buttons switch on when it loads.");
+    }, 10000);
+    var onLive = function (snap) {
+      if (snap && snap.metadata && snap.metadata.fromCache === false && !S.dbLive) {
+        S.dbLive = true;
+        if (S.loadTimer) { clearTimeout(S.loadTimer); S.loadTimer = null; }
+        setNote("");
+      }
+    };
+    var onDead = function () {
+      S.dbOff = true;
+      if (S.loadTimer) { clearTimeout(S.loadTimer); S.loadTimer = null; }
+      setNote("Saved data isn't available right now. You can still read the list.");
+      renderAll();
+    };
+    try {
+      db.collection("state").onSnapshot(function (snap) {
+        var fresh = {};
+        var seen = takeDocs(snap, fresh);
+        // Keep a local change that is still being written.
+        for (var k in S.overlay) {
+          if (!Object.prototype.hasOwnProperty.call(S.overlay, k)) continue;
+          if (!seen[k] && snap && snap.metadata && snap.metadata.hasPendingWrites) fresh[k] = S.overlay[k];
+        }
+        S.overlay = fresh;
+        onLive(snap);
+        renderAll();
+      }, onDead);
+      db.collection("packs").onSnapshot(function (snap) {
+        var fresh = {};
+        takeDocs(snap, fresh);
+        S.packs = fresh;
+        renderAll();
+      }, function () { /* the list still works without packs */ });
+    } catch (e) { onDead(); }
+  }
+
+  function boot() {
+    wireTabs();
+    var meta = document.getElementById("meta");
+    if (meta) {
+      var bits = [];
+      if (DATA.generated) bits.push("Updated " + str(DATA.generated, 40));
+      bits.push(DATA.mail === "on" ? "Mail watch on" : "Mail watch off");
+      meta.textContent = bits.join(" · ");
+    }
+    renderAll();
+    document.addEventListener("focusout", function () {
+      // A card that changed while he was typing in it is redrawn once he leaves it.
+      setTimeout(function () { for (var k in S.dirty) { if (Object.prototype.hasOwnProperty.call(S.dirty, k)) { renderAll(); break; } } }, 0);
+    });
+    settle(use("db"), 75000).then(function (db) {
+      if (db && typeof db.collection === "function") startDb(db);
+      else { S.dbOff = true; setNote("Changes can't be saved in this view. Open the page in Claude to use the buttons."); renderAll(); }
+    });
+    settle(use("mcp"), 75000).then(function (v) { S.caps.mcp = v; });
+    settle(use("comments"), 75000).then(function (v) { S.caps.comments = v; });
+    settle(use("downloads"), 75000).then(function (v) { S.caps.downloads = v; renderAll(); });
+    // Dates roll over at midnight; "Today" and "Tomorrow" must follow.
+    setInterval(function () { renderAll(); }, 10 * 60 * 1000);
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+})();

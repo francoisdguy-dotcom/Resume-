@@ -31,6 +31,7 @@
     "cv_track": "lending",
     "notes": [],
     "verdict": "flagged",
-    "flag_reason": "Open only to MBA candidates - the LSE course is an MSc, so this is an eligibility gate rather than a gap that a good application can argue past"
+    "flag_reason": "Open only to MBA candidates - the LSE course is an MSc, so this is an eligibility gate rather than a gap that a good application can argue past",
+    "starts_now": false
   }
 }

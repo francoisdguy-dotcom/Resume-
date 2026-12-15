@@ -1,0 +1,39 @@
+{
+  "source": "workable_search",
+  "source_id": "169cb8c4-0df0-4a14-a05b-eb1a464ec195",
+  "title": "Loans Administration - Associate",
+  "company": "G MASS",
+  "url": "https://jobs.workable.com/view/3MX8vGc1Ay7N4oER6qbymv/hybrid-loans-administration---associate-in-london-at-g-mass",
+  "description": "G MASS is partnering with a leading global bank to hire a permanent Associate into its EMEA Loans Administration team in London. The team services a broad portfolio of bilateral, syndicated and agency loan facilities across the bank's EMEA offices.\nThe Associate owns accurate, timely and well-controlled servicing across the full loan lifecycle, interpreting transaction documentation and turning contractual terms into correct processing. As an experienced member of the team, they also guide colleagues day to day and help strengthen controls, resilience and automation.\nKey Responsibilities\n- Set up and service bilateral, syndicated and agency facilities, processing drawdowns, rollovers, repayments, prepayments, interest, fees and guarantees within deadlines.\n- Review facility agreements, notices and instructions, validating rates, value dates, fees and settlement details before release.\n- Process primary and secondary loan trades and keep lender, commitment and position records accurate.\n- Monitor nostro and internal cash positions, complete reconciliations and investigate unmatched or aged items.\n- Work with borrowers, Agent and Participant banks, Relationship Managers and internal teams to resolve queries and obtain authorised instructions.\n- Identify and escalate operational, documentation and settlement risks, and support root-cause analysis and remediation.\n- Support the AVP with workflow oversight, prioritisation and cross-training, and give practical guidance to colleagues.\n- Contribute to process improvement, system testing and automation that reduces manual work while keeping controls intact.\n\n- Hands-on experience servicing bilateral, syndicated and/or agency loans across the full lifecycle.\n- Ability to interpret facility documentation and translate it into accurate operational processing.\n- Strong understanding of maker-checker controls, segregation of duties, reconciliations and operational risk.\n- Strong organisation and accuracy under competing deadlines.\n- Clear written and verbal communication with banks, borrowers and internal stakeholders.\n- Experience with ACBS or a comparable loan-processing platform is an advantage.\n- Exposure to loan trading, CLO or specialist portfolios, Islamic finance, credit insurance or risk-free-rate products is an advantage.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-11-12T15:19:35.895Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-15T02:21:16+00:00",
+  "query": "real estate credit",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 4.6,
+    "signals": [
+      "lending",
+      "construction_development"
+    ],
+    "evidence": [
+      "M2/M4/M5 - construction and development lending, stress testing, site monitoring"
+    ],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Scored 4.6, below the 5.0 threshold",
+    "starts_now": true
+  }
+}

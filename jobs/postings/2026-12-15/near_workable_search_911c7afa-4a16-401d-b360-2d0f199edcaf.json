@@ -29,6 +29,7 @@
     "cv_track": "lending",
     "notes": [],
     "verdict": "flagged",
-    "flag_reason": "Nothing in it names real estate - it matched only on lending, credit_analysis, which is the same language a corporate credit or commodities desk uses"
+    "flag_reason": "Nothing in it names real estate - it matched only on lending, credit_analysis, which is the same language a corporate credit or commodities desk uses",
+    "starts_now": false
   }
 }

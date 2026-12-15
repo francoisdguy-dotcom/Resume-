@@ -36,9 +36,10 @@
     "target": "experienced-or-unclear",
     "cv_track": "lending",
     "notes": [
-      "Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat"
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
     ],
     "verdict": "flagged",
-    "flag_reason": "Requires RICS chartered status - he holds Student Member (ID 0987507) only"
+    "flag_reason": "Requires RICS chartered status - he holds Student Member (ID 0987507) only",
+    "starts_now": true
   }
 }

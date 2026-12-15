@@ -31,9 +31,10 @@
     "target": "graduate-2027",
     "cv_track": "lending",
     "notes": [
-      "Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat"
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
     ],
     "verdict": "flagged",
-    "flag_reason": "Nothing in it names real estate - it matched only on lending, credit_analysis, enforcement_workout, which is the same language a corporate credit or commodities desk uses"
+    "flag_reason": "Nothing in it names real estate - it matched only on lending, credit_analysis, enforcement_workout, which is the same language a corporate credit or commodities desk uses",
+    "starts_now": true
   }
 }

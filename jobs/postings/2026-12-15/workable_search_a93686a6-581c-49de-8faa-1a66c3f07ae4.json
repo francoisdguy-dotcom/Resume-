@@ -34,6 +34,7 @@
     "cv_track": "lending",
     "notes": [],
     "verdict": "shortlist",
-    "flag_reason": ""
+    "flag_reason": "",
+    "starts_now": false
   }
 }

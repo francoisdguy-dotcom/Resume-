@@ -25,7 +25,7 @@
     ]
   },
   "assessment": {
-    "score": 6.77,
+    "score": 5.13,
     "signals": [
       "real_estate",
       "lending",
@@ -45,9 +45,10 @@
     "cv_track": "lending",
     "notes": [
       "US role - US citizenship is a genuine differentiator here (S1)",
-      "Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat"
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
     ],
     "verdict": "flagged",
-    "flag_reason": "States ~7+ years' experience - he has placement-level experience; Requires RICS chartered status - he holds Student Member (ID 0987507) only"
+    "flag_reason": "States ~7+ years' experience - he has placement-level experience; Requires RICS chartered status - he holds Student Member (ID 0987507) only",
+    "starts_now": true
   }
 }
