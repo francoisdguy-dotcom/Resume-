@@ -60,8 +60,10 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-15T15:45:49+00:00",
-        "status": "skipped"
+        "at": "2026-12-15T16:47:39+00:00",
+        "status": "shortlisted",
+        "applied_on": "",
+        "events": []
       }
     },
     {
@@ -274,7 +276,7 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-15T15:24:02.591Z",
+        "at": "2026-12-15T18:05:00Z",
         "status": "preparing"
       }
     },
@@ -319,8 +321,10 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-15T15:45:49+00:00",
-        "status": "tailored"
+        "at": "2026-12-15T16:47:39+00:00",
+        "status": "shortlisted",
+        "applied_on": "",
+        "events": []
       }
     },
     {
