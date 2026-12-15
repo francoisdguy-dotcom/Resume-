@@ -75,12 +75,17 @@ boards:
     country: United Kingdom
     weight: 0.95
     max_detail_fetches: 8
+    time_budget_seconds: 90
     title_include: [credit, risk, property, real estate, lending, analyst, underwrit, surveyor, mortgage]
     title_exclude: [customer service, representative, receptionist]
 
+  # DISABLED. Measured 15 Dec 2026: 65 titles matched, 0 of 6 detail pages
+  # fetched - every request returned 429. The sitemap discovery works, but the
+  # host refuses detail fetches outright, so the board costs a minute per run
+  # and returns nothing. Re-enable only if that changes.
   - name: selbyjennings
     company: Selby Jennings
-    enabled: true
+    enabled: false
     strategy: sitemap
     sitemap_url: https://www.selbyjennings.com/sitemap.xml
     sitemap_child_pattern: "sitemap-job-\\d+\\.xml"
@@ -90,6 +95,7 @@ boards:
     weight: 0.85
     # Rate-limits hard (429 after a handful of requests), so keep this low.
     max_detail_fetches: 6
+    time_budget_seconds: 60
     title_include: [real estate, credit, debt, lending, underwrit, property, structured]
     title_exclude: [engineer, developer, hr , technology, quant developer]
 
@@ -102,6 +108,7 @@ boards:
     country: United Kingdom
     weight: 0.70
     max_detail_fetches: 6
+    time_budget_seconds: 60
     # Feed is survey-spam heavy, so the include filter has to carry real weight.
     title_include: [finance, real estate, property, credit, investment, analyst, graduate scheme]
     title_exclude: [survey, surveys, earn money, paid research, mystery shop, delivery, driver]
@@ -115,6 +122,7 @@ boards:
     country: United Kingdom
     weight: 0.90
     max_detail_fetches: 6
+    time_budget_seconds: 60
     title_include: [real estate, property, credit, investment, analyst, graduate, intern, risk]
     title_exclude: [actuarial nurse, customer service]
 
@@ -126,6 +134,7 @@ boards:
     url_pattern: "/job/"
     weight: 0.80
     max_detail_fetches: 6
+    time_budget_seconds: 60
     title_include: [real estate, credit, analyst, graduate, intern, risk, lending]
     title_exclude: [banquero, patrimonial, cajero, operations lead]
 
@@ -138,5 +147,6 @@ boards:
     country: United Kingdom
     weight: 0.85
     max_detail_fetches: 6
+    time_budget_seconds: 60
     title_include: [finance, real estate, property, investment, banking, graduate, internship]
     title_exclude: [engineering, law, teaching, nursing, retail]

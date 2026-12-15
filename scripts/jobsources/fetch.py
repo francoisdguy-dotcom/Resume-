@@ -44,6 +44,10 @@ class Fetcher:
     delay_seconds: float = 1.5
     timeout: int = DEFAULT_TIMEOUT
     max_retries: int = 2
+    # Ceiling on per-host backoff. Without one the delay doubles indefinitely and
+    # is then applied before every later request to that host, so a board that
+    # 429s on each fetch stalls the whole run for many minutes.
+    max_delay_seconds: float = 15.0
     _last_hit: dict[str, float] = field(default_factory=dict)
     # Hosts that have told us to slow down. Once a host 429s we double its delay.
     _host_delay: dict[str, float] = field(default_factory=dict)
@@ -81,8 +85,9 @@ class Fetcher:
             except urllib.error.HTTPError as exc:
                 # 429 and 503 mean "slow down", and are worth one backed-off retry.
                 if exc.code in (429, 503) and attempt < self.max_retries:
-                    self._host_delay[host] = max(
-                        self._host_delay.get(host, self.delay_seconds) * 2, 5.0
+                    self._host_delay[host] = min(
+                        max(self._host_delay.get(host, self.delay_seconds) * 2, 5.0),
+                        self.max_delay_seconds,
                     )
                     attempt += 1
                     time.sleep(self._host_delay[host])

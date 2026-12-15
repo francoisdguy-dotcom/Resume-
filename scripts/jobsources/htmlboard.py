@@ -25,6 +25,7 @@ from __future__ import annotations
 import html as html_mod
 import json
 import re
+import time
 import urllib.parse
 from datetime import datetime, timezone
 
@@ -217,9 +218,20 @@ def board(fetcher: Fetcher, cfg: dict) -> tuple[list[Posting], list[str]]:
         warnings.append(f"{name}: discovery returned nothing (site layout may have changed)")
 
     limit = int(cfg.get("max_detail_fetches", 15))
+    # A rate-limited board must not be able to consume the whole run. Once the
+    # budget is spent we keep what we have and report the shortfall.
+    budget = float(cfg.get("time_budget_seconds", 90))
+    started = time.monotonic()
     postings: list[Posting] = []
 
     for title, url in matched[:limit]:
+        if time.monotonic() - started > budget:
+            warnings.append(
+                f"{name}: stopped after {budget:.0f}s budget with "
+                f"{len(postings)} of {min(len(matched), limit)} fetched "
+                "(host is rate-limiting; raise time_budget_seconds to persist)"
+            )
+            break
         try:
             markup = fetcher.get(url)
         except FetchError as exc:

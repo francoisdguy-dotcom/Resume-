@@ -95,11 +95,24 @@ strategies. Adding one is normally a config entry under `boards:` in `jobs/confi
 | Board | Host | Strategy | Verified | Notes |
 |---|---|---|---|---|
 | Shawbrook | `careers.shawbrook.co.uk` | `jsonld_itemlist` | Working | Publishes a complete schema.org `ItemList` of every vacancy. Detail pages carry **no** `JobPosting` JSON-LD, so descriptions come from text extraction. Specialist property and SME lender — directly relevant. |
-| Selby Jennings | `www.selbyjennings.com` | `sitemap` | Working, fragile | Six job sitemaps. Finance recruiter, highly relevant. **Rate-limits hard** — `429` after a handful of detail fetches, so `max_detail_fetches` is deliberately low. |
+| Selby Jennings | `www.selbyjennings.com` | `sitemap` | **Disabled** | Six job sitemaps and the discovery step works — 65 relevant titles matched. But every detail fetch returns `429`: 0 of 6 retrieved in a measured run. The host refuses automated detail access, so the board costs a minute per run and returns nothing. Disabled in config rather than left to fail quietly. |
 | StudentJob | `www.studentjob.co.uk` | `sitemap` | Working, low quality | 5,069 openings, but heavily survey spam. The `title_exclude` filter carries real weight here. |
 | Legal & General | `careers.legalandgeneral.com` | `links` | Partial | Root page exposes only ~9 `/job/` links; the real search is paginated. Yields some postings, not comprehensive coverage. |
 | Citi | `jobs.citi.com` | `links` | Partial | `/job/<city>/<title>/<id>` pattern. Heavily international, so the exclude filter matters. |
 | TargetJobs | `targetjobs.co.uk` | `links` | Partial | `robots.txt` allows everything. Graduate schemes and internships under `/graduate-jobs/` and `/internships/`. Its advertised `sitemap.xml` returns 404, so discovery is link-based. |
+
+### Selby Jennings — rate-limited to uselessness
+
+Worth separating from the table because it is the one case that looked viable and
+was not. Sitemap discovery works and the titles are genuinely relevant (a finance
+recruiter carrying real estate debt roles). Detail pages return `429` on every
+request, with backoff, from the first one. A board that yields titles but no
+descriptions cannot be screened, so it is disabled.
+
+This is also what prompted two fixes worth keeping: a ceiling on per-host backoff
+(it doubled indefinitely and was then applied before every later request to that
+host, stalling a whole run) and a per-board wall-clock budget, so one hostile host
+cannot consume the run.
 
 ---
 
