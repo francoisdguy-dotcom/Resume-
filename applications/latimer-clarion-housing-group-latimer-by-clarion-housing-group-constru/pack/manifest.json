@@ -1,0 +1,22 @@
+[
+ {
+  "op": "set",
+  "path": "files/56e291d065df0405-cv-0",
+  "file_path": "/home/user/Resume-/applications/latimer-clarion-housing-group-latimer-by-clarion-housing-group-constru/pack/cv-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/56e291d065df0405-cv-1",
+  "file_path": "/home/user/Resume-/applications/latimer-clarion-housing-group-latimer-by-clarion-housing-group-constru/pack/cv-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/56e291d065df0405-letter-0",
+  "file_path": "/home/user/Resume-/applications/latimer-clarion-housing-group-latimer-by-clarion-housing-group-constru/pack/letter-0.json"
+ },
+ {
+  "op": "set",
+  "path": "packs/56e291d065df0405",
+  "file_path": "/home/user/Resume-/applications/latimer-clarion-housing-group-latimer-by-clarion-housing-group-constru/pack/pack.json"
+ }
+]
