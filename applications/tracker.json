@@ -69,17 +69,17 @@
       "page": {}
     },
     {
-      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/latimer-clarion-housing-group-construction-delivery-graduate-programme-2027-259571",
-      "company": "Latimer (Clarion Housing Group)",
-      "role": "Latimer by Clarion Housing Group Construction Delivery Graduate Programme 2027",
-      "url": "https://targetjobs.co.uk/jobs/latimer-clarion-housing-group-construction-delivery-graduate-programme-2027-259571",
+      "id": "trackr_paste:tristan-capital-partners:2027-analyst-programme",
+      "company": "Tristan Capital Partners",
+      "role": "2027 Analyst Programme",
+      "url": "https://www.tristananalysts.com/copy-of-analyst-programme",
       "location": "London, United Kingdom",
-      "status": "tailored",
+      "status": "preparing",
       "first_seen": "2026-12-15",
       "updated": "2026-12-15",
       "applied_on": "",
       "folder": "",
-      "note": "",
+      "note": "Paused: could not open tristananalysts.com from the cloud run to check it is open. Nothing built yet.",
       "history": [
         {
           "date": "2026-12-15",
@@ -93,14 +93,14 @@
         },
         {
           "date": "2026-12-15",
-          "status": "tailored",
-          "note": ""
+          "status": "preparing",
+          "note": "Paused: could not open tristananalysts.com from the cloud run to check it is open. Nothing built yet."
         }
       ],
       "events": [],
       "page": {
-        "at": "2026-12-15T12:53:56+00:00",
-        "status": "tailored"
+        "at": "2026-12-15T14:58:30.672Z",
+        "status": "preparing"
       }
     },
     {
@@ -134,8 +134,48 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-15T14:02:52.319Z",
-        "status": "preparing"
+        "at": "2026-12-15T14:07:48+00:00",
+        "status": "tailored"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/latimer-clarion-housing-group-construction-delivery-graduate-programme-2027-259571",
+      "company": "Latimer (Clarion Housing Group)",
+      "role": "Latimer by Clarion Housing Group Construction Delivery Graduate Programme 2027",
+      "url": "https://targetjobs.co.uk/jobs/latimer-clarion-housing-group-construction-delivery-graduate-programme-2027-259571",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "from the page"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T14:58:42.019Z",
+        "status": "skipped"
       }
     }
   ]

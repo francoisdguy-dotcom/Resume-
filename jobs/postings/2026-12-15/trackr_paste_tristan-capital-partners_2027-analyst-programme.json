@@ -1,0 +1,37 @@
+{
+ "source": "trackr_paste",
+ "source_id": "tristan-capital-partners:2027-analyst-programme",
+ "title": "2027 Analyst Programme",
+ "company": "Tristan Capital Partners",
+ "url": "https://www.tristananalysts.com/copy-of-analyst-programme",
+ "description": "Tristan Capital Partners - 2027 Analyst Programme. From the Trackr list he pasted on 15 Dec 2026. Opens in December 2026; the form appears on their analyst site.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Graduate programme",
+ "workplace": null,
+ "fetched_at": "2026-12-15T15:00:04+00:00",
+ "query": null,
+ "extra": {
+  "from": "his Trackr paste, 15 Dec 2026"
+ },
+ "assessment": {
+  "score": 6.4,
+  "signals": [
+   "real_estate"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "graduate-2027",
+  "cv_track": "lending",
+  "notes": [
+   "Opens in December 2026; the form appears on their analyst site."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Real estate graduate programme, from your Trackr list."
+}

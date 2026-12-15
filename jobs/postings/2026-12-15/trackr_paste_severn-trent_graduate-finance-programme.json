@@ -1,0 +1,35 @@
+{
+ "source": "trackr_paste",
+ "source_id": "severn-trent:graduate-finance-programme",
+ "title": "Graduate Finance Programme",
+ "company": "Severn Trent",
+ "url": "https://www.careers.severntrent.com/job/Coventry-Graduate-Finance-Programme-Engl/1378088357/",
+ "description": "Severn Trent - Graduate Finance Programme. From the Trackr list he pasted on 15 Dec 2026.",
+ "city": "Coventry",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": "2027-01-03",
+ "employment_type": "Graduate programme",
+ "workplace": null,
+ "fetched_at": "2026-12-15T15:00:04+00:00",
+ "query": null,
+ "extra": {
+  "from": "his Trackr paste, 15 Dec 2026"
+ },
+ "assessment": {
+  "score": 5.0,
+  "signals": [
+   "corporate_finance"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "graduate-2027",
+  "cv_track": "lending",
+  "notes": [],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Corporate finance graduate programme, from your Trackr list."
+}
