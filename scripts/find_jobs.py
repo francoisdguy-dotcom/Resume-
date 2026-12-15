@@ -265,6 +265,18 @@ def save_records(run_dir: Path, shortlist: list, near_misses: list) -> int:
     for posting, _, verdict in rows:
         name = record_filename(posting.id)
         keep.add(f"{'' if verdict == 'shortlist' else 'near_'}{name}.json")
+    # A plain-words "why" line written on a record after reading it is kept when
+    # the record is written again.
+    kept_why: dict[str, str] = {}
+    for old in run_dir.glob("*.json"):
+        if old.name.startswith("_"):
+            continue
+        try:
+            was = json.loads(old.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        if isinstance(was, dict) and isinstance(was.get("why"), str) and was["why"].strip():
+            kept_why[f"{was.get('source')}:{was.get('source_id')}"] = was["why"]
     pruned = 0
     for stale in run_dir.glob("*.json"):
         if not stale.name.startswith("_") and stale.name not in keep:
@@ -284,6 +296,8 @@ def save_records(run_dir: Path, shortlist: list, near_misses: list) -> int:
             "flag_reason": assessment.flag_reason,
             "starts_now": assessment.starts_now,
         }
+        if posting.id in kept_why:
+            payload["why"] = kept_why[posting.id]
         name = record_filename(posting.id)
         if verdict != "shortlist":
             name = f"near_{name}"
@@ -291,6 +305,40 @@ def save_records(run_dir: Path, shortlist: list, near_misses: list) -> int:
             json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
         )
     return pruned
+
+
+def load_day_postings(day: str) -> list[Posting]:
+    """Postings an earlier run saved for `day`: the working corpus if it is
+    there, and the day's kept records as well (the corpus is not committed)."""
+    folder = POSTINGS_DIR / day
+    out: dict[str, Posting] = {}
+
+    def take(record: object) -> None:
+        if not isinstance(record, dict):
+            return
+        try:
+            posting = Posting(**{k: v for k, v in record.items() if k in Posting.__dataclass_fields__})
+        except TypeError:
+            return
+        out.setdefault(posting.id, posting)
+
+    corpus = folder / "_assessed.jsonl"
+    if corpus.is_file():
+        with corpus.open(encoding="utf-8") as handle:
+            for line in handle:
+                try:
+                    take(json.loads(line))
+                except json.JSONDecodeError:
+                    continue
+    if folder.is_dir():
+        for path in sorted(folder.glob("*.json")):
+            if path.name.startswith("_"):
+                continue
+            try:
+                take(json.loads(path.read_text(encoding="utf-8")))
+            except (OSError, json.JSONDecodeError):
+                continue
+    return list(out.values())
 
 
 def run(config: dict, sources: set[str], args) -> int:
@@ -308,6 +356,14 @@ def run(config: dict, sources: set[str], args) -> int:
     seen_fingerprints: set[str] = set()
     dropped_geo = 0
     already_seen = 0
+    today = date.today().isoformat()
+
+    def seen_before_today(posting: Posting) -> bool:
+        # "Seen" means reported on an earlier day. A posting first seen today is
+        # still today's news: a second run on the same day must find it again,
+        # not count it as old and wipe the day's list.
+        record = seen.get(posting.id) or seen.get(f"fp:{posting.fingerprint}")
+        return bool(record) and str(record.get("first_seen") or "")[:10] != today
 
     for posting in raw:
         # Running set rather than rebuilding one per posting - this loop runs over
@@ -317,14 +373,25 @@ def run(config: dict, sources: set[str], args) -> int:
         if not in_target_geography(posting, config):
             dropped_geo += 1
             continue
-        if not args.include_seen and (
-            posting.id in seen or f"fp:{posting.fingerprint}" in seen
-        ):
+        if not args.include_seen and seen_before_today(posting):
             already_seen += 1
             continue
         posting.description = posting.description[:max_chars]
         by_id[posting.id] = posting
         seen_fingerprints.add(posting.fingerprint)
+
+    # A second run on the same day adds to the first; it never takes away. The
+    # sources throttle a repeat visit, so the second run usually sees less, and
+    # what the first one found must not vanish because of that.
+    carried = 0
+    for posting in load_day_postings(today):
+        if posting.id in by_id or posting.fingerprint in seen_fingerprints:
+            continue
+        by_id[posting.id] = posting
+        seen_fingerprints.add(posting.fingerprint)
+        carried += 1
+    if carried:
+        print(f"Kept {carried} posting(s) from an earlier run today", file=sys.stderr)
 
     # Keep the pre-collapse list: every posting must reach seen.jsonl, including
     # the duplicate-city siblings. Recording only the survivors would let the
@@ -368,7 +435,6 @@ def run(config: dict, sources: set[str], args) -> int:
         file=sys.stderr,
     )
 
-    today = date.today().isoformat()
     digest = render_digest(
         today, shortlist, near_misses, irrelevant, warnings, sources, min_score
     )
@@ -414,7 +480,10 @@ def run(config: dict, sources: set[str], args) -> int:
     # that --rescore --write had, in the live path.
     save_records(run_dir, shortlist, near_misses)
 
-    append_seen(deduped, datetime.now(timezone.utc).isoformat(timespec="seconds"))
+    append_seen(
+        [p for p in deduped if p.id not in seen],
+        datetime.now(timezone.utc).isoformat(timespec="seconds"),
+    )
 
     print(f"\nDigest: {digest_path}", file=sys.stderr)
     print(f"Records: {run_dir}", file=sys.stderr)

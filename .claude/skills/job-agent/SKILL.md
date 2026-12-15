@@ -86,6 +86,10 @@ Every run ends the same way: see "Finishing a run".
    ```
 
    Read the warnings. A board that returned nothing probably changed its layout: say so at the end.
+   A second search on the same day only ever adds to the day's list (the sources throttle a
+   repeat visit, so it usually sees less). A day with nothing new is normal: jobs he has not
+   acted on stay on the page for 21 days (held-back ones for 7). `python3 scripts/test_finder.py`
+   checks both, offline.
 3. Judgement pass, following the `find-jobs` skill. For each shortlisted record under
    `jobs/postings/<today>/`, read it against `profile/master.md`. Where your honest view is that it
    is not worth one of his applications, say why in the digest. Optionally add a short plain

@@ -28,7 +28,7 @@ from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import tracker as T  # noqa: E402
-from render_page import POSTINGS_DIR, job_key, latest_day, load_records  # noqa: E402
+from render_page import POSTINGS_DIR, current_records, job_key, latest_day, load_records  # noqa: E402
 
 MAX_EVENTS = 40
 # Housekeeping notes that mean nothing to him and should not appear on a card.
@@ -297,7 +297,7 @@ def main(argv: list[str]) -> int:
 
     if args.cmd == "pull":
         day = latest_day()
-        current = {f"{r.get('source')}:{r.get('source_id')}" for r in load_records(day)} if day else None
+        current = {f"{r.get('source')}:{r.get('source_id')}" for r in current_records(day)} if day else None
         result = pull(entries, docs, current_ids=current)
         result["notes"] = read_notes + result["notes"]
         if not args.dry_run:

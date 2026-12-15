@@ -179,6 +179,44 @@ def load_records(day: str) -> list[dict[str, Any]]:
     return out
 
 
+# A job he has not acted on stays on the page after the day it was found. The
+# finder only reports a posting once, so without this a quiet day would empty
+# the page and take yesterday's untouched jobs with it.
+CARRY_DAYS = 21        # a job that passed stays on To do this long
+CARRY_HELD_DAYS = 7    # a held-back one, a week
+
+
+def current_records(day: str) -> list[dict[str, Any]]:
+    """The records the page shows on `day`: that day's, plus earlier ones still
+    worth showing. A job found on several days is taken from the newest."""
+    try:
+        end = date.fromisoformat(day)
+    except ValueError:
+        return load_records(day)
+    out: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    if not POSTINGS_DIR.exists():
+        return out
+    days = sorted((p.name for p in POSTINGS_DIR.iterdir() if p.is_dir() and re.fullmatch(r"\d{4}-\d{2}-\d{2}", p.name)), reverse=True)
+    for name in days:
+        try:
+            age = (end - date.fromisoformat(name)).days
+        except ValueError:
+            continue
+        if age < 0 or age > CARRY_DAYS:
+            continue
+        for rec in load_records(name):
+            jid = f"{rec.get('source')}:{rec.get('source_id')}"
+            if jid in seen:
+                continue
+            held = (rec.get("assessment") or {}).get("verdict", "shortlist") != "shortlist"
+            if age > 0 and held and age > CARRY_HELD_DAYS:
+                continue
+            seen.add(jid)
+            out.append(rec)
+    return out
+
+
 def load_settings() -> dict[str, Any]:
     """Things the page needs that are not jobs: the Apply task id, mail on or off."""
     if SETTINGS_PATH.exists():
@@ -200,7 +238,7 @@ def build_data(day: str, entries: dict[str, Any] | None = None, today: date | No
     jobs: list[dict[str, Any]] = []
     seen: set[str] = set()
 
-    for rec in load_records(day):
+    for rec in current_records(day):
         a = rec.get("assessment", {}) or {}
         jid = f"{rec.get('source')}:{rec.get('source_id')}"
         if jid in seen:
