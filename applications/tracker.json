@@ -333,41 +333,6 @@
       }
     },
     {
-      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/corporate-graduate-etf-capital-markets-product-259489",
-      "company": "Janus Henderson Investors",
-      "role": "Corporate Graduate - ETF Capital Markets & Product",
-      "url": "https://targetjobs.co.uk/jobs/corporate-graduate-etf-capital-markets-product-259489",
-      "location": "London, United Kingdom",
-      "status": "tailored",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "tailored",
-          "note": ""
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-15T18:48:18+00:00",
-        "status": "skipped"
-      }
-    },
-    {
       "id": "workable_search:8c6c79a2-7bf1-4a29-84b0-adc7d4e27238",
       "company": "Nomura",
       "role": "Credit structuring, asset side",
@@ -465,6 +430,46 @@
       "page": {
         "at": "2026-12-15T19:05:24.391Z",
         "status": "preparing"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/corporate-graduate-etf-capital-markets-product-259489",
+      "company": "Janus Henderson Investors",
+      "role": "Corporate Graduate - ETF Capital Markets & Product",
+      "url": "https://targetjobs.co.uk/jobs/corporate-graduate-etf-capital-markets-product-259489",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "Closed: Janus Henderson's careers page says the position has been filled (checked 15 Dec 2026).",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "Closed: Janus Henderson's careers page says the position has been filled (checked 15 Dec 2026)."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T18:48:18+00:00",
+        "status": "skipped"
       }
     }
   ]
