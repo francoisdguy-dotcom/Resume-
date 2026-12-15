@@ -173,6 +173,23 @@ not give.
 Every other diversity question — religion, sexual orientation, age band, social background, veteran
 status, anything not in the table — is **left blank and flagged**. He has not answered them.
 
+## Standing answers he gave on 15 Dec 2026
+
+Asked on every form, answered the same way every time:
+
+| Question | Answer |
+|---|---|
+| Relatives or family working at the firm | **No** |
+| Conflict of interest | **No** |
+| Government / public official, politically exposed person | **No** |
+| Outside business activities or other employment | **No** |
+| How did you hear about this role | Any **online** option (LinkedIn, job board, website). Not "Other". |
+| Consent boxes (privacy notice, data processing, group companies, "I agree" to terms, email updates) | **Always tick** |
+| Dates where only the month is known (education and work, start and end) | The **1st** of that month |
+
+Consent is not a declaration: a box that certifies the application is true and complete, or any
+criminal, regulatory or fitness statement, stays his (below).
+
 ## Questions only you can answer
 
 `/apply` will always leave these to you and say so:
@@ -180,7 +197,6 @@ status, anything not in the table — is **left blank and flagged**. He has not 
 - Criminal convictions, financial-conduct and regulatory-fitness declarations. These are legal
   statements about yourself.
 - Any diversity question beyond gender, disability and ethnicity (above).
-- "Do you know anyone who works here?"
 - Referees.
 - Anything asking you to certify the application is true and complete. That certification is the
   reason you press submit rather than me.

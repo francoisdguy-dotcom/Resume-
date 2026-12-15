@@ -3,6 +3,8 @@
 
     python3 scripts/formfill/pending.py            # print one line per job, or "Nothing to fill."
     python3 scripts/formfill/pending.py --done ID  # record that ID was filled (or handed to him)
+    python3 scripts/formfill/pending.py --page-ready ID [ID ...]  # also count these as ready:
+        the job page says their pack is built ("tailored"), even if the tracker in git does not yet
 
 A job is pending when the tracker says it is `tailored` (pack built), its folder has
 answers.json and a pack with an https link, and it is not in jobs/filled.txt.
@@ -23,7 +25,7 @@ def done_ids():
     return {line.strip() for line in DONE.read_text().splitlines() if line.strip()}
 
 
-def pending():
+def pending(page_ready=()):
     out = []
     entries = json.loads(TRACKER.read_text()).get("entries", [])
     seen = done_ids()
@@ -35,7 +37,8 @@ def pending():
             continue
         packs[data.get("id")] = (pj.parent.parent, data.get("link", ""))
     for e in entries:
-        if e.get("status") != "tailored" or e.get("id") in seen or e.get("id") not in packs:
+        ready = e.get("status") == "tailored" or e.get("id") in page_ready
+        if not ready or e.get("id") in seen or e.get("id") not in packs:
             continue
         folder, link = packs[e["id"]]
         if not (folder / "answers.json").exists():
@@ -54,7 +57,8 @@ def main():
             f.write(sys.argv[2].strip() + "\n")
         print("Recorded.")
         return 0
-    jobs = pending()
+    page_ready = set(sys.argv[2:]) if len(sys.argv) > 1 and sys.argv[1] == "--page-ready" else set()
+    jobs = pending(page_ready)
     if not jobs:
         print("Nothing to fill.")
         return 0

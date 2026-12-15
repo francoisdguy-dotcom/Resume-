@@ -162,8 +162,9 @@
   function eff(job) {
     var o = S.overlay[job.key];
     var status = job.status, events = job.events, applied = job.applied_on || "", signal = "", at = "";
-    var note = typeof job.note === "string" ? job.note : "";
+    var note = typeof job.note === "string" ? job.note : "", formUrl = "";
     if (o && typeof o === "object") {
+      if (typeof o.form_url === "string") formUrl = o.form_url;
       if (typeof o.status === "string" && STATUS_LABEL[o.status]) status = o.status;
       if (Array.isArray(o.events)) events = o.events;
       if (typeof o.applied_on === "string") applied = o.applied_on;
@@ -175,7 +176,7 @@
     var pack = S.packs[job.key] || null;
     // A pack that has arrived means it is ready, even if the status has not caught up.
     if (pack && status === "preparing") status = "tailored";
-    return { job: job, status: status, events: cleanEvents(events), applied_on: applied, signal: signal, at: at, pack: pack, note: str(note, 140) };
+    return { job: job, status: status, events: cleanEvents(events), applied_on: applied, signal: signal, at: at, pack: pack, note: str(note, 140), form_url: formUrl };
   }
   function tabOf(e) {
     if (DONE.indexOf(e.status) >= 0) return "done";
@@ -641,7 +642,12 @@
       row.push(viewLink(j));
       kids.push(h("div", { class: "row" }, row));
     } else if (e.status === "filled") {
-      kids.push(h("div", { class: "why", text: "Your form is filled in and waiting in a Chrome tab (" + str(j.company, 60) + "). Go to Chrome, check it, and press Submit there." }));
+      kids.push(h("div", { class: "why", text: "Your form is filled in and waiting in a Chrome tab (" + str(j.company, 60) + "). Check it there and press Submit." }));
+      var formAt = safeUrl(e.form_url) || (e.pack && safeUrl(e.pack.link)) || safeUrl(j.url);
+      if (formAt) kids.push(h("div", { class: "row" }, [h("a", {
+        class: "btn primary", href: "http://127.0.0.1:8771/focus?u=" + encodeURIComponent(formAt),
+        target: "_blank", rel: "noopener noreferrer", text: "Go to the filled form"
+      })]));
       if (e.pack) kids.push(packBlock(e));
       kids.push(h("div", { class: "meta", text: "After you press Submit in Chrome, press “I sent it” here." }));
       kids.push(h("div", { class: "row" }, [
@@ -726,7 +732,7 @@
 
   // What a card shows, as a string: if it has not changed, the card is left alone.
   function sig(e, kind) {
-    return JSON.stringify([kind, e.status, e.events, e.applied_on, e.signal, e.note, e.pack ? [e.pack.built_at, e.pack.cv_parts, e.pack.letter_parts, e.pack.cv_preview_parts, e.pack.cv_preview_bytes, (e.pack.answers || []).length] : 0,
+    return JSON.stringify([kind, e.status, e.events, e.applied_on, e.signal, e.note, e.form_url, e.pack ? [e.pack.built_at, e.pack.cv_parts, e.pack.letter_parts, e.pack.cv_preview_parts, e.pack.cv_preview_bytes, (e.pack.answers || []).length] : 0,
       canWrite(), !!S.caps.downloads, !!S.adding[e.job.key], todayIso()]);
   }
   function holdsFocus(el) {

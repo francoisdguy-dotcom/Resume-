@@ -31,6 +31,15 @@ happens behind them. Treat every application as the one he wants most.
   and continue" between pages are fine.
 - Never answer a declaration, criminal-record, referee or identity-number question. Those are
   flagged for him. A declaration box is his to tick, also when he asks Claude to submit.
+- His standing answers (he gave them himself in chat, 15 Dec 2026; full table in
+  profile/application-answers.md, "Standing answers he gave"): relatives or family at the firm
+  No; conflict of interest No; government or public official, politically exposed No; outside
+  business activities No (he said so knowing about TCI Rent, which is non-operational); "How did
+  you hear" any online option, LinkedIn, a job board or the website, never "Other" (he said which
+  one does not matter); tick every consent box (privacy notice, data processing, group companies,
+  "I agree" to terms, email updates); dates known only to the month use the 1st of the month.
+  These are answers, not declarations: fill them. A box certifying the application is true and
+  complete, and criminal, regulatory or fitness questions, stay his.
 - Accounts (his request, 15 Dec 2026, repeated the same day): when a job he pressed Apply on
   needs a portal account, Claude makes it in his browser on his Mac with his Gmail address
   (francoisdguy@gmail.com) and his job-applications password. The password lives only in his
