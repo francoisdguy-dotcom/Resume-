@@ -27,6 +27,7 @@ from pathlib import Path
 from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import openness  # noqa: E402
 import tracker as tracker_mod  # noqa: E402
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -255,7 +256,8 @@ def load_settings() -> dict[str, Any]:
 
 
 def build_data(day: str, entries: dict[str, Any] | None = None, today: date | None = None,
-               settings: dict[str, Any] | None = None) -> dict[str, Any]:
+               settings: dict[str, Any] | None = None, live: Any = None,
+               checks: dict[str, Any] | None = None) -> dict[str, Any]:
     """Everything the page is given, as plain data."""
     today = today or date.today()
     entries = tracker_mod.load() if entries is None else entries
@@ -263,6 +265,8 @@ def build_data(day: str, entries: dict[str, Any] | None = None, today: date | No
     jobs: list[dict[str, Any]] = []
     seen: set[str] = set()
 
+    live = openness.latest_live(today) if live is None else live
+    checks = openness.load_checks() if checks is None else checks
     for rec in current_records(day):
         a = rec.get("assessment", {}) or {}
         jid = f"{rec.get('source')}:{rec.get('source_id')}"
@@ -273,7 +277,17 @@ def build_data(day: str, entries: dict[str, Any] | None = None, today: date | No
         closed_on = closing_date(rec.get("closes"))
         if closed_on is not None and closed_on < today and (entry is None or entry.status == "shortlisted"):
             continue                      # applications have closed and he had not started on it
+        untouched = entry is None or entry.status == "shortlisted"
+        open_state, open_why = openness.status(rec, today, live, checks, closed_on)
+        if open_state == "closed" and untouched:
+            continue                      # no longer open to apply, and he had not started on it
         held = a.get("verdict", "shortlist") != "shortlist"
+        if held:
+            tier = "held"                 # does not fit what he is looking for
+        elif open_state == "unknown" and untouched:
+            tier = "notopen"              # fits, but nothing confirms it is open: no Apply button yet
+        else:
+            tier = "main"
         try:
             score = round(float(a.get("score", 0)), 1)
         except (TypeError, ValueError):
@@ -286,8 +300,9 @@ def build_data(day: str, entries: dict[str, Any] | None = None, today: date | No
             "place": place_of(rec)[:120],
             "url": str(rec.get("url") or ""),
             "why": why_of(rec),
-            "tier": "held" if held else "main",
-            "held_reason": short_reason(a.get("flag_reason", "")) if held else "",
+            "tier": tier,
+            "held_reason": (open_why if tier == "notopen" else
+                            short_reason(a.get("flag_reason", "")) if held else "")[:90],
             "score": score,
             "fresh": deadline_label(rec.get("closes"), today) or freshness(rec.get("posted"), today),
             "stale": staleness_flag(rec.get("posted"), today),
@@ -388,7 +403,8 @@ def main(argv: list[str]) -> int:
     data = build_data(day)
     main_n = sum(1 for j in data["jobs"] if j["tier"] == "main" and j["status"] == "shortlisted")
     held_n = sum(1 for j in data["jobs"] if j["tier"] == "held" and j["status"] == "shortlisted")
-    print(f"{out}  ({main_n} to do, {held_n} held back, {len(data['jobs'])} in all)")
+    notopen_n = sum(1 for j in data["jobs"] if j["tier"] == "notopen" and j["status"] == "shortlisted")
+    print(f"{out}  ({main_n} to do, {held_n} held back, {notopen_n} not open yet, {len(data['jobs'])} in all)")
     return 0
 
 

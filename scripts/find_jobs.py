@@ -26,6 +26,7 @@ import sys
 from datetime import date, datetime, timezone
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import openness  # noqa: E402
 
 from jobsources import Fetcher, Posting  # noqa: E402
 from jobsources import ats, htmlboard, reed, teamtailor, workable  # noqa: E402
@@ -414,6 +415,12 @@ def run(config: dict, sources: set[str], args) -> int:
     print(f"Collecting from: {', '.join(sorted(sources))}", file=sys.stderr)
     raw, warnings = collect(config, sources, verbose=True)
     print(f"Collected {len(raw)} raw postings", file=sys.stderr)
+    # Every posting a source returned today is evidence it is open today; the page only
+    # puts confirmed-open jobs on To do (openness.py).
+    try:
+        openness.record_live(date.today().isoformat(), raw)
+    except OSError as exc:
+        warnings.append(f"Could not record today's live list: {exc}")
 
     seen = load_seen()
     by_id: dict[str, Posting] = {}

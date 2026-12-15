@@ -31,11 +31,19 @@ happens behind them. Treat every application as the one he wants most.
   and continue" between pages are fine.
 - Never answer a declaration, criminal-record, referee or identity-number question. Those are
   flagged for him. A declaration box is his to tick, also when he asks Claude to submit.
-- Accounts (15 Dec 2026, his request): when a job he pressed Apply on needs a portal account,
-  Claude fills the sign-up form in his browser with his name and Gmail address, then stops for him
-  to type the password and any verification code the site sends. Claude never types a password or
-  a one-time code, never stores one anywhere, and never makes an account from the daily search or
-  a check-in. A captcha or a "prove you are human" step is his.
+- Accounts (his request, 15 Dec 2026, repeated the same day): when a job he pressed Apply on
+  needs a portal account, Claude makes it in his browser on his Mac with his Gmail address
+  (francoisdguy@gmail.com) and his job-applications password. The password lives only in his
+  Mac's Keychain, under the service name `job-applications`, which he saved himself. Read it at
+  the moment of typing (`security find-generic-password -s job-applications -a francoisdguy@gmail.com -w`
+  on his Mac) and type it straight into the password field(s). Never print it, echo it, log it,
+  or put it in any file, note, commit, page, memory, alert or message. If the Keychain item is
+  missing, stop at the password field and tell him in one line. A verification code the site
+  emails may be read from Gmail and typed into that site's form. Never make an account from the
+  daily search or a check-in. A captcha or a "prove you are human" step is his.
+- Files (his standing permission, 15 Dec 2026): saving, attaching, replacing or deleting the
+  files of an application (CV, letter, answers, packs, uploads to the employer's form) needs no
+  question to him. It covers his job-search files only.
 - Never send, draft, delete or label an email. Mail is read only.
 - Nothing goes on a CV, a letter or an answer that `profile/master.md` does not support. No
   Argus, CoStar, Yardi, Bloomberg, CFA, ACA, ACCA, CIMA; RICS is Student Member only.
@@ -116,6 +124,24 @@ Every run ends the same way: see "Finishing a run".
    no compliance roles, and no support jobs at finance firms; a role that starts now is held
    back. Trackr's terms forbid automated reading: never fetch it, but a Trackr link he pastes
    is a normal Apply request.
+   **Open check (his rule, 15 Dec 2026: "before u put something in job search, do a deep
+   check, make sure its available to apply").** Only jobs confirmed open go on To do; the page
+   puts the rest in "Not open yet" with no Apply button, and drops closed ones
+   (`scripts/openness.py`). A job seen live on its employer's board, or listed on a job board,
+   in this run is confirmed by the search itself. For every job that fits but is not confirmed
+   (`python3 scripts/openness.py list`), check it properly: open its page (read only), else
+   search for its live posting and closing date. Record what you found, one plain line:
+
+   ```bash
+   python3 scripts/openness.py set '<job id>' open   --how "Apply button live on their page, closes 9 Jan"
+   python3 scripts/openness.py set '<job id>' closed --how "Their page says applications closed"
+   python3 scripts/openness.py set '<job id>' unknown --how "No live posting found"
+   ```
+
+   Open needs real evidence: a live posting or apply page dated this cycle, or a closing date
+   still ahead. Third-party guides alone are not enough. A check lasts 7 days. Never mark a job
+   open on a guess; "Not open yet" is the safe answer. Commit `jobs/open_checks.json` and
+   `jobs/live/`.
 4. Do the Apply queue section if `requests` is not empty.
 5. Do the Mail section.
 6. Rebuild and republish the page (see "Republishing the page").
@@ -264,7 +290,14 @@ How the fill runs (tested 15 Dec 2026 on a made-up form in his Chrome):
 4. Then go through the report. "Not sure" and "Unanswered" items are filled by hand only when the
    answer sheet settles them (e.g. "right to work in the UK without sponsorship?" is Yes).
    "Left for you" items stay untouched.
-5. Read every field back. Stop. Never the Submit button.
+5. Attach the CV (`FOLDER/cv.pdf`) and, where there is a place for it, the letter
+   (`FOLDER/letter.pdf`) to the form's upload fields. If the browser cannot attach a file,
+   leave it and say so in the alert ("Attach your CV: it's in Downloads").
+6. Read every field back. Stop. Never the Submit button.
+
+If the site needs an account first, make it as "Accounts" above says (his Gmail address and
+the Keychain password), confirm the email with the code from Gmail if one is sent, then carry
+on with the form.
 
 Read `scripts/formfill/README.md`. Fill from the pack's answers. A login wall on the
 employer's own careers site: make the account as "Accounts" above says, or he signs in. Moving

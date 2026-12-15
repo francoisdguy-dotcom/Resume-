@@ -53,6 +53,9 @@ def main() -> int:
     FJ.SEEN_PATH = tmp / "seen.jsonl"
     FJ.DIGEST_DIR = tmp / "digests"
     RP.POSTINGS_DIR = FJ.POSTINGS_DIR
+    import openness as OP
+    OP.LIVE_DIR = tmp / "live"            # a test must never write the real live list
+    OP.CHECKS_PATH = tmp / "open_checks.json"
     config = FJ.load_config()
     args = SimpleNamespace(min_score=0, limit=0, include_seen=False, dry_run=False)
     today = date.today().isoformat()

@@ -1,35 +1,35 @@
 {
- "source": "trackr_paste",
- "source_id": "london-stock-exchange-group:business-graduate-programme-2027",
- "title": "Business Graduate Programme 2027",
- "company": "London Stock Exchange Group",
- "url": "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers",
- "description": "London Stock Exchange Group - Business Graduate Programme 2027. From the Trackr list he pasted on 15 Dec 2026.",
- "city": "London",
- "region": null,
- "country": "United Kingdom",
- "posted": null,
- "closes": null,
- "employment_type": "Graduate programme",
- "workplace": null,
- "fetched_at": "2026-12-15T15:00:04+00:00",
- "query": null,
- "extra": {
-  "from": "his Trackr paste, 15 Dec 2026"
- },
- "assessment": {
-  "score": 5.8,
-  "signals": [
-   "banking"
-  ],
-  "evidence": [],
-  "blockers": [],
-  "target": "graduate-2027",
-  "cv_track": "lending",
-  "notes": [],
-  "verdict": "shortlist",
-  "flag_reason": "",
-  "starts_now": false
- },
- "why": "Banking graduate programme, from your Trackr list."
+  "source": "trackr_paste",
+  "source_id": "london-stock-exchange-group:business-graduate-programme-2027",
+  "title": "Business Graduate Programme 2027",
+  "company": "London Stock Exchange Group",
+  "url": "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers",
+  "description": "London Stock Exchange Group - Business Graduate Programme 2027. From the Trackr list he pasted on 15 Dec 2026.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": null,
+  "closes": null,
+  "employment_type": "Graduate programme",
+  "workplace": null,
+  "fetched_at": "2026-12-15T15:00:04+00:00",
+  "query": null,
+  "extra": {
+    "from": "his Trackr paste, 15 Dec 2026"
+  },
+  "assessment": {
+    "score": 5.8,
+    "signals": [
+      "banking"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [],
+    "verdict": "near",
+    "flag_reason": "General business scheme, not one of your areas",
+    "starts_now": false
+  },
+  "why": "Banking graduate programme, from your Trackr list."
 }

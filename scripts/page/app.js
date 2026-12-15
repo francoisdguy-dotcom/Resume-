@@ -14,6 +14,7 @@
  */
 (function () {
   "use strict";
+  var MCP_WAIT_MS = 6000;   // how long Apply waits for the connection before falling back
 
   var DATA;
   try {
@@ -288,7 +289,11 @@
         .then(null, function () { return "queued"; });
     };
     // The connection may still be loading when he taps: wait for it rather than give up.
-    var ready = mcp ? Promise.resolve(mcp) : (S.mcpReady || Promise.resolve(null));
+    // At most MCP_WAIT_MS though: if it never answers, fall back rather than leave him waiting.
+    var ready = mcp ? Promise.resolve(mcp) : Promise.race([
+      S.mcpReady || Promise.resolve(null),
+      new Promise(function (r) { setTimeout(function () { r(null); }, MCP_WAIT_MS); })
+    ]);
     return ready.then(function (m) {
       if (!(m && DATA.apply_trigger && typeof m.callTool === "function")) {
         S.lastSignalError = m ? "no_trigger" : "mcp_unavailable";
@@ -489,6 +494,17 @@
     kids.push(h("div", { class: "row" }, [apply, held ? null : pass, viewLink(j)]));
     card = h("article", { class: "card", "data-key": j.key }, kids);
     return card;
+  }
+
+  // Nothing confirms this job is open to apply to yet, so it has no Apply button.
+  function notOpenCard(e) {
+    var j = e.job, kids = head(e);
+    kids.push(h("div", { class: "chips" }, [
+      h("span", { class: "chip warn", text: "Not open yet" }),
+      j.held_reason ? h("span", { class: "chip", text: str(j.held_reason, 90) }) : null
+    ]));
+    kids.push(h("div", { class: "row" }, [viewLink(j)]));
+    return h("article", { class: "card", "data-key": j.key }, kids);
   }
 
   function eventsBlock(e) {
@@ -763,16 +779,17 @@
 
   function renderAll(force) {
     var all = DATA.jobs.map(eff);
-    var todo = [], held = [], doing = [], done = [];
+    var todo = [], held = [], notopen = [], doing = [], done = [];
     all.forEach(function (e) {
       var t = tabOf(e);
       if (t === "doing") doing.push(e);
       else if (t === "done") done.push(e);
+      else if (e.job.tier === "notopen") notopen.push(e);
       else if (e.job.tier === "held") held.push(e);
       else if (e.job.listed !== false) todo.push(e);
     });
     var rank = function (a, b) { return (+b.job.score || 0) - (+a.job.score || 0); };
-    todo.sort(rank); held.sort(rank);
+    todo.sort(rank); held.sort(rank); notopen.sort(rank);
     var order = { interview: 0, test: 1, tailored: 2, acknowledged: 3, preparing: 4, submitted: 5 };
     doing.sort(function (a, b) { return (order[a.status] - order[b.status]) || rank(a, b); });
     var dorder = { offer: 0, rejected: 1, skipped: 2 };
@@ -793,6 +810,7 @@
 
     reconcile(document.getElementById("list-todo"), todo.map(function (e) { return { e: e, kind: "todo", build: function (x) { return todoCard(x, false); } }; }), force);
     reconcile(document.getElementById("list-held"), held.map(function (e) { return { e: e, kind: "held", build: function (x) { return todoCard(x, true); } }; }), force);
+    reconcile(document.getElementById("list-notopen"), notopen.map(function (e) { return { e: e, kind: "notopen", build: notOpenCard }; }), force);
     reconcile(document.getElementById("list-doing"), doing.map(function (e) { return { e: e, kind: "doing", build: doingCard }; }), force);
     reconcile(document.getElementById("list-done"), done.map(function (e) { return { e: e, kind: "done", build: doneCard }; }), force);
 
@@ -801,6 +819,12 @@
       heldBox.hidden = held.length === 0;
       var hs = document.getElementById("held-count");
       if (hs) hs.textContent = "Held back · " + held.length;
+    }
+    var noBox = document.getElementById("notopen");
+    if (noBox) {
+      noBox.hidden = notopen.length === 0;
+      var ns = document.getElementById("notopen-count");
+      if (ns) ns.textContent = "Not open yet · " + notopen.length;
     }
     var show = function (id, on) { var el = document.getElementById(id); if (el) el.hidden = !on; };
     show("empty-todo", todo.length === 0);

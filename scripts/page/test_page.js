@@ -280,6 +280,8 @@ async function main() {
     h = await open(browser, BASE, c.opts); page = h.page;
     await page.locator("#list-todo .card .btn.primary").first().click();
     await settle(page);
+    // A connection that never answers is waited for, briefly, before falling back.
+    if (c.opts.use && c.opts.use.mcp === "never") await page.waitForTimeout(6300);
     f = await fake(page, () => ({ s: __fake.docs["state/k0001"], comments: __fake.comments.length }));
     check(c.name + ": signal", f.s && f.s.signal === c.want, f.s && f.s.signal);
     check(c.name + ": status still preparing", f.s && f.s.status === "preparing");
@@ -709,6 +711,23 @@ async function main() {
   f = await fake(page, () => __fake.saves.map((x) => x.size));
   check("the whole file from one build downloads", f.length === 1 && f[0] === 12, JSON.stringify(f));
   await close(h, "download completeness");
+
+  // ---------------------------------------- not open yet: no Apply until it is confirmed open
+  h = await open(browser, Object.assign({}, BASE, { jobs: BASE.jobs.concat([
+    job(6, { tier: "notopen", held_reason: "Not checked yet: a link you pasted", score: 9.9 }),
+    job(7, { tier: "notopen", held_reason: "Board not read lately" })
+  ]) })); page = h.page;
+  check("not-open jobs stay off To do", (await count(page, "#list-todo .card")) === 3 && (await txt(page, ".tabs .count"))[0] === "3");
+  check("not-open pile counts", (await page.innerText("#notopen-count")) === "Not open yet · 2");
+  check("not-open pile is collapsed at rest", !(await page.locator("#notopen").evaluate((d) => d.open)));
+  await page.click("#notopen summary");
+  check("not-open card says so, with the reason", /Not open yet/.test(await page.innerText("#list-notopen .card")) && /a link you pasted/.test(await page.innerText("#list-notopen")));
+  check("not-open card has no Apply button", (await count(page, "#list-notopen button")) === 0);
+  check("not-open card still links to the job", (await count(page, "#list-notopen .card a")) === 2);
+  await close(h, "not open yet");
+  h = await open(browser, BASE); page = h.page;
+  check("no not-open pile when every job is open", await page.locator("#notopen").isHidden());
+  await close(h, "not open yet hidden");
 
   await browser.close();
   console.log("screenshots: " + TMP);
