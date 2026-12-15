@@ -104,10 +104,56 @@ watchlist:
     - lendinvest
   teamtailor:
     - savillsgraduates
+  # Employers' own job boards, read through the public jobs API of the hiring
+  # system each uses. One request returns the whole board. Found 15 Dec 2026 by
+  # asking each service which of ~390 property and finance names it knows; only
+  # the ones with UK or US property or lending roles are kept. See sources.md.
+  greenhouse:
+    - northmarq        # US commercial real estate finance; 2027 internships
+    - stepstone        # StepStone Group; real estate private equity
+    - rxr              # RXR, New York owner and developer
+    - roofstock        # US single-family investment
+    - rothesaylife     # Rothesay; mortgage and property lending
+  lever:
+    - harrisonst       # Harrison Street; real estate investment, London and Chicago
+    - bellwetheram-2   # Bellwether; real estate equity and debt, London and US
+  ashby:
+    - oaknorth         # OakNorth Bank; property lending, London
+  smartrecruiters:
+    - legalandgeneral  # L&G; graduate schemes, asset management
+    - shawbrook        # Shawbrook Bank; property lending, London
+    - together         # Together; property lender, Cheadle
+    - berkadia         # Berkadia; US commercial real estate
+    - heitman          # Heitman; real estate investment, Chicago
+    - streamrealty     # Stream Realty; US commercial property
+    - colliers         # Colliers (the entries on this service are mostly Australia)
+  # Employers on Workday. JLL and LaSalle answered every request on 15 Dec 2026
+  # with "too many requests", so they are off; the same jobs reach the list
+  # through TargetJobs. Turn one on to try it again - a refusal ends that
+  # employer for the run after a single request.
+  workday:
+    - { host: jll.wd1.myworkdayjobs.com, tenant: jll, site: jllcareers, company: JLL,
+        searches: [graduate, intern, analyst], max_pages: 2, max_details: 25, enabled: false }
+    - { host: jll.wd1.myworkdayjobs.com, tenant: jll, site: lasallecareers, company: LaSalle Investment Management,
+        searches: [graduate, intern, analyst], max_pages: 2, max_details: 25, enabled: false }
+
+# Proper names for employers whose board gives only a short code.
+employer_names:
+  bellwetheram-2: Bellwether Asset Management
+  harrisonst: Harrison Street
+  oaknorth: OakNorth Bank
+  northmarq: Northmarq
+  stepstone: StepStone Group
+  rxr: RXR
+  roofstock: Roofstock
+  rothesaylife: Rothesay
+  LegalAndGeneral: Legal & General
 
 limits:
   max_per_query: 100          # API page size ceiling
-  shortlist_size: 12          # how many reach the judgement pass
+  shortlist_size: 40          # how many reach his page from one day's search
+  # On employer boards, only titles matching this are read in full.
+  employer_title_filter: "real estate|property|surveyor|valuation|analyst|graduate|intern|trainee|associate|credit|lending|underwrit|acquisition|asset manage|invest|research|capital markets|debt|mortgage|development"
   flagged_size: 25            # near misses listed; the rest are counted, not listed
   min_score_for_shortlist: 5.0
   request_delay_seconds: 1.5  # politeness; eFC's crawl-delay was 10, see sources.md
@@ -191,15 +237,53 @@ boards:
     title_include: [real estate, credit, analyst, graduate, intern, risk, lending]
     title_exclude: [banquero, patrimonial, cajero, operations lead]
 
+  # TargetJobs, the UK graduate jobs site. Its sitemap lists every job page;
+  # only titles with a property word are opened, newest first. A page marked
+  # "Expired" is remembered in jobs/skip_urls.txt and not opened again.
   - name: targetjobs
     company: TargetJobs
     enabled: true
-    strategy: links
-    listing_url: https://targetjobs.co.uk/
-    url_pattern: "/(graduate-jobs|internships)/"
+    strategy: sitemap
+    sitemap_url: https://targetjobs.co.uk/sitemap-index.xml
+    url_pattern: "/jobs/[a-z0-9-]+-\\d{5,}$"
+    order: newest
     country: United Kingdom
-    weight: 0.85
-    max_detail_fetches: 6
-    time_budget_seconds: 60
-    title_include: [finance, real estate, property, investment, banking, graduate, internship]
-    title_exclude: [engineering, law, teaching, nursing, retail]
+    weight: 0.95
+    max_detail_fetches: 40
+    time_budget_seconds: 240
+    closed_pattern: "\\bExpired\\b\\s*Applications closed"
+    closes_pattern: "Apply by:\\s*([0-9/]+)"
+    starts_pattern: "Start date:\\s*([0-9/]+)"
+    # Some job pages carry no structured data. These say where things are.
+    prefer_page_title: true
+    company_pattern: "\\n([^\\n]{2,80})\\n+(?:Follow\\n+)?Apply Add to 'My Jobs'"
+    body_pattern: "Add to 'My Jobs'\\n(.*?)(?:\\nSimilar jobs|\\nRelated jobs|\\nEmployer info|$)"
+    title_include: [real estate, property, surveyor, surveying, valuation, estates, " land", housing, lending, credit,
+                    development finance, investment analyst, investment graduate, investment intern, private equity,
+                    asset management, capital markets]
+    title_exclude: [quantity, building survey, engineer, software, apprentice, placement, solicitor, paralegal, " law",
+                    compliance, intellectual property, sales development, fire survey, land survey, geomatics,
+                    hong kong, singapore, insight, spring week]
+    company_names:
+      "Jll Jllcareers": JLL
+      "Mgpru Mandgprudential": M&G
+      "Macintyre Hudson LLP": MHA
+      "Savills Future Talent": Savills
+      "Cushman & Wakefield Management Services": Cushman & Wakefield
+
+  # Cushman & Wakefield's own careers site. robots.txt allows everything and
+  # points at this sitemap. It is a worldwide list, so jobs outside the UK and
+  # US are dropped and remembered.
+  - name: cushman
+    company: Cushman & Wakefield
+    enabled: true
+    strategy: sitemap
+    sitemap_url: https://careers.cushmanwakefield.com/sitemap.xml
+    url_pattern: "/en/jobs/[^/]+/[^/]+/$"
+    countries: [United Kingdom, United States]
+    weight: 0.95
+    max_detail_fetches: 25
+    time_budget_seconds: 150
+    title_include: [graduate, intern, analyst, surveyor, valuation, capital markets, research, trainee]
+    title_exclude: [apprentice, quantity, building survey, senior, lease a, hanoi, ho chi minh, sgp, singapore,
+                    gurugram, hyderabad, german, salesforce, fp a, planning analyst, data researcher, graphic]

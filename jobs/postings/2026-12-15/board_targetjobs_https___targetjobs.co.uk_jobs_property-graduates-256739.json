@@ -1,0 +1,39 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/property-graduates-256739",
+  "title": "Property Graduates",
+  "company": "Clarion Housing Group",
+  "url": "https://targetjobs.co.uk/jobs/property-graduates-256739",
+  "description": "Clarion Housing Group, Property Graduate Programme London 2027:\n\nClarion Housing Group is seeking ambitious, passionate, and dedicated Graduates to join our Graduate Programme within our Property Department.\n\nThe Role - Make Social Housing Work!\n\nHere's What You Need to Know\n\n- Your work directly impacts 125,000 homes across England.\n\n- From emergency gas checks to 30-year investment strategies - you'll see it all.\n\n- Master compliance, safety, major works, and day-to-day repairs.\n\n- Real resident contact - fix problems that actually matter to people's daily lives.\n\nWhy This Isn't Your Average Grad Scheme\n\nYou'll be part of the action from the start - working on live compliance programmes, multi-million pound investment projects, and keeping residents safe in their homes.\n\nFour Deep-Dive Rotations, Total Immersion\n\nSpend 6 months in each team over two years:\n\n- Asset Strategy - Shape our 2050 vision for all 125,000 homes.\n\n- Asset Investment - Deliver major works programmes worth millions.\n\n- Property Services - Keep residents safe through compliance and maintenance.\n\n- Repairs - Run day-to-day repairs through our in-house team.\n\nProper Career Investment\n\n- CIH Certificate in Housing (Level 4).\n\n- Monthly sessions with 10 other graduates.\n\n- Strong performance opens doors to available roles in Property.\n\n- Mentorship from former graduates who've walked your path.\n\nWhat You'll Actually Be Doing\n\n- Coordinating multi-million pound investment programmes.\n\n- Managing compliance schedules across tower blocks.\n\n- Building relationships with residents, contractors, and partners.\n\n- Analysing repair patterns to improve service delivery.\n\n- Contributing to strategic asset management decisions.\n\nWhat We're Looking For\n\n- 2:2 degree minimum in property or construction-related fields (graduated within past 3 years).\n\n- Work experience (internships, part-time jobs, placements all count).\n\n- Genuinely passionate about social housing.\n\nYou'll Thrive Here If...\n\n- You actually care about social housing and fixing inequality.\n\n- You're comfortable talking to residents and solving real problems.\n\n- You can juggle multiple deadlines and stay organised.\n\n- You're good with Excel, Word, and PowerPoint.\n\n- You want to see the direct impact of your work.\n\nThe Package\n\nLondon:\n\n- £31,500 + bonus | London office | Season ticket loan\n\nEveryone Gets:\n\n- 25-33 days holiday (increases over time) & holiday trading scheme.\n\n- 10% pension matching & life assurance (4x salary).\n\n- Up to 5% annual bonus.\n\n- Wellbeing day in your birthday month.\n\n- Flexible benefits (1% of salary for gym, dental, health screening) & discounts with 700+ retailers.\n\n- Season ticket loans.\n\n- Professional qualifications paid for.\n\n- Work that actually matters.\n\nThe Timeline\n\n- Apply by: 22nd January 2027; early applications encouraged, as we may close early.\n\n- Interviews: 9th-13th February 2027.\n\n- Assessment Centre: 10th March 2027 (London, Camden head office).\n\nWe are the UK's largest housing provider because we are trying to solve a problem that matters. If you're looking to spend two years learning how major residential construction projects are delivered while working on developments that change people's lives, this is the opportunity for you.\n\nYou must be eligible to work in the UK to apply for this vacancy; Clarion is not able to offer visa sponsorship. You are required to reside in England or Wales for the duration of your employment.\n\nAct now – apply today! This vacancy may close early without notice.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-11-04T20:00:56.000Z",
+  "closes": "2027-01-22",
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-15T12:09:14+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 5.7,
+    "signals": [
+      "real_estate",
+      "lending"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Rules out sponsorship - a positive signal given British and US citizenship (S1)"
+    ],
+    "verdict": "shortlist",
+    "flag_reason": "",
+    "starts_now": false
+  },
+  "why": "Social housing: asset strategy, investment and repairs rotations."
+}

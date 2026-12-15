@@ -1,0 +1,39 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/graduate-surveyor-251713",
+  "title": "Graduate Surveyor",
+  "company": "Runnymede",
+  "url": "https://targetjobs.co.uk/jobs/graduate-surveyor-251713",
+  "description": "About The Role\n\nThis is an exciting opportunity to join Runnymede Borough Council as we continue our positive work modernising and optimising our corporate estate. As the Graduate Operational Investment Surveyor, you will:\n\n- Support the Senior Estates Surveyor and wider team in the day-to-day management of the Council’s operational and investment property portfolio\n\n- Maintain accurate asset records, ensuring the Concerto database, MSCI inputs and internal registers are up to date and audit-ready\n\n- Carry out regular property inspections, recording findings and supporting compliance across the estate\n\n- Work closely with procurement, facilities management, Assurance & Risk, and Building Operations to deliver a seamless and efficient Corporate Landlord service model\n\n- Assist with valuations, disposals and acquisitions, including preparing documentation, collating enquiries and liaising with solicitors\n\n- Aid performance monitoring across the estate, including arrears schedules, climate-related metrics and service charge budgets\n\n- Build strong relationships with tenants, contractors, internal teams and external partners to ensure a positive customer-focused service\n\n- Contribute to emergency planning and business continuity work, ensuring the estate remains resilient and fit for purpose\n\n- Play an active role in delivering the Council’s Asset Strategy, an exciting multi-year project shaping how the corporate estate evolves to meet future needs\n\n- Assist with lease renewals, rent reviews, new lettings, licences and general estate management tasks, developing your professional skills as you progress through APC\n\nBenefits\n\n- Hybrid working 3 days in the office, 2 days working from home\n\n- Flexible working and Flexi-leave\n\n- 29 Days annual leave, plus bank holidays\n\n- Excellent Pension Scheme\n\n- Free Parking\n\n- Training and development opportunities\n\n- Payment of one professional membership per annum\n\n- Cycle to work + further related discounts\n\n- Season ticket loan\n\n- Health insurance plan after 1 year’s service/ Dental after 3 years' service\n\n- Employee Assistance Programme (EAP)\n\n- Mileage allowance\n\nInterview Dates\n\n4th, 5th, 17th & 18th November\n\nAbout You\n\nWe’re looking for an enthusiastic and driven graduate who’s ready to build a career in property, estates, and asset management. You’ll bring a strong academic foundation, a willingness to learn, and the confidence to work both independently and as part of a busy professional team. The ideal candidate will have:\n\n- Strong verbal and written communication skills, along with solid numeracy\n\n- High motivation to learn, develop, and progress in all areas of professional practice\n\n- Ability to use your own initiative, while working effectively under appropriate supervision\n\n- A degree in surveying or a related discipline\n\n- Commitment to undertaking the APC, or a willingness to begin the pathway toward RICS membership\n\n- Awareness of RICS Professional Standards and Best Practice, including the Red Book\n\n- Basic understanding of property law, landlord and tenant practice, and the regulatory framework relevant to the role\n\n- Awareness of financial terminology and standard financial practices\n\n- A proactive, positive approach to working with colleagues, tenants, consultants, and stakeholders\n\nAbout Runnymede\n\nRunnymede is an ambitious, passionate, and progressive council with a forward-thinking attitude and award-winning departments. As a Borough Council, we are committed to our core values which we demonstrate through our ongoing policies and projects. We continually strive to improve our services and welcome innovative and proactive individuals who are open minded and have a positive approach in supporting our vision.\n\nFrom March 2027, Runnymede Borough Council will become part of the new West Surrey Unitary Council as part of the Local Government Reorganisation across Surrey. West Surrey will bring together the full range of local government services under one organisation, creating simpler, more efficient and more responsive services for our communities.\n\nAs one of the largest unitary authorities in the country, West Surrey will serve a diverse population across a region with a strong economy, vibrant communities, and significant opportunities for growth and innovation. The scale and variety of our work will provide a wide range of career pathways, professional development opportunities, and the chance to contribute to shaping an ambitious, modern, resident-focused council. It is an exciting time to join us as we build West Surrey together.\n\nRunnymede Borough Council is committed to safeguarding and promoting the welfare of children and adults with care support needs and expects all staff and volunteers to share this commitment. You may be requested to present your identification at the interview stage and there will be several checks conducted during the onboarding process inclusive of an enhanced DBS check for specified roles.\n\nAll applications are handled in compliance with our privacy policy\n\nUse of AI in your application\n\nWe understand that some applicants may use artificial intelligence (AI) tools to assist with preparing their applications.\n\nAll submitted information whether supported by AI or not must accurately reflect the applicant’s own skills, experience, and qualifications. Recruitment decisions will be based on how well applicants demonstrate these attributes during the interview and selection process.",
+  "city": "Addlestone",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-10-14T19:03:51.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-15T12:10:48+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 6.27,
+    "signals": [
+      "real_estate",
+      "lending",
+      "valuation_agency"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Starts now - your MSc runs to August 2027",
+    "starts_now": true
+  }
+}

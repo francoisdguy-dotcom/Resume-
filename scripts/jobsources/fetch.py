@@ -69,15 +69,19 @@ class Fetcher:
                 time.sleep(delay - elapsed)
         self._last_hit[host] = time.monotonic()
 
-    def get(self, url: str, headers: dict[str, str] | None = None) -> str:
-        """Fetch a URL as text. Raises FetchError on anything unrecoverable."""
+    def get(self, url: str, headers: dict[str, str] | None = None, body: bytes | None = None) -> str:
+        """Fetch a URL as text. Raises FetchError on anything unrecoverable.
+
+        With `body` the request is a POST - used only for search endpoints that
+        take their query as JSON (Workday). It is still a read.
+        """
         host = self._host(url)
         attempt = 0
         while True:
             if self.budget_seconds is not None and time.monotonic() - self._started > self.budget_seconds:
                 raise FetchError(url, None, "skipped: the run's time budget was used up")
             self._wait(host)
-            req = urllib.request.Request(url, method="GET")
+            req = urllib.request.Request(url, method="GET" if body is None else "POST", data=body)
             req.add_header("User-Agent", USER_AGENT)
             req.add_header("Accept-Encoding", "gzip")
             for key, value in (headers or {}).items():
@@ -105,6 +109,15 @@ class Fetcher:
                 raise FetchError(url, None, f"unreachable: {exc.reason}") from exc
             except TimeoutError as exc:
                 raise FetchError(url, None, "timed out") from exc
+
+    def post_json(self, url: str, payload: Any) -> Any:
+        """POST a JSON query and read the JSON answer."""
+        text = self.get(url, headers={"Content-Type": "application/json", "Accept": "application/json"},
+                        body=json.dumps(payload).encode("utf-8"))
+        try:
+            return json.loads(text)
+        except json.JSONDecodeError as exc:
+            raise FetchError(url, None, f"response was not JSON: {exc}") from exc
 
     def get_json(self, url: str, headers: dict[str, str] | None = None) -> Any:
         body = self.get(url, headers=headers)

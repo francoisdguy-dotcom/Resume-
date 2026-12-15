@@ -92,6 +92,20 @@ overruled.
 | ACA, ACCA, CIMA, CPA, qualified accountant | Not held. Baker Tilly was a brief internship (B1), not a qualification route. |
 | MRICS, FRICS, chartered surveyor, RICS-qualified | **RICS Student Member (ID 0987507) only.** Never upgraded to Member, Associate, or Chartered. |
 | Security clearance | Not held, and not obtainable on application. |
+| Open only to students who graduate in 2028 ("penultimate year", "expected graduation 2028", "rising senior") | He finishes the MSc in August 2027. Not applied when the posting also names final-year or Master's students, or 2027 graduates. |
+
+Two refinements added 15 December 2026, after the first run with TargetJobs:
+
+- **A route to chartership is not a demand for it.** "Chartered surveyor" and "MRICS" also
+  appear in graduate schemes that train people towards the APC, which is exactly what he
+  wants. The RICS gate is waived when the title is a graduate, trainee or intern role, or
+  the text describes working towards chartership, unless it also says chartered status
+  is required.
+- **A named start before the course ends holds a job back.** A full-time graduate job that
+  says "join us in January 2027" reads as a later intake but cannot be taken. Starts from
+  December 2026 to June 2027 are held back as "starts now", except internships and
+  part-time roles. Dates beside words such as "applications close" or "interviews" are
+  not starts.
 
 ---
 

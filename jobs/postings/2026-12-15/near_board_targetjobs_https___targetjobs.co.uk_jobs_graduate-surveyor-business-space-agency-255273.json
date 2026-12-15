@@ -1,0 +1,39 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/graduate-surveyor-business-space-agency-255273",
+  "title": "Graduate Surveyor, Business Space Agency",
+  "company": "Bidwells",
+  "url": "https://targetjobs.co.uk/jobs/graduate-surveyor-business-space-agency-255273",
+  "description": "Job Advert\n\nWe are looking for a motivated, ambitious and commercially minded Graduate Surveyor to join our growing Business Space Agency (BSA) team in January 2027.\n\nBased at our office in Oxford, you'll gain hands-on experience across a diverse portfolio while working alongside industry-leading experts and building the foundations of a successful surveying career. Our highly regarded BSA team acts for a broad range of investors, developers and occupiers on prestigious commercial schemes across Oxford and the surrounding areas. The team has been involved in some of the largest and most influential deals over the last few years and continues to be one of the leading consultancy teams in the region.\n\nWhat you’ll be doing\n\n- Supporting the marketing of available properties, including maintaining property databases, updating online listings and co-ordinating marketing materials.\n\n- Preparing marketing reports, property schedules and client documentation.\n\n- Handling applicant enquiries, managing follow-up communications and assisting with business development activities.\n\n- Accompanying qualified surveyors on property inspections, measurements and viewings.\n\n- Supporting negotiations with prospective occupiers and purchasers under the guidance of qualified surveyors.\n\n- Attending client meetings and providing general administrative and operational support to the wider surveying team.\n\nWhat you’ll achieve\n\nAs a Graduate Surveyor, you'll gain hands-on experience across a broad range of projects while working alongside experienced professionals. You'll develop your technical expertise, build client relationships, contribute to project delivery and work towards achieving RICS Chartered status.\n\nYou'll have the opportunity to grow alongside us, and we're committed to supporting your progress every step of the way. We'll provide extensive assistance and tailored support to help you work towards your RICS APC, where our strong first-time pass rate speaks for itself.\n\nYou'll also join our two-year graduate development program, designed to enhance your personal effectiveness, commercial and financial acumen and client delivery skills. This program will help you build a robust foundation for a successful career in the property sector, taking you beyond your current technical expertise.\n\nAbout You\n\n- A RICS-accredited degree in a relevant discipline, achieved at 2:1 classification or above.\n\n- Excellent written and verbal communication skills.\n\n- Ability to work effectively under pressure and manage competing deadlines.\n\n- Self-motivated, with the ability to work independently when required.\n\n- Proficient in Microsoft Office applications, including Word, Excel and PowerPoint.\n\n- Full UK driving licence and access to a vehicle.\n\nDesirable\n\n- Previous work experience within the property sector and/or a customer-facing environment.\n\n- An understanding of land and property matters, particularly concerning the RICS APC competencies.\n\n- Strong report-writing and analytical skills.\n\nWhy Bidwells?\n\nWe’re a different kind of business. Whilst we’re a major player in the property sector, Bidwells remains a privately-owned, independent Partnership, with an inclusive, entrepreneurial culture. We give our people autonomy and take the time to listen. As a certified B Corporation (B-Corp), we are dedicated to using our business as a force for good, driving innovation and creating long-term value for our clients, communities and the environment.\n\nAt Bidwells, we are driven by our mission to provide the UK’s most sustainable and innovative property advice. For over 185 years, we have been at the forefront of real estate and have expanded our influence from our Cambridge head office across the Golden Triangle and beyond.\n\nIn 2024, Bidwells became among the pioneering UK property consultancies to receive BCorp accreditation, reflecting our commitment to being a responsible, purpose-driven business.\n\nWhat’s in it for you\n\n- Competitive Salary: We recognise and reward talent with generous salary and group bonus scheme. As a Real Living Wage employer, we’re committed to fair pay that reflects the true cost of living.\n\n- Comprehensive Benefits: Includes up to 8% matched pension, 28 days holiday (+ bank holidays) as a minimum, along with your birthday off work, a wellness day, paid sabbaticals, private medical cover, medicash plan, lifestyle discounts and perks, and more.\n\n- Professional Development: Continuous learning, study support and promotion opportunities.\n\n- Innovative Culture: Be part of a forward-thinking team at the forefront of industry trends.\n\n- Family Friendly: We offer enhanced family leave policies to support individuals close to you.\n\n- Work-Life Balance: We value your well-being and offer agile working to support it.\n\n*Bidwells is committed to an inclusive culture where everyone can thrive and belong. We welcome applications from all suitably qualified candidates and flexible working requests are considered from day one.*\n\nRight to Work in the UK\n\nAny employment offer made is contingent on you obtaining and maintaining the right to work and reside legally in the UK. We welcome applications from candidates who have their own right to work within the UK, where you can maintain and demonstrate your right to work throughout the duration of your employment. Bidwells are unable to sponsor candidates for this role as the Home Office's eligibility criteria will not be satisfied.\n\nUse of AI\n\nHere at Bidwells, we don’t use AI to screen your application. A member of our Talent team will review it personally, because we believe recruitment is about people, not algorithms. As for your application, we know AI can be a great tool, but please don’t let it do all the talking. Use AI to help you prepare if you would like, but make sure your application is authentic and reflects you. We want to hear your voice, your experience and what makes you, you.",
+  "city": "Oxford",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-10-29T09:43:01.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-15T12:09:27+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 5.79,
+    "signals": [
+      "real_estate",
+      "valuation_agency"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Rules out sponsorship - a positive signal given British and US citizenship (S1)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Starts now - your MSc runs to August 2027",
+    "starts_now": true
+  }
+}

@@ -21,24 +21,28 @@ import argparse
 import hashlib
 import json
 import pathlib
+import re
 import sys
 from datetime import date, datetime, timezone
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 from jobsources import Fetcher, Posting  # noqa: E402
-from jobsources import htmlboard, reed, teamtailor, workable  # noqa: E402
+from jobsources import ats, htmlboard, reed, teamtailor, workable  # noqa: E402
 from screening import assess, decide  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 JOBS_DIR = ROOT / "jobs"
 CONFIG_PATH = JOBS_DIR / "config.yml"
 SEEN_PATH = JOBS_DIR / "seen.jsonl"
+# Job pages on the HTML boards that are not worth opening again: applications
+# closed, or the job is in a country he is not looking in. One address a line.
+SKIP_PATH = JOBS_DIR / "skip_urls.txt"
 DIGEST_DIR = JOBS_DIR / "digests"
 POSTINGS_DIR = JOBS_DIR / "postings"
 APPLICATIONS_DIR = ROOT / "applications"
 
-ALL_SOURCES = ("workable_search", "workable_accounts", "teamtailor", "reed", "boards")
+ALL_SOURCES = ("workable_search", "workable_accounts", "teamtailor", "reed", "boards", "employers")
 
 
 # --------------------------------------------------------------------------
@@ -97,6 +101,31 @@ def append_seen(postings: list[Posting], when: str) -> None:
             )
 
 
+def load_board_skip() -> set[str]:
+    """Board job pages already dealt with: reported on some day, or known unwanted."""
+    skip: set[str] = set()
+    if SKIP_PATH.exists():
+        skip.update(line.strip() for line in SKIP_PATH.read_text(encoding="utf-8").splitlines() if line.strip())
+    for key, record in load_seen().items():
+        if key.startswith("board:") and isinstance(record.get("url"), str):
+            skip.add(record["url"])
+    return skip
+
+
+def remember_unwanted(urls: set[str]) -> None:
+    """Add newly found closed or out-of-area job pages to the skip file."""
+    have: set[str] = set()
+    if SKIP_PATH.exists():
+        have.update(line.strip() for line in SKIP_PATH.read_text(encoding="utf-8").splitlines() if line.strip())
+    new = sorted(u for u in urls if u and u not in have and "\n" not in u and len(u) < 500)
+    if not new:
+        return
+    SKIP_PATH.parent.mkdir(parents=True, exist_ok=True)
+    with SKIP_PATH.open("a", encoding="utf-8") as handle:
+        for url in new:
+            handle.write(url + "\n")
+
+
 # --------------------------------------------------------------------------
 # Collection
 # --------------------------------------------------------------------------
@@ -117,6 +146,40 @@ def collect(config: dict, sources: set[str], verbose: bool) -> tuple[list[Postin
 
     geographies = config.get("geographies") or []
     queries = config.get("queries") or []
+
+    watchlist = config.get("watchlist") or {}
+
+    if "employers" in sources:
+        # Named employers on the four hiring systems with a public jobs API. One
+        # request returns a whole board. Asked before the broad searches so a
+        # throttled search cannot use up the time these need.
+        wanted = {(geo.get("country") or "").lower() for geo in geographies if geo.get("country")}
+        title_filter = re.compile(str(limits.get("employer_title_filter") or "."), re.I)
+        employer_names = config.get("employer_names") or {}
+        for system, adapter in ats.ADAPTERS.items():
+            for tenant in watchlist.get(system) or []:
+                note(f"{system} {tenant}...")
+                if system == "smartrecruiters":
+                    found, warns = adapter(fetcher, str(tenant), wanted, title_filter)
+                else:
+                    found, warns = adapter(fetcher, str(tenant), wanted)
+                # Some systems give only the board's short code as the employer.
+                for posting in found:
+                    if posting.company in employer_names:
+                        posting.company = str(employer_names[posting.company])
+                postings.extend(found)
+                warnings.extend(warns)
+        # Employers whose careers site runs on Workday. Each entry names the
+        # host, tenant and site; see sources.md.
+        for entry in watchlist.get("workday") or []:
+            if not isinstance(entry, dict) or not entry.get("enabled", True):
+                continue
+            note(f"workday {entry.get('tenant')}/{entry.get('site')}...")
+            found, warns = ats.workday(fetcher, entry, wanted, title_filter)
+            for posting in found:
+                posting.extra["geo_weight"] = float(entry.get("weight", 1.0))
+            postings.extend(found)
+            warnings.extend(warns)
 
     if "workable_search" in sources:
         note("workable search...")
@@ -150,8 +213,6 @@ def collect(config: dict, sources: set[str], verbose: bool) -> tuple[list[Postin
                     postings.extend(found)
                     warnings.extend(warns)
 
-    watchlist = config.get("watchlist") or {}
-
     if "workable_accounts" in sources:
         for tenant in watchlist.get("workable_accounts") or []:
             note(f"workable account {tenant}...")
@@ -167,15 +228,18 @@ def collect(config: dict, sources: set[str], verbose: bool) -> tuple[list[Postin
             warnings.extend(warns)
 
     if "boards" in sources:
+        skip = load_board_skip()
+        unwanted: set[str] = set()
         for cfg in config.get("boards") or []:
             if not cfg.get("enabled", True):
                 continue
             note(f"board {cfg.get('name')}...")
-            found, warns = htmlboard.board(fetcher, cfg)
+            found, warns = htmlboard.board(fetcher, cfg, skip=skip, unwanted=unwanted)
             for posting in found:
                 posting.extra["geo_weight"] = float(cfg.get("weight", 1.0))
             postings.extend(found)
             warnings.extend(warns)
+        remember_unwanted(unwanted)
 
     return postings, warnings
 

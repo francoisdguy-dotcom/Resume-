@@ -78,6 +78,57 @@ VERDICT_CASES = [
     ("Finance Analyst",
      "Real estate lending team. Qualified accountant (ACA or ACCA) essential.",
      1.0, "United Kingdom", "flagged"),
+    # A graduate scheme that trains towards chartership is not a job that
+    # demands it. The first live run with TargetJobs held these back wrongly.
+    ("Graduate Chartered Surveyor 2027",
+     "Two-year graduate programme starting September 2027 in commercial property valuation "
+     "and investment. We support you through your APC to become a chartered surveyor (MRICS).",
+     1.0, "United Kingdom", "shortlist"),
+    ("Graduate Surveyor, Valuation - September 2027",
+     "Join our real estate valuation team on the graduate scheme starting September 2027. "
+     "You will work towards MRICS with a structured training programme.",
+     1.0, "United Kingdom", "shortlist"),
+    # Summer internships closed to him: he finishes in 2027.
+    ("Asset Management Intern - London (July 2027 Start)",
+     "Six-week real estate asset management internship in our Value and Risk Advisory team. "
+     "To apply for this role you need to be in your penultimate year of University.",
+     1.0, "United Kingdom", "flagged"),
+    ("Private Markets Internship, Real Estate",
+     "Eight-week summer internship in real estate private markets from 28 June 2027. Minimum "
+     "requirements: expected graduation date of Summer 2028 (penultimate year student, or "
+     "final year student intending to study a Master's degree).",
+     1.0, "United Kingdom", "flagged"),
+    # Open to him: finalists and postgraduates are named.
+    ("Real Estate Summer Internship 2027",
+     "Ten-week real estate debt internship supporting underwriting of development finance "
+     "transactions. Open to penultimate or final year students and to Master's students "
+     "graduating in 2027.",
+     1.0, "United Kingdom", "shortlist"),
+    # A graduate job with a named start before the course ends.
+    ("Graduate Surveyor, Business Space Agency",
+     "We are looking for a Graduate Surveyor to join our commercial property agency and "
+     "valuation team in January 2027. Structured training towards your APC.",
+     1.0, "United Kingdom", "flagged"),
+    # Dates that are not the start: the closing date and the assessment day.
+    ("Graduate Surveyor 2027",
+     "Graduate programme in commercial property valuation and investment, with support through "
+     "your APC. Applications close: 4th January 2027. Interviews begin in February 2027. "
+     "Programme starts: 6th September 2027.",
+     1.0, "United Kingdom", "shortlist"),
+    # An internship that starts in January is one he can do alongside the course.
+    ("Off-Cycle Intern, Real Estate Debt",
+     "Six-month off-cycle internship starting January 2027, supporting underwriting of "
+     "development finance transactions.",
+     1.0, "United Kingdom", "shortlist"),
+    # Still held back: the role needs someone who is already chartered.
+    ("Property Surveyor",
+     "Commercial property valuation for our real estate lending team. You must be a "
+     "chartered surveyor; MRICS essential. We also mentor APC candidates.",
+     1.0, "United Kingdom", "flagged"),
+    ("Graduate Surveyor",
+     "Graduate programme starting September 2027, real estate valuation. MRICS is required "
+     "at the point of joining.",
+     1.0, "United Kingdom", "flagged"),
     # Seniority above analyst level.
     ("Vice President, Real Estate Credit",
      "Lead CRE debt underwriting. 8 years of experience required.",

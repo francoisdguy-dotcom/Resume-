@@ -98,6 +98,28 @@ def freshness(posted: str | None, today: date | None = None) -> str:
     return f"Posted {months} month{'s' if months > 1 else ''} ago"
 
 
+def closing_date(closes: Any) -> date | None:
+    """The day applications close, when the posting gave one that can be read."""
+    if not isinstance(closes, str) or len(closes) < 10:
+        return None
+    try:
+        return date.fromisoformat(closes[:10])
+    except ValueError:
+        return None
+
+
+def deadline_label(closes: Any, today: date | None = None) -> str:
+    """'Apply by 24 Dec' for a closing date today or later; '' otherwise."""
+    day = closing_date(closes)
+    today = today or date.today()
+    if day is None or day < today:
+        return ""
+    if day == today:
+        return "Closes today"
+    label = f"Apply by {day.day} {day.strftime('%b')}"
+    return label if day.year == today.year or (day - today).days < 300 else f"{label} {day.year}"
+
+
 def staleness_flag(posted: str | None, today: date | None = None) -> bool:
     """True when a posting is old enough that it may already be filled."""
     days = _posted_days(posted, today or date.today())
@@ -138,8 +160,10 @@ def short_reason(reason: str) -> str:
         (r"^Nothing in it names real estate.*", "Not real estate"),
         (r"^Requires RICS chartered status.*", "Needs a chartered surveyor"),
         (r"^Requires CFA.*", "Needs CFA"),
+        (r"^Requires Argus/CoStar.*", "Needs Argus or CoStar"),
         (r"^Requires a qualified accountant.*", "Needs a qualified accountant"),
         (r"^Open only to MBA candidates.*", "MBA students only"),
+        (r"^Only for students who graduate in 2028.*", "Only for 2028 graduates"),
         (r"^States ~(\d+)\+ years' experience.*", r"Wants \1+ years' experience"),
         (r"^Title implies seniority.*", "Too senior"),
         (r"^Title names no role in his field.*", "Title is not in your field"),
@@ -245,6 +269,9 @@ def build_data(day: str, entries: dict[str, Any] | None = None, today: date | No
             continue
         seen.add(jid)
         entry = entries.get(jid)
+        closed_on = closing_date(rec.get("closes"))
+        if closed_on is not None and closed_on < today and (entry is None or entry.status == "shortlisted"):
+            continue                      # applications have closed and he had not started on it
         held = a.get("verdict", "shortlist") != "shortlist"
         try:
             score = round(float(a.get("score", 0)), 1)
@@ -261,7 +288,7 @@ def build_data(day: str, entries: dict[str, Any] | None = None, today: date | No
             "tier": "held" if held else "main",
             "held_reason": short_reason(a.get("flag_reason", "")) if held else "",
             "score": score,
-            "fresh": freshness(rec.get("posted"), today),
+            "fresh": deadline_label(rec.get("closes"), today) or freshness(rec.get("posted"), today),
             "stale": staleness_flag(rec.get("posted"), today),
             "status": entry.status if entry else "shortlisted",
             "events": list(entry.events) if entry else [],

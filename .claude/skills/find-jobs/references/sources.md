@@ -68,6 +68,20 @@ JSON Feed 1.1, published for machine consumption. The cleanest employer-board ro
 no HTML parsing. Confirmed on `savillsgraduates` (currently zero items; graduate schemes
 are seasonal, so an empty feed is normal rather than broken).
 
+### Employer boards on hiring systems — watchlist (added 15 Dec 2026)
+
+Four hiring systems publish each employer's open jobs through a public, documented
+JSON API meant for exactly this: Greenhouse (`boards-api.greenhouse.io`), Lever
+(`api.lever.co`), Ashby (`api.ashbyhq.com`) and SmartRecruiters
+(`api.smartrecruiters.com`). He approved the four hosts on 15 Dec 2026. One request
+returns a whole board; SmartRecruiters needs one more per posting for the full text, so
+only titles matching `limits.employer_title_filter` are opened.
+
+The employers in `watchlist` were found by asking each service which of ~390 property
+and finance names it knows. Most big property firms are **not** on these four systems;
+the ones kept have UK or US property or lending roles. Code: `scripts/jobsources/ats.py`.
+Tests: `python3 scripts/test_ats.py`.
+
 ### Reed.co.uk API — dormant until a key is supplied
 
 ```
@@ -99,7 +113,8 @@ strategies. Adding one is normally a config entry under `boards:` in `jobs/confi
 | StudentJob | `www.studentjob.co.uk` | `sitemap` | Working, low quality | 5,069 openings, but heavily survey spam. The `title_exclude` filter carries real weight here. |
 | Legal & General | `careers.legalandgeneral.com` | `links` | Partial | Root page exposes only ~9 `/job/` links; the real search is paginated. Yields some postings, not comprehensive coverage. |
 | Citi | `jobs.citi.com` | `links` | Partial | `/job/<city>/<title>/<id>` pattern. Heavily international, so the exclude filter matters. |
-| TargetJobs | `targetjobs.co.uk` | `links` | Partial | `robots.txt` allows everything. Graduate schemes and internships under `/graduate-jobs/` and `/internships/`. Its advertised `sitemap.xml` returns 404, so discovery is link-based. |
+| TargetJobs | `targetjobs.co.uk` | `sitemap` | Working (15 Dec 2026) | `robots.txt` is `Allow: /`. The sitemap it advertises 404s, but `/sitemap-index.xml` works and lists ~12,800 job pages. Each job page carries `JobPosting` JSON-LD. The sitemap keeps closed jobs: a closed page reads "Expired / Applications closed: dd/mm/yyyy" and an open one "Apply by: dd/mm/yyyy", so closed pages are dropped and remembered in `jobs/skip_urls.txt`. Carries the 2027 graduate schemes of JLL, Savills, Knight Frank, Cushman & Wakefield, Montagu Evans and others. **Terms not read:** they are hosted on `groupgti.com`, which is not on the allowlist. Until 15 Dec the board was pointed at the homepage and matched section pages, not jobs, which is why it found nothing. |
+| Cushman & Wakefield | `careers.cushmanwakefield.com` | `sitemap` | Working (15 Dec 2026) | `robots.txt` is `Allow: /` and names the sitemap (~2,100 job pages, worldwide). Job pages carry `JobPosting` JSON-LD with the country, written with the plus sign as an entity (`application/ld&#x2B;json`). Jobs outside the UK and US are dropped and remembered. |
 
 ### Selby Jennings — rate-limited to uselessness
 
@@ -144,12 +159,28 @@ Out on both counts.
 `www.linkedin.com` is reachable. Scraping it breaches its terms of service. Not used,
 whatever is technically possible.
 
-### Greenhouse — mostly unreachable
+### The Inroad — terms forbid it
 
-`boards-api.greenhouse.io`, the public JSON API host, is **not** on the allowlist.
-`boards.greenhouse.io` is, but `301`-redirects to `job-boards.greenhouse.io`, which is
-also not allowlisted. Only `job-boards.eu.greenhouse.io` is reachable, so EU-tenant
-boards work if the tenant token is known. No current target employer was found on one.
+`www.the-inroad.com` lists several hundred UK and US property roles and its
+`robots.txt` allows the listing path. Its Terms say: "You agree not to: Attempt to
+scrape, reverse-engineer, or extract data from the platform." That is a refusal, so it
+is not used. He can browse it himself and paste a link.
+
+### Workday (JLL, LaSalle) — refused on 15 Dec 2026
+
+`jll.wd1.myworkdayjobs.com` answered one search, then returned `429 Too Many Requests`
+to every request, including a single one made much later. The adapter is written and
+tested (`ats.workday`) and the two entries sit in `watchlist.workday` with
+`enabled: false`. JLL's graduate roles reach the list through TargetJobs. Knight Frank,
+Cushman & Wakefield and Lloyds are on Workday hosts that are not on the allowlist.
+
+### Other employer sites tried on 15 Dec 2026
+
+- `careers.cbre.com` — `202` bot challenge on every page.
+- `www.colliers.com`, `www.lendinvest.com/careers`, `www.jobs.service.gov.uk` — `403`.
+- `www.totaljobs.com` — timed out.
+- `jefferies.tal.net` — `robots.txt` disallows this kind of agent.
+- `knightfrankearlycareers.com` — reachable, but its jobs list and feed were empty.
 
 ### Unreachable hosts
 

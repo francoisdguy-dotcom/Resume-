@@ -356,6 +356,53 @@ BLOCKERS: list[tuple[str, str, list[str]]] = [
     ),
 ]
 
+# "Chartered surveyor" and "MRICS" appear in two opposite kinds of posting: a job
+# that needs someone already chartered, and a graduate scheme that trains people
+# towards it. The second kind is exactly what he is looking for.
+TRAINEE_TITLE = re.compile(r"\b(graduate|trainee|intern|internship|placement|assistant surveyor)\b", re.I)
+CHARTERSHIP_PATHWAY = [
+    r"\bAPC\b", r"assessment of professional competence",
+    r"(towards?|achiev\w+|gain\w*|attain\w*|obtain\w*|complet\w+|support\w* (you )?(through|to))[^.]{0,60}"
+    r"(MRICS|chartership|chartered status|RICS (accreditation|qualification|membership))",
+    r"(become|becoming|qualify(ing)? as|train(ing)? (to be|as|to become))[^.]{0,30}chartered",
+]
+CHARTERED_ALREADY = [
+    r"(MRICS|FRICS|RICS[- ]qualified|chartered)[^.]{0,40}\b(required|essential|is a must|mandatory)\b",
+    r"\b(must|should|will) (be|hold|have)[^.]{0,30}(MRICS|FRICS|RICS[- ]qualified|chartered surveyor)",
+    r"\b(qualified|experienced) chartered surveyor\b",
+]
+
+
+# Summer internships are often open only to students with a year still to go.
+# He finishes in 2027, so those are closed to him however well they fit.
+GRADUATES_2028 = [
+    r"\bgraduat\w+[^.;]{0,50}\b2028\b", r"\bclass of 2028\b",
+    r"\b2028 graduat\w+", r"\brising (junior|senior)s?\b",
+]
+PENULTIMATE = re.compile(r"\bpenultimate[- ]year\b|\bpenultimate year of\b|\bin (your|their) penultimate\b", re.I)
+# "Penultimate or final year", or a line naming postgraduates, lets him in.
+FINALISTS_TOO = [
+    r"penultimate\W+(year\W+)?(or|and|/)\W*(final|last)", r"(final|last)\W+(year\W+)?(or|and|/)\W*penultimate",
+    r"\b(master'?s|msc|postgraduate)s? (student|candidate|degree student)s?\b",
+    r"\bgraduat\w+[^.;]{0,40}\b2027\b",
+]
+
+
+def wrong_student_year(text: str) -> bool:
+    """True when a posting is open only to students who finish after he does."""
+    if _matches(GRADUATES_2028, text):
+        return not re.search(r"\bgraduat\w+[^.;]{0,40}\b2027\b", text, re.I)
+    return bool(PENULTIMATE.search(text)) and not _matches(FINALISTS_TOO, text)
+
+
+def trains_towards_chartership(title: str, text: str) -> bool:
+    """True when a posting that names chartered status is a route to it, not a
+    demand for it."""
+    if _matches(CHARTERED_ALREADY, text):
+        return False
+    return bool(TRAINEE_TITLE.search(title or "")) or _matches(CHARTERSHIP_PATHWAY, text)
+
+
 # S1: British and US citizen, unrestricted right to work in both. A posting that
 # rules out sponsorship is therefore a POSITIVE signal - it thins the field of
 # competing candidates without excluding him.
@@ -490,6 +537,30 @@ LATER_START_TERMS = [
     r"\b(september|autumn|summer) (2027 )?(intake|start)\b",
     r"\bpart[- ]time\b",
 ]
+# A named start before the course ends. The MSc runs to 31 August 2027, so a
+# full-time graduate job that starts in January 2027 cannot be taken, even though
+# "graduate" and "2027" both read as a later intake. July and August are left
+# out: the taught part is over by then.
+_EARLY_MONTH = r"(december 2026|(?:january|february|march|april|may|june) 2027)"
+_EARLY_START_RE = re.compile(
+    r"\b(join\w*|start\w*|commenc\w+|begin\w*)\b([^.;\n]{0,60}?)\b" + _EARLY_MONTH, re.I)
+_EARLY_INTAKE_RE = re.compile(r"\b" + _EARLY_MONTH + r" (start|intake)\b", re.I)
+# Dates near a start word that are about something else: "start your
+# application ... closes 4 January 2027", "interviews begin in February 2027".
+_NOT_A_START = re.compile(r"appl|clos|deadline|interview|assessment|open|review|offer", re.I)
+
+
+def early_start(blob: str) -> bool:
+    """True when the posting names a start between December 2026 and June 2027."""
+    if _EARLY_INTAKE_RE.search(blob):
+        return True
+    for m in _EARLY_START_RE.finditer(blob):
+        around = blob[max(0, m.start() - 30):m.end()]      # "Interviews begin in February 2027"
+        if not _NOT_A_START.search(around):
+            return True
+    return False
+
+
 # Words that say they want someone at the desk now, whatever else is written.
 START_NOW_TERMS = [
     r"\bimmediate(ly)? (start|available|availability)\b", r"\bstart(ing)? immediately\b",
@@ -512,6 +583,9 @@ def starts_immediately(title: str, text: str) -> bool:
     """
     blob = f"{title}\n{text}"
     if _matches(START_NOW_TERMS, blob) and not _matches(INTERNSHIP_TERMS, title):
+        return True
+    if early_start(blob) and not _matches(INTERNSHIP_TERMS, title) \
+            and not re.search(r"\bpart[- ]time\b", blob, re.I):
         return True
     if _matches(INTERNSHIP_TERMS, blob):
         return False
@@ -686,9 +760,17 @@ def assess(
         result.notes.append(f"Mentions ~{years} years' experience - borderline, worth reading")
 
     # --- hard gates -------------------------------------------------------
-    for _kind, message, patterns in BLOCKERS:
-        if _matches(patterns, text):
-            result.blockers.append(message)
+    if wrong_student_year(text):
+        result.blockers.append("Only for students who graduate in 2028 - he finishes in 2027")
+    for kind, message, patterns in BLOCKERS:
+        if not _matches(patterns, text):
+            continue
+        if kind == "rics_chartered" and trains_towards_chartership(title, text):
+            # A graduate scheme that trains people to become chartered cannot
+            # also require it. Student Member is the right starting point.
+            result.notes.append("Trains towards RICS chartership (APC) - Student Member is the starting point")
+            continue
+        result.blockers.append(message)
 
     # --- right-to-work bonus (S1) ----------------------------------------
     bonus = 0.0

@@ -90,6 +90,15 @@ Every run ends the same way: see "Finishing a run".
    repeat visit, so it usually sees less). A day with nothing new is normal: jobs he has not
    acted on stay on the page for 21 days (held-back ones for 7). `python3 scripts/test_finder.py`
    checks both, offline.
+
+   The search reads, in this order: named employers' own boards (`watchlist` in
+   `jobs/config.yml`), the Workable search, then the job sites under `boards` (TargetJobs and
+   Cushman & Wakefield carry most of the graduate schemes). A job site opens at most a set number
+   of pages a day, newest first, and never opens the same page twice: pages already reported are
+   in `jobs/seen.jsonl`, and closed or out-of-area pages in `jobs/skip_urls.txt`. Commit both.
+   A job with a closing date shows "Apply by 24 Dec" on its card and leaves the page the day
+   after it closes, unless he has started on it. `python3 scripts/test_boards.py` and
+   `python3 scripts/test_ats.py` check all of this offline.
 3. Judgement pass, following the `find-jobs` skill. For each shortlisted record under
    `jobs/postings/<today>/`, read it against `profile/master.md`. Where your honest view is that it
    is not worth one of his applications, say why in the digest. Optionally add a short plain

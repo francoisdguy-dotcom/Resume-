@@ -30,11 +30,15 @@ import urllib.parse
 from datetime import datetime, timezone
 
 from .fetch import Fetcher, FetchError
+from .ats import CODES, place
 from .posting import Posting, html_to_text
 
 _LDJSON_RE = re.compile(
-    r"<script[^>]*application/ld\+json[^>]*>(.*?)</script>", re.S | re.I
+    # Some sites write the plus sign as an HTML entity.
+    r"<script[^>]*application/ld(?:\+|&#x2B;|&#43;)json[^>]*>(.*?)</script>", re.S | re.I
 )
+_TRAILING_ID_RE = re.compile(r"(\d{3,})/?$")
+_DMY_RE = re.compile(r"\b(\d{1,2})[/.](\d{1,2})[/.](\d{4})\b")
 _LOC_RE = re.compile(r"<loc>\s*([^<\s]+)\s*</loc>", re.I)
 _HREF_RE = re.compile(r'href=["\']([^"\']+)["\']', re.I)
 _TITLE_RE = re.compile(r"<title[^>]*>(.*?)</title>", re.S | re.I)
@@ -190,11 +194,53 @@ def _posting_from_jobposting(obj: dict, url: str, fallback_company: str) -> Post
     )
 
 
-def board(fetcher: Fetcher, cfg: dict) -> tuple[list[Posting], list[str]]:
+def _iso_from_dmy(text: str) -> str | None:
+    """'24/12/2026' -> '2026-12-24'. None when it is not a real date."""
+    m = _DMY_RE.search(text or "")
+    if not m:
+        return None
+    day, month, year = int(m.group(1)), int(m.group(2)), int(m.group(3))
+    try:
+        return datetime(year, month, day).date().isoformat()
+    except ValueError:
+        return None
+
+
+def _search(pattern: str | None, text: str) -> str | None:
+    """First group (or whole match) of a configured pattern; None on no match
+    or a pattern that does not compile."""
+    if not pattern:
+        return None
+    try:
+        m = re.search(pattern, text, re.I | re.S)
+    except re.error:
+        return None
+    if not m:
+        return None
+    return (m.group(1) if m.groups() else m.group(0)) or None
+
+
+def board(fetcher: Fetcher, cfg: dict, skip: set[str] | None = None,
+          unwanted: set[str] | None = None) -> tuple[list[Posting], list[str]]:
     """Fetch one configured HTML board.
 
     cfg keys: name, strategy, listing_url | sitemap_url, url_pattern,
-    title_include, title_exclude, max_detail_fetches, country, city.
+    title_include, title_exclude, max_detail_fetches, country, city, and the
+    optional ones below.
+
+    order: newest        open the highest-numbered job pages first
+    closed_pattern       page text matching this means applications have closed
+    closes_pattern       captures the closing date (d/m/yyyy)
+    starts_pattern       captures the start date line, kept with the description
+    countries            keep only postings in these countries
+    body_pattern, company_pattern, prefer_page_title
+                         for a page with no structured data: where the job's
+                         own text and the employer's name are, and whether the
+                         page's title is the job title
+
+    skip      job pages not to open at all (already reported, or known unwanted)
+    unwanted  filled in with pages found closed or in the wrong country, so the
+              caller can remember them and not open them again
     """
     name = cfg.get("name", "board")
     strategy = cfg.get("strategy", "links")
@@ -212,6 +258,14 @@ def board(fetcher: Fetcher, cfg: dict) -> tuple[list[Posting], list[str]]:
     include = [t.lower() for t in cfg.get("title_include") or []]
     exclude = [t.lower() for t in cfg.get("title_exclude") or []]
     matched = [(t, u) for t, u in candidates if _title_matches(t, include, exclude)]
+    if skip:
+        matched = [(t, u) for t, u in matched if u not in skip]
+    if cfg.get("order") == "newest":
+        def _num(pair: tuple[str, str]) -> int:
+            m = _TRAILING_ID_RE.search(pair[1])
+            return int(m.group(1)) if m else 0
+        matched.sort(key=_num, reverse=True)
+    wanted_countries = {str(c).lower() for c in cfg.get("countries") or []}
 
     warnings: list[str] = []
     if not candidates:
@@ -238,6 +292,14 @@ def board(fetcher: Fetcher, cfg: dict) -> tuple[list[Posting], list[str]]:
             warnings.append(f"{name}[{url}]: {exc.detail}")
             continue
 
+        page_text = None
+        if cfg.get("closed_pattern") or cfg.get("closes_pattern") or cfg.get("starts_pattern"):
+            page_text = html_to_text(markup)
+        if page_text is not None and _search(cfg.get("closed_pattern"), page_text):
+            if unwanted is not None:
+                unwanted.add(url)          # applications have closed
+            continue
+
         posting = None
         for obj in _ldjson_objects(markup):
             if "JobPosting" in _type_of(obj):
@@ -248,13 +310,20 @@ def board(fetcher: Fetcher, cfg: dict) -> tuple[list[Posting], list[str]]:
             # No structured data. Fall back to page text, which is lossy but
             # still gives the screener the requirements to read.
             page_title = _TITLE_RE.search(markup)
+            own_title = html_to_text(page_title.group(1)).strip() if page_title else ""
+            text = page_text if page_text is not None else html_to_text(markup)
+            # Where the board says how, take the job's own words and the
+            # employer's name out of the page, leaving the menus behind: menu
+            # words ("Property", "Finance") otherwise read as part of the job.
+            body = _search(cfg.get("body_pattern"), text) or text
+            employer = (_search(cfg.get("company_pattern"), text) or "").strip()
             posting = Posting(
                 source="htmlboard",
                 source_id=url,
-                title=title or (html_to_text(page_title.group(1)) if page_title else url),
-                company=cfg.get("company", name),
+                title=(own_title if cfg.get("prefer_page_title") and own_title else "") or title or own_title or url,
+                company=employer[:120] or cfg.get("company", name),
                 url=url,
-                description=html_to_text(markup)[: int(cfg.get("max_chars", 12000))],
+                description=body.strip()[: int(cfg.get("max_chars", 12000))],
                 city=cfg.get("city"),
                 country=cfg.get("country"),
                 fetched_at=_now(),
@@ -262,8 +331,27 @@ def board(fetcher: Fetcher, cfg: dict) -> tuple[list[Posting], list[str]]:
 
         posting.extra["board"] = name
         posting.source = f"board:{name}"
+        # The address a page gives can be a short code or a nickname ("UK").
+        if posting.country:
+            given = str(posting.country).strip()
+            _, named = place(given)
+            posting.country = CODES.get(given.lower()) or named or given
         if not posting.country:
             posting.country = cfg.get("country")
+        if wanted_countries and posting.country and str(posting.country).lower() not in wanted_countries:
+            if unwanted is not None:
+                unwanted.add(url)          # somewhere he is not looking
+            continue
+        names = cfg.get("company_names") or {}
+        if isinstance(names, dict) and posting.company in names:
+            posting.company = str(names[posting.company])
+        if page_text is not None:
+            closes = _iso_from_dmy(_search(cfg.get("closes_pattern"), page_text) or "")
+            if closes:
+                posting.closes = closes
+            starts = _search(cfg.get("starts_pattern"), page_text)
+            if starts:
+                posting.description = f"Start date: {starts.strip()[:40]}.\n\n{posting.description or ''}"
         postings.append(posting)
 
     if len(matched) > limit:

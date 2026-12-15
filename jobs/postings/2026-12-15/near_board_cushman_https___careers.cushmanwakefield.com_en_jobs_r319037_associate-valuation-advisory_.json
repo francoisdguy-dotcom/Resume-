@@ -1,0 +1,41 @@
+{
+  "source": "board:cushman",
+  "source_id": "https://careers.cushmanwakefield.com/en/jobs/r319037/associate-valuation-advisory/",
+  "title": "Associate - Valuation Advisory",
+  "company": "Cushman & Wakefield",
+  "url": "https://careers.cushmanwakefield.com/en/jobs/r319037/associate-valuation-advisory/",
+  "description": "Job Title\nAssociate - Valuation Advisory\nJob Description Summary\ntbc\nJob Description\nThe Opportunity\nAn opportunity has arisen to join the Valuation Advisory team at Cushman & Wakefield, based in Leeds.\n\nWe are seeking a motivated and commercially minded Associate to join our growing valuation team. This role is suited to an MRICS-qualified surveyor with strong commercial valuation experience who is looking to take the next step in their career within a leading global real estate advisory business.\nThe successful candidate will play an important role in delivering high-quality valuation advice to a broad client base including lenders, investors, developers and property companies. You will have the opportunity to take ownership of valuation instructions, develop client relationships and work closely with experienced valuation professionals and colleagues across the wider business.\nThis is an excellent opportunity for an experienced Surveyor or Senior Surveyor looking to progress into an Associate position, or an existing Associate seeking a new challenge within a growing regional team.\n\nKey Responsibilities\nUndertake and manage valuations for a variety of purposes, including:\n- Secured lending\n- Financial reporting\n- Acquisitions and disposals\n- Portfolio analysis\n- Strategic advisory assignments\n\nCore Duties\n- Take responsibility for delivering valuation instructions from initial engagement through to completion, with appropriate senior oversight.\n- Carry out property inspections and prepare high-quality valuation reports in accordance with RICS Red Book standards.\n- Provide valuation and advisory services across a broad range of commercial property assets.\n- Develop and maintain strong client relationships through professional communication and excellent service delivery.\n- Act as a key point of contact for clients on day-to-day valuation matters.\n- Work closely with colleagues across agency, capital markets, lease advisory and valuation teams nationally to provide coordinated client advice.\n- Develop strong market knowledge and provide insight into market trends, transactions and valuation movements.\n- Support senior colleagues and Partners with business development, client pitches and the identification of new opportunities.\n- Contribute to the development of junior team members and share technical and market knowledge across the team.\n- Ensure all work is delivered to a high professional and quality standard, in line with internal risk and compliance procedures.\n\nSkills & Experience\n- MRICS qualified , ideally with RICS Registered Valuer status.\n- Relevant experience within commercial property valuation, ideally at Surveyor/Senior Surveyor or Associate level.\n- Strong experience preparing valuation reports for secured lending, financial reporting and advisory purposes.\n- Good understanding of commercial property investment markets and valuation methodologies.\n- Strong analytical, numerical, organisational and report-writing skills.\n- Commercial awareness with confidence in client-facing situations.\n- Proven ability to manage valuation instructions and workloads effectively, working both independently and collaboratively.\n- Strong communication and relationship-building skills, with the ability to develop trusted relationships with clients and colleagues.\n- A proactive approach to business development and contributing to the continued growth of the team.\n- Full UK driving licence required.\n\nCushman & Wakefield is an equal opportunity / affirmative action employer. All qualified candidates will receive consideration for employment without regard to ethnicity, gender, gender identity or expression, sexual orientation, age, disability, religion, marital status, or any other legally protected characteristic. Cushman & Wakefield is committed to equity in employment, and our goal is to have a diverse, inclusive and barrier-free workplace. If you are a person with a disability and need any other accessible accommodations during the hiring process, you are invited to bring this to the Talent Acquisition Advisor’s attention once they have made contact.\n\nINCO: “Cushman & Wakefield”",
+  "city": "Leeds",
+  "region": "West Yorkshire",
+  "country": "United Kingdom",
+  "posted": "2026-11-16",
+  "closes": null,
+  "employment_type": "FULL_TIME",
+  "workplace": null,
+  "fetched_at": "2026-12-15T12:05:59+00:00",
+  "query": null,
+  "extra": {
+    "board": "cushman",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 6.65,
+    "signals": [
+      "real_estate",
+      "lending",
+      "valuation_agency"
+    ],
+    "evidence": [],
+    "blockers": [
+      "Requires RICS chartered status - he holds Student Member (ID 0987507) only"
+    ],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Requires RICS chartered status - he holds Student Member (ID 0987507) only",
+    "starts_now": true
+  }
+}

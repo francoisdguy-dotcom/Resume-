@@ -24,16 +24,15 @@
       "investment_transactions"
     ],
     "evidence": [],
-    "blockers": [
-      "Requires RICS chartered status - he holds Student Member (ID 0987507) only"
-    ],
+    "blockers": [],
     "target": "graduate-2027",
     "cv_track": "lending",
     "notes": [
+      "Trains towards RICS chartership (APC) - Student Member is the starting point",
       "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
     ],
     "verdict": "flagged",
-    "flag_reason": "Requires RICS chartered status - he holds Student Member (ID 0987507) only",
+    "flag_reason": "Starts now - your MSc runs to August 2027",
     "starts_now": true
   }
 }

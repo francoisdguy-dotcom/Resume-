@@ -1,0 +1,39 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/graduate-rural-surveyor-256633",
+  "title": "Graduate Rural Surveyor",
+  "company": "Bidwells",
+  "url": "https://targetjobs.co.uk/jobs/graduate-rural-surveyor-256633",
+  "description": "Graduate Rural Surveyor Not verified\nGraduate job\n\nDo you have what it takes to join our Rural Surveying team?\n\nWe're looking for a motivated, ambitious and commercially minded Graduate Rural Surveyor to join our growing Rural Surveying team around December 2026. Based at our office in Inverness, you'll gain hands-on experience across a diverse portfolio while working alongside industry-leading experts and building the foundations of a successful surveying career.\n\nYou will be joining our Rural Estate Management and Professional team, a well-established team that brings a fresh, modern approach to land agency, combining deep-rooted sector knowledge with innovative thinking to support the evolving rural economy.\n\nWe advise on over 1 million acres of farms and estates across the UK, working with a wide range of clients including private individuals, estates, trusts, charities and corporate organisations. Our services span agency, estate management, business strategy, valuations, planning and development, and renewable energy consultancy.\n\nWhat you’ll be doing\n\n- Supporting senior surveyors across a range of professional work, including valuations, diversification projects, business planning, grant sourcing and landlord & tenant matters\n\n- Assisting with day-to-day estate management, including inspections, tenancy agreements and general estate issues\n\n- Supporting property management activities such as tenant liaison, rent reviews, schedules of condition and contractor coordination\n\n- Preparing maps, plans and supporting documentation where required\n\n- Maintaining accurate records and assisting with reporting and data analysis\n\n- Supporting rent administration tasks, including rent reviews, tenant accounts and arrears management\n\n- Assisting with client reporting and ensuring adherence to relevant policies and procedures\n\n- Contributing to wider team activities, including supporting existing clients and developing business generation skills\n\nWhat you’ll achieve\n\nAs a Graduate Rural Surveyor, you'll gain hands-on experience across a broad range of projects while working alongside experienced professionals. You'll have the opportunity to grow alongside us, and we're committed to supporting your progress every step of the way.\n\nYou'll also join our two-year graduate development program, designed to enhance your personal effectiveness, commercial and financial acumen, and client delivery skills. This program will help you build a robust foundation for a successful career in the property sector, taking you beyond your current technical expertise.\n\nAbout You\n\n- A Cognate RICS accredited degree, 2:1 or above (or equivalent)\n\n- A-Levels and GCSEs (including English and Maths) at grade C/5 or above (or equivalent)\n\n- It would be beneficial to have demonstrable work experience within the property sector\n\n- A solid understanding of land and property\n\n- Strong IT capability, including confident use of Microsoft Word, Excel, Outlook and online research tools\n\n- Excellent written communication skills, including clear report writing, professional business English and high attention to detail\n\n- Strong interpersonal skills, with the ability to communicate effectively and build relationships at all levels.\n\n- A full UK driving licence\n\nWhy Bidwells?\n\nWe’re a different kind of business. Whilst we’re a major player in the property sector, Bidwells remains a privately-owned, independent Partnership, with an inclusive, entrepreneurial culture. We give our people autonomy and take the time to listen. As a certified B Corporation (B-Corp), we are dedicated to using our business as a force for good, driving innovation and creating long-term value for our clients, communities and the environment.\n\nAt Bidwells, we are driven by our mission to provide the UK’s most sustainable and innovative property advice. For over 185 years, we have been at the forefront of real estate and have expanded our influence from our Cambridge head office across the Golden Triangle and beyond.\n\nIn 2024, Bidwells became among the pioneering UK property consultancies to receive BCorp accreditation, reflecting our commitment to being a responsible, purpose-driven business.\n\nWhat’s in it for you\n\n- Competitive Salary: We recognise and reward talent with generous salary and group bonus scheme. As a Real Living Wage employer, we’re committed to fair pay that reflects the true cost of living.\n\n- Comprehensive Benefits: including up to 8% matched pension, 28 days holiday (+ bank holidays) as a minimum, along with your birthday off work, a wellness day, paid sabbaticals, private medical cover, medicash plan, lifestyle discounts and perks, and more.\n\n- Professional Development: Continuous learning, study support and promotion opportunities.\n\n- Innovative Culture: Be part of a forward-thinking team at the forefront of industry trends.\n\n- Family Friendly: We offer enhanced family leave policies to support individuals close to you.\n\n- Work-Life Balance: We value your well-being and offer agile working to support it.\n\nBidwells is committed to an inclusive culture where everyone can thrive and belong. We welcome applications from all suitably qualified candidates and flexible working requests are considered from day one.\n\nRight to Work in the UK\n\nAny employment offer made is contingent on you obtaining and maintaining the right to work and reside legally in the UK. We welcome applications from candidates who have their own right to work within the UK, where you can maintain and demonstrate your right to work throughout the duration of your employment.\n\nBidwells are unable to sponsor candidates for this role as the Home Office's eligibility criteria will not be satisfied.\n\nUse of AI\n\nHere at Bidwells, we don’t use AI to screen your application. A member of our Talent team will review it personally, because we believe recruitment is about people, not algorithms.\n\nAs for your application, we know AI can be a great tool, but please don’t let it do all the talking. Use AI to help you prepare if you would like, but make sure your application is authentic and reflects you. We want to hear your voice, your experience and what makes you, you.\n\nApply Add to 'My Jobs'\n\nSectors\nProperty, construction & QS Surveying\n\n- - Share - Report job",
+  "city": null,
+  "region": null,
+  "country": "United Kingdom",
+  "posted": null,
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-15T12:09:20+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 5.79,
+    "signals": [
+      "real_estate",
+      "valuation_agency"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Rules out sponsorship - a positive signal given British and US citizenship (S1)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Starts now - your MSc runs to August 2027",
+    "starts_now": true
+  }
+}

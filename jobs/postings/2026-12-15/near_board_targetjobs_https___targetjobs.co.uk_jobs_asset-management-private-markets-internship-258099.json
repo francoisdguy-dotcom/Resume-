@@ -1,0 +1,40 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/asset-management-private-markets-internship-258099",
+  "title": "Asset Management: Private Markets Internship",
+  "company": "M&G",
+  "url": "https://targetjobs.co.uk/jobs/asset-management-private-markets-internship-258099",
+  "description": "Our purpose is to give everyone real confidence to put their money to work . With a heritage dating back more than 175 years, we have a long history of innovation in savings and investments, combining asset management and insurance expertise to offer a wide range of solutions.\n\nOur two distinct operating segments, Asset Management and Life, work together to provide access to balanced, long-term investment and savings solutions.\n\nThrough telling it like it is, owning it now, and moving it forward together with care and integrity; we are creating an exceptional place to work for exceptional talent.\n\nWe will consider flexible working arrangements for any of our roles and also offer workplace accommodations to ensure you have what you need to effectively deliver in your role.\n\nClosing Date\n\n20th December 2026\n\nWe may close applications early if we receive a high volume of interest, so we recommend applying as soon as you can to avoid missing out.\n\nBegin your career journey in Asset Management Private Markets: Join M&G’s eight-week Summer Internship\n\nJoin us on 28 June 2027 for an eight week internship to gain hands-on experience, develop technical and professional skills, and build a strong understanding of Private Markets within Asset Management.\n\nYour journey will start with a cohort-wide induction, with focused insight sessions to help you learn more about M&G, network with colleagues, and begin developing your professional skills. You will take part in a structured programme, including:\n\n- Team Placement: Join one team for eight weeks where you will take on meaningful work, contribute to live projects, and shadow experienced colleagues to gain a solid understanding of Private Markets.\n\n- Group Project: An opportunity to collaborate with your peers on a live strategic challenge, developing teamwork and problem solving skills and presenting your recommendations back to the business at the end of the programme.\n\n- Professional Development: Take part in interactive learning sessions and networking opportunities designed to grow your expertise and build your professional network.\n\n- Your Support Network: Regular check-ins with the Early Careers Team, your manager, and a buddy will ensure you have all the support you need during the programme.\n\nThis internship is your first step toward a career in Private Markets. At the end of the programme, you’ll have the opportunity to apply for our Graduate Programme starting in September 2028.\n\nWhat will I be doing?\n\nM&G's Private Market’s area focuses on investments that are not publicly traded, including structured finance, private equity, real estate, infrastructure, and private debt. The strategy involves direct investments, co-investments, and partnerships with other investors to access unique opportunities that can provide attractive returns and risk-adjusted performance. This also includes Impact strategies across our range such as the Catalyst initiative that targets impactful investments to drive positive change and sustainable growth by seeking out opportunities that align with broader societal and environmental goals, often focusing on sectors such as climate, health and tackling inequality.\n\nInterns at M&G make valuable contributions to the teams they work in, in this team you will:\n\n- Learn about our business by working alongside experienced professionals across various business functions, and investment desks covering multiple asset classes.\n\n- Where required, support projects and have the opportunity to meet and shadow people from across the investment business.\n\n- Learn what it takes to be an M&G investment professional and gain a better understanding of the key competencies required for a career in the industry.\n\nWhat are we looking for?\n\nWe’re looking for curious minds and creative problem-solvers who are ready to start their career in Private Markets. If you’re eager to learn, keen to collaborate, and motivated to deliver great outcomes, this is the place for you. Successful candidates will bring:\n\n- A proactive mindset and eagerness to learn.\n\n- Analytical thinking and problem-solving skills.\n\n- Strong attention to detail.\n\n- Strong communication and collaboration skills.\n\n- Comfort with technology and digital tools.\n\n- Ability to build and maintain strong professional relationships across teams and stakeholders\n\nWe welcome applicants from all degree disciplines and value diverse perspectives and experiences.\n\nMinimum Requirements\n\n- Expected graduation date of Summer 2028 (You will be a penultimate year student, or final year student intending to study a Master’s degree)\n\n- Available to start the programme on 28 June 2027\n\n- Right to Work in the UK at the time of application - we are unable to provide visa sponsorship for our internship programmes\n\nWhat's the application process?\n\nWe want to match your strengths, interests and working preferences with the right teams. Here’s how it works:\n\n- Submit your CV\n\n- Complete online assessments\n\n- Take part in an online job simulation\n\n- Attend one of our assessment centres\n\nWe have a diverse workforce and an inclusive culture at M&G plc, underpinned by our policies and our employee-led networks who provide networking opportunities, advice and support for the diverse communities our colleagues represent. Regardless of gender, ethnicity, age, sexual orientation, nationality, disability, or long-term condition, we are looking to attract, promote and retain exceptional people. We also welcome those who take part in military service and those returning from career breaks.\n\nM&G is also proud to be a Disability Confident Leader, and we welcome applications from candidates with long-term health conditions, disabilities, or neuro-divergent conditions.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-11-11T20:03:31.000Z",
+  "closes": "2026-12-20",
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-15T12:08:56+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 6.1,
+    "signals": [
+      "real_estate",
+      "lending"
+    ],
+    "evidence": [],
+    "blockers": [
+      "Only for students who graduate in 2028 - he finishes in 2027"
+    ],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Rules out sponsorship - a positive signal given British and US citizenship (S1)"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Only for students who graduate in 2028 - he finishes in 2027",
+    "starts_now": false
+  }
+}
