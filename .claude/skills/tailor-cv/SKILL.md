@@ -25,7 +25,10 @@ the match isn't there, don't force it.**
 ## Inputs
 
 - `profile/master.md` — the fact bank. The only permitted source of claims.
-- `resume.tex` — the baseline. Read-only; tailoring never edits it.
+- `resume.tex` — the baseline for lending, credit, investment, banking and agency roles.
+  Read-only; tailoring never edits it.
+- `resume-research.tex` — the baseline for research, strategy and economist roles. Read-only.
+  Pick the baseline by what the role *is*, then tailor from that one. Never merge the two.
 - `references/naturalness-rules.md` — anti-detectability constraints. Binding.
 - `references/immutables.md` — never-change list. Binding.
 
@@ -114,8 +117,22 @@ The baseline has no headroom left, so anything promoted from the fact bank must 
 something removed. That trade is the mechanism working: a fixed page forces selection, and selection
 is what prevents keyword accumulation.
 
-The estimator is a heuristic, not a renderer. Treat "roughly the same length as the baseline" as the
-pass condition; real confirmation is the Overleaf compile.
+The estimator is a heuristic, not a renderer. Where a LaTeX engine is installed, the real check is
+the compile, and it is a hard gate:
+
+```bash
+python3 scripts/build_pdf.py applications/<company>-<role>/resume.tex --out applications/<company>-<role>/cv.pdf
+python3 scripts/fact_guard.py cv applications/<company>-<role>/resume.tex
+```
+
+`build_pdf.py` must say "One page. Compiled clean." `fact_guard.py` must say "Clean." - it fails
+on any figure that is not already in the fact bank or a baseline CV, and on any tool or
+qualification he does not hold. Neither is ever bypassed. With no engine installed, fall back to
+"roughly the same length as the baseline" and say plainly that the page count was not proven.
+
+**The right-to-work line.** The line under the contact details follows the country of the job
+(fact bank S1): a UK role takes the British line, a US role the US line, a role open to both the
+combined line. It is the only part of the header a tailoring run may change.
 
 ### 6. Verify before writing
 

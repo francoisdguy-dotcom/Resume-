@@ -103,7 +103,10 @@ def append_seen(postings: list[Posting], when: str) -> None:
 
 def collect(config: dict, sources: set[str], verbose: bool) -> tuple[list[Posting], list[str]]:
     limits = config.get("limits") or {}
-    fetcher = Fetcher(delay_seconds=float(limits.get("request_delay_seconds", 1.5)))
+    fetcher = Fetcher(
+        delay_seconds=float(limits.get("request_delay_seconds", 1.5)),
+        budget_seconds=float(limits.get("run_budget_seconds", 1200)),
+    )
     per_query = int(limits.get("max_per_query", 100))
     postings: list[Posting] = []
     warnings: list[str] = []

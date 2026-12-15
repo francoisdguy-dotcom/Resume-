@@ -48,6 +48,11 @@ class Fetcher:
     # is then applied before every later request to that host, so a board that
     # 429s on each fetch stalls the whole run for many minutes.
     max_delay_seconds: float = 15.0
+    # A whole run may take this long and no longer. Past it every fetch fails
+    # fast with a clear reason, so a throttling board costs the run that one
+    # source instead of the morning. None means no limit.
+    budget_seconds: float | None = None
+    _started: float = field(default_factory=time.monotonic)
     _last_hit: dict[str, float] = field(default_factory=dict)
     # Hosts that have told us to slow down. Once a host 429s we double its delay.
     _host_delay: dict[str, float] = field(default_factory=dict)
@@ -69,6 +74,8 @@ class Fetcher:
         host = self._host(url)
         attempt = 0
         while True:
+            if self.budget_seconds is not None and time.monotonic() - self._started > self.budget_seconds:
+                raise FetchError(url, None, "skipped: the run's time budget was used up")
             self._wait(host)
             req = urllib.request.Request(url, method="GET")
             req.add_header("User-Agent", USER_AGENT)

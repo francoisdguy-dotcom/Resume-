@@ -131,6 +131,13 @@ def main() -> int:
     newdoc = [o for o in ops if o["path"] == f"state/{job_key(C)}"][0]
     check("push: a job with no document gets a whole one, no version", newdoc["op"] == "set" and "ifVersion" not in newdoc and newdoc["data"]["id"] == C)
     check("push: nothing written for an untouched job", S.push_ops({C: entry(C)}, {}) == [])
+    noted = {A: entry(A, status="skipped", note="Closed before we applied")}
+    ops = S.push_ops(noted, {job_key(A): {"data": {"id": A, "status": "skipped"}, "version": 1}}, now="x")
+    check("push: a note Claude left reaches the page", len(ops) == 1 and ops[0]["data"].get("note") == "Closed before we applied", ops)
+    check("push: housekeeping notes are not shown to him", S.desired_state(entry(A, note="from the page"))["note"] == "")
+    back = {A: entry(A, status="skipped", note="Closed before we applied")}
+    S.pull(back, {job_key(A): {"data": {"id": A, "status": "shortlisted"}, "version": 2}}, today="2026-12-15")
+    check("pull: when he moves a job himself, the old note is cleared", back[A].status == "shortlisted" and back[A].note == "")
     check("push then pull is stable", S.push_ops({B: entries[B]}, have) == [])
 
     # CLI round trip on a temp folder

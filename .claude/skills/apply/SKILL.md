@@ -10,6 +10,16 @@ Turn one shortlisted posting into an application that needs a glance and a click
 The division of labour this skill assumes: filling in two hundred form fields is work worth taking
 off him entirely; deciding to send the thing is not. Everything up to the submit button is yours.
 
+## When Apply is pressed on the page
+
+Francois presses **Apply** on his Job search page and expects the whole application to be made
+ready for him. That path is written out step by step in
+`.claude/skills/job-agent/SKILL.md`, section "Apply queue" - follow it. It ends with a pack on
+the page: the one-page CV, the cover letter, every form answer with a copy button, and the list
+of what is left for him. He downloads, pastes, and presses submit himself.
+
+The rest of this file is the same work when he asks for it in chat.
+
 ## What you are given
 
 `/apply 3` — a position on today's shortlist.
@@ -64,6 +74,10 @@ bought by cutting.
   worked on").
 - Every field left blank, listed with the reason: a `TODO` in the answer sheet, an identity number
   that belongs in the portal and not in a repository, or a declaration only he can make.
+
+**4a. Write the cover letter.** Follow `references/cover-letter.md`: research the firm first,
+facts only, one page, 250 to 400 words. `scripts/build_letter.py` sets it as a PDF and
+`scripts/fact_guard.py` checks it.
 
 **5. Note what you could not stand behind.** Anything the posting asks for that the fact bank does
 not support goes in the gap report, truthfully. A requirement for Argus, CoStar, Yardi or a CFA is

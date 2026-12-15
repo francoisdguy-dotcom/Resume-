@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -30,6 +31,8 @@ import tracker as T  # noqa: E402
 from render_page import POSTINGS_DIR, job_key, latest_day, load_records  # noqa: E402
 
 MAX_EVENTS = 40
+# Housekeeping notes that mean nothing to him and should not appear on a card.
+NOTE_HIDDEN = re.compile(r"^(found by the job finder|from the page)$", re.I)
 OPS_PER_CALL = 40
 
 
@@ -144,7 +147,12 @@ def pull(entries: dict[str, T.Entry], docs: dict[str, dict[str, Any]], today: st
             changed.append(f"{entry.company} - {entry.role}: added")
         if status and status != entry.status:
             before = entry.status
-            entry.touch(status, note="from the page", on=stamp)
+            entry.history.append({"date": stamp, "status": status, "note": "from the page"})
+            entry.status = status
+            entry.updated = stamp
+            entry.note = ""            # a note Claude left belongs to the stage he has just left
+            if status == "submitted" and not entry.applied_on:
+                entry.applied_on = stamp
             changed.append(f"{entry.company} - {entry.role}: {T.STATUS_LABEL[before]} -> {T.STATUS_LABEL[status]}")
         if "applied_on" in data:
             applied = clean_date(data.get("applied_on"))
@@ -174,7 +182,8 @@ def pull(entries: dict[str, T.Entry], docs: dict[str, dict[str, Any]], today: st
 
 
 def desired_state(entry: T.Entry) -> dict[str, Any]:
-    return {"id": entry.id, "status": entry.status, "applied_on": entry.applied_on or "", "events": list(entry.events)}
+    return {"id": entry.id, "status": entry.status, "applied_on": entry.applied_on or "", "events": list(entry.events),
+            "note": NOTE_HIDDEN.sub("", entry.note or "").strip()[:140]}
 
 
 def push_ops(entries: dict[str, T.Entry], docs: dict[str, dict[str, Any]], now: str | None = None) -> list[dict[str, Any]]:
@@ -186,7 +195,7 @@ def push_ops(entries: dict[str, T.Entry], docs: dict[str, dict[str, Any]], now: 
         want = desired_state(entry)
         doc = docs.get(key)
         if doc is None:
-            if entry.status == "shortlisted" and not entry.events:
+            if entry.status == "shortlisted" and not entry.events and not want["note"]:
                 continue  # the page already shows this without any saved state
             ops.append({"op": "set", "path": f"state/{key}", "data": {**want, "at": stamp, "by": "claude"}})
             continue
@@ -198,6 +207,8 @@ def push_ops(entries: dict[str, T.Entry], docs: dict[str, dict[str, Any]], now: 
             diff["applied_on"] = want["applied_on"]
         if clean_events(have.get("events")) != want["events"]:
             diff["events"] = want["events"]
+        if str(have.get("note") or "") != want["note"]:
+            diff["note"] = want["note"]
         if not diff:
             continue
         op: dict[str, Any] = {"op": "update", "path": f"state/{key}", "data": {**diff, "at": stamp, "by": "claude"}}

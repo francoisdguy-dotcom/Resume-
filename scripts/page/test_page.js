@@ -363,6 +363,9 @@ async function main() {
   check("chase prompt after two weeks", /No reply in 20 days\. Chase\?/.test(await page.innerText("#list-doing .card")));
   await tab(page, "done");
   check("offer shows in done", /^Offer/.test(await page.innerText("#list-done .card")));
+  await fake(page, () => __fake.put("state/k0003", { id: "src:3", status: "skipped", note: "<b>Closed</b> before we applied" }));
+  await settle(page);
+  check("a note Claude leaves shows on the card, as text", /<b>Closed<\/b> before we applied/.test(await page.innerText("#list-done .card .jobnote")) && (await count(page, "#list-done .jobnote b")) === 0);
   await close(h, "saved state on arrival");
 
   h = await open(browser, BASE, { seed: { "state/k0001": { id: "src:1", status: "tailored" }, "packs/k0001": { cv_parts: 1, letter_text: "Hi", link: "javascript:alert(1)", answers: [null, 4, { q: "Q", a: null }, { a: "no q" }] } } }); page = h.page;

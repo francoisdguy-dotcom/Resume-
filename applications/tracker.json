@@ -20,7 +20,8 @@
           "status": "shortlisted",
           "note": "found by the job finder"
         }
-      ]
+      ],
+      "events": []
     },
     {
       "id": "workable_search:98a2b7f2-4830-4a0b-9afc-878622cbdd5b",
@@ -40,27 +41,8 @@
           "status": "shortlisted",
           "note": "found by the job finder"
         }
-      ]
-    },
-    {
-      "id": "workable_search:a85e584a-822e-483e-be9d-a5899c75800c",
-      "company": "Capitex",
-      "role": "QC Analyst - KYC Managed Service",
-      "url": "https://jobs.workable.com/view/mMSt9uZ1eyTnErwuj2HDVw/hybrid-qc-analyst---kyc-managed-service-in-london-at-capitex",
-      "location": "London, England, United Kingdom",
-      "status": "shortlisted",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        }
-      ]
+      ],
+      "events": []
     },
     {
       "id": "workable_search:af89ad74-9c83-4ce7-963e-9f16ce949b16",
@@ -80,27 +62,8 @@
           "status": "shortlisted",
           "note": "found by the job finder"
         }
-      ]
-    },
-    {
-      "id": "workable_search:95766f2f-a594-4255-a13d-b7336b1215d7",
-      "company": "CCaventus Asset Management",
-      "role": "Asset Management Associate - Private Credit and Asset-Based Lending",
-      "url": "https://jobs.workable.com/view/jssWkxQwa74uBDgcK6T8ge/asset-management-associate---private-credit-and-asset-based-lending-in-new-york-at-ccaventus-asset-management",
-      "location": "New York, United States",
-      "status": "shortlisted",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        }
-      ]
+      ],
+      "events": []
     },
     {
       "id": "workable_search:a93686a6-581c-49de-8faa-1a66c3f07ae4",
@@ -120,7 +83,8 @@
           "status": "shortlisted",
           "note": "found by the job finder"
         }
-      ]
+      ],
+      "events": []
     },
     {
       "id": "workable_search:2c8b88b5-34ef-4d26-854f-45a88520cb5b",
@@ -140,7 +104,8 @@
           "status": "shortlisted",
           "note": "found by the job finder"
         }
-      ]
+      ],
+      "events": []
     },
     {
       "id": "workable_search:e92c564f-45af-4523-9f91-8e1f381ebe57",
@@ -160,27 +125,8 @@
           "status": "shortlisted",
           "note": "found by the job finder"
         }
-      ]
-    },
-    {
-      "id": "workable_search:e5111ce1-ce20-40fc-9fa1-acfeac4d983e",
-      "company": "Man Group",
-      "role": "Middle Office and Accounting Analyst",
-      "url": "https://jobs.workable.com/view/uhABsFzL7TQxYTFwZg1QFq/middle-office-and-accounting-analyst-in-fort-worth-at-man-group",
-      "location": "Fort Worth, Texas, United States",
-      "status": "shortlisted",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        }
-      ]
+      ],
+      "events": []
     },
     {
       "id": "workable_search:f5c049ed-d441-4744-b804-d5e5e527927b",
@@ -200,47 +146,8 @@
           "status": "shortlisted",
           "note": "found by the job finder"
         }
-      ]
-    },
-    {
-      "id": "workable_search:0fc7b38c-d23e-4286-a4ea-3dacb85aab10",
-      "company": "Story Homes Inc.",
-      "role": "Entry-Level Real Estate Agent (Investment Sales)",
-      "url": "https://jobs.workable.com/view/2X24FmwTKr8vFnfzCE1vPW/hybrid-entry-level-real-estate-agent-(investment-sales)-in-irvine-at-story-homes-inc.",
-      "location": "Irvine, California, United States",
-      "status": "shortlisted",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        }
-      ]
-    },
-    {
-      "id": "workable_search:8beee071-a0ff-48d4-ba03-78c8d539b2bf",
-      "company": "The Symicor Group",
-      "role": "Special Assets Officer - To 155K - Schaumburg, IL - Job 3764-6264",
-      "url": "https://jobs.workable.com/view/ihdn5mKLgfzxS4N2rjcqTr/special-assets-officer---to-155k---schaumburg%2C-il---job-3764-6264-in-schaumburg-at-the-symicor-group",
-      "location": "Schaumburg, Illinois, United States",
-      "status": "shortlisted",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        }
-      ]
+      ],
+      "events": []
     }
   ]
 }

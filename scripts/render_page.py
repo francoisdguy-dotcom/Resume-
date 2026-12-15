@@ -227,6 +227,7 @@ def build_data(day: str, entries: dict[str, Any] | None = None, today: date | No
             "status": entry.status if entry else "shortlisted",
             "events": list(entry.events) if entry else [],
             "applied_on": entry.applied_on if entry else "",
+            "note": (entry.note if entry else "")[:140],
         })
 
     # Anything he has acted on stays on the page after it drops off the daily list.
@@ -250,6 +251,7 @@ def build_data(day: str, entries: dict[str, Any] | None = None, today: date | No
             "status": entry.status,
             "events": list(entry.events),
             "applied_on": entry.applied_on,
+            "note": entry.note[:140],
         })
 
     try:

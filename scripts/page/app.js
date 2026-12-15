@@ -156,18 +156,20 @@
   function eff(job) {
     var o = S.overlay[job.key];
     var status = job.status, events = job.events, applied = job.applied_on || "", signal = "", at = "";
+    var note = typeof job.note === "string" ? job.note : "";
     if (o && typeof o === "object") {
       if (typeof o.status === "string" && STATUS_LABEL[o.status]) status = o.status;
       if (Array.isArray(o.events)) events = o.events;
       if (typeof o.applied_on === "string") applied = o.applied_on;
       if (typeof o.signal === "string") signal = o.signal;
       if (typeof o.at === "string") at = o.at;
+      if (typeof o.note === "string") note = o.note;
     }
     if (!STATUS_LABEL[status]) status = "shortlisted";
     var pack = S.packs[job.key] || null;
     // A pack that has arrived means it is ready, even if the status has not caught up.
     if (pack && status === "preparing") status = "tailored";
-    return { job: job, status: status, events: cleanEvents(events), applied_on: applied, signal: signal, at: at, pack: pack };
+    return { job: job, status: status, events: cleanEvents(events), applied_on: applied, signal: signal, at: at, pack: pack, note: str(note, 140) };
   }
   function tabOf(e) {
     if (DONE.indexOf(e.status) >= 0) return "done";
@@ -382,10 +384,12 @@
   }
   function head(e) {
     var j = e.job;
-    return [
+    var kids = [
       h("h3", { text: str(j.role, 160) || "Untitled role" }),
       h("div", { class: "where", text: [str(j.company, 100), str(j.place, 100)].filter(Boolean).join(" · ") })
     ];
+    if (e.note) kids.push(h("div", { class: "jobnote", text: e.note }));
+    return kids;
   }
 
   function todoCard(e, held) {
@@ -601,7 +605,7 @@
 
   // What a card shows, as a string: if it has not changed, the card is left alone.
   function sig(e, kind) {
-    return JSON.stringify([kind, e.status, e.events, e.applied_on, e.signal, e.pack ? [e.pack.built_at, e.pack.cv_parts, e.pack.letter_parts, (e.pack.answers || []).length] : 0,
+    return JSON.stringify([kind, e.status, e.events, e.applied_on, e.signal, e.note, e.pack ? [e.pack.built_at, e.pack.cv_parts, e.pack.letter_parts, (e.pack.answers || []).length] : 0,
       canWrite(), !!S.caps.downloads, !!S.adding[e.job.key], todayIso()]);
   }
   function holdsFocus(el) {
