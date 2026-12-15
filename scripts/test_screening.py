@@ -234,6 +234,36 @@ section("Title gate and negative signals")
 from screening import title_relevance  # noqa: E402
 
 check("no role noun", title_relevance("High-Ticket B2C Sales Closer"), 0.0)
+
+# Titles that name the work precisely without using a role noun. Both of these
+# were false negatives in a live run: draws administration is M2/M6 and special
+# assets is M7, and they were rejected for saying "Coordinator" and "Officer".
+for title in ["Draws Coordinator", "Special Assets Officer", "Loan Servicing Officer",
+              "Construction Loan Administrator"]:
+    if title_relevance(title) <= 0:
+        FAILURES.append(f"{title!r} names his field via a domain term and must pass the gate")
+
+# Generic role nouns alone must still NOT pass - nothing here names his field.
+for title in ["Operations Coordinator", "Information Security Manager",
+              "Fractional MLRO / Nominated Officer"]:
+    if title_relevance(title) > 0:
+        FAILURES.append(f"{title!r} names no part of his field and must not pass the gate")
+
+# Every flagged posting must say which gate fired, and say it truthfully.
+for title, desc, want_fragment in [
+    ("Real Estate Analyst", "Argus Enterprise required.", "Argus"),
+    ("Operations Coordinator", "Real estate lending team, drawdown schedules.", "Title names no role"),
+    ("Barista", "Make coffee.", "Outside his field"),
+    ("Credit Analyst", "Mid-market corporate credit papers.", "below the"),
+]:
+    a = assess(title, desc, 1.0, "United Kingdom")
+    decide(a, 5.0)
+    if want_fragment.lower() not in a.flag_reason.lower():
+        FAILURES.append(
+            f"flag_reason for {title!r} should mention {want_fragment!r}, "
+            f"got {a.flag_reason!r}"
+        )
+print("  domain-term titles pass, generic ones do not, flag reasons are truthful")
 check("one role noun", round(title_relevance("Credit Manager"), 1), 1.2)
 if title_relevance("Real Estate Lending Underwriter") <= title_relevance("Operations Coordinator"):
     FAILURES.append("a title naming the actual role must outscore one that does not")

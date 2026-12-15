@@ -1,0 +1,33 @@
+{
+  "source": "workable_search",
+  "source_id": "2c8b88b5-34ef-4d26-854f-45a88520cb5b",
+  "title": "Graduate Underwriting Assistant Consultant",
+  "company": "G MASS",
+  "url": "https://jobs.workable.com/view/6v34E2auqVdfkcVaQiuSVz/hybrid-graduate-underwriting-assistant-consultant-in-london-at-g-mass",
+  "description": "G MASS is a management consultancy firmly embedded in the London Market, providing resource augmentation, change and transformation, and emerging technology advisory to managing agents, syndicates, MGAs, general insurers and third-party managing agents.\nWe are recruiting a graduate to join G MASS as a permanent employee and work as a consultant embedded with a leading Lloyd's syndicate. You will sit alongside the client's full-time Operations and Underwriting teams, supporting them with day-to-day underwriting assistant work across Property, Casualty and Specialty lines.\nYou will join an established team of G MASS consultants already working with the client, giving you peer support from day one. Between peak periods such as renewal seasons, you will contribute to a range of projects, giving broad exposure to how a Lloyd's syndicate operates. This is an excellent first step into a career in the London Market.\nKey responsibilities\nUnderwriting assistance (Property, Casualty and Specialty)\n- Support underwriters across the full policy lifecycle, from submission through quote, bind, endorsements and renewal.\n- Log, check and process new business, renewals and mid-term adjustments accurately and within agreed service levels.\n- Enter and maintain risk, premium and policy data in the client's underwriting and policy administration systems.\n- Prepare underwriting files, renewal packs and supporting information so underwriters have what they need ahead of decisions.\n- Check slips, contract wordings and documentation for completeness against agreed terms and market standards.\n- Liaise with brokers, underwriters and operations colleagues to resolve queries and chase outstanding information.\n- Support data quality, referral, peer review and audit processes, and help maintain regulatory and Lloyd's compliance standards.\nProject support\n- Contribute to client projects between busy periods, such as process improvement, data remediation, system enhancements and testing.\n- Document processes and help create or update procedures and guidance.\n- Work with G MASS colleagues to share knowledge and identify improvements for the client.\nRepresenting G MASS\n- Build strong working relationships with client staff at every level.\n- Act as a professional ambassador for G MASS, upholding high standards of conduct and delivery.\n- Take part in G MASS team catch-ups, training and development activity.\n\n- A completed undergraduate degree (any discipline).\n- The right to work in the UK without sponsorship.\n- Available immediately or with a notice period of no more than 2 weeks.\n- A genuine desire to build a career in insurance.\n- A basic understanding of the Lloyd's market: how it is structured, and the roles of syndicates, managing agents and brokers.\n- Strong attention to detail and confidence working with data and documents.\n- Good written and verbal communication skills.\n- Competent with Microsoft Office, particularly Excel and Outlook.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-11-10T11:47:55.851Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-15T01:07:45+00:00",
+  "query": "real estate analyst graduate",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 6.1,
+    "signals": [
+      "real_estate",
+      "credit_analysis"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "notes": [
+      "Rules out sponsorship - a positive signal given British and US citizenship (S1)"
+    ]
+  }
+}

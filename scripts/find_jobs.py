@@ -447,15 +447,7 @@ def render_digest(day, shortlist, near_misses, irrelevant, warnings, sources, mi
         add(f"<summary>{len(near_misses)} held back - click to expand</summary>")
         add("")
         for posting, assessment, _ in near_misses:
-            reason = (
-                "; ".join(assessment.blockers)
-                if assessment.blockers
-                else (
-                    "Outside his field on the evidence available"
-                    if assessment.sector_score <= 0
-                    else f"Scored {assessment.score}, below the {min_score} threshold"
-                )
-            )
+            reason = assessment.flag_reason or "Held back"
             add(
                 f"- **{posting.title}** - {posting.company} "
                 f"({posting.location_label}) - score {assessment.score}"
@@ -480,7 +472,7 @@ def render_digest(day, shortlist, near_misses, irrelevant, warnings, sources, mi
 # Stub writer - the handoff into tailor-cv
 # --------------------------------------------------------------------------
 
-def rescore(day: str, min_score: float, limit: int) -> int:
+def rescore(day: str, min_score: float, limit: int, write: bool = False) -> int:
     """Re-score a saved corpus offline. For tuning the scorer, not for production.
 
     Scoring is the part that needs iteration, and iterating it against the live
@@ -496,6 +488,8 @@ def rescore(day: str, min_score: float, limit: int) -> int:
     # stored at collection time - otherwise tuning the weights has no effect on a
     # rescore, which is exactly what a rescore is for.
     config = load_config()
+    if not min_score:
+        min_score = float((config.get("limits") or {}).get("min_score_for_shortlist", 5.0))
 
     rows = []
     with path.open(encoding="utf-8") as handle:
@@ -516,19 +510,44 @@ def rescore(day: str, min_score: float, limit: int) -> int:
             rows.append((posting, assessment, decide(assessment, min_score)))
 
     rows.sort(key=lambda r: r[1].score, reverse=True)
-    shortlist = [r for r in rows if r[2] == "shortlist"]
+    limits = config.get("limits") or {}
+    shortlist_size = limit or int(limits.get("shortlist_size", 12))
+    shortlist = [r for r in rows if r[2] == "shortlist"][:shortlist_size]
     near = [r for r in rows if r[2] == "flagged" and r[1].sector_score > 0]
+    near = near[: int(limits.get("flagged_size", 25))]
     out = sum(1 for r in rows if r[2] == "flagged" and r[1].sector_score <= 0)
 
     print(f"Corpus: {len(rows)}   Shortlist: {len(shortlist)}   "
           f"Near misses: {len(near)}   Outside field: {out}\n")
     print(f"{'score':>6}  {'target':<24} title / employer")
     print("-" * 100)
-    for posting, assessment, _ in shortlist[:limit]:
+    for posting, assessment, _ in shortlist:
         print(f"{assessment.score:>6.2f}  {assessment.target:<24} "
               f"{posting.title[:48]:50} {posting.company[:24]}")
         if assessment.signals:
             print(f"{'':>6}  {'':<24} signals: {', '.join(assessment.signals)}")
+
+    if write:
+        digest = render_digest(
+            day, shortlist, near, out, [], {"rescored from saved corpus"}, min_score
+        )
+        DIGEST_DIR.mkdir(parents=True, exist_ok=True)
+        (DIGEST_DIR / f"{day}.md").write_text(digest, encoding="utf-8")
+        run_dir = POSTINGS_DIR / day
+        for posting, assessment, _ in shortlist:
+            payload = posting.to_dict()
+            payload["assessment"] = {
+                "score": assessment.score,
+                "signals": assessment.signals,
+                "evidence": assessment.evidence,
+                "blockers": assessment.blockers,
+                "target": assessment.target,
+                "notes": assessment.notes,
+            }
+            (run_dir / f"{record_filename(posting.id)}.json").write_text(
+                json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
+            )
+        print(f"\nRewrote {DIGEST_DIR / f'{day}.md'} and {len(shortlist)} records")
     return 0
 
 
@@ -595,7 +614,11 @@ def main() -> int:
                         help="do not skip postings already in seen.jsonl")
     parser.add_argument("--rescore", metavar="DATE",
                         help="re-score a saved corpus offline (jobs/postings/<DATE>/"
-                             "_assessed.jsonl) and print the ranking; writes nothing")
+                             "_assessed.jsonl) and print the ranking; writes nothing"
+                             " unless --write is given")
+    parser.add_argument("--write", action="store_true",
+                        help="with --rescore, also rewrite that date's digest and "
+                             "posting records from the saved corpus")
     parser.add_argument("--stub", metavar="ID",
                         help="write applications/<company>-<role>/jd.md for a stored posting")
     args = parser.parse_args()
@@ -604,7 +627,12 @@ def main() -> int:
         return write_stub(args.stub)
 
     if args.rescore:
-        return rescore(args.rescore, float(args.min_score or 3.0), int(args.limit or 15))
+        return rescore(
+            args.rescore,
+            float(args.min_score or 0.0),
+            int(args.limit or 0),
+            write=args.write,
+        )
 
     config = load_config()
     if args.sources:

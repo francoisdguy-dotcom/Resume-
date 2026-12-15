@@ -161,12 +161,24 @@ NEGATIVE_SIGNALS: dict[str, tuple[float, list[str]]] = {
 # shortlist, however much its body happens to match.
 
 TITLE_ROLE_TERMS = [
+    # Role nouns.
     r"\banalyst\b", r"\bunderwrit", r"\bcredit\b", r"\bassociate\b",
     r"\bintern(ship)?\b", r"\bgraduate\b", r"\btrainee\b", r"\bplacement\b",
     r"\bsurveyor\b", r"\binvestment\b", r"\basset manage", r"\bportfolio\b",
     r"\bfinance\b", r"\blending\b", r"\bdebt\b", r"\breal estate\b",
     r"\bpropert(y|ies)\b", r"\brisk\b", r"\bbanking\b", r"\btreasury\b",
     r"\bvaluation\b", r"\bacquisitions?\b", r"\boriginations?\b", r"\bmortgage",
+    # Domain terms. A title can name the work precisely without using a role noun:
+    # "Draws Coordinator" is construction draw administration (M2/M6) and "Special
+    # Assets Officer" is workout and recovery (M7). Both were being rejected for
+    # saying Coordinator and Officer, which is the opposite of what the gate is for.
+    # Generic role nouns are deliberately NOT here - "Operations Coordinator" should
+    # still be held back, because nothing in that title names his field.
+    r"\bdraws?\b", r"\bdrawdown", r"\bspecial assets\b", r"\bworkout",
+    r"\bservicing\b", r"\bcollateral\b", r"\bapprais", r"\bcovenant",
+    r"\bforeclosure\b", r"\bbridging\b", r"\bdevelopment financ",
+    r"\bconstruction (financ|lend|loan)", r"\brecover(y|ies)\b",
+    r"\bloan[s]?\b", r"\bfund[s]?\b", r"\bREIT", r"\bCRE\b", r"\bvaluations?\b",
 ]
 
 # --------------------------------------------------------------------------
@@ -264,6 +276,8 @@ class Assessment:
     target: str = "unclassified"
     notes: list[str] = field(default_factory=list)
     verdict: str = "flagged"
+    # Set by decide(), so the digest reports the gate that actually fired.
+    flag_reason: str = ""
 
 
 def _matches(patterns: list[str], text: str) -> bool:
@@ -422,18 +436,39 @@ def assess(
 
 
 def decide(assessment: Assessment, min_score: float) -> str:
-    """shortlist or flagged. Nothing is ever silently discarded here."""
+    """shortlist or flagged. Nothing is ever silently discarded here.
+
+    Also records WHY on the assessment. The flagged section of the digest exists
+    to name the blocker honestly, so the reason must come from the same place as
+    the decision - deriving it separately let the two drift, and a posting held
+    back by the title gate was reported as "below threshold" while scoring well
+    above it.
+    """
     if assessment.blockers:
+        assessment.flag_reason = "; ".join(assessment.blockers)
         return "flagged"
     if assessment.sector_score <= 0:
+        assessment.flag_reason = "Outside his field on the evidence available"
         return "flagged"
     # A role is what its title says. Without a relevant role noun in the title,
     # body matches are coincidence rather than evidence.
     if assessment.title_score <= 0:
+        assessment.flag_reason = (
+            f"Title names no role in his field, so the body's matches read as "
+            f"coincidence (it would otherwise have scored {assessment.score})"
+        )
         return "flagged"
     # A negative signal that outweighs the positives is a different job.
     if assessment.negative_score <= -4.0:
+        negatives = [s.lstrip("-") for s in assessment.signals if s.startswith("-")]
+        assessment.flag_reason = (
+            f"Reads as a different job: {', '.join(negatives) or 'negative signals'}"
+        )
         return "flagged"
     if assessment.score < min_score:
+        assessment.flag_reason = (
+            f"Scored {assessment.score}, below the {min_score} threshold"
+        )
         return "flagged"
+    assessment.flag_reason = ""
     return "shortlist"

@@ -1,0 +1,36 @@
+{
+  "source": "workable_search",
+  "source_id": "a85e584a-822e-483e-be9d-a5899c75800c",
+  "title": "QC Analyst - KYC Managed Service",
+  "company": "Capitex",
+  "url": "https://jobs.workable.com/view/mMSt9uZ1eyTnErwuj2HDVw/hybrid-qc-analyst---kyc-managed-service-in-london-at-capitex",
+  "description": "Capitex is a specialist financial crime compliance firm. We work only in financial crime - AML, KYC, KYB, sanctions, transaction monitoring and fraud - and we resource managed services and remediation programmes across London, Dubai and New York.\n\nWe are recruiting a QC Analyst for a Know Your Assets managed service supporting a global asset manager's alternative investments business. Know Your Assets is the financial crime process used to assess the risk attached to a fund's underlying investments: the holding itself, its ownership and control structure, and the counterparties involved, including sanctions, PEP and adverse media exposure.\n\nThe QC Analyst is responsible for the quality of everything the pod produces. You check work in progress, give practical feedback and sign-off, and make sure procedures and record-keeping are applied consistently. You will also provide technical support to the team, design and deliver training, and cover the Deputy Pod Lead for short periods, including technical communications with investment desks and the client's first and second line of defence.\n\nResponsibilities\n- Apply the client's quality standards across all work produced by the pod\n- Check work in progress, provide practical feedback and give sign-off\n- Ensure processes, procedures and record-keeping are applied consistently and correctly\n- Identify quality trends, training needs and process improvements, and act on them\n- Prepare and deliver ongoing technical training for the team\n- Provide day-to-day technical support to analysts at all levels\n- Support reporting on QC matters, with insight and commentary rather than raw numbers\n- Back up the Pod Lead and Deputy Pod Lead on technical communications with investment desks and client risk functions\n- Step up as Deputy Pod Lead for short periods, including sensitive communications with counterparties under review\n- Process cases directly where volumes or deadlines require it\n\nEssential\n- Excellent technical knowledge and substantial experience in complex financial crime due diligence\n- Prior quality control or quality assurance experience within a due diligence or AML function\n- A forensic eye for detail\n- Excellent written and verbal communication, including the ability to explain a quality failure constructively\n- Confident giving feedback and sign-off to peers and to more junior colleagues\n\nDesirable\n- Experience in asset management, private equity, real estate, infrastructure or private debt\n- Experience designing or delivering training within a financial crime team\n- Prior experience on a managed service or large remediation programme\n- Familiarity with the Money Laundering Regulations and FCA expectations",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-09-28T14:39:04.433Z",
+  "closes": null,
+  "employment_type": "Contract",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-15T01:07:22+00:00",
+  "query": "real estate credit",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 7.6,
+    "signals": [
+      "real_estate",
+      "lending",
+      "asset_management",
+      "compliance_aml"
+    ],
+    "evidence": [
+      "M6 - live construction loan intervention and phased completion advice",
+      "C3 - AML/KYC and source-of-funds verification under the TCI AML/CFT regime"
+    ],
+    "blockers": [],
+    "target": "graduate-2027",
+    "notes": []
+  }
+}
