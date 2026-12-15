@@ -69,11 +69,11 @@
       "page": {}
     },
     {
-      "id": "workable_search:8c6c79a2-7bf1-4a29-84b0-adc7d4e27238",
-      "company": "Nomura",
-      "role": "Credit structuring, asset side",
-      "url": "https://jobs.workable.com/view/ikJaFvsz5C8qw3mAnbtuPJ/credit-structuring%2C-asset-side-in-london-at-nomura",
-      "location": "London, England, United Kingdom",
+      "id": "ashby:pemberton:b494ee05-e739-4a83-acf0-be6ca138d5c5",
+      "company": "Pemberton Asset Management",
+      "role": "Analyst, Product Strategy & Development",
+      "url": "https://jobs.ashbyhq.com/Pemberton/b494ee05-e739-4a83-acf0-be6ca138d5c5",
+      "location": "London, United Kingdom",
       "status": "preparing",
       "first_seen": "2026-12-15",
       "updated": "2026-12-15",
@@ -90,6 +90,41 @@
           "date": "2026-12-15",
           "status": "preparing",
           "note": "from the page"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T15:24:02.591Z",
+        "status": "preparing"
+      }
+    },
+    {
+      "id": "workable_search:8c6c79a2-7bf1-4a29-84b0-adc7d4e27238",
+      "company": "Nomura",
+      "role": "Credit structuring, asset side",
+      "url": "https://jobs.workable.com/view/ikJaFvsz5C8qw3mAnbtuPJ/credit-structuring%2C-asset-side-in-london-at-nomura",
+      "location": "London, England, United Kingdom",
+      "status": "tailored",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
         }
       ],
       "events": [],
@@ -104,7 +139,7 @@
       "role": "Deals Graduate 2027",
       "url": "https://www.pwc.co.uk/careers/early-careers/our-programmes/graduate-opportunities/deals.html",
       "location": "London, United Kingdom",
-      "status": "preparing",
+      "status": "tailored",
       "first_seen": "2026-12-15",
       "updated": "2026-12-15",
       "applied_on": "",
@@ -120,6 +155,11 @@
           "date": "2026-12-15",
           "status": "preparing",
           "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
         }
       ],
       "events": [],
@@ -134,7 +174,7 @@
       "role": "Graduate Programme 2027",
       "url": "https://www.revolut.com/graduate-programme/",
       "location": "London, United Kingdom",
-      "status": "preparing",
+      "status": "tailored",
       "first_seen": "2026-12-15",
       "updated": "2026-12-15",
       "applied_on": "",
@@ -150,6 +190,11 @@
           "date": "2026-12-15",
           "status": "preparing",
           "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
         }
       ],
       "events": [],
@@ -164,12 +209,11 @@
       "role": "2027 Analyst Programme",
       "url": "https://www.tristananalysts.com/copy-of-analyst-programme",
       "location": "London, United Kingdom",
-      "status": "preparing",
+      "status": "tailored",
       "first_seen": "2026-12-15",
       "updated": "2026-12-15",
       "applied_on": "",
       "folder": "",
-      "note": "Paused: could not open tristananalysts.com from the cloud run to check it is open. Nothing built yet.",
       "history": [
         {
           "date": "2026-12-15",
@@ -185,6 +229,11 @@
           "date": "2026-12-15",
           "status": "preparing",
           "note": "Paused: could not open tristananalysts.com from the cloud run to check it is open. Nothing built yet."
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
         }
       ],
       "events": [],

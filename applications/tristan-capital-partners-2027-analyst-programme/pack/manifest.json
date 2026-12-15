@@ -1,0 +1,37 @@
+[
+ {
+  "op": "set",
+  "path": "files/9e0a923028b69471-cv-0",
+  "file_path": "/home/user/Resume-/applications/tristan-capital-partners-2027-analyst-programme/pack/cv-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/9e0a923028b69471-cv-1",
+  "file_path": "/home/user/Resume-/applications/tristan-capital-partners-2027-analyst-programme/pack/cv-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/9e0a923028b69471-cvimg-0",
+  "file_path": "/home/user/Resume-/applications/tristan-capital-partners-2027-analyst-programme/pack/cvimg-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/9e0a923028b69471-cvimg-1",
+  "file_path": "/home/user/Resume-/applications/tristan-capital-partners-2027-analyst-programme/pack/cvimg-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/9e0a923028b69471-cvimg-2",
+  "file_path": "/home/user/Resume-/applications/tristan-capital-partners-2027-analyst-programme/pack/cvimg-2.json"
+ },
+ {
+  "op": "set",
+  "path": "files/9e0a923028b69471-letter-0",
+  "file_path": "/home/user/Resume-/applications/tristan-capital-partners-2027-analyst-programme/pack/letter-0.json"
+ },
+ {
+  "op": "set",
+  "path": "packs/9e0a923028b69471",
+  "file_path": "/home/user/Resume-/applications/tristan-capital-partners-2027-analyst-programme/pack/pack.json"
+ }
+]

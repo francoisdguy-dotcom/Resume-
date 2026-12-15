@@ -1,0 +1,14 @@
+Dear Hiring Team,
+
+I am applying for the Graduate Programme 2027: Strategy & Operations Manager role in London. I have worked on the credit side of real estate lending and built a live rental platform from nothing, and I am now studying for an MSc in Real Estate Economics and Finance at the London School of Economics.
+
+At Meridian Financial Group, a private real estate mortgage fund in the Turks and Caicos Islands, I owned the credit process end-to-end on 2 live loan applications totalling $400k. I sized debt against collateral, tested each loan against LTV, LTC and DSCR thresholds, and presented my analysis and recommendation to the Managing Director ahead of the board's decision. Most of the book was construction and development lending, so I stress-tested deals against cost overruns, value decline and construction delays. It taught me to start from the downside, and to put the numbers in front of the person who decides.
+
+As co-founder of TCI Rent, I built the platform myself in Next.js and Supabase and took it to a live service used by landlords and tenants. I also structured the commercial model: a landlord-paid fee of 50% of the first month's rent, with no upfront cost, so that price was not a reason for a landlord to hold back from listing. Earlier, at Coriats HSMA, I verified client identity and source-of-funds documentation under the TCI AML/CFT regime.
+
+Revolut Bank UK launched as a bank in March 2026, and in October Revolut began offering UK personal loans of up to £25,000, first to selected customers, with each rate set by the applicant's risk profile. Taking a first credit product from a phased release towards roughly 14 million UK users is an operations and strategy problem as much as a credit one, and it is where my lending work and the platform I built would both be of use. The programme's structured training across different parts of the business is why I am applying to it rather than to a single team.
+
+I am a British citizen with full right to work in the UK, and I am available from September 2027, on completion of my MSc. Thank you for considering my application.
+
+Yours sincerely,
+Francois Guy

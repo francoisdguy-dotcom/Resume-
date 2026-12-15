@@ -1,0 +1,37 @@
+[
+ {
+  "op": "set",
+  "path": "files/34db33b592741bc2-cv-0",
+  "file_path": "/home/user/Resume-/applications/nomura-credit-structuring-asset-side/pack/cv-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/34db33b592741bc2-cv-1",
+  "file_path": "/home/user/Resume-/applications/nomura-credit-structuring-asset-side/pack/cv-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/34db33b592741bc2-cvimg-0",
+  "file_path": "/home/user/Resume-/applications/nomura-credit-structuring-asset-side/pack/cvimg-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/34db33b592741bc2-cvimg-1",
+  "file_path": "/home/user/Resume-/applications/nomura-credit-structuring-asset-side/pack/cvimg-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/34db33b592741bc2-cvimg-2",
+  "file_path": "/home/user/Resume-/applications/nomura-credit-structuring-asset-side/pack/cvimg-2.json"
+ },
+ {
+  "op": "set",
+  "path": "files/34db33b592741bc2-letter-0",
+  "file_path": "/home/user/Resume-/applications/nomura-credit-structuring-asset-side/pack/letter-0.json"
+ },
+ {
+  "op": "set",
+  "path": "packs/34db33b592741bc2",
+  "file_path": "/home/user/Resume-/applications/nomura-credit-structuring-asset-side/pack/pack.json"
+ }
+]

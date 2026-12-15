@@ -1,0 +1,37 @@
+[
+ {
+  "op": "set",
+  "path": "files/8b473f37b25cc568-cv-0",
+  "file_path": "/home/user/Resume-/applications/pwc-deals-graduate-2027/pack/cv-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/8b473f37b25cc568-cv-1",
+  "file_path": "/home/user/Resume-/applications/pwc-deals-graduate-2027/pack/cv-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/8b473f37b25cc568-cvimg-0",
+  "file_path": "/home/user/Resume-/applications/pwc-deals-graduate-2027/pack/cvimg-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/8b473f37b25cc568-cvimg-1",
+  "file_path": "/home/user/Resume-/applications/pwc-deals-graduate-2027/pack/cvimg-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/8b473f37b25cc568-cvimg-2",
+  "file_path": "/home/user/Resume-/applications/pwc-deals-graduate-2027/pack/cvimg-2.json"
+ },
+ {
+  "op": "set",
+  "path": "files/8b473f37b25cc568-letter-0",
+  "file_path": "/home/user/Resume-/applications/pwc-deals-graduate-2027/pack/letter-0.json"
+ },
+ {
+  "op": "set",
+  "path": "packs/8b473f37b25cc568",
+  "file_path": "/home/user/Resume-/applications/pwc-deals-graduate-2027/pack/pack.json"
+ }
+]
