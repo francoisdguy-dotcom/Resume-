@@ -1,0 +1,47 @@
+{
+  "source": "workable_search",
+  "source_id": "fc6aa48c-b25d-4f6f-9172-fdb760a59f13",
+  "title": "Loan Portfolio Manager (private lending)",
+  "company": "F2 Finance",
+  "url": "https://jobs.workable.com/view/xaQ7wshmTVpj4ijwT2RQfg/loan-portfolio-manager-(private-lending)-in-santa-monica-at-f2-finance",
+  "description": "About F2 Finance\nF2 Finance is a private real estate lender providing short-term bridge financing to real estate investors. We are part of the Faes & Co group and are growing an ambitious, entrepreneurial team in Santa Monica.\nWe pride ourselves on disciplined underwriting, fast execution, and a practical, common-sense approach to lending. As our business grows, we are looking for a Portfolio Manager to help us manage our existing loans, protect our capital, and maintain a strong, well-performing loan portfolio.\nThe role\nThis is a hands-on role for someone who enjoys taking ownership, solving problems, and getting things done.\nYou will be responsible for managing our loan portfolio and back book, working closely with our CEO, Financial Controller, and Senior Underwriter to identify and manage risks across the portfolio. You will be involved in everything from following up on late payments and monitoring insurance to working with attorneys on foreclosures and helping find solutions for loans that need additional attention.\nThe ideal candidate will be comfortable picking up the phone, having direct conversations with borrowers, and driving matters through to a resolution. Experience collecting debts or working out property transactions would be valuable. Experience in hard money, private lending, or real estate finance would be a strong bonus, but we are also open to candidates with similar experience.\nKey responsibilities\nPortfolio management\n- Proactively manage and monitor our existing loan portfolio, keeping a clear view of loan performance, upcoming maturities, and potential risks.\n- Identify loans that require additional attention and work with the CEO and Senior Underwriter to develop and follow through on action plans.\n- Track borrower repayment plans, property progress, and expected loan exits, including refinances and sales.\n- Maintain accurate portfolio records, watchlists, and reports, highlighting key issues and recommended next steps.\n- Work with our loan servicer and internal team to ensure loan information and follow-up actions are kept up to date.\nCollections and workouts\n- Follow up with borrowers on late or missed payments, understand the issues, and work toward timely resolution.\n- Maintain regular, professional communication with borrowers whose loans are approaching maturity or showing signs of stress.\n- Help develop and coordinate practical workout strategies, including potential extensions, repayment plans, property sales, and other resolutions, subject to the appropriate approvals.\n- Track commitments, deadlines, and outstanding items, and escalate issues promptly when progress stalls.\nForeclosures and risk management\n- Work with outside attorneys on foreclosure matters and other enforcement actions, helping coordinate information, documentation, timelines, and next steps.\n- Monitor insurance coverage and expirations across the portfolio, and follow up on gaps or outstanding documentation.\n- Identify and track other risks affecting our loans and collateral, including property issues, taxes, liens, and changes in borrower circumstances.\n- Coordinate with borrowers, attorneys, loan servicers, insurance providers, and other third parties to resolve issues and protect F2’s position.\n- Ensure borrower communications and portfolio actions are handled professionally and in accordance with applicable requirements and company policies.\n\n- Experience: 5+ years of experience in debt collections, loan servicing, portfolio management, workouts, real estate transactions, or another relevant field.\n- Relevant industry background: Experience in hard money, private lending, bridge lending, or real estate-backed loans is a strong plus, but not essential. We welcome candidates with transferable experience from aligned industries.\n- Problem-solving: Able to assess a situation, identify practical options, and drive a matter toward resolution.\n- Communication: Confident communicating with borrowers, attorneys, and other parties, including when conversations are difficult. Clear and professional in writing and on the phone.\n- Organization: Strong attention to detail and the ability to manage multiple loans, deadlines, and follow-ups at once.\n- Judgment: Comfortable identifying risks, raising issues early, and knowing when to involve senior team members.\n- Attitude: A self-starter with a “can do” mindset, a willingness to get involved, and a sense of ownership over their work.\n- Technology: Comfortable working with spreadsheets and modern business systems. Experience with loan servicing or portfolio management software is a plus.\nWhat good looks like in this role\n- Late payments and other issues are identified early and followed up promptly.\n- Borrowers, attorneys, and other parties know what is needed and when.\n- The CEO and Senior Underwriter have a clear view of portfolio risks, with practical recommendations and no avoidable surprises.\n- Loan records, insurance information, watchlists, and action plans are accurate and up to date.\n- Problems are not simply reported, they are actively managed through to resolution.",
+  "city": "Santa Monica",
+  "region": "California",
+  "country": "United States",
+  "posted": "2026-11-30T18:36:53.979Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-15T02:26:09+00:00",
+  "query": "commercial real estate debt",
+  "extra": {
+    "geo_weight": 0.85
+  },
+  "assessment": {
+    "score": 5.14,
+    "signals": [
+      "real_estate",
+      "lending",
+      "credit_analysis",
+      "investment_transactions",
+      "enforcement_workout",
+      "asset_management"
+    ],
+    "evidence": [
+      "M7 - loan default taken through court to power of sale, and onward disposal",
+      "M6 - live construction loan intervention and phased completion advice"
+    ],
+    "blockers": [
+      "States ~5+ years' experience - he has placement-level experience"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "US role - US citizenship is a genuine differentiator here (S1)",
+      "Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~5+ years' experience - he has placement-level experience"
+  }
+}

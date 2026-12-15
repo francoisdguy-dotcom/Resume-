@@ -12,7 +12,7 @@
   "closes": null,
   "employment_type": "Full-time",
   "workplace": "hybrid",
-  "fetched_at": "2026-12-15T02:04:06+00:00",
+  "fetched_at": "2026-12-15T02:22:23+00:00",
   "query": "real estate valuation graduate",
   "extra": {
     "geo_weight": 1.0
@@ -30,6 +30,8 @@
     "notes": [
       "Rules out sponsorship - a positive signal given British and US citizenship (S1)",
       "Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat"
-    ]
+    ],
+    "verdict": "shortlist",
+    "flag_reason": ""
   }
 }

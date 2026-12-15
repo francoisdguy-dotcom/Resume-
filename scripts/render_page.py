@@ -84,6 +84,21 @@ def load_records(day: str) -> list[dict[str, Any]]:
     return out
 
 
+def split_tiers(records: list[dict[str, Any]]) -> tuple[list, list]:
+    """Shortlist and near misses, both sorted by score.
+
+    Older runs wrote no verdict, so a record without one is treated as
+    shortlisted - that is what the folder used to mean.
+    """
+    short, near = [], []
+    for r in records:
+        if r.get("assessment", {}).get("verdict", "shortlist") == "shortlist":
+            short.append(r)
+        else:
+            near.append(r)
+    return short, near
+
+
 def card(index: int, rec: dict[str, Any], entry: Any | None) -> str:
     a = rec.get("assessment", {})
     role = html.escape(rec.get("title", "Untitled role"))
@@ -112,12 +127,23 @@ def card(index: int, rec: dict[str, Any], entry: Any | None) -> str:
     )
 
     status = entry.status if entry else "shortlisted"
-    status_label = html.escape(tracker_mod.STATUS_LABEL.get(status, status))
+    # A near miss is not "worth a look" - it is the opposite, and saying so on a
+    # card sitting under a "held back" heading reads as a contradiction. Only a
+    # posting he has actually acted on overrides this.
+    if a.get("verdict", "shortlist") != "shortlist" and (entry is None or entry.status == "shortlisted"):
+        status, status_label = "held", "Held back"
+    else:
+        status_label = html.escape(tracker_mod.STATUS_LABEL.get(status, status))
     chase = tracker_mod.needs_chase(entry) if entry else 0
     chase_chip = (
         f'<span class="chip chip-warn">no reply in {chase + tracker_mod.CHASE_AFTER_DAYS} days &mdash; worth a chase</span>'
         if chase
         else ""
+    )
+
+    reason = a.get("flag_reason", "")
+    reason_block = (
+        f'<p class="held">{html.escape(reason)}</p>' if reason else ""
     )
 
     codes = ", ".join(sorted({plain(e)[0] for e in a.get("evidence", []) if plain(e)[0]}))
@@ -155,6 +181,8 @@ def card(index: int, rec: dict[str, Any], entry: Any | None) -> str:
         <span class="chip">{html.escape(CV_FILES.get(a.get("cv_track", "lending"), "resume.tex"))}</span>
       </div>
 
+      {reason_block}
+
       <div class="why">
         <h3>Why this one</h3>
         <ul>{reasons or '<li>Matched on sector and role, no single standout.</li>'}</ul>
@@ -176,10 +204,24 @@ def card(index: int, rec: dict[str, Any], entry: Any | None) -> str:
 
 def render(day: str) -> str:
     records = load_records(day)
+    shortlisted, near = split_tiers(records)
     entries = tracker_mod.load()
     cards = "\n".join(
         card(i, r, entries.get(f"{r.get('source')}:{r.get('source_id')}"))
-        for i, r in enumerate(records, start=1)
+        for i, r in enumerate(shortlisted, start=1)
+    )
+    near_cards = "\n".join(
+        card(i, r, entries.get(f"{r.get('source')}:{r.get('source_id')}"))
+        for i, r in enumerate(near, start=len(shortlisted) + 1)
+    )
+    near_block = (
+        f"""<details class="tier">
+      <summary><strong>{len(near)} held back</strong> &mdash; each with the reason.
+      The scorer is not always right; if one of these looks good, say so and it gets promoted.</summary>
+      {near_cards}
+    </details>"""
+        if near
+        else ""
     )
 
     applied = sum(1 for e in entries.values() if e.status in ("submitted", "acknowledged", "interview", "offer"))
@@ -247,6 +289,7 @@ def render(day: str) -> str:
     padding: .25rem .5rem; border-radius: 5px; border: 1px solid var(--line);
     color: var(--ink-soft); white-space: nowrap;
   }}
+  .status-held {{ opacity: .75; }}
   .status-submitted, .status-acknowledged, .status-interview, .status-offer {{
     background: var(--accent); color: var(--card); border-color: var(--accent);
   }}
@@ -286,6 +329,18 @@ def render(day: str) -> str:
     padding: .25rem .6rem .25rem 0; vertical-align: top; white-space: nowrap;
   }}
   details td {{ padding: .25rem 0; word-break: break-word; }}
+  .held {{
+    margin: .9rem 0 0; padding: .55rem .75rem; border-radius: 7px;
+    background: var(--warn-bg); color: var(--warn); font-size: .86rem;
+    border: 1px solid color-mix(in srgb, var(--warn) 22%, transparent);
+  }}
+  .tier {{ margin-top: 2rem; border: none; padding: 0; }}
+  .tier > summary {{
+    font-size: .95rem; color: var(--ink); padding: .8rem 0;
+    border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    margin-bottom: 1rem;
+  }}
+  .tier > summary strong {{ color: var(--accent); }}
   footer {{ margin-top: 2.5rem; font-size: .82rem; color: var(--ink-soft); }}
   footer code {{
     background: color-mix(in srgb, var(--ink) 7%, transparent);
@@ -302,6 +357,8 @@ def render(day: str) -> str:
   </div>
 
   {cards}
+
+  {near_block}
 
   <footer>
     <p>Say <code>/apply 1</code> (or any number above) and the CV gets tailored to that

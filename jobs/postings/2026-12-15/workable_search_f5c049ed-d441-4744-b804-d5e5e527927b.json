@@ -12,7 +12,7 @@
   "closes": null,
   "employment_type": "Full-time",
   "workplace": "hybrid",
-  "fetched_at": "2026-12-15T02:07:46+00:00",
+  "fetched_at": "2026-12-15T02:26:01+00:00",
   "query": "construction lending",
   "extra": {
     "geo_weight": 0.85,
@@ -38,6 +38,8 @@
       "Rules out sponsorship - a positive signal given British and US citizenship (S1)",
       "US role - US citizenship is a genuine differentiator here (S1)",
       "Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat"
-    ]
+    ],
+    "verdict": "shortlist",
+    "flag_reason": ""
   }
 }

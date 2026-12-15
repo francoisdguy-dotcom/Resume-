@@ -12,7 +12,7 @@
   "closes": null,
   "employment_type": "Full-time",
   "workplace": "hybrid",
-  "fetched_at": "2026-12-15T02:07:32+00:00",
+  "fetched_at": "2026-12-15T02:25:48+00:00",
   "query": "real estate credit",
   "extra": {
     "geo_weight": 0.85
@@ -31,6 +31,8 @@
     "notes": [
       "US role - US citizenship is a genuine differentiator here (S1)",
       "Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat"
-    ]
+    ],
+    "verdict": "shortlist",
+    "flag_reason": ""
   }
 }

@@ -1,0 +1,34 @@
+{
+  "source": "workable_search",
+  "source_id": "911c7afa-4a16-401d-b360-2d0f199edcaf",
+  "title": "Graduate Credit Control Analyst",
+  "company": "G MASS",
+  "url": "https://jobs.workable.com/view/iVinkCGr7sgee1m2QdGy58/hybrid-graduate-credit-control-analyst-in-london-at-g-mass",
+  "description": "G MASS Consulting is a specialist Lloyd's and London Market consultancy. We are looking for a Graduate Credit Control Analyst to be deployed as a G MASS consultant into one of our London Market insurance clients, working embedded within their finance and credit control team.\nYou will be employed by G MASS and supported by us throughout the assignment, with ongoing oversight, development and access to insurance training and CII study support. This role suits someone with up to three years' experience in credit control, accounts receivable or insurance operations who wants to build a career in the London Market.\nYou will help make sure premium is collected on time, cash is allocated correctly and aged debt is actively managed, working closely with brokers, underwriters and the wider finance team.\n\nKey Responsibilities:\n- Monitoring outstanding premium debt and producing aged debt reports for the finance team and underwriters.\n- Chasing brokers for premium settlement in line with agreed terms of trade and premium payment clauses, escalating overdue items where needed.\n- Allocating and matching cash receipts to the correct policies and transactions, and working down unallocated or suspense cash.\n- Reconciling broker statements and account balances, investigating and resolving discrepancies.\n- Tracking premium payment warranty and settlement due dates, and flagging potential breaches to underwriting teams in good time.\n- Supporting month-end and quarter-end close with credit control reporting, KPIs and debt provisioning information.\n- Handling credit control queries from internal teams and market counterparties clearly and professionally.\n- Identifying recurring issues in the collections process and suggesting practical improvements.\n\n- Demonstrable interest in insurance and the London Market.\n- An internship in insurance would be advantageous, particularly within Lloyd's or the London Market (e.g. managing agent, syndicate, MGA, broker or TPA).\n- Understanding of premium settlement, terms of trade or broker accounting is an advantage, though full training will be provided.\n- Confident with Excel (lookups, pivot tables, basic reconciliation logic) and comfortable learning new finance and policy systems quickly.\n- Methodical and detail-oriented, with pride in producing accurate work to fixed month-end deadlines.\n- Clear, confident communicator, comfortable chasing external parties and building good working relationships.\n- Degree educated or equivalent experience.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-09-25T16:19:03.024Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-15T02:21:18+00:00",
+  "query": "real estate credit",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 6.0,
+    "signals": [
+      "lending",
+      "credit_analysis"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [],
+    "verdict": "flagged",
+    "flag_reason": "Nothing in it names real estate - it matched only on lending, credit_analysis, which is the same language a corporate credit or commodities desk uses"
+  }
+}

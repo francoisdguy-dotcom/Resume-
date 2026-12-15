@@ -1,0 +1,37 @@
+{
+  "source": "workable_search",
+  "source_id": "91a41e4f-282f-4817-b8ac-15ea534c0fb1",
+  "title": "Investment Banking Associate",
+  "company": "Javelin Global Commodities",
+  "url": "https://jobs.workable.com/view/iZ6sPiJAKMejnkpSAfZLqa/investment-banking-associate-in-new-york-at-javelin-global-commodities",
+  "description": "About Javelin Global Commodities (“Javelin”)\n\nJavelin Global Commodities is a leading global commodities marketing, trading, logistics services and investment firm headquartered in London with offices spanning New York, Dallas, Houston, San Diego, Canada, Switzerland, Poland, Dubai, India, Singapore, China and Australia. Javelin was founded in 2015 and now operates across 100 countries and six continents with respect to more than 20 different commodities across thermal coal, metallurgical coal, iron ore, steel scrap, metals, hydrocarbons, freight, softs, and renewables.\n\nJavelin employs over 250 people globally. We take pride in our values, global reach, meritocratic culture and strong work ethic.  Our success over the years has been built on our guiding principles of customer service, creativity, transparency, integrity, and responsibility. Discover more at http://www.javelincommodities.com/ .\n\nAbout Javelin Private Capital Group (“JPCG”)\n\nJPCG is the independent, full-service Investment Banking Advisory group of Javelin Global Commodities. JPCG provides investment banking services to support clients' business objectives including capital structure advisory, project finance, debt and equity capital raises, and mergers and acquisitions. Additionally, JPCG  brings Javelin’s marketing operating and industry expertise, as well as its balance sheet capabilities, as part of its service offering.\n\nAs part of the Javelin Global Commodity platform JPCG is uniquely positioned to provide its clients bulge-bracket-scale investment banking resources and a global footprint, while maintaining a boutique investment bank-style of access to senior advisory professionals and highly tailored service offerings. Recent advisory assignments by senior bankers at JPCG include Puerto Rico PREPA solar development, Enviva, Jervois Global, Tacora Resources, Riverbed Technology, First Energy Solutions, Gladieux Metals Recycling and many others.\n\nThe Role\nJPCG is recruiting talented associates to join the New York office and to support our growing investment banking practice. Associates will directly support senior bankers and are expected to handle a high level of responsibility in the execution of regular-way and distressed deals, project financing, and restructuring and recapitalization transactions. Associates work on lean deal teams and have direct exposure to clients and senior bankers. Associates bear responsibility for providing the analysis underlying strategy, coordinating deal teams and developing junior bankers; they will also assist in Javelin’s underwriting of balance sheet investments including offtake financing, prepayments, and trade finance. Candidates are expected to embrace a fast-paced environment, a high-level of responsibility and desire to grow their role in the team over time.\nKey Responsibilities\n- Plan, structure and execute corporate finance transactions in the public and private markets, advise clients on debt and equity raises, project financing, restructurings and recapitalizations\n- Develop financial models, build cash flow projections and perform valuation analyses\n- Lead due diligence processes\n- Oversee industry and company research and screenings\n- Prepare presentations and other materials for JPCG and its clients\n- Manage deal teams and analyst workstreams.\n\nRequirements:\n- Exceptional attention to detail\n- Ability to excel in a fast-paced, entrepreneurial work environment\n- Undergraduate degree from a top-tier institution and stellar academic record\n- Prior experience working at a bulge-bracket, major or boutique investment bank is preferred (prior experience in restructuring, leveraged finance or debt capital markets is ideal)\n- Strong quantitative and financial statement analysis skills\n- Excellent communication skills (written and oral)\n- Strong knowledge of Excel, Word, PowerPoint, Bloomberg and other financial information tools (e.g., Capital IQ, etc.)",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "posted": "2026-11-24T14:27:27.566Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-15T02:24:34+00:00",
+  "query": "commercial real estate debt",
+  "extra": {
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 5.7,
+    "signals": [
+      "lending",
+      "credit_analysis"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "US role - US citizenship is a genuine differentiator here (S1)",
+      "Reads as an immediate start - the MSc runs to summer 2027, so this is only an option as an internship, or if they would hold the seat"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Nothing in it names real estate - it matched only on lending, credit_analysis, which is the same language a corporate credit or commodities desk uses"
+  }
+}

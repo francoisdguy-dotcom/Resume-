@@ -354,7 +354,25 @@ def run(config: dict, sources: set[str], args) -> int:
                 )
                 + "\n"
             )
-    for posting, assessment, _ in shortlist:
+    # Near misses are saved as records too, not just counted. A blocker is a
+    # judgement the scorer made, and some of them are wrong - the real estate
+    # anchor rejects a Nomura specialty financing role that scores 7.6 and was
+    # previously second on the list. Francois cannot overrule a decision he
+    # cannot see, so both tiers get written and the page shows both.
+    # Clear the day's earlier records first. A second run on the same day used to
+    # write over the ones it still found and leave the rest behind, so a posting
+    # this run rejected stayed on disk and was read as current - the same fault
+    # that --rescore --write had, in the live path.
+    keep = set()
+    for posting, _, verdict in list(shortlist) + list(near_misses):
+        name = record_filename(posting.id)
+        keep.add(f"{'' if verdict == 'shortlist' else 'near_'}{name}.json")
+    if run_dir.exists():
+        for stale in run_dir.glob("*.json"):
+            if not stale.name.startswith("_") and stale.name not in keep:
+                stale.unlink()
+
+    for posting, assessment, verdict in list(shortlist) + list(near_misses):
         payload = posting.to_dict()
         payload["assessment"] = {
             "score": assessment.score,
@@ -362,10 +380,15 @@ def run(config: dict, sources: set[str], args) -> int:
             "evidence": assessment.evidence,
             "blockers": assessment.blockers,
             "target": assessment.target,
-                "cv_track": assessment.cv_track,
+            "cv_track": assessment.cv_track,
             "notes": assessment.notes,
+            "verdict": verdict,
+            "flag_reason": assessment.flag_reason,
         }
-        (run_dir / f"{record_filename(posting.id)}.json").write_text(
+        name = record_filename(posting.id)
+        if verdict != "shortlist":
+            name = f"near_{name}"
+        (run_dir / f"{name}.json").write_text(
             json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
         )
 
