@@ -151,53 +151,8 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-15T14:58:42.019Z",
-        "status": "skipped"
-      }
-    },
-    {
-      "id": "greenhouse:northmarq:5140954008",
-      "company": "Northmarq",
-      "role": "2027 Internship Pipeline",
-      "url": "https://job-boards.greenhouse.io/northmarq/jobs/5140954008",
-      "location": "Atlanta, United States",
-      "status": "shortlisted",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "tailored",
-          "note": ""
-        },
-        {
-          "date": "2026-12-15",
-          "status": "skipped",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": ""
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-15T15:00:55.444Z",
-        "status": "skipped"
+        "at": "2026-12-15T21:30:00Z",
+        "status": "shortlisted"
       }
     },
     {
@@ -288,46 +243,6 @@
       }
     },
     {
-      "id": "greenhouse:stepstone:8112319",
-      "company": "StepStone Group",
-      "role": "2027 Private Equity Analyst",
-      "url": "https://www.stepstonegroup.com/current-opportunities/?gh_jid=8112319",
-      "location": "New York, United States",
-      "status": "shortlisted",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
-      "applied_on": "",
-      "folder": "",
-      "note": "Paused: undergrads graduating by Jun 2027 only, start Aug 2027. Tell Claude if you still want it.",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "Paused: for undergrads graduating Dec 2026-Jun 2027, start Aug 2027. Your BSc was July 2026, LSE ends Aug 2027. Tell Claude if you still want it."
-        },
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "Paused: undergrads graduating by Jun 2027 only, start Aug 2027. Tell Claude if you still want it."
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-15T20:27:00+00:00",
-        "status": "shortlisted"
-      }
-    },
-    {
       "id": "trackr_paste:tristan-capital-partners:2027-analyst-programme",
       "company": "Tristan Capital Partners",
       "role": "2027 Analyst Programme",
@@ -403,7 +318,7 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-15T20:37:58.379Z",
+        "at": "2026-12-15T21:00:00Z",
         "status": "preparing"
       }
     },
@@ -439,6 +354,41 @@
       "events": [],
       "page": {
         "at": "2026-12-15T20:25:00Z",
+        "status": "preparing"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-wealth-management-wealth-planning-graduate-programme-239181",
+      "company": "Schroders",
+      "role": "2027 Wealth Management (Wealth Planning) Graduate Programme",
+      "url": "https://targetjobs.co.uk/jobs/2027-wealth-management-wealth-planning-graduate-programme-239181",
+      "location": "London, United Kingdom",
+      "status": "tailored",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "Pack ready. Not confirmed open from the cloud; the fill on your Mac checks the live page.",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": "Pack ready. Not confirmed open from the cloud; the fill on your Mac checks the live page."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T21:46:40.389Z",
         "status": "preparing"
       }
     },
@@ -484,6 +434,156 @@
       }
     },
     {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/graduate-surveyor-260801",
+      "company": "Cluttons",
+      "role": "Graduate surveyor",
+      "url": "https://targetjobs.co.uk/jobs/graduate-surveyor-260801",
+      "location": "Newcastle upon Tyne, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "Timing check: ongoing full-time job in Newcastle, no 2027 start given — clashes with your MSc.",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "Timing check: ongoing full-time job in Newcastle, no 2027 start given — clashes with your MSc."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T21:30:00Z",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-january-internship-private-capital-markets-financial-sponsor-coverage-258083",
+      "company": "Financial Technology Partners",
+      "role": "2027 January Internship - Private Capital Markets & Financial Sponsor Coverage",
+      "url": "https://targetjobs.co.uk/jobs/2027-january-internship-private-capital-markets-financial-sponsor-coverage-258083",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "Timing check: full-time from Jan 2027 to year end (during your MSc); also wants prior deal origination experience.",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "Timing check: full-time from Jan 2027 to year end (during your MSc); also wants prior deal origination experience."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T21:30:00Z",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/graduate-property-administrator-234623",
+      "company": "Fuller's",
+      "role": "Graduate Property Administrator",
+      "url": "https://targetjobs.co.uk/jobs/graduate-property-administrator-234623",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "Timing check: ongoing full-time job in Kew, posted 4 months ago, no 2027 start — clashes with your MSc.",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "Timing check: ongoing full-time job in Kew, posted 4 months ago, no 2027 start — clashes with your MSc."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T21:30:00Z",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-asset-management-real-estate-alternatives-investing-seasonaloff-cycle-243015",
+      "company": "Goldman Sachs",
+      "role": "2027 | EMEA | London | Asset Management | Real Estate - Alternatives Investing | Seasonal/Off Cycle",
+      "url": "https://targetjobs.co.uk/jobs/2027-emea-london-asset-management-real-estate-alternatives-investing-seasonaloff-cycle-243015",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "Timing check: off-cycle internship for undergraduates, run during term — clashes with your MSc.",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "Timing check: off-cycle internship for undergraduates, run during term — clashes with your MSc."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T21:30:00Z",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/global-credit-trainee-263585",
+      "company": "Investment20/20",
+      "role": "Global Credit Trainee",
+      "url": "https://targetjobs.co.uk/jobs/global-credit-trainee-263585",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "Timing check: full-time 12-month contract from 1 Feb 2027 (during your MSc).",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "Timing check: full-time 12-month contract from 1 Feb 2027 (during your MSc)."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T21:30:00Z",
+        "status": "skipped"
+      }
+    },
+    {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/corporate-graduate-etf-capital-markets-product-259489",
       "company": "Janus Henderson Investors",
       "role": "Corporate Graduate - ETF Capital Markets & Product",
@@ -520,6 +620,36 @@
       "events": [],
       "page": {
         "at": "2026-12-15T18:48:18+00:00",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-investments-summer-internship-251811",
+      "company": "Madison International Realty",
+      "role": "2027 Investments Summer Internship",
+      "url": "https://targetjobs.co.uk/jobs/2027-investments-summer-internship-251811",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "Timing check: 8 Jun–13 Aug 2027 (during your MSc) and only for rising second-year undergrads.",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "Timing check: 8 Jun–13 Aug 2027 (during your MSc) and only for rising second-year undergrads."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T21:30:00Z",
         "status": "skipped"
       }
     },
@@ -581,6 +711,86 @@
       }
     },
     {
+      "id": "greenhouse:northmarq:5140954008",
+      "company": "Northmarq",
+      "role": "2027 Internship Pipeline",
+      "url": "https://job-boards.greenhouse.io/northmarq/jobs/5140954008",
+      "location": "Atlanta, United States",
+      "status": "skipped",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "Timing check: US talent pool for summer 2027 internships (8 weeks, Dallas) — during your MSc.",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": ""
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "Timing check: US talent pool for summer 2027 internships (8 weeks, Dallas) — during your MSc."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T21:30:00Z",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "smartrecruiters:partnersgroupag:744000166504699",
+      "company": "Partners Group AG",
+      "role": "Private Credit Content Expert - Client Content Solutions",
+      "url": "https://jobs.smartrecruiters.com/PartnersGroupAG/744000166504699-private-credit-content-expert-client-content-solutions",
+      "location": "Broomfield, United States",
+      "status": "skipped",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "Check: needs 2+ years' industry experience; full-time role starting now.",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "Check: needs 2+ years' industry experience; full-time role starting now."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T21:30:00Z",
+        "status": "skipped"
+      }
+    },
+    {
       "id": "ashby:pemberton:b494ee05-e739-4a83-acf0-be6ca138d5c5",
       "company": "Pemberton Asset Management",
       "role": "Analyst, Product Strategy & Development",
@@ -635,6 +845,111 @@
         "status": "skipped",
         "applied_on": "",
         "events": []
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/graduate-development-analyst-infrastructure-262491",
+      "company": "RHAELM",
+      "role": "Graduate Development Analyst (Infrastructure)",
+      "url": "https://targetjobs.co.uk/jobs/graduate-development-analyst-infrastructure-262491",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "Timing check: full-time, 'can be filled immediately' (3 days a week in office) — clashes with your MSc.",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "Timing check: full-time, 'can be filled immediately' (3 days a week in office) — clashes with your MSc."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T21:30:00Z",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2026-uk-investment-banking-graduate-analyst-233436",
+      "company": "Scotiabank",
+      "role": "2026 UK Investment Banking Graduate Analyst",
+      "url": "https://targetjobs.co.uk/jobs/2026-uk-investment-banking-graduate-analyst-233436",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "Timing check: 2026 intake for 2025/26 graduates, full-time now — clashes with your MSc.",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "Timing check: 2026 intake for 2025/26 graduates, full-time now — clashes with your MSc."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T21:30:00Z",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "greenhouse:stepstone:8112319",
+      "company": "StepStone Group",
+      "role": "2027 Private Equity Analyst",
+      "url": "https://www.stepstonegroup.com/current-opportunities/?gh_jid=8112319",
+      "location": "New York, United States",
+      "status": "skipped",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "Check: New York, undergrads graduating Dec 2026–Jun 2027 only, Aug 2027 start.",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "Paused: for undergrads graduating Dec 2026-Jun 2027, start Aug 2027. Your BSc was July 2026, LSE ends Aug 2027. Tell Claude if you still want it."
+        },
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "Paused: undergrads graduating by Jun 2027 only, start Aug 2027. Tell Claude if you still want it."
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "Check: New York, undergrads graduating Dec 2026–Jun 2027 only, Aug 2027 start."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T21:30:00Z",
+        "status": "skipped"
       }
     }
   ]
