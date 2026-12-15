@@ -49,9 +49,16 @@ VERDICT_CASES = [
      "Six-month off-cycle placement supporting underwriting of development finance "
      "transactions. Must be authorised to work in the UK; no sponsorship available.",
      1.0, "United Kingdom", "shortlist"),
+    # Says nothing about timing, so it reads as a desk to fill now - and the MSc
+    # runs to August 2027. A strong fit, held back for timing.
     ("Analyst, Special Situations",
      "Distressed real estate debt, workouts, enforcement and recovery on "
      "non-performing loans. Assess restructuring options and covenants.",
+     1.0, "United Kingdom", "flagged"),
+    # The same role as a part-time placement is one he can do alongside the course.
+    ("Analyst, Special Situations (Part-Time)",
+     "Part-time role alongside study. Distressed real estate debt, workouts, enforcement "
+     "and recovery on non-performing loans. Assess restructuring options and covenants.",
      1.0, "United Kingdom", "shortlist"),
     # Generic credit work is real but undifferentiated - below threshold.
     ("Credit Analyst",
@@ -381,6 +388,75 @@ check("quant signal alone routes to the research CV",
 check("lending role routes to the lending CV",
       cv_track(["real_estate", "lending", "credit_analysis"]), "lending")
 print("  CV routing sends research roles to resume-research.tex")
+
+# Start-now gate, 15 December 2026. His choice: a full-time role wanted now
+# goes to "held back", with the reason said plainly. The fit is not in doubt -
+# the timing is - so the reason must be the timing, not a weaker excuse.
+from screening import decide as _decide, is_agency_title, is_top_agency_firm  # noqa: E402
+
+_now = assess("Real Estate Lending Underwriter",
+              "Underwrite construction loans and bridging facilities secured on residential "
+              "development. Test LTV and DSCR, monitor drawdowns. Immediate start.")
+check("start-now role is held back", _decide(_now, 5.0), "flagged")
+check("start-now reason names the timing", "Starts now" in _now.flag_reason, True)
+check("start-now role still scores as a fit", _now.score >= 5.0, True)
+
+_later = assess("Graduate Analyst, Real Estate Debt",
+                "Join our graduate programme, September 2027 intake. Underwrite construction "
+                "loans secured on residential development, test LTV and DSCR.")
+check("2027 intake is not held back for timing", _decide(_later, 5.0), "shortlist")
+
+_intern = assess("Off-Cycle Intern, Real Estate Private Equity",
+                 "Six-month off-cycle internship in European real estate private equity. "
+                 "Value-add acquisitions, investment committee papers.")
+check("internship is not held back for timing", _decide(_intern, 5.0), "shortlist")
+
+# "Immediate start" beats a stray mention of the graduate scheme in the body,
+# but an internship that starts immediately is still an internship.
+check("explicit immediate start wins over programme wording",
+      starts_immediately("Analyst", "Sits alongside our graduate programme. Immediate start required."), True)
+check("an immediate-start internship is still fine",
+      starts_immediately("Real Estate Intern", "Immediate start. Three-month internship."), False)
+check("part-time work is fine", starts_immediately("Research Assistant", "Part-time, 2 days a week."), False)
+# A weak start-now role must report its real problem, not the timing.
+_weak = assess("Credit Analyst", "Corporate credit analysis for mid-market lending. Prepare credit papers.")
+_decide(_weak, 5.0)
+check("a role held back for fit does not blame timing", "Starts now" in _weak.flag_reason, False)
+print("  start-now roles are held back, with timing given as the reason")
+
+# Agency roles count only at firms on the list.
+check("agent title detected", is_agency_title("Entry-Level Real Estate Agent"), True)
+check("negotiator title detected", is_agency_title("Lettings Negotiator"), True)
+check("surveyor is not agency sales", is_agency_title("Graduate Surveyor - Investment Agency"), False)
+check("analyst is not agency sales", is_agency_title("Real Estate Investment Analyst"), False)
+check("managing agent surveyor is caught by 'agent'", is_agency_title("Managing Agent"), True)
+check("an underwriter who deals with brokers is not an agent", is_agency_title("Broker Support Underwriter"), False)
+check("a brokerage analyst is not an agent", is_agency_title("Brokerage Analyst"), False)
+check("Savills UK Ltd is on the list", is_top_agency_firm("Savills UK Ltd"), True)
+check("Knight Frank LLP is on the list", is_top_agency_firm("Knight Frank LLP"), True)
+check("CBRE Investment Management is on the list", is_top_agency_firm("CBRE Investment Management"), True)
+check("whole words only - Shines is not Hines", is_top_agency_firm("Shines Lettings"), False)
+check("unknown firm is not on the list", is_top_agency_firm("Story Homes"), False)
+check("empty company is not on the list", is_top_agency_firm(""), False)
+check("a custom list replaces the default", is_top_agency_firm("Story Homes", ["Story Homes"]), True)
+
+_desc = ("Join our real estate brokerage as an agent. Residential property sales and lettings, "
+         "landlord and tenant work, valuations. Part-time or internship considered.")
+_off = assess("Real Estate Agent Intern", _desc, company="Kingdom Homes")
+_on = assess("Real Estate Agent Intern", _desc, company="Knight Frank")
+_decide(_off, 0.0); _decide(_on, 0.0)
+check("agent role at an unlisted firm is held back", "top-firms list" in _off.flag_reason, True)
+check("the same role at a listed firm is not held back for the firm", "top-firms list" in _on.flag_reason, False)
+_none = assess("Real Estate Agent Intern", _desc)
+check("no company given - the firm check is skipped, not guessed", _none.agency_off_list, False)
+print("  agency roles count only at firms on the list")
+
+# The research patterns were double-escaped and never matched. They do now.
+_r = assess("Analyst", "You will write CRE research and REIT strategy notes for the investment team.")
+check("CRE research now reads as research", "research_strategy" in _r.signals, True)
+_l = assess("Account Executive", "Own the land and expand strategy for enterprise software accounts.")
+check("'land and expand strategy' is not real estate research", "research_strategy" in _l.signals, False)
+print("  research patterns match what they were written to match")
 
 # -------------------------------------------------------------------- summary
 print()

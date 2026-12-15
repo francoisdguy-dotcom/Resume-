@@ -21,11 +21,47 @@ targets:
 
 # Searched in order. Weight multiplies the final score, so a London posting
 # outranks an equivalent one elsewhere.
+# London first, 15 December 2026. He lives there and is at LSE until August
+# 2027, so a London role is worth materially more than an equally good one
+# elsewhere. US roles stay in - he holds a US passport and needs no sponsorship
+# either side - but they now have to be better to outrank a London posting.
 geographies:
   - { name: "London, United Kingdom",  country: "United Kingdom", weight: 1.00 }
-  - { name: "United Kingdom",          country: "United Kingdom", weight: 0.95 }
-  - { name: "New York, United States", country: "United States",  weight: 0.95 }
-  - { name: "United States",           country: "United States",  weight: 0.85 }
+  - { name: "United Kingdom",          country: "United Kingdom", weight: 0.82 }
+  - { name: "New York, United States", country: "United States",  weight: 0.72 }
+  - { name: "United States",           country: "United States",  weight: 0.62 }
+
+# Agent, negotiator and broker roles only count at these firms. Add or remove a
+# name here to change it - matched on whole words, so "Savills UK Ltd" counts.
+agency_firms:
+  - CBRE
+  - JLL
+  - Jones Lang LaSalle
+  - Knight Frank
+  - Savills
+  - Cushman & Wakefield
+  - Cushman and Wakefield
+  - Colliers
+  - Avison Young
+  - BNP Paribas Real Estate
+  - Gerald Eve
+  - Newmark
+  - Carter Jonas
+  - Cluttons
+  - Strutt & Parker
+  - Strutt and Parker
+  - Montagu Evans
+  - Allsop
+  - Lambert Smith Hampton
+  - Bidwells
+  - Eastdil
+  - Hines
+  - Marcus & Millichap
+  - Berkadia
+  - Walker & Dunlop
+  - Sotheby
+  - Christie's
+  - Beauchamp Estates
 
 # Core specialism first. These carry the differentiators from the fact bank
 # (M2 construction/development, M7 enforcement) rather than generic finance terms.

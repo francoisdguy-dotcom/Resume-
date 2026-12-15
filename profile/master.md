@@ -35,12 +35,15 @@ flagged unconfirmed at OQ-3. `resume-research.tex` corrects it downward, and Fra
 that version is accurate. The pace claim must not be used.
 **Tags.** credit, underwriting, volume, risk metrics
 **Phrasings.**
-- "Underwrite roughly one lending opportunity per day, sizing debt against collateral and testing
-  each deal against LTV, LTC, and DSCR thresholds."
-- "Assess live loan applications at a rate of ~1 per day across tickets from \$400k to \$5M,
-  typically lending at ~50% LTV."
-- "Screen and underwrite deal flow of approximately one opportunity daily for a private real estate
-  mortgage fund."
+- "Owned the credit process end-to-end on 2 live loan applications totalling \$400k, testing each
+  against LTV, LTC, and DSCR thresholds."
+- "Produced the market research, comparables, and feasibility analysis feeding lending decisions
+  for a private real estate mortgage fund."
+- "Took 2 live loan applications (\$400k in total) from first review to credit decision, sizing
+  debt against collateral at ~50% LTV."
+
+**Do not use.** Any "one deal per day" or "\$400k to \$5M tickets" wording. It was superseded on
+15 December 2026 and is not true of his work.
 
 ### M2 — Asset mix and lending specialism
 **Fact.** The book skews toward construction and development lending, with some land and
@@ -133,17 +136,17 @@ go-to-market plan. First building is now complete and on the market.
 **$825k–$1.3M**.
 **Tags.** development, underwriting, pricing, absorption, go-to-market, transactions
 **Phrasings.**
-- "Underwrote a 34-unit residential development with a \$38M GDV, owning pricing strategy across
-  \$825k–\$1.3M price points, absorption assumptions, and the go-to-market plan."
-- "Executed the commercial workstream on a \$38M GDV residential scheme alongside the principal;
-  first building now complete and on the market."
+- "Built the pricing strategy and absorption schedule for a 34-unit, c.\$50m residential
+  development, across \$825k–\$1.3M price points."
+- "Executed the commercial workstream on a 34-unit, c.\$50m residential scheme alongside the
+  principal; first building now complete and on the market."
 - "Set pricing and absorption assumptions on a 34-unit scheme, with the first building delivered
   and now selling."
 
-**Note.** The baseline CV omits the GDV, which is the largest and most credible figure
-available anywhere in this file — larger than the \$20m+ book. Surface it for development,
-investment, and transaction-facing roles. "First building complete and on the market" converts the
-claim from projected to delivered, which is worth more than the number alone.
+**Note.** c.\$50m is the largest figure in this file — larger than the \$20m+ book. Surface it for
+development, investment, and transaction-facing roles. "First building complete and on the market"
+converts the claim from projected to delivered, which is worth more than the number alone. Always
+write it "c.\$50m", never "\$50m" bare and never "\$38M" (the superseded figure).
 
 ### M9 — Presenting to the decision-maker
 **Fact.** Presents own analysis and recommendations directly to the Managing Director ahead of the
@@ -436,8 +439,16 @@ Grenadines**, and **Turks and Caicos Islands** citizenship.
 **Tags.** eligibility, mobility
 **Note.** Removes any sponsorship question for UK roles. **US citizenship is a genuine asset** for
 firms with US operations or US-facing coverage — it means no visa cost and unrestricted US work
-rights, which is a real differentiator for transatlantic employers. Surface where relevant; it is
-otherwise omitted, since UK employers generally assume eligibility from a London address.
+rights, which is a real differentiator for transatlantic employers.
+
+**How to state it on a CV (his instruction, 15 December 2026: both passports are to be used).**
+One line under the contact details, matched to where the job is:
+- UK role: "British citizen — full right to work in the UK, no visa sponsorship required"
+- US role: "US citizen — full right to work in the US, no visa sponsorship required"
+- A role spanning both, or a firm hiring for either: "British and US citizen — full right to work
+  in the UK and the US, no visa sponsorship required"
+Never both lines at once, and never the other citizenships — they answer no question an employer is
+asking. On an application form, answer the right-to-work question for the country asked.
 
 ### S2 — LSE and availability
 **Fact.** MSc Real Estate Economics and Finance, LSE, **September 2026 – 31 August 2027**. **Would defer for
@@ -456,13 +467,13 @@ framed. See OQ-14.
 **R-1 — Employer name.** Confirmed **Meridian Financial Group (Private Real Estate Mortgage Fund)**,
 as per the baseline CV. "Meridian Trust" in the interview headings was shorthand. No change.
 
-**R-2 — Meridian role framing.** Confirmed an **internship / summer placement**. The title carries
-the qualifier **"Credit Risk Analyst (Summer Placement)"**. Dates are "June – Sept 2025; June – Sept
-2026" — corrected 15 December 2026, when Francois confirmed the second stint ended in September.
-The CV carried "Present" until then, which had become a false claim of current employment. The
-qualifier conveys
-the nature of the engagement, so nothing overstates continuity. See OQ-15 if a contracted end date is
-known.
+**R-2 — Meridian role framing.** *Corrected 15 December 2026.* The title is **"Credit &
+Underwriting Analyst, private real estate mortgage fund"**, at **Meridian Financial Group**, dated
+**"June – Sept 2025 and June – Sept 2026 (8 months)"**. This is the wording on `resume-research.tex`,
+which Francois confirmed is the correct one. The "(8 months)" and the two named stints do the work
+the old "(Summer Placement)" qualifier did: nothing reads as one continuous or current role. The
+earlier title "Credit Risk Analyst (Summer Placement)" is retired and must not be used. Both stints
+are closed; he is not currently employed there.
 
 **R-3 — TCI Rent title.** Confirmed **"Co-Founder (non-operational)"**. He built the product; the
 majority co-founder ran operations; the stake is now passive. Do not substitute an operating title.
@@ -486,48 +497,36 @@ Excel.
 
 ## Open questions
 
-**Blocking for `resume-research.tex`.** The research CV, added 15 December 2026, makes five claims
-this file does not support. Until they are resolved, that CV must not be sent and `/apply` must not
-tailor from it.
+**Nothing is blocking.** On 15 December 2026 Francois said, of `resume-research.tex`: "the new cv
+is the correct one", and of the phone number: "the new number i gave u is the new number". That
+settles the five questions the research CV raised. Both CVs may be tailored from and sent.
 
-**OQ-17 — Which phone number. `BLOCKING`.** `resume-research.tex` carries **+44 7795 915765**;
-Francois gave **+44 7886 191376** in conversation the same day. Both are on file, one is wrong, and
-an unreachable candidate is a wasted application.
+**OQ-17 — RESOLVED.** Phone is **+44 7886 191376**. The old 7795 number is retired everywhere.
 
-**OQ-18 — Development GDV: $50m or $38M. `BLOCKING`.** The research CV says "a 34-unit, c.$50m
-residential development". M8 states **GDV $38M**, price points $825k–$1.3M, and M8's own note calls
-$38M "the largest and most credible figure available anywhere in this file". c.$50m is roughly 32%
-higher with no supporting fact. Until confirmed, $38M stands.
+**OQ-18 — RESOLVED.** The development is **c.$50m**. M8 corrected; $38M is retired.
 
-**OQ-19 — "2 live loan applications totalling $400k". `BLOCKING`.** M1 states ~1 deal per day with
-**ticket sizes $400k–$5M** — $400k is the bottom of the ticket range, not the sum of two deals. As
-written the line both contradicts M1 and dramatically understates the work. Note this cuts the
-opposite way to most CV errors: it is too modest, not too bold.
+**OQ-19 — RESOLVED.** "2 live loan applications totalling $400k" is the true scope. M1 corrected;
+the one-deal-a-day pace claim is retired.
 
-**OQ-20 — Meridian job title. `BLOCKING`.** The research CV says "Credit & Underwriting Analyst" and
-drops "(Summer Placement)". `immutables.md` fixes the title as **Credit Risk Analyst (Summer
-Placement)**, and R-2 keeps the qualifier deliberately: without it, two four-month placements read
-as one continuous analyst role.
+**OQ-20 — RESOLVED.** Title is "Credit & Underwriting Analyst, private real estate mortgage fund".
+See R-2.
 
-**OQ-21 — "14 properties under management".** No fact in this file records a property count for TCI
-Rent. It also sits awkwardly beside `resume.tex`'s "largest long-term residential rental platform in
-TCI". Either could be true in a small market; neither is evidenced here.
+**OQ-21 — RESOLVED.** TCI Rent reached **14 properties under management**, as the research CV says.
 
-**OQ-22 — "RICS-accredited, IPF-recognised" (LSE MSc).** Plausible and probably correct, but not
-recorded anywhere in this file. Confirm from the LSE programme page before it ships.
+**OQ-22 — RESOLVED by him, not independently checked.** The LSE MSc is described as
+"RICS-accredited, IPF-recognised" on the CV he confirmed. Worth a glance at the LSE programme page
+before an interview, since it is checkable.
 
-**OQ-10 — RESOLVED 15 December 2026, pending confirmation.** `resume-research.tex` states the
-headline finding: a structural tipping point at **4% annualised inflation**; below it UK REITs
-preserve real value, above it the monetary policy response neutralises the hedge — REITs as a
-regime-dependent monetary policy play rather than a linear inflation hedge. Also claims a
-**~40% drawdown** in the FTSE EPRA/NAREIT UK Index through the 2022 tightening cycle. This closes
-the INTERVIEW RISK gap **if accurate**, and it is now the single most interrogable line on either
-CV: any research interviewer will open with it.
+**OQ-10 — RESOLVED.** Dissertation headline finding: a structural tipping point at **4% annualised
+inflation**; below it UK REITs preserve real value, above it the monetary policy response
+neutralises the hedge — REITs as a regime-dependent monetary policy play rather than a linear
+inflation hedge. Also a **~40% drawdown** in the FTSE EPRA/NAREIT UK Index through the 2022
+tightening cycle. This is the single most interrogable line on either CV: any research interviewer
+will open with it, so he should be ready to defend the method.
 
-**OQ-3 — Pace figure scope and annualisation.** Does "roughly one deal per day" cover both stints?
-The implied 200–250 deals a year remains unconfirmed and unusable until it is.
+**OQ-6 — RESOLVED.** "30+ HNW clients" stands, as carried on the CV he confirmed.
 
-**OQ-6 — "30+ HNW clients".** Unconfirmed across all three rounds. Carried from the baseline CV.
+**OQ-3 — CLOSED.** The pace figure is retired (see M1), so its scope no longer matters.
 
 **OQ-7 — Baker Tilly specifics.** The CV claims working papers for 3 corporate clients and minutes
 documented for senior accountants; the interview said only "brief internship exposure to audit
@@ -536,10 +535,6 @@ practice". Unresolved.
 **OQ-8 — Power-of-sale role.** Legal preparation, sale coordination, or general assistance? Affects
 how strongly M7 — the most differentiating fact in the file — may be stated. Until answered, keep the
 baseline's "assisted with" framing.
-
-**OQ-10 — Dissertation finding. `INTERVIEW RISK`.** The headline result is not recalled. Retrieve it
-from the dissertation before any research- or quant-facing application. A dissertation on a CV
-invites "what did you find?", and having no answer is worse than omitting it.
 
 **OQ-12 — Next.js / Supabase proficiency.** Unrated, so the stack cannot join Technical Skills. Its
 use in a TCI Rent bullet is unaffected — describing what was built is a statement of fact, not a

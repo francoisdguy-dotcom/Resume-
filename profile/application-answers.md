@@ -104,20 +104,21 @@ you get asked rather than defaulted.
 
 ## Current and past employment
 
-Taken from `resume.tex`, where employers, titles and dates are immutable per
-`.claude/skills/tailor-cv/references/immutables.md`.
+Employers, titles and dates are fixed by `.claude/skills/tailor-cv/references/immutables.md`.
 
 | Employer | Title | Location | Dates |
 |---|---|---|---|
-| Meridian Financial Group | Credit Risk Analyst (Summer Placement) | Providenciales, TCI | June – September 2026 |
-| Meridian Financial Group | Credit Risk Analyst (Summer Placement) | Providenciales, TCI | June – September 2025 |
+| Meridian Financial Group | Credit & Underwriting Analyst | Providenciales, TCI | June – September 2026 |
+| Meridian Financial Group | Credit & Underwriting Analyst | Providenciales, TCI | June – September 2025 |
 | TCI Rent | Co-Founder (non-operational) | Providenciales, TCI | 2025 – 2026 |
 | Coriats HSMA | Compliance Assistant | Providenciales, TCI | July – September 2024 |
 | Baker Tilly | Accounting Intern | Providenciales, TCI | June – July 2022 |
 
+Where a form has room, describe Meridian as "a private real estate mortgage fund".
+
 **Meridian is two stints, not one.** Forms want one row per period, so it goes in twice, most recent
-first. Compressing it to "June 2025 – present" would be a false continuous-employment claim and is
-exactly the sort of thing a background check surfaces.
+first. Compressing it to "June 2025 – September 2026" would be a false continuous-employment claim
+and is exactly the sort of thing a background check surfaces.
 
 **Both Meridian stints have ended.** Nothing is current, so "are you currently employed?" is
 **No — full-time postgraduate student**. The CV said "Present" until 15 December 2026; that was
@@ -150,20 +151,45 @@ If a form offers a proficiency dropdown for Argus, CoStar, Yardi or Bloomberg, t
 or the field is left blank. M12 is a hard boundary: these are the tools a real estate finance
 employer will test, and claiming one is the fastest way to fail an interview.
 
+## Diversity monitoring
+
+His answers, given 15 December 2026. Fill these three and nothing else.
+
+| Question | Answer |
+|---|---|
+| Gender | **Male** |
+| Disability | **No** |
+| Ethnicity | **Black Caribbean** — pick the first of these that the form offers: |
+
+1. "Black Caribbean", "Black or Black British – Caribbean", "Black / African / Caribbean / Black
+   British – Caribbean", or any option that is Black **and** Caribbean
+2. "Mixed – White and Black Caribbean", or another mixed option that names Black Caribbean
+3. US-style lists with no Caribbean option: "Black or African American"
+
+If none of those is offered, leave it blank and flag it. Never pick "Other" and type something in,
+and never pick "Prefer not to say" for him — a blank he can fill is better than an answer he did
+not give.
+
+Every other diversity question — religion, sexual orientation, age band, social background, veteran
+status, anything not in the table — is **left blank and flagged**. He has not answered them.
+
 ## Questions only you can answer
 
 `/apply` will always leave these to you and say so:
 
 - Criminal convictions, financial-conduct and regulatory-fitness declarations. These are legal
   statements about yourself.
-- Diversity monitoring — ethnicity, gender, disability, sexual orientation. Usually optional and
-  always yours to decide; `/apply` does not fill them in either direction.
+- Any diversity question beyond gender, disability and ethnicity (above).
 - "Do you know anyone who works here?"
+- Referees.
 - Anything asking you to certify the application is true and complete. That certification is the
   reason you press submit rather than me.
+- Passwords and account creation. If a site needs an account, you make it.
 
 ## Per-application writing
 
-"Why this firm" and "why this role" are written fresh by `/apply` from the posting and the fact
-bank. They are not templated here, because a reused paragraph with the company name swapped is
-visible at a glance and does more harm than a short plain answer.
+"Why this firm", "why this role" and the cover letter are written fresh for each application, from
+research on the firm and from the fact bank — see `.claude/skills/apply/references/cover-letter.md`.
+They are not templated here, because a reused paragraph with the company name swapped is visible at
+a glance and does more harm than a short plain answer. Facts only: nothing goes in that
+`profile/master.md` does not support.

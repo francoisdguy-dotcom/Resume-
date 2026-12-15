@@ -298,6 +298,8 @@ def run(config: dict, sources: set[str], args) -> int:
             posting.description,
             geo_weight=geo_weight_for(posting, config),
             country=posting.country,
+            company=posting.company,
+            agency_firms=config.get("agency_firms") or None,
         )
         verdict = decide(assessment, min_score)
         assessment.verdict = verdict
@@ -530,6 +532,8 @@ def rescore(day: str, min_score: float, limit: int, write: bool = False) -> int:
                 posting.description,
                 geo_weight=geo_weight_for(posting, config),
                 country=posting.country,
+                company=posting.company,
+                agency_firms=config.get("agency_firms") or None,
             )
             rows.append((posting, assessment, decide(assessment, min_score)))
 

@@ -92,10 +92,10 @@ SECTOR_SIGNALS: dict[str, tuple[float, list[str]]] = {
     # equity role covering Japanese industrials - no mention of real estate
     # anywhere in it - ranked first at 8.66 on the strength of them.
     "research_strategy": (1.0, [
-        r"(real estate|propert(y|ies)|\\bCRE\\b|\\bREIT|\\bhousing\\b|\\bland\\b)[^,;.]{0,40}(research|forecast|outlook|strateg)",
-        r"(research|forecast|outlook|strateg)[^,;.]{0,40}(real estate|propert(y|ies)|\\bCRE\\b|\\bREIT|\\bhousing\\b)",
-        r"(house view|market outlook)[^,;.]{0,40}(real estate|propert|\\bCRE\\b|\\bREIT)",
-        r"(real estate|propert|\\bCRE\\b|\\bREIT)[^,;.]{0,40}(house view|market outlook)",
+        r"(real estate|propert(y|ies)|\bCRE\b|\bREIT|\bhousing\b)[^,;.]{0,40}(research|forecast|outlook|strateg)",
+        r"(research|forecast|outlook|strateg)[^,;.]{0,40}(real estate|propert(y|ies)|\bCRE\b|\bREIT|\bhousing\b)",
+        r"(house view|market outlook)[^,;.]{0,40}(real estate|propert|\bCRE\b|\bREIT)",
+        r"(real estate|propert|\bCRE\b|\bREIT)[^,;.]{0,40}(house view|market outlook)",
         r"property economist", r"real estate economist",
         r"(real estate|propert)[^,;.]{0,25}(research|strategy) (analyst|associate)",
     ]),
@@ -177,13 +177,11 @@ DIFFERENTIATOR_SIGNALS: dict[str, tuple[float, list[str], str]] = {
          r"\bSQL\b[^,;.]{0,40}(quer|data|report)"],
         "T1 - built and shipped a production Next.js/Supabase rental platform",
     ),
-    # C3: named, regime-specific regulatory experience.
-    "compliance_aml": (
-        1.2,
-        [r"\bAML\b", r"\bKYC\b", r"source of funds", r"financial crime",
-         r"customer due diligence", r"\bCDD\b", r"sanctions screening"],
-        "C3 - AML/KYC and source-of-funds verification under the TCI AML/CFT regime",
-    ),
+    # compliance_aml removed 15 December 2026. C3 is real experience, but
+    # Francois does not want compliance roles, and rewarding the signal put KYC
+    # postings at the top of a real estate shortlist. The fact remains in the
+    # fact bank for a CV bullet where it helps; it is no longer a reason to
+    # surface a job.
     # C1/C2/C4: trust and private client work.
     "private_client": (
         1.0,
@@ -230,6 +228,18 @@ NEGATIVE_SIGNALS: dict[str, tuple[float, list[str]]] = {
          r"survey(s)? (for|and) (cash|money)", r"mystery shop"],
     ),
 }
+
+# Compliance is not a track he wants. A KYC or financial-crime posting can look
+# like a match on paper - C3 is genuine experience - so it is refused explicitly
+# rather than left to score its way out.
+NEGATIVE_SIGNALS["compliance_role"] = (
+    -6.0,
+    [r"\bKYC\b", r"\bAML\b", r"anti[- ]money laundering", r"financial crime",
+     r"customer due diligence", r"\bCDD\b", r"sanctions screening",
+     r"\bMLRO\b", r"compliance (officer|analyst|manager|associate|monitoring)",
+     r"regulatory (compliance|reporting) (officer|analyst|manager)",
+     r"\bfinancial crime\b", r"onboarding (analyst|specialist).{0,20}(KYC|client)"],
+)
 
 # --------------------------------------------------------------------------
 # Title relevance - a role IS what its title says
@@ -374,6 +384,10 @@ class Assessment:
     cv_track: str = "lending"
     notes: list[str] = field(default_factory=list)
     verdict: str = "flagged"
+    # A full-time role wanted now, which the MSc rules out. Held back by decide().
+    starts_now: bool = False
+    # An agent or broker role at a firm that is not on the top-firms list.
+    agency_off_list: bool = False
     # Set by decide(), so the digest reports the gate that actually fired.
     flag_reason: str = ""
 
@@ -464,21 +478,102 @@ def cv_track(signals: list[str]) -> str:
     return "lending"
 
 
-def starts_immediately(title: str, text: str) -> bool:
-    """True when the posting reads as a role someone fills now.
+# Words that say a seat is held for a later intake, or is not a full-time
+# permanent desk at all. Any of these means the MSc does not rule the role out.
+LATER_START_TERMS = [
+    r"\b202[789]\b[^,;.]{0,40}\b(intake|cohort|start|programme|program|scheme)\b",
+    r"\b(intake|cohort|programme|program|scheme|start(ing|s)?( date)?)\b[^,;.]{0,40}\b202[789]\b",
+    r"\bgraduate (scheme|programme|program|intake|rotation)\b",
+    r"\b(september|autumn|summer) (2027 )?(intake|start)\b",
+    r"\bpart[- ]time\b",
+]
+# Words that say they want someone at the desk now, whatever else is written.
+START_NOW_TERMS = [
+    r"\bimmediate(ly)? (start|available|availability)\b", r"\bstart(ing)? immediately\b",
+    r"\bstart (asap|as soon as possible)\b", r"\basap start\b",
+    r"\bimmediate (joiner|vacancy|opening|need|requirement)\b",
+]
 
-    Matters because the MSc runs to summer 2027: a permanent role wanting
+
+def starts_immediately(title: str, text: str) -> bool:
+    """True when the posting reads as a full-time role someone fills now.
+
+    Matters because the MSc runs to 31 August 2027: a permanent role wanting
     somebody at a desk this quarter is not an option, however well it scores.
-    An intake-dated or internship posting is not caught here.
+    Internships, placements, part-time work and dated or programme intakes are
+    not caught - those he can do alongside the course or after it.
+
+    The default is True on purpose. A posting that says nothing about timing is
+    almost always hiring for now, and guessing the other way put a list of
+    jobs he could not take in front of him.
     """
     blob = f"{title}\n{text}"
+    if _matches(START_NOW_TERMS, blob) and not _matches(INTERNSHIP_TERMS, title):
+        return True
     if _matches(INTERNSHIP_TERMS, blob):
         return False
-    if re.search(r"\b202[789]\b[^,;.]{0,40}\b(intake|cohort|start|programme|program)\b", blob, re.I):
-        return False
-    if re.search(r"\b(intake|cohort|programme|program)\b[^,;.]{0,40}\b202[789]\b", blob, re.I):
+    if _matches(LATER_START_TERMS, blob):
         return False
     return True
+
+
+# --------------------------------------------------------------------------
+# Agency roles: only at firms he would be proud to join
+# --------------------------------------------------------------------------
+# His words: open to "even an agent at a prestigious real estate firm". So an
+# agent, negotiator or broker role counts only when the firm is on this list.
+# It is a default, written down so he can change it - edit `agency_firms` in
+# jobs/config.yml to add or remove a name.
+TOP_AGENCY_FIRMS = [
+    "CBRE", "JLL", "Jones Lang LaSalle", "Knight Frank", "Savills",
+    "Cushman & Wakefield", "Cushman and Wakefield", "Colliers", "Avison Young",
+    "BNP Paribas Real Estate", "Gerald Eve", "Newmark", "Carter Jonas",
+    "Cluttons", "Strutt & Parker", "Strutt and Parker", "Montagu Evans",
+    "Allsop", "Lambert Smith Hampton", "Bidwells", "Eastdil", "Hines",
+    "Marcus & Millichap", "Marcus and Millichap", "Berkadia", "Walker & Dunlop",
+    "Walker and Dunlop", "Sotheby", "Christie's", "Beauchamp Estates",
+]
+# Titles that are agency work. Read from the title only - the body of almost
+# any property posting mentions agents somewhere.
+AGENT_TITLE_TERMS = [
+    r"\b(estate|real estate|property|letting|lettings|sales|leasing|rental) (agent|negotiator)\b",
+    r"\bnegotiator\b", r"\brealtor\b", r"\bbroker\b", r"\bbrokerage\b",
+    r"\blettings? (consultant|advisor|adviser|manager|executive)\b",
+    r"\b(sales|leasing) (consultant|advisor|adviser|executive)\b",
+    r"\bagent\b",
+]
+
+
+def _plain(name: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", (name or "").lower()).strip()
+
+
+# A title that also names analytical or lending work is that work, not agency:
+# "Broker Support Underwriter" at a bridging lender underwrites loans.
+NOT_AGENCY_TITLE_TERMS = [
+    r"\bunderwrit", r"\bcredit\b", r"\blending\b", r"\banalyst\b", r"\bsurveyor\b",
+    r"\bresearch\b", r"\bvaluer\b",
+]
+
+
+def is_agency_title(title: str) -> bool:
+    title = title or ""
+    if _matches(NOT_AGENCY_TITLE_TERMS, title):
+        return False
+    return _matches(AGENT_TITLE_TERMS, title)
+
+
+def is_top_agency_firm(company: str, firms: list[str] | None = None) -> bool:
+    """Whether the employer is on the list, matching whole words only.
+
+    "Savills UK Ltd" is Savills. "Hines" must not match "Shines Lettings".
+    """
+    have = f" {_plain(company)} "
+    for firm in (firms if firms is not None else TOP_AGENCY_FIRMS):
+        want = _plain(firm)
+        if want and f" {want} " in have:
+            return True
+    return False
 
 
 def required_years(text: str) -> int | None:
@@ -500,6 +595,8 @@ def assess(
     description: str,
     geo_weight: float = 1.0,
     country: str | None = None,
+    company: str | None = None,
+    agency_firms: list[str] | None = None,
 ) -> Assessment:
     """Score one posting. Deterministic and explainable."""
     text = f"{title}\n{description}"
@@ -591,10 +688,15 @@ def assess(
     if country and "united states" in country.lower():
         result.notes.append("US role - US citizenship is a genuine differentiator here (S1)")
     if starts_immediately(title, description):
+        result.starts_now = True
         result.notes.append(
-            "Reads as an immediate start - the MSc runs to summer 2027, so this is only "
-            "an option as an internship, or if they would hold the seat"
+            "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
         )
+    # Agency work counts only at a firm on the list. With no company given the
+    # check cannot be made, so it is skipped rather than guessed.
+    if company is not None and is_agency_title(title) and not is_top_agency_firm(company, agency_firms):
+        result.agency_off_list = True
+        result.notes.append("Agent or broker role at a firm that is not on the top-firms list")
 
     result.sector_score = min(result.sector_score, MAX_SECTOR_SCORE)
     result.cv_track = cv_track(result.signals)
@@ -657,6 +759,15 @@ def decide(assessment: Assessment, min_score: float) -> str:
         assessment.flag_reason = (
             f"Scored {assessment.score}, below the {min_score} threshold"
         )
+        return "flagged"
+    # From here down the role is a real fit. These two hold it back for reasons
+    # that are about him, not about the match - so they come last, and the page
+    # can say "good fit, wrong timing" rather than burying it under a weaker reason.
+    if assessment.agency_off_list:
+        assessment.flag_reason = "Agent role, and the firm is not on your top-firms list"
+        return "flagged"
+    if assessment.starts_now:
+        assessment.flag_reason = "Starts now - your MSc runs to August 2027"
         return "flagged"
     assessment.flag_reason = ""
     return "shortlist"

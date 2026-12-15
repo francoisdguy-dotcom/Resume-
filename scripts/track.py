@@ -17,7 +17,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import tracker as T  # noqa: E402
 
-LIVE = ("shortlisted", "tailored", "submitted", "acknowledged", "interview")
+LIVE = T.LIVE_STATUSES
 
 
 def resolve(entries: dict[str, T.Entry], needle: str) -> list[T.Entry]:
