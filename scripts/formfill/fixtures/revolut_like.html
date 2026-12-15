@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!-- Fake form copying the shape of Revolut's careers form (15 Dec 2026): each dropdown is an
+     <input type=button aria-haspopup=listbox> whose only label is "Select one"; the question is
+     text above it; the options appear in a listbox at the end of <body> when it is clicked. -->
+<html><head><meta charset="utf-8"><title>Fake Revolut-like form</title>
+<style>.q{margin-top:14px}.lb{position:absolute;background:#fff;border:1px solid #999;max-height:120px;overflow:auto}</style></head>
+<body><main><form onsubmit="return false">
+<label for="fn">Full name</label><input id="fn" type="text" placeholder="Full name">
+<div id="dd"></div>
+<button type="submit" id="submit">Submit application</button>
+</form></main>
+<script>
+window.__submitted = false;
+var QS = [
+  ["prev", "1. Have you previously been employed by Revolut?", ["Yes", "Yes, through an external vendor or contract", "No"]],
+  ["uni", "1. Select the university you've graduated (or are about to graduate) from", ["Belgium: KU Leuven", "United Kingdom: Imperial College London", "United Kingdom: London Business School", "Other – not listed"]],
+  ["year", "2. Select your graduation year", ["2025", "2026", "2027", "2028", "Other"]],
+  ["fac", "3. Select your faculty", ["Arts/design", "Business", "Economics", "Finance", "Legal", "STEM", "Other"]],
+  ["olym", "4. Have you participated in any Academic Olympiads?", ["Winner of STEM-related olympiads", "None of the above"]],
+  ["full", "1. Are you available for the full duration of the programme?", ["Yes", "No"]],
+  ["start", "2. What is your preferred start date?", ["Early 2027 (January–June)", "Late 2027 (July–December)"]],
+  ["gender", "", ["Prefer not to say", "Male", "Female"], "Select gender you identify with (optional)"],
+  ["eth", "", ["Prefer not to say", "White", "Black", "Asian", "Mixed or Multiple Ethnic Groups"], "Select ethnicity (optional)"]
+];
+var host = document.getElementById('dd'), open = null;
+QS.forEach(function (q) {
+  var wrap = document.createElement('div'); wrap.className = 'q';
+  if (q[1]) { var t = document.createElement('span'); t.textContent = q[1]; wrap.appendChild(t); }
+  var id = ':R' + q[0] + ':';
+  var lab = document.createElement('label'); lab.setAttribute('for', id);
+  var ph = document.createElement('div'); ph.id = 'input-label-' + id; ph.textContent = q[3] || 'Select one';
+  var val = document.createElement('span'); val.className = 'val';
+  var inp = document.createElement('input'); inp.type = 'button'; inp.id = id; inp.placeholder = ' ';
+  inp.setAttribute('aria-labelledby', 'input-label-' + id); inp.setAttribute('aria-haspopup', 'listbox'); inp.setAttribute('aria-expanded', 'false'); inp.value = '';
+  lab.appendChild(ph); lab.appendChild(val); lab.appendChild(inp); wrap.appendChild(lab); host.appendChild(wrap);
+  inp.addEventListener('click', function () {
+    if (open && open.__for === inp) { open.remove(); open = null; inp.setAttribute('aria-expanded', 'false'); return; }
+    if (open) { open.remove(); open = null; }
+    var pop = document.createElement('div'), lb = document.createElement('div'); lb.setAttribute('role', 'listbox'); lb.setAttribute('aria-label', 'Options'); lb.className = 'lb';
+    if (q[4]) { var sb = document.createElement('input'); sb.type = 'search'; sb.setAttribute('role', 'combobox'); sb.placeholder = 'Search'; pop.appendChild(sb);
+      sb.addEventListener('input', function () { draw(sb.value); }); }
+    pop.appendChild(lb);
+    function draw(term) { lb.innerHTML = ''; var list = q[2].filter(function (o) { return !term || o.toLowerCase().indexOf(term.toLowerCase()) >= 0; });
+      if (q[4] && !term) list = list.slice(0, 3);   /* long list: only the first few until you search */
+      list.forEach(add); }
+    function add(o) {
+      var b = document.createElement('button'); b.type = 'button'; b.setAttribute('role', 'option');
+      var s = document.createElement('span'); s.textContent = o; b.appendChild(s);
+      b.addEventListener('click', function () {
+        inp.value = o; val.textContent = o; inp.setAttribute('aria-expanded', 'false');
+        pop.remove(); open = null; window.__picked = window.__picked || {}; window.__picked[q[0]] = o;
+      });
+      lb.appendChild(b);
+    }
+    draw('');
+    pop.__for = inp; open = pop; setTimeout(function () { if (open !== pop) return; document.body.appendChild(pop); inp.setAttribute('aria-expanded', 'true'); }, 120);
+  });
+});
+document.getElementById('submit').addEventListener('click', function () { window.__submitted = true; });
+</script></body></html>

@@ -38,6 +38,7 @@
     shortlisted: "New",
     preparing: "Getting ready",
     tailored: "Ready to send",
+    filled: "Filled in Chrome",
     submitted: "Sent",
     acknowledged: "They replied",
     test: "Test",
@@ -46,7 +47,7 @@
     rejected: "No",
     skipped: "Passed"
   };
-  var DOING = ["preparing", "tailored", "submitted", "acknowledged", "test", "interview"];
+  var DOING = ["preparing", "tailored", "filled", "submitted", "acknowledged", "test", "interview"];
   var DONE = ["offer", "rejected", "skipped"];
   var EVENT_LABEL = { interview: "Interview", test: "Test", deadline: "Deadline" };
   var CHASE_DAYS = 14;
@@ -403,7 +404,7 @@
       var code = err && err.code;
       if (code === "declined") return;
       toast(code === "host_unavailable" ? "This app can't save files. Open the page in a browser."
-        : err && err.message === "missing" ? "The file isn't there yet. Ask Claude to rebuild it."
+        : err && err.message === "missing" ? "The file isn't there yet. It will appear after the next check."
         : err && err.message === "mixed" ? "The file isn't complete. Try again in a minute."
         : "Couldn't save the file. Try again.");
     });
@@ -552,7 +553,7 @@
           delete S.adding[j.key];
           var fields = { events: cleanEvents(next) };
           // A date for a test or interview moves the job to that stage if it is behind it.
-          var order = ["preparing", "tailored", "submitted", "acknowledged", "test", "interview"];
+          var order = ["preparing", "tailored", "filled", "submitted", "acknowledged", "test", "interview"];
           if ((kindSel.value === "test" || kindSel.value === "interview") &&
               order.indexOf(cur.status) >= 0 && order.indexOf(cur.status) < order.indexOf(kindSel.value)) {
             fields.status = kindSel.value;
@@ -631,24 +632,33 @@
     kids.splice(0, 0, h("div", { class: "status live", text: line }));
 
     if (e.status === "preparing") {
-      var msg = e.signal === "queued" ? "Saved. Claude starts at the next check (7am, 1pm, 7pm)."
+      var msg = e.signal === "queued" ? "Saved. Claude picks it up at its next check; nothing else for you to do."
         : e.signal === "sending" ? "Asking Claude…"
         : "Building your CV, letter and answers. You'll get an alert.";
       kids.push(h("div", { class: "why", text: msg }));
       var row = [];
-      if (e.signal === "queued") {
-        var cmd = "apply " + str(j.company, 60);
-        var cb = h("button", { type: "button", class: "btn small", text: "Copy: “" + cmd + "”" });
-        cb.addEventListener("click", function () { copyText(cmd, cb); });
-        kids.push(h("div", { class: "meta", text: "Want it now? Send this to Claude in chat." }));
-        row.push(cb);
-      }
       row.push(h("button", { type: "button", class: "btn quiet small", text: "Cancel", disabled: !canWrite(), onclick: function () { if (tooSoon()) return; setStatus(j, "shortlisted", { signal: "" }); } }));
       row.push(viewLink(j));
       kids.push(h("div", { class: "row" }, row));
+    } else if (e.status === "filled") {
+      kids.push(h("div", { class: "why", text: "Your form is filled in and waiting in a Chrome tab (" + str(j.company, 60) + "). Go to Chrome, check it, and press Submit there." }));
+      if (e.pack) kids.push(packBlock(e));
+      kids.push(h("div", { class: "meta", text: "After you press Submit in Chrome, press “I sent it” here." }));
+      kids.push(h("div", { class: "row" }, [
+        h("button", {
+          type: "button", class: "btn primary", text: "I sent it", disabled: !canWrite(),
+          onclick: function () {
+            if (tooSoon()) return;
+            setStatus(j, "submitted", { applied_on: todayIso() }).then(function (ok) {
+              if (ok) toast("Marked as sent.", "Undo", function () { setStatus(j, "filled", { applied_on: "" }); });
+            });
+          }
+        }),
+        h("button", { type: "button", class: "btn quiet", text: "Not for me", disabled: !canWrite(), onclick: function () { if (tooSoon()) return; setStatus(j, "skipped"); } })
+      ]));
     } else if (e.status === "tailored") {
       if (e.pack) kids.push(packBlock(e));
-      else kids.push(h("div", { class: "why", text: "Pack is ready. Ask Claude if you can't see it here." }));
+      else kids.push(h("div", { class: "why", text: "Pack is ready. Your form gets filled in Chrome at the next check." }));
       kids.push(h("div", { class: "row" }, [
         h("button", {
           type: "button", class: "btn primary", text: "I sent it", disabled: !canWrite(),
@@ -790,7 +800,7 @@
     });
     var rank = function (a, b) { return (+b.job.score || 0) - (+a.job.score || 0); };
     todo.sort(rank); held.sort(rank); notopen.sort(rank);
-    var order = { interview: 0, test: 1, tailored: 2, acknowledged: 3, preparing: 4, submitted: 5 };
+    var order = { interview: 0, test: 1, filled: 2, tailored: 3, acknowledged: 4, preparing: 5, submitted: 6 };
     doing.sort(function (a, b) { return (order[a.status] - order[b.status]) || rank(a, b); });
     var dorder = { offer: 0, rejected: 1, skipped: 2 };
     done.sort(function (a, b) { return (dorder[a.status] - dorder[b.status]) || rank(a, b); });

@@ -324,6 +324,7 @@
   var EDUCATION_ATTR = /\b(educations?|qualifications?|academic)\b/;
 
   var MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
+  var GENERIC_LABEL = /^(please )?(select|choose|pick)( one| an? (option|item|value)| from (the )?list)( |$)|^(please )?(select|choose|pick)$/;
   var TEXT_TYPES = { text: 1, email: 1, tel: 1, url: 1, number: 1, date: 1, month: 1 };   /* never type=search */
   var CONTROL_SEL = 'input:not([type="hidden"]),select,textarea,[role="combobox"],[aria-haspopup="listbox"],[contenteditable="true"],[contenteditable=""]';
   var SKIP_TEXT = { SCRIPT: 1, STYLE: 1, SELECT: 1, TEXTAREA: 1, INPUT: 1, OPTION: 1, BUTTON: 1, NOSCRIPT: 1, TEMPLATE: 1, svg: 1, SVG: 1, DATALIST: 1 };
@@ -1044,6 +1045,8 @@
       if (t === 'file') return 'file';
       if (t === 'radio') return 'radio';
       if (t === 'checkbox') return 'checkbox';
+      /* <input type=button aria-haspopup=listbox>: a styled dropdown (Revolut and others). */
+      if (t === 'button' && (role === 'combobox' || attr(el, 'aria-haspopup') === 'listbox')) return 'dropdown';
       if (!TEXT_TYPES[t]) return null;
       if (role === 'combobox' || el.hasAttribute('list') || el.hasAttribute('aria-autocomplete')) return 'typeahead';
       return 'text';
@@ -1122,6 +1125,10 @@
     c.label = grouped ? '' : (u.kind === 'tick' ? (ownLabel(el, S) || textAfter(el)) : ownLabel(el, S));
     c.aria = grouped ? '' : ariaLabel(el);
     c.aria = c.aria.slice(0, 3000);
+    /* A dropdown "labelled" only by its placeholder ("Select one") has no real label:
+     * the question sits in the text above it. */
+    if (GENERIC_LABEL.test(norm(c.label)) && norm(c.label).length < 60) c.label = '';
+    if (GENERIC_LABEL.test(norm(c.aria)) && norm(c.aria).length < 60) c.aria = '';
     c.placeholder = grouped ? '' : attr(el, 'placeholder').slice(0, 3000);
     c.title = attr(el, 'title').slice(0, 3000);
     c.attrs = attrStrings(el);
@@ -1133,6 +1140,10 @@
     c.boxes = boxNames(el, S);
     c.help = u.kind === 'file' ? '' : helpText(grouped ? u.members : [el]);
     c.before = u.kind === 'file' ? '' : textBefore(grouped ? u.members : [el]);
+    /* Placeholder-only dropdown: the question is the text before it, minus the placeholder. */
+    if (!grouped && !c.label && !c.aria && (!c.near || GENERIC_LABEL.test(norm(c.near))) && c.before) {
+      c.near = c.before.replace(/^\s*(please )?(select|choose|pick)( one| an? (option|item|value))?\s*/i, '').trim().slice(0, 400);
+    }
     c.human = grouped ? [c.group] : [c.label, c.aria];
     if (u.kind === 'text' || u.kind === 'select') {
       var word = datePartWord(norm(c.label)) || datePartWord(norm(c.aria)) ||
@@ -1385,7 +1396,9 @@
     if (purpose === 'tick') {
       if (tag !== 'INPUT' || (el.type !== 'radio' && el.type !== 'checkbox')) return 'not a tick-box';
     } else {
-      if (tag === 'A' || tag === 'AREA' || tag === 'SUMMARY' || tag === 'FORM' || tag === 'INPUT' || tag === 'LABEL') return 'a link or button';
+      /* The one input that may be clicked: <input type=button> that opens a listbox (never submit/image/reset). */
+      var dropInput = tag === 'INPUT' && purpose === 'open' && type === 'button' && (role === 'combobox' || attr(el, 'aria-haspopup') === 'listbox');
+      if (!dropInput && (tag === 'A' || tag === 'AREA' || tag === 'SUMMARY' || tag === 'FORM' || tag === 'INPUT' || tag === 'LABEL')) return 'a link or button';
       if (tag === 'BUTTON' && !(type === 'button' || (type === '' && !el.form))) return 'a button that could submit';
       if (el.hasAttribute('href') || el.hasAttribute('formaction')) return 'a link';
       if (purpose === 'open') {
@@ -1591,12 +1604,59 @@
     }).map(function (o) { return { el: o, text: textOf(o, 300), value: attr(o, 'data-value') }; })
       .filter(function (o) { return !isPlaceholderText(norm(o.text)); });
   }
-  function dropdownShows(trigger) { return textOf(trigger, 300); }
+  function dropdownShows(trigger) {
+    if (trigger.tagName === 'INPUT') {
+      /* <input type=button>: the choice is its value, or is printed in its label beside the placeholder */
+      if (trigger.value && trigger.value.trim()) return trigger.value.trim();
+      var lab = trigger.labels && trigger.labels[0];
+      if (!lab) return '';
+      var t = textOf(lab, 300), rootNode = trigger.getRootNode();
+      /* take away the label's own wording (the aria-labelledby text), leaving the chosen option */
+      attr(trigger, 'aria-labelledby').split(/\s+/).forEach(function (id) {
+        var n = id && rootNode.getElementById ? rootNode.getElementById(id) : null;
+        var w = n ? textOf(n, 300) : '';
+        if (w && t.indexOf(w) >= 0) t = t.replace(w, '');
+      });
+      return t.replace(/^\s*(please )?(select|choose|pick)( one| an? (option|item|value))?\s*/i, '').trim();
+    }
+    return textOf(trigger, 300);
+  }
   function closeDropdown(trigger, listbox, S) {
     S.hide = new Map(); S.shown = new Map();
     var open = listbox ? isShown(listbox, S) : attr(trigger, 'aria-expanded') === 'true';
     if (open && !whyNotClick(trigger, 'open')) safeClick(trigger, 'open', S);
     S.hide = new Map(); S.shown = new Map();
+  }
+  /* Long lists (universities, countries) often show only the first few options until you type
+   * in their search box. Find that box beside the open listbox. */
+  function listSearchBox(listbox) {
+    for (var n = listbox, i = 0; n && i < 4; n = parentOf(n), i++) {
+      var box = n.querySelector && n.querySelector('input[type="search"],input[role="combobox"],input[aria-autocomplete="list"]');
+      if (box && box !== listbox) return box;
+    }
+    return null;
+  }
+  function typeSearch(box, text) {
+    var set = nativeProp(box, 'value').set;
+    set.call(box, text);
+    box.dispatchEvent(new (winOf(box).Event)('input', { bubbles: true }));
+  }
+  /* When no shown option fits, type each plain-text answer into the list's search box in turn. */
+  function searchThenPick(u, key, value, isDate, opened, S) {
+    var opts = dropdownOptions(opened.listbox, S);
+    if (findOption(opts, value, isDate, null).pick || isDate) return Promise.resolve(dropdownPick(u, key, value, isDate, opened, S));
+    var box = opened.listbox && listSearchBox(opened.listbox);
+    var terms = (Array.isArray(value) ? value : [value]).filter(function (t) { return typeof t === 'string' && !asRegex(t) && t.trim(); });
+    if (!box || !terms.length) return Promise.resolve(dropdownPick(u, key, value, isDate, opened, S));
+    var i = 0;
+    function next() {
+      if (i >= terms.length) { typeSearch(box, ''); return Promise.resolve(dropdownPick(u, key, value, isDate, opened, S)); }
+      var term = terms[i++].replace(/\s*[\u2013\u2014-].*$/, '').slice(0, 40);
+      typeSearch(box, term);
+      return waitFor(function () { return findOption(dropdownOptions(opened.listbox, S), value, isDate, null).pick; }, 700)
+        .then(function (hit) { return hit ? dropdownPick(u, key, value, isDate, opened, S) : next(); });
+    }
+    return next();
   }
   function dropdownPick(u, key, value, isDate, opened, S) {
     var trigger = u.el, opts = dropdownOptions(opened.listbox, S);
@@ -1637,10 +1697,11 @@
           return dropdownOptions(opened.listbox, S).length > 0;
         }, 1000).then(function (ready) {
           if (!ready) { closeDropdown(trigger, opened.listbox, S); put(S, 'failed', u, key, 'the dropdown did not open - choose it yourself'); return null; }
-          var pick = dropdownPick(u, key, value, isDate, opened, S);
+          return searchThenPick(u, key, value, isDate, opened, S).then(function (pick) {
           if (!pick) return null;
           return waitFor(function () { return norm(dropdownShows(trigger)).indexOf(norm(pick.text)) >= 0; }, 400)
             .then(function () { dropdownVerify(u, key, pick, opened, S); });
+          });
         });
       });
       return;
@@ -1678,6 +1739,10 @@
       return put(S, 'attach', u, /\bcover/.test(n) ? 'cover_letter_file' : /\b(cv|resume|curriculum)\b/.test(n) ? 'cv_file' : null, what);
     }
     if (v.status === 'refuse') return put(S, 'left_for_you', u, null, v.say);
+    /* A prepared answer marked "override" names its question exactly; it beats a guess from the
+       standing keys (e.g. "available for the full duration?" is not the availability date). */
+    var over = (customMatch(u, c, S) || []).filter(function (e) { return e.override === true; });
+    if (over.length === 1 && over[0].answer != null && over[0].answer !== '') return fillUnit(u, c, 'custom', over[0].answer, false, S);
     if (v.status === 'unsure') return put(S, 'unsure', u, null, v.reason);
     if (v.status === 'none') {
       var customs = customMatch(u, c, S);

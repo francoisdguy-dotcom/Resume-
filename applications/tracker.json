@@ -25,6 +25,46 @@
       "page": {}
     },
     {
+      "id": "trackr_paste:alvarez-marsal:2027-graduate-restructuring",
+      "company": "Alvarez & Marsal",
+      "role": "2027 Graduate - Restructuring",
+      "url": "https://careers.alvarezandmarsal.com/search/job-requisition-type/campus-recruiting/jobs?ns_category=undergraduates",
+      "location": "London, United Kingdom",
+      "status": "shortlisted",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "Closed 6 Nov 2026 (per search). Check the link on your Mac if unsure.",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "Closed 6 Nov 2026 (per search). Check the link on your Mac if unsure."
+        },
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": ""
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T15:45:49+00:00",
+        "status": "skipped"
+      }
+    },
+    {
       "id": "workable_search:af89ad74-9c83-4ce7-963e-9f16ce949b16",
       "company": "Castle Trust Bank",
       "role": "Bridging Underwriter",
@@ -69,12 +109,12 @@
       "page": {}
     },
     {
-      "id": "workable_search:8c6c79a2-7bf1-4a29-84b0-adc7d4e27238",
-      "company": "Nomura",
-      "role": "Credit structuring, asset side",
-      "url": "https://jobs.workable.com/view/ikJaFvsz5C8qw3mAnbtuPJ/credit-structuring%2C-asset-side-in-london-at-nomura",
-      "location": "London, England, United Kingdom",
-      "status": "tailored",
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/latimer-clarion-housing-group-construction-delivery-graduate-programme-2027-259571",
+      "company": "Latimer (Clarion Housing Group)",
+      "role": "Latimer by Clarion Housing Group Construction Delivery Graduate Programme 2027",
+      "url": "https://targetjobs.co.uk/jobs/latimer-clarion-housing-group-construction-delivery-graduate-programme-2027-259571",
+      "location": "London, United Kingdom",
+      "status": "shortlisted",
       "first_seen": "2026-12-15",
       "updated": "2026-12-15",
       "applied_on": "",
@@ -95,21 +135,31 @@
           "date": "2026-12-15",
           "status": "tailored",
           "note": ""
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": ""
         }
       ],
       "events": [],
       "page": {
-        "at": "2026-12-15T15:45:49+00:00",
-        "status": "tailored"
+        "at": "2026-12-15T14:58:42.019Z",
+        "status": "skipped"
       }
     },
     {
-      "id": "ashby:pemberton:b494ee05-e739-4a83-acf0-be6ca138d5c5",
-      "company": "Pemberton Asset Management",
-      "role": "Analyst, Product Strategy & Development",
-      "url": "https://jobs.ashbyhq.com/Pemberton/b494ee05-e739-4a83-acf0-be6ca138d5c5",
-      "location": "London, United Kingdom",
-      "status": "tailored",
+      "id": "workable_search:8c6c79a2-7bf1-4a29-84b0-adc7d4e27238",
+      "company": "Nomura",
+      "role": "Credit structuring, asset side",
+      "url": "https://jobs.workable.com/view/ikJaFvsz5C8qw3mAnbtuPJ/credit-structuring%2C-asset-side-in-london-at-nomura",
+      "location": "London, England, United Kingdom",
+      "status": "shortlisted",
       "first_seen": "2026-12-15",
       "updated": "2026-12-15",
       "applied_on": "",
@@ -129,6 +179,96 @@
         {
           "date": "2026-12-15",
           "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": ""
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T15:45:49+00:00",
+        "status": "tailored"
+      }
+    },
+    {
+      "id": "greenhouse:northmarq:5140954008",
+      "company": "Northmarq",
+      "role": "2027 Internship Pipeline",
+      "url": "https://job-boards.greenhouse.io/northmarq/jobs/5140954008",
+      "location": "Atlanta, United States",
+      "status": "shortlisted",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": ""
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T15:00:55.444Z",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "ashby:pemberton:b494ee05-e739-4a83-acf0-be6ca138d5c5",
+      "company": "Pemberton Asset Management",
+      "role": "Analyst, Product Strategy & Development",
+      "url": "https://jobs.ashbyhq.com/Pemberton/b494ee05-e739-4a83-acf0-be6ca138d5c5",
+      "location": "London, United Kingdom",
+      "status": "shortlisted",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-15",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
           "note": ""
         }
       ],
@@ -144,12 +284,12 @@
       "role": "Deals Graduate 2027",
       "url": "https://www.pwc.co.uk/careers/early-careers/our-programmes/graduate-opportunities/deals.html",
       "location": "London, United Kingdom",
-      "status": "tailored",
+      "status": "shortlisted",
       "first_seen": "2026-12-15",
       "updated": "2026-12-15",
       "applied_on": "",
       "folder": "",
-      "note": "",
+      "note": "PwC's own page says applications are now closed (checked 15 Dec 2026).",
       "history": [
         {
           "date": "2026-12-15",
@@ -164,6 +304,16 @@
         {
           "date": "2026-12-15",
           "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "PwC's own page says applications are now closed (checked 15 Dec 2026)."
+        },
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
           "note": ""
         }
       ],
@@ -179,7 +329,7 @@
       "role": "Graduate Programme 2027",
       "url": "https://www.revolut.com/graduate-programme/",
       "location": "London, United Kingdom",
-      "status": "tailored",
+      "status": "shortlisted",
       "first_seen": "2026-12-15",
       "updated": "2026-12-15",
       "applied_on": "",
@@ -200,6 +350,11 @@
           "date": "2026-12-15",
           "status": "tailored",
           "note": ""
+        },
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": ""
         }
       ],
       "events": [],
@@ -214,7 +369,7 @@
       "role": "2027 Analyst Programme",
       "url": "https://www.tristananalysts.com/copy-of-analyst-programme",
       "location": "London, United Kingdom",
-      "status": "tailored",
+      "status": "shortlisted",
       "first_seen": "2026-12-15",
       "updated": "2026-12-15",
       "applied_on": "",
@@ -240,127 +395,17 @@
           "date": "2026-12-15",
           "status": "tailored",
           "note": ""
+        },
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": ""
         }
       ],
       "events": [],
       "page": {
         "at": "2026-12-15T15:45:49+00:00",
         "status": "tailored"
-      }
-    },
-    {
-      "id": "trackr_paste:alvarez-marsal:2027-graduate-restructuring",
-      "company": "Alvarez & Marsal",
-      "role": "2027 Graduate - Restructuring",
-      "url": "https://careers.alvarezandmarsal.com/search/job-requisition-type/campus-recruiting/jobs?ns_category=undergraduates",
-      "location": "London, United Kingdom",
-      "status": "skipped",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
-      "applied_on": "",
-      "folder": "",
-      "note": "Closed 6 Nov 2026 (per search). Check the link on your Mac if unsure.",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "skipped",
-          "note": "Closed 6 Nov 2026 (per search). Check the link on your Mac if unsure."
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-15T15:45:49+00:00",
-        "status": "skipped"
-      }
-    },
-    {
-      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/latimer-clarion-housing-group-construction-delivery-graduate-programme-2027-259571",
-      "company": "Latimer (Clarion Housing Group)",
-      "role": "Latimer by Clarion Housing Group Construction Delivery Graduate Programme 2027",
-      "url": "https://targetjobs.co.uk/jobs/latimer-clarion-housing-group-construction-delivery-graduate-programme-2027-259571",
-      "location": "London, United Kingdom",
-      "status": "skipped",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "tailored",
-          "note": ""
-        },
-        {
-          "date": "2026-12-15",
-          "status": "skipped",
-          "note": "from the page"
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-15T14:58:42.019Z",
-        "status": "skipped"
-      }
-    },
-    {
-      "id": "greenhouse:northmarq:5140954008",
-      "company": "Northmarq",
-      "role": "2027 Internship Pipeline",
-      "url": "https://job-boards.greenhouse.io/northmarq/jobs/5140954008",
-      "location": "Atlanta, United States",
-      "status": "skipped",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "tailored",
-          "note": ""
-        },
-        {
-          "date": "2026-12-15",
-          "status": "skipped",
-          "note": "from the page"
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-15T15:00:55.444Z",
-        "status": "skipped"
       }
     }
   ]

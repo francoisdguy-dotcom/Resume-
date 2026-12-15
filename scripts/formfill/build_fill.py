@@ -78,8 +78,10 @@ def main():
             custom.append({"match": pattern, "answer": a})
         elif len(str(a)) >= 80:
             custom.append({"match": q, "answer": a})
-    if custom:
-        fill["custom"] = custom
+    # The pack's own answers come first; standing dropdown answers (profile) after.
+    standing_custom = [{k: v for k, v in c.items() if not k.startswith("_")} for c in fill.get("custom", [])]
+    if custom or standing_custom:
+        fill["custom"] = custom + standing_custom
 
     letter = folder / "letter.txt"
     if letter.exists():

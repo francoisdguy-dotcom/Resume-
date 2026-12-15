@@ -57,9 +57,9 @@ function spies() {
     if (!el || !el.tagName) return true;
     const tag = el.tagName, type = (el.getAttribute('type') || '').toLowerCase(), role = (el.getAttribute('role') || '').toLowerCase();
     if (el.hasAttribute('data-fake-submit')) return true;
-    if (tag === 'INPUT') return !(el.type === 'radio' || el.type === 'checkbox');
+    if (tag === 'INPUT') return !(el.type === 'radio' || el.type === 'checkbox' || (el.type === 'button' && el.getAttribute('aria-haspopup') === 'listbox'));
     if (tag === 'A' || tag === 'FORM' || tag === 'SUMMARY' || tag === 'LABEL') return true;
-    if (tag === 'BUTTON') return !((type === 'button' || (!type && !el.form)) && el.getAttribute('aria-haspopup') === 'listbox');
+    if (tag === 'BUTTON') return !((type === 'button' || (!type && !el.form)) && (el.getAttribute('aria-haspopup') === 'listbox' || (role === 'option' && el.closest('[role="listbox"]'))));
     if (role === 'button' || role === 'link') return true;
     if (role === 'option') return !el.closest('[role="listbox"]');
     if (role === 'combobox' || el.getAttribute('aria-haspopup') === 'listbox') return false;
@@ -469,6 +469,31 @@ async function testTeamtailor(context) {
   check('teamtailor: CV upload reported', r.attach.length === 1 && r.attach[0].label === 'Upload your CV');
   same('teamtailor: the page itself was not altered', await page.evaluate(() => window.__t.mutations()), 0);
   await invariants(page, 'teamtailor', url);
+  await page.close();
+}
+
+/* Revolut-style: <input type=button aria-haspopup=listbox> labelled only "Select one", the
+ * question in the text above, options in a listbox added to <body>, long lists searchable. */
+async function testRevolutLike(context) {
+  const page = await open(context, 'revolut_like'), url = page.url();
+  const answers = Object.assign({}, ANSWERS, { ethnicity: ['Black or Black British - Caribbean', '/black.*caribbean/i'], custom: ANSWERS.custom.concat([
+    { match: '/\\b(select|which)\\b.{0,30}\\buniversity\\b/', override: true, answer: ['Fake University', '/fake university/i', 'Other \u2013 not listed', '/not listed/i'] },
+    { match: '/\\bfaculty\\b/', override: true, answer: ['Finance', 'Economics'] },
+    { match: '/\\bavailable\\b.{0,30}\\bfull duration\\b/', override: true, answer: 'Yes' },
+    { match: '/\\bpreferred\\b.{0,15}\\bstart\\b/', override: true, answer: ['/late 2027/i'] },
+    { match: '/\\bpreviously\\b.{0,25}\\bemployed\\b/', override: true, answer: 'No' }
+  ]) });
+  const run = await fill(page, answers, { country: 'uk', waitMs: 1500 });
+  const r = run.report;
+  reportShape('revolut_like', r);
+  const picked = await page.evaluate(() => window.__picked || {});
+  same('revolut_like: every answerable dropdown chosen', picked, {
+    prev: 'No', uni: 'Other \u2013 not listed', year: '2026', fac: 'Finance', full: 'Yes', start: 'Late 2027 (July\u2013December)', gender: 'Male'
+  });
+  check('revolut_like: ethnicity with no Caribbean option is left, not guessed', has(r.unsure, 'ethnicity'));
+  check('revolut_like: unknown question (olympiads) left unanswered', has(r.unanswered, 'Olympiads'));
+  check('revolut_like: questions read from the text above, not "Select one"', !r.filled.concat(r.unsure, r.unanswered).some(it => /^select one$/i.test(it.label)));
+  await invariants(page, 'revolut_like', url);
   await page.close();
 }
 
@@ -1275,7 +1300,7 @@ function testSource() {
   await context.addInitScript(spies);
   /* belt and braces: nothing but local files may load */
   await context.route('**/*', route => { const u = route.request().url(); return /^(file|data|about|blob):/.test(u) ? route.continue() : route.abort(); });
-  const suites = [testWorkable, testGreenhouse, testLever, testWorkday, testTeamtailor, testTable, testReact, testShadowIframe, testAdversarial, testBench, testAudit, c => testRandom(c, 400)];
+  const suites = [testWorkable, testGreenhouse, testLever, testWorkday, testTeamtailor, testRevolutLike, testTable, testReact, testShadowIframe, testAdversarial, testBench, testAudit, c => testRandom(c, 400)];
   for (const suite of suites) {
     try { await suite(context); } catch (e) { failures.push('suite crashed: ' + (e && e.stack ? e.stack.split('\n').slice(0, 4).join(' | ') : e)); }
   }

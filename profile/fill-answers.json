@@ -36,9 +36,82 @@
   ],
   "disability": "No",
   "employment": [
-    {"employer": "Meridian Financial Group", "title": "Credit & Underwriting Analyst", "start": "2026-06", "end": "2026-09", "description": "Private real estate mortgage fund, Providenciales, TCI."},
-    {"employer": "Meridian Financial Group", "title": "Credit & Underwriting Analyst", "start": "2025-06", "end": "2025-09", "description": "Private real estate mortgage fund, Providenciales, TCI."},
-    {"employer": "Coriats HSMA", "title": "Compliance Assistant", "start": "2024-07", "end": "2024-09", "description": "Providenciales, TCI."},
-    {"employer": "Baker Tilly", "title": "Accounting Intern", "start": "2022-06", "end": "2022-07", "description": "Providenciales, TCI."}
+    {
+      "employer": "Meridian Financial Group",
+      "title": "Credit & Underwriting Analyst",
+      "start": "2026-06",
+      "end": "2026-09",
+      "description": "Private real estate mortgage fund, Providenciales, TCI."
+    },
+    {
+      "employer": "Meridian Financial Group",
+      "title": "Credit & Underwriting Analyst",
+      "start": "2025-06",
+      "end": "2025-09",
+      "description": "Private real estate mortgage fund, Providenciales, TCI."
+    },
+    {
+      "employer": "Coriats HSMA",
+      "title": "Compliance Assistant",
+      "start": "2024-07",
+      "end": "2024-09",
+      "description": "Providenciales, TCI."
+    },
+    {
+      "employer": "Baker Tilly",
+      "title": "Accounting Intern",
+      "start": "2022-06",
+      "end": "2022-07",
+      "description": "Providenciales, TCI."
+    }
+  ],
+  "custom": [
+    {
+      "_why": "Which university (dropdown lists often leave LSE and Durham out)",
+      "match": "/\\b(select|which|choose)\\b.{0,30}\\b(university|institution)\\b|\\buniversity you.{0,20}graduat/",
+      "answer": [
+        "London School of Economics",
+        "/london school of economics|\\bLSE\\b/",
+        "Durham University",
+        "/\\bdurham\\b/",
+        "Other – not listed",
+        "/other.{0,5}not listed|not listed|not in (the )?list/"
+      ],
+      "override": true
+    },
+    {
+      "_why": "Subject / faculty: his degrees are BSc Finance and MSc Real Estate Economics and Finance",
+      "match": "/\\b(faculty|field of study|area of study|subject area|degree subject|discipline|major)\\b/",
+      "answer": [
+        "Finance",
+        "/^finance\\b/",
+        "Economics",
+        "/^business\\b/"
+      ],
+      "override": true
+    },
+    {
+      "_why": "Available for the whole programme (he finishes the MSc 31 Aug 2027)",
+      "match": "/\\bavailable\\b.{0,30}\\b(full|whole|entire) (duration|length|programme|program)\\b/",
+      "answer": "Yes",
+      "override": true
+    },
+    {
+      "_why": "Preferred start: September 2027, after the MSc",
+      "match": "/\\b(preferred|earliest|desired|intended)\\b.{0,15}\\bstart\\b|\\bwhen (can|could|would) you (start|join)\\b/",
+      "answer": [
+        "/sep\\w* 2027/",
+        "/(autumn|fall) 2027/",
+        "/late 2027|2027.{0,5}\\(?jul/",
+        "/^2027$/"
+      ],
+      "override": true
+    },
+    {
+      "_why": "Never worked for any of these employers (his only employers are in master.md; pack answers win if one ever is)",
+      "match": "/\\b(previously|ever|before)\\b.{0,25}\\b(employed|worked)\\b.{0,10}\\b(by|for|at)\\b/",
+      "answer": "No",
+      "override": true
+    }
   ]
 }
