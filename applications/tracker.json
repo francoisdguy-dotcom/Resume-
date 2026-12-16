@@ -293,6 +293,41 @@
       }
     },
     {
+      "id": "web_search:citi:institutional-credit-management-full-time-analyst-london-202",
+      "company": "Citi",
+      "role": "Institutional Credit Management, Full Time Analyst, London 2027",
+      "url": "https://jobs.citi.com/job/london/client-citi-institutional-credit-management-full-time-analyst-london-uk-2027/287/104173339504",
+      "location": "London, United Kingdom",
+      "status": "tailored",
+      "first_seen": "2026-12-16",
+      "updated": "2026-12-16",
+      "applied_on": "",
+      "folder": "",
+      "note": "Pack ready. Not confirmed open from the cloud; the fill on his Mac checks the live page.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-16",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-16",
+          "status": "tailored",
+          "note": "Pack ready. Not confirmed open from the cloud; the fill on his Mac checks the live page."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-16T22:50:09.739Z",
+        "status": "preparing"
+      }
+    },
+    {
       "id": "workable_search:b2ade355-534b-4882-93a5-3380970b44f6",
       "company": "Hayfin Capital Management",
       "role": "Private Credit Intern (London - 6 Months)",
@@ -409,8 +444,8 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-15T21:00:00Z",
-        "status": "preparing"
+        "at": "2026-12-16T07:37:47+00:00",
+        "status": "acknowledged"
       }
     },
     {
