@@ -1,0 +1,42 @@
+{
+  "source": "smartrecruiters",
+  "source_id": "streamrealty:744000167316859",
+  "title": "Property Manager",
+  "company": "Stream Realty",
+  "url": "https://jobs.smartrecruiters.com/StreamRealty/744000167316859-property-manager",
+  "description": "ABOUT STREAM REALTY PARTNERS (STREAM)\nFounded in 1996, Stream began with a vision that put people—not brick and mortar—at its foundation. That vision continues to shape who we are today. Headquartered in Dallas, TX, and operating in core markets coast to coast, we complete billions in annual transactions across office, industrial, retail, healthcare, land, and multifamily properties. With millions of square feet under assignment, we are one of the fastest-growing, full-service commercial real estate services firms in the country. Behind that growth is our talented team and distinct culture, grounded in four core values: smart, honest, nice, and passionate. For more information, visit  www.streamrealty.com  and follow us on  LinkedIn ,  Instagram ,  X  and  Facebook .\n\nIMMEDIATE IMPACT. MEANINGFUL CAREER.\n\nAt Stream, we know our success begins and ends with our people. It is the reason we work hard to attract and retain the best and brightest talent. From day one, you will be an integral member of our high-caliber, collaborative team. We will empower you to apply your energy, expertise, and creativity to meet our clients’ needs while instilling you with unsurpassed market knowledge and development opportunities to succeed. When you join Stream, you won’t simply start a new job—you will build a meaningful and impactful career.\n\nThe Property Manager oversees a portfolio of assets on behalf of Stream's third-party and institutional clients. You'll own the financial and operational performance of each asset. That includes preparing budgets and CAM reconciliations, delivering ownership reporting, managing vendors and capital projects, and building lasting relationships with clients and tenants.\nPRIMARY RESPONSIBILITIES\n- Responsible for coordination of all property management-related activities, including day-to-day building operations, accounts payable, accounts receivable, reporting, and client/tenant/vendor relations.\n- Work closely with Construction, Leasing, Marketing, and Accounting Teams to ensure the \"Stream Team\" is providing the highest level of service to our clients.\n- Ensure all Stream policies and best practices are implemented and followed.\n- Understand and ensure compliance with the Management Agreement(s) and all Client policies and procedures.\n- Conduct routine on-site property inspections and associated follow-ups to prevent/identify/resolve problems and exposures.\n- Prepare and adhere to operating and capital budgets and re-forecasts, as well as prepare annual expense recovery estimates and CAM reconciliations.\n- Coordinate all property-related contracts, services, repairs, and capital projects.\n- Prepare, review, and submit the monthly/quarterly/annual financial and operational reports as per Client requirements. Prepare monthly expense variance comments for the client(s).\n- Review and approve invoices/AP batches, and monthly rent edits. Review and ensure the accuracy of the General Ledger.\n- Tenant lease review and set up in the designated accounting system.\n- Adhere to Stream property management annual audit.\n- Coordinate real estate tax review process for the portfolio/assignment.\n- Process and oversee all TI applications for accounting submission and payment.\n- Maintain personal contact with all vendors, tenants, and clients.\n- Respond to and resolve after-hours emergency calls as needed.\n- Supervisory responsibility for designated personnel.\n- Review, approve, and submit team expense reports and PTO requests.\n- Assist in the completion of annual performance reviews and regularly communicate performance to direct reports.\n\n- Bachelor's Degree preferred\n- 3+ years of Commercial Property Management experience managing assets; supervisory responsibility preferred\n- Industrial experience preferred; office, retail, and mixed-use backgrounds considered\n- CPM, RPA, or ACoM designation (or in progress) preferred\n- Strong written and verbal communication skills; experience interacting with clients, vendors, teammates, and management\n- Hands-on experience preparing annual budgets, ownership reports, and CAM reconciliations\n- Previous experience using real estate software (Yardi or MRI, Kardin, AvidXchange, Impak, or similar programs)\n- Proficiency with Microsoft Excel, Word, and Teams\n- Analytical\n- Ability to multitask\n- Ability to travel locally to properties on a regular basis\n- Attributes that align with Stream's core values of Smart, Honest, Nice, and Passionate\n\n#LI-Onsite\n\nStream is an equal-opportunity employer and does not discriminate on the basis of ethnicity, race, religion, sexual orientation, gender identity, age, national origin, disability, military status, or any other reason prohibited by law.\nStream Realty Partners offers competitive salaries, bonuses, medical/dental/vision insurance, pharmacy benefits, health savings account, flexible spending accounts, 401(k) plan with company matching, PTO, and holiday pay. Individual compensation packages are based on various factors unique to each candidate, including skill set, experience, qualifications, location, and other job-related reasons.\nTo apply for a position, please visit our website at www.streamrealty.com",
+  "city": "Atlanta",
+  "region": null,
+  "country": "United States",
+  "posted": "2026-12-15T22:47:07.739Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-16T07:14:15+00:00",
+  "query": null,
+  "extra": {
+    "tenant": "streamrealty"
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "real_estate",
+      "-clinical"
+    ],
+    "evidence": [],
+    "blockers": [
+      "States ~3+ years' experience - he has placement-level experience",
+      "Requires Argus/CoStar - hard bucket-C gap (M12: no exposure, hard boundary)"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "US role - US citizenship is a genuine differentiator here (S1)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~3+ years' experience - he has placement-level experience; Requires Argus/CoStar - hard bucket-C gap (M12: no exposure, hard boundary)",
+    "starts_now": true
+  }
+}

@@ -33,6 +33,20 @@ FINDS = {
          "https://apptrkr.io/dc-advisory/dc-advisory-intern-and-graduate-programmes-2027/graduate-analyst-2027-programme-capital-advisory-group-debt-advisory-restructuring",
          "Debt advisory and restructuring graduate analyst, London."),
     ],
+    # Found 16 Dec 2026 (search results only; employer pages could not be opened from here).
+    "2026-12-16": [
+        ("BNY", "2027 BNY Analyst Program - Credit & Lending (London)", "credit", "",
+         "24-month rotational analyst programme in credit analysis and underwriting. For Summer 2027 "
+         "graduates, 2:1 or above. Gradcracker shows the deadline as ongoing, Bright Network as rolling. "
+         "Start month not stated.",
+         "https://www.gradcracker.com/hub/1489/bny/graduate-job/83559/2027-bny-analyst-program-credit-and-lending",
+         "Credit and lending analyst programme, London, rolling deadline."),
+        ("Grant Thornton", "Debt Capital Advisory Graduate Programme (Autumn 2027) - London", "advisory", "",
+         "Official listing TRN27_190 shows Apply now in search results; no closing date shown. "
+         "One guide says GT London advisory listings have closed, so not confirmed open.",
+         "https://www.grantthornton.co.uk/careers/early-careers-job-search/debt-capital-advisory-graduate-programme-autumn-2027---london_trn27_190/",
+         "Debt advisory graduate scheme, London, autumn 2027 start."),
+    ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
               "advisory": 5.2, "corporate_finance": 5.0}

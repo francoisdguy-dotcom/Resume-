@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "entries": [
     {
       "id": "workable_search:0f80a0f2-c476-44bb-bd9c-631bd2321189",
@@ -118,10 +118,10 @@
       "location": "London, United Kingdom",
       "status": "shortlisted",
       "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "applied_on": "",
       "folder": "",
-      "note": "",
+      "note": "Open on Clarion's own site (checked 15 Dec). Rolling, may close early; starts Sep 2027 — fits.",
       "history": [
         {
           "date": "2026-12-15",
@@ -147,11 +147,16 @@
           "date": "2026-12-15",
           "status": "shortlisted",
           "note": ""
+        },
+        {
+          "date": "2026-12-16",
+          "status": "shortlisted",
+          "note": "Open on Clarion's own site (checked 15 Dec). Rolling, may close early; starts Sep 2027 — fits."
         }
       ],
       "events": [],
       "page": {
-        "at": "2026-12-15T21:30:00Z",
+        "at": "2026-12-15T22:20:00Z",
         "status": "shortlisted"
       }
     },
@@ -288,41 +293,6 @@
       }
     },
     {
-      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/property-graduates-256739",
-      "company": "Clarion Housing Group",
-      "role": "Property Graduates",
-      "url": "https://targetjobs.co.uk/jobs/property-graduates-256739",
-      "location": "London, United Kingdom",
-      "status": "tailored",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "tailored",
-          "note": ""
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-15T21:00:00Z",
-        "status": "preparing"
-      }
-    },
-    {
       "id": "workable_search:b2ade355-534b-4882-93a5-3380970b44f6",
       "company": "Hayfin Capital Management",
       "role": "Private Credit Intern (London - 6 Months)",
@@ -358,41 +328,6 @@
       }
     },
     {
-      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-wealth-management-wealth-planning-graduate-programme-239181",
-      "company": "Schroders",
-      "role": "2027 Wealth Management (Wealth Planning) Graduate Programme",
-      "url": "https://targetjobs.co.uk/jobs/2027-wealth-management-wealth-planning-graduate-programme-239181",
-      "location": "London, United Kingdom",
-      "status": "tailored",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
-      "applied_on": "",
-      "folder": "",
-      "note": "Pack ready. Not confirmed open from the cloud; the fill on your Mac checks the live page.",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "tailored",
-          "note": "Pack ready. Not confirmed open from the cloud; the fill on your Mac checks the live page."
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-15T21:46:40.389Z",
-        "status": "preparing"
-      }
-    },
-    {
       "id": "greenhouse:northmarq:5406134008",
       "company": "Northmarq",
       "role": "Insurance Intern, Summer 2027",
@@ -400,10 +335,10 @@
       "location": "Minneapolis, United States",
       "status": "submitted",
       "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "applied_on": "2026-12-15",
       "folder": "",
-      "note": "",
+      "note": "Filled in Chrome with your CV attached. Left for you: desired salary range (required, pick up to 2), preferred location (optional; Bloomington isn't listed, only Minneapolis). Durham entry may show a stale 'end date required' warning even though July 2026 is set. Then press Submit.",
       "history": [
         {
           "date": "2026-12-15",
@@ -424,6 +359,11 @@
           "date": "2026-12-15",
           "status": "submitted",
           "note": "from the page"
+        },
+        {
+          "date": "2026-12-16",
+          "status": "submitted",
+          "note": "Filled in Chrome with your CV attached. Left for you: desired salary range (required, pick up to 2), preferred location (optional; Bloomington isn't listed, only Minneapolis). Durham entry may show a stale 'end date required' warning even though July 2026 is set. Then press Submit."
         }
       ],
       "events": [],
@@ -431,6 +371,76 @@
         "at": "2026-12-15T20:37:25.334Z",
         "status": "submitted",
         "applied_on": "2026-12-15"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/property-graduates-256739",
+      "company": "Clarion Housing Group",
+      "role": "Property Graduates",
+      "url": "https://targetjobs.co.uk/jobs/property-graduates-256739",
+      "location": "London, United Kingdom",
+      "status": "acknowledged",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-16",
+      "applied_on": "",
+      "folder": "",
+      "note": "mail: they confirmed receipt",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-16",
+          "status": "acknowledged",
+          "note": "mail: they confirmed receipt"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T21:00:00Z",
+        "status": "preparing"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-client-and-product-graduate-rotational-program-231956",
+      "company": "BlackRock",
+      "role": "2027 Client and Product Graduate Rotational Program",
+      "url": "https://targetjobs.co.uk/jobs/2027-client-and-product-graduate-rotational-program-231956",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-16",
+      "updated": "2026-12-16",
+      "applied_on": "",
+      "folder": "",
+      "note": "Closed: BlackRock's page gives the London deadline as 30 Sep 2026.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-16",
+          "status": "skipped",
+          "note": "Closed: BlackRock's page gives the London deadline as 30 Sep 2026."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T22:20:00Z",
+        "status": "skipped"
       }
     },
     {
@@ -554,6 +564,36 @@
       }
     },
     {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/finance-graduate-260509",
+      "company": "Harbour Energy",
+      "role": "Finance Graduate",
+      "url": "https://targetjobs.co.uk/jobs/finance-graduate-260509",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-16",
+      "updated": "2026-12-16",
+      "applied_on": "",
+      "folder": "",
+      "note": "Closed: Harbour Energy's site says 'this position has been filled'.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-16",
+          "status": "skipped",
+          "note": "Closed: Harbour Energy's site says 'this position has been filled'."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T22:20:00Z",
+        "status": "skipped"
+      }
+    },
+    {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/global-credit-trainee-263585",
       "company": "Investment20/20",
       "role": "Global Credit Trainee",
@@ -620,6 +660,66 @@
       "events": [],
       "page": {
         "at": "2026-12-15T18:48:18+00:00",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/restructuring-advisory-graduate-252023",
+      "company": "K3 Advisory Group",
+      "role": "Restructuring Advisory Graduate",
+      "url": "https://targetjobs.co.uk/jobs/restructuring-advisory-graduate-252023",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-16",
+      "updated": "2026-12-16",
+      "applied_on": "",
+      "folder": "",
+      "note": "Closed: K3's site says 'this position is no longer active'.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-16",
+          "status": "skipped",
+          "note": "Closed: K3's site says 'this position is no longer active'."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T22:20:00Z",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/risk-compliance-graduate-london-258641",
+      "company": "M&G PLC",
+      "role": "Risk & Compliance Graduate (London)",
+      "url": "https://targetjobs.co.uk/jobs/risk-compliance-graduate-london-258641",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-16",
+      "updated": "2026-12-16",
+      "applied_on": "",
+      "folder": "",
+      "note": "Closed: gone from M&G's careers site; only the Stirling role is still listed (checked 15 Dec 2026).",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-16",
+          "status": "skipped",
+          "note": "Closed: gone from M&G's careers site; only the Stirling role is still listed (checked 15 Dec 2026)."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T22:20:00Z",
         "status": "skipped"
       }
     },
@@ -878,6 +978,46 @@
       }
     },
     {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-wealth-management-wealth-planning-graduate-programme-239181",
+      "company": "Schroders",
+      "role": "2027 Wealth Management (Wealth Planning) Graduate Programme",
+      "url": "https://targetjobs.co.uk/jobs/2027-wealth-management-wealth-planning-graduate-programme-239181",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-16",
+      "applied_on": "",
+      "folder": "",
+      "note": "Closed: Schroders' careers page says 'This job is no longer available' (checked 15 Dec 2026).",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": "Pack ready. Not confirmed open from the cloud; the fill on your Mac checks the live page."
+        },
+        {
+          "date": "2026-12-16",
+          "status": "skipped",
+          "note": "Closed: Schroders' careers page says 'This job is no longer available' (checked 15 Dec 2026)."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T22:05:00Z",
+        "status": "skipped"
+      }
+    },
+    {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2026-uk-investment-banking-graduate-analyst-233436",
       "company": "Scotiabank",
       "role": "2026 UK Investment Banking Graduate Analyst",
@@ -904,6 +1044,96 @@
       "events": [],
       "page": {
         "at": "2026-12-15T21:30:00Z",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/finance-shell-graduate-programme-2027-247719",
+      "company": "Shell",
+      "role": "Finance - Shell Graduate Programme 2027",
+      "url": "https://targetjobs.co.uk/jobs/finance-shell-graduate-programme-2027-247719",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-16",
+      "updated": "2026-12-16",
+      "applied_on": "",
+      "folder": "",
+      "note": "Closed: the job page is gone from Shell's careers site (checked 15 Dec 2026).",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-16",
+          "status": "skipped",
+          "note": "Closed: the job page is gone from Shell's careers site (checked 15 Dec 2026)."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T22:20:00Z",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/syndicate-and-portfolio-management-graduate-programme-2027-250989",
+      "company": "Standard Chartered",
+      "role": "Syndicate and Portfolio Management Graduate Programme 2027",
+      "url": "https://targetjobs.co.uk/jobs/syndicate-and-portfolio-management-graduate-programme-2027-250989",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-16",
+      "updated": "2026-12-16",
+      "applied_on": "",
+      "folder": "",
+      "note": "Closed: Standard Chartered's site says the job is not available (checked 15 Dec 2026).",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-16",
+          "status": "skipped",
+          "note": "Closed: Standard Chartered's site says the job is not available (checked 15 Dec 2026)."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T22:20:00Z",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/mergers-acquisitions-corporate-investment-banking-graduate-programme-2027-250987",
+      "company": "Standard Chartered",
+      "role": "Mergers & Acquisitions Corporate & Investment Banking Graduate Programme 2027",
+      "url": "https://targetjobs.co.uk/jobs/mergers-acquisitions-corporate-investment-banking-graduate-programme-2027-250987",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-16",
+      "updated": "2026-12-16",
+      "applied_on": "",
+      "folder": "",
+      "note": "Closed: Standard Chartered's site says the job is not available (checked 15 Dec 2026).",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-16",
+          "status": "skipped",
+          "note": "Closed: Standard Chartered's site says the job is not available (checked 15 Dec 2026)."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-15T22:20:00Z",
         "status": "skipped"
       }
     },

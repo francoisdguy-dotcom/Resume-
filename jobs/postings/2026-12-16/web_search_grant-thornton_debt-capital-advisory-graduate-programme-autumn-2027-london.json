@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "grant-thornton:debt-capital-advisory-graduate-programme-autumn-2027-london",
+ "title": "Debt Capital Advisory Graduate Programme (Autumn 2027) - London",
+ "company": "Grant Thornton",
+ "url": "https://www.grantthornton.co.uk/careers/early-careers-job-search/debt-capital-advisory-graduate-programme-autumn-2027---london_trn27_190/",
+ "description": "Grant Thornton - Debt Capital Advisory Graduate Programme (Autumn 2027) - London. Found by the daily web search on 2026-12-16. Official listing TRN27_190 shows Apply now in search results; no closing date shown. One guide says GT London advisory listings have closed, so not confirmed open.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Graduate programme",
+ "workplace": null,
+ "fetched_at": "2026-12-16T07:37:20+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-16"
+ },
+ "assessment": {
+  "score": 5.2,
+  "signals": [
+   "advisory"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "graduate-2027",
+  "cv_track": "lending",
+  "notes": [
+   "Official listing TRN27_190 shows Apply now in search results; no closing date shown. One guide says GT London advisory listings have closed, so not confirmed open."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Debt advisory graduate scheme, London, autumn 2027 start."
+}
