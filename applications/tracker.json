@@ -111,56 +111,6 @@
       "page": {}
     },
     {
-      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/latimer-clarion-housing-group-construction-delivery-graduate-programme-2027-259571",
-      "company": "Latimer (Clarion Housing Group)",
-      "role": "Latimer by Clarion Housing Group Construction Delivery Graduate Programme 2027",
-      "url": "https://targetjobs.co.uk/jobs/latimer-clarion-housing-group-construction-delivery-graduate-programme-2027-259571",
-      "location": "London, United Kingdom",
-      "status": "shortlisted",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-16",
-      "applied_on": "",
-      "folder": "",
-      "note": "Open on Clarion's own site (checked 15 Dec). Rolling, may close early; starts Sep 2027 — fits.",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "tailored",
-          "note": ""
-        },
-        {
-          "date": "2026-12-15",
-          "status": "skipped",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": ""
-        },
-        {
-          "date": "2026-12-16",
-          "status": "shortlisted",
-          "note": "Open on Clarion's own site (checked 15 Dec). Rolling, may close early; starts Sep 2027 — fits."
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-15T22:20:00Z",
-        "status": "shortlisted"
-      }
-    },
-    {
       "id": "trackr_paste:pwc:deals-graduate-2027",
       "company": "PwC",
       "role": "Deals Graduate 2027",
@@ -298,12 +248,12 @@
       "role": "2027 BNY Analyst Program - Credit & Lending (London)",
       "url": "https://www.gradcracker.com/hub/1489/bny/graduate-job/83559/2027-bny-analyst-program-credit-and-lending",
       "location": "London, United Kingdom",
-      "status": "tailored",
+      "status": "skipped",
       "first_seen": "2026-12-16",
       "updated": "2026-12-17",
       "applied_on": "",
       "folder": "",
-      "note": "",
+      "note": "Gone: the Gradcracker posting was removed and BNY's hub lists no roles now.",
       "history": [
         {
           "date": "2026-12-16",
@@ -328,72 +278,62 @@
       }
     },
     {
-      "id": "workable_search:911c7afa-4a16-401d-b360-2d0f199edcaf",
-      "company": "G MASS",
-      "role": "Graduate Credit Control Analyst",
-      "url": "https://jobs.workable.com/view/iVinkCGr7sgee1m2QdGy58/hybrid-graduate-credit-control-analyst-in-london-at-g-mass",
-      "location": "London, England, United Kingdom",
-      "status": "tailored",
-      "first_seen": "2026-12-17",
-      "updated": "2026-12-17",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-17",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-17",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-17",
-          "status": "tailored",
-          "note": ""
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-17T00:09:42.997Z",
-        "status": "preparing"
-      }
-    },
-    {
-      "id": "trackr_paste:jefferies:2027-private-credit-investment-analyst-programme",
-      "company": "Jefferies",
-      "role": "2027 Private Credit Investment Analyst Programme",
-      "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-016c915b0a67/candidate/jobboard/vacancy/2/adv/",
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/latimer-clarion-housing-group-construction-delivery-graduate-programme-2027-259571",
+      "company": "Latimer (Clarion Housing Group)",
+      "role": "Latimer by Clarion Housing Group Construction Delivery Graduate Programme 2027",
+      "url": "https://targetjobs.co.uk/jobs/latimer-clarion-housing-group-construction-delivery-graduate-programme-2027-259571",
       "location": "London, United Kingdom",
       "status": "tailored",
-      "first_seen": "2026-12-16",
+      "first_seen": "2026-12-15",
       "updated": "2026-12-17",
       "applied_on": "",
       "folder": "",
-      "note": "",
+      "note": "Pack ready. Apply on Clarion's Pinpoint page; deadline 31 Dec. Not confirmed open from the cloud; the fill on his Mac checks the live page.",
       "history": [
         {
-          "date": "2026-12-16",
+          "date": "2026-12-15",
           "status": "shortlisted",
           "note": "found by the job finder"
         },
         {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": ""
+        },
+        {
           "date": "2026-12-16",
+          "status": "shortlisted",
+          "note": "Open on Clarion's own site (checked 15 Dec). Rolling, may close early; starts Sep 2027 — fits."
+        },
+        {
+          "date": "2026-12-17",
           "status": "preparing",
           "note": "from the page"
         },
         {
           "date": "2026-12-17",
           "status": "tailored",
-          "note": ""
+          "note": "Pack ready. Apply on Clarion's Pinpoint page; deadline 31 Dec. Not confirmed open from the cloud; the fill on his Mac checks the live page."
         }
       ],
       "events": [],
       "page": {
-        "at": "2026-12-17T00:05:00Z",
+        "at": "2026-12-17T01:06:15.794Z",
         "status": "preparing"
       }
     },
@@ -403,12 +343,12 @@
       "role": "Financial Solutions Analyst Graduate",
       "url": "https://targetjobs.co.uk/jobs/financial-solutions-analyst-graduate-253933",
       "location": "London, United Kingdom",
-      "status": "tailored",
+      "status": "skipped",
       "first_seen": "2026-12-16",
       "updated": "2026-12-17",
       "applied_on": "",
       "folder": "",
-      "note": "",
+      "note": "Closed: SCOR has taken it down. Not among the 180 jobs on SCOR's own careers site (checked 17 Dec 2026); TargetJobs' listing is stale and its Apply leads to a dead SCOR address.",
       "history": [
         {
           "date": "2026-12-16",
@@ -428,8 +368,8 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-17T00:05:00Z",
-        "status": "tailored"
+        "at": "2026-12-17T00:45:00Z",
+        "status": "skipped"
       }
     },
     {
@@ -443,7 +383,7 @@
       "updated": "2026-12-16",
       "applied_on": "2026-12-16",
       "folder": "",
-      "note": "",
+      "note": "All 6 steps filled, on the Review page in Chrome. Check TCI Rent dates (Jan 2025–Jan 2026 is a guess), then press Submit.",
       "history": [
         {
           "date": "2026-12-16",
@@ -471,6 +411,88 @@
         "at": "2026-12-16T23:58:24.358Z",
         "status": "submitted",
         "applied_on": "2026-12-16"
+      }
+    },
+    {
+      "id": "workable_search:911c7afa-4a16-401d-b360-2d0f199edcaf",
+      "company": "G MASS",
+      "role": "Graduate Credit Control Analyst",
+      "url": "https://jobs.workable.com/view/iVinkCGr7sgee1m2QdGy58/hybrid-graduate-credit-control-analyst-in-london-at-g-mass",
+      "location": "London, England, United Kingdom",
+      "status": "submitted",
+      "first_seen": "2026-12-17",
+      "updated": "2026-12-17",
+      "applied_on": "2026-12-17",
+      "folder": "",
+      "note": "All filled in Chrome (contact, LSE + Durham, 5 jobs, CV, salary £30,000, consent). Check and press Submit application. Durham start Oct 2023 and LSE end date blank (Workable won't take future dates).",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-17",
+          "status": "submitted",
+          "note": "from the page"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-17T00:30:55.817Z",
+        "status": "submitted",
+        "applied_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "trackr_paste:jefferies:2027-private-credit-investment-analyst-programme",
+      "company": "Jefferies",
+      "role": "2027 Private Credit Investment Analyst Programme",
+      "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-016c915b0a67/candidate/jobboard/vacancy/2/adv/",
+      "location": "London, United Kingdom",
+      "status": "submitted",
+      "first_seen": "2026-12-16",
+      "updated": "2026-12-17",
+      "applied_on": "2026-12-17",
+      "folder": "",
+      "note": "All 9 pages filled; waiting at Declaration. Left for you: tick 'I agree' and press Submit. Check: start date says September 2027 (programme starts July/Aug); TCI Rent start set to January 2025 (month unknown). One application per cycle.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-16",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-17",
+          "status": "submitted",
+          "note": "from the page"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-17T00:17:10.605Z",
+        "status": "submitted",
+        "applied_on": "2026-12-17"
       }
     },
     {
@@ -620,6 +642,36 @@
       }
     },
     {
+      "id": "board:cushman:https://careers.cushmanwakefield.com/en/jobs/r344660/eic-leeds-valuation-advisory-graduate-programme/",
+      "company": "Cushman & Wakefield",
+      "role": "EIC Leeds Valuation & Advisory Graduate Programme",
+      "url": "https://careers.cushmanwakefield.com/en/jobs/r344660/eic-leeds-valuation-advisory-graduate-programme/",
+      "location": "Leeds, West Yorkshire, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-17",
+      "updated": "2026-12-17",
+      "applied_on": "",
+      "folder": "",
+      "note": "Checked: open on C&W's site; starts Sep 2027 — fits. Based in Leeds, on-site.",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "skipped",
+          "note": "from the page"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-17T01:06:04.683Z",
+        "status": "skipped"
+      }
+    },
+    {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-january-internship-private-capital-markets-financial-sponsor-coverage-258083",
       "company": "Financial Technology Partners",
       "role": "2027 January Internship - Private Capital Markets & Financial Sponsor Coverage",
@@ -750,7 +802,7 @@
       "updated": "2026-12-16",
       "applied_on": "",
       "folder": "",
-      "note": "",
+      "note": "Filled, CV attached. Left for you: non-compete obligation, reasonable adjustments, prior investment management/IB experience + where. Then Submit.",
       "history": [
         {
           "date": "2026-12-15",
@@ -936,6 +988,36 @@
       "events": [],
       "page": {
         "at": "2026-12-15T21:30:00Z",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/graduate-chartered-surveyor-263945",
+      "company": "Midland Heart",
+      "role": "Graduate Chartered Surveyor",
+      "url": "https://targetjobs.co.uk/jobs/graduate-chartered-surveyor-263945",
+      "location": "Birmingham, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-17",
+      "updated": "2026-12-17",
+      "applied_on": "",
+      "folder": "",
+      "note": "Open on Midland Heart's site (checked 15 Dec). Closes 4 Jan 2027; starts 6 Sep 2027 — fits. Birmingham.",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "skipped",
+          "note": "from the page"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-17T01:06:07.067Z",
         "status": "skipped"
       }
     },

@@ -49,3 +49,11 @@ Altered 3 of 14 bullets (21%).
 - Argenta House and Twyford Park: read Clarion's own pages before interview (research.md says the
   firm facts came from search summaries).
 - Expect: CDM 2015 duties of a client; Building Safety Act gateways. Read up; do not claim.
+
+## Apply run, 17 Dec 2026
+- Not confirmed open from the cloud; the fill on his Mac checks the live page.
+- Search (17 Dec) shows the employer's own posting live on Clarion's Pinpoint system,
+  https://acrobat.pinpointhq.com/en/postings/4474ec33-7c3f-4e6a-87ae-f525b3316c65, rolling, with a
+  31 Dec 2026 deadline in a Latimer post. The cloud network blocks Pinpoint, so check_link could not load it.
+- Apply link moved from the TargetJobs copy to that Pinpoint page. CV and letter rebuilt: one page, compiled clean; fact_guard clean.
+- Dropped the "new CV wording" flag (approved: lending_cv_approved is true).
