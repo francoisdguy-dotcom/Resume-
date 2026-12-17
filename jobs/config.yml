@@ -33,6 +33,9 @@ geographies:
 
 # Agent, negotiator and broker roles only count at these firms. Add or remove a
 # name here to change it - matched on whole words, so "Savills UK Ltd" counts.
+# 17 Dec 2026: he wants agent jobs only at prestigious firms, so the mid-tier
+# names (Allsop, Bidwells, Carter Jonas, Cluttons, Lambert Smith Hampton,
+# Marcus & Millichap, Berkadia, Walker & Dunlop) were taken off.
 agency_firms:
   - CBRE
   - JLL
@@ -46,19 +49,11 @@ agency_firms:
   - BNP Paribas Real Estate
   - Gerald Eve
   - Newmark
-  - Carter Jonas
-  - Cluttons
   - Strutt & Parker
   - Strutt and Parker
   - Montagu Evans
-  - Allsop
-  - Lambert Smith Hampton
-  - Bidwells
   - Eastdil
   - Hines
-  - Marcus & Millichap
-  - Berkadia
-  - Walker & Dunlop
   - Sotheby
   - Christie's
   - Beauchamp Estates
@@ -200,6 +195,7 @@ employer_names:
 
 limits:
   max_per_query: 100          # API page size ceiling
+  query_rotation: 3           # 17 Dec 2026: each of the 3 daily runs searches every third term
   shortlist_size: 90          # how many reach his page from one day's search
   # On employer boards, only titles matching this are read in full.
   employer_title_filter: "markets|trading|restructuring|deals|structur|real estate|property|surveyor|valuation|analyst|graduate|intern|trainee|associate|credit|lending|underwrit|acquisition|asset manage|invest|research|capital markets|debt|mortgage|development|private equity|infrastructure|banking|rating|portfolio|fund|finance|M&A"

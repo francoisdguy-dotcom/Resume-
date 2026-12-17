@@ -131,6 +131,26 @@ def remember_unwanted(urls: set[str]) -> None:
 # Collection
 # --------------------------------------------------------------------------
 
+def todays_queries(queries: list[str], slots: int, hour: int | None = None) -> list[str]:
+    """This run's share of the search terms.
+
+    The search runs three times a day (07:12, 13:12, 19:12 London). With every
+    term in every run, the run's time budget ran out before most finance terms
+    were reached (17 Dec 2026: only 3 jobs on his page). Each run now takes
+    every third term, so each term is searched once a day, in full.
+    """
+    if slots <= 1 or not queries:
+        return list(queries)
+    if hour is None:
+        try:
+            from zoneinfo import ZoneInfo
+            hour = datetime.now(ZoneInfo("Europe/London")).hour
+        except Exception:  # pragma: no cover - no tz database
+            hour = datetime.utcnow().hour
+    slot = min(slots - 1, max(0, (hour - 7) * slots // 18)) if hour >= 7 else 0
+    return list(queries[slot::slots])
+
+
 def collect(config: dict, sources: set[str], verbose: bool) -> tuple[list[Posting], list[str]]:
     limits = config.get("limits") or {}
     fetcher = Fetcher(
@@ -146,7 +166,7 @@ def collect(config: dict, sources: set[str], verbose: bool) -> tuple[list[Postin
             print(f"  {message}", file=sys.stderr)
 
     geographies = config.get("geographies") or []
-    queries = config.get("queries") or []
+    queries = todays_queries(config.get("queries") or [], int(limits.get("query_rotation", 1)))
 
     watchlist = config.get("watchlist") or {}
 
