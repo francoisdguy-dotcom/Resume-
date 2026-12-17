@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "citi:banking-investment-banking-financial-institution-group-fig-s",
+ "title": "Banking, Investment Banking - Financial Institution Group (FIG), Summer Analyst, London 2027",
+ "company": "Citi",
+ "url": "https://jobs.citi.com/job/london/banking-investment-banking-financial-institution-group-fig-summer-analyst-london-united-kingdom-2027/287/102161060416",
+ "description": "Citi - Banking, Investment Banking - Financial Institution Group (FIG), Summer Analyst, London 2027. Found by the daily web search on 2026-12-17. 10-week summer analyst programme starting June 2027, one week of training then the UK, Europe & MEA FIG team. Citi's page: rolling basis, no deadline. Penultimate or final year, 2:1 expected.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-17T19:19:38+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-17"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "banking"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "10-week summer analyst programme starting June 2027, one week of training then the UK, Europe & MEA FIG team. Citi's page: rolling basis, no deadline. Penultimate or final year, 2:1 expected."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "FIG investment banking internship at Citi, London, rolling, no deadline."
+}

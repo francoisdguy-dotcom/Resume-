@@ -60,6 +60,13 @@ FINDS = {
          "and government clients. Citi's page: rolling basis, no deadline. Penultimate or final year, 2:1 expected.",
          "https://jobs.citi.com/job/london/banking-financing-summer-analyst-london-united-kingdom-2027/287/102161051408",
          "Financing internship at Citi, London, rolling, no deadline.", "Internship"),
+        # 19:11 London extra search. Read on Citi's own page: posted 19 Oct 2026, rolling,
+        # "There is no deadline for applications", Apply button live (Workday req 26998415).
+        ("Citi", "Banking, Investment Banking - Financial Institution Group (FIG), Summer Analyst, London 2027", "banking", "",
+         "10-week summer analyst programme starting June 2027, one week of training then the UK, Europe & MEA FIG team. "
+         "Citi's page: rolling basis, no deadline. Penultimate or final year, 2:1 expected.",
+         "https://jobs.citi.com/job/london/banking-investment-banking-financial-institution-group-fig-summer-analyst-london-united-kingdom-2027/287/102161060416",
+         "FIG investment banking internship at Citi, London, rolling, no deadline.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
