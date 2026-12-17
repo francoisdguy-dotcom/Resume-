@@ -8,7 +8,14 @@ if [ -f "$LOCK" ] && [ $(( $(date +%s) - $(stat -f %m "$LOCK") )) -lt 2400 ]; th
 git checkout -q -- applications/tracker.json jobs/ 2>/dev/null
 if ! git fetch -q origin claude/eager-lamport-c7cc24 2>/dev/null; then echo "FETCH FAILED"; exit 2; fi
 git checkout -q claude/eager-lamport-c7cc24 2>/dev/null
-if ! git merge --no-edit -q -X theirs FETCH_HEAD >/dev/null 2>&1; then git merge --abort 2>/dev/null; echo "MERGE CONFLICT"; exit 3; fi
+if ! git merge --no-edit -q -X theirs FETCH_HEAD >/dev/null 2>&1; then
+  # 17 Dec 2026: leftover local edits blocked every update for 19 hours, so
+  # Swiss Re and Cantor were never filled. The Mac only ever needs GitHub's
+  # copy: set local changes aside (recoverable with git stash list) and retry.
+  git merge --abort 2>/dev/null
+  git stash push -q --include-untracked -m "ready_check autosave $(date '+%d %b %H:%M')" >/dev/null 2>&1
+  if ! git merge --no-edit -q -X theirs FETCH_HEAD >/dev/null 2>&1; then git merge --abort 2>/dev/null; echo "MERGE CONFLICT"; exit 3; fi
+fi
 OUT=$(python3 scripts/formfill/pending.py "$@")
 echo "$OUT"
 case "$OUT" in "Nothing to fill."*|"") ;; *) touch "$LOCK" ;; esac
