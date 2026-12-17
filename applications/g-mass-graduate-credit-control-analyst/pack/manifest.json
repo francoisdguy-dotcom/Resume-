@@ -1,0 +1,37 @@
+[
+ {
+  "op": "set",
+  "path": "files/b045586d0532ca0c-cv-0",
+  "file_path": "/home/user/Resume-/applications/g-mass-graduate-credit-control-analyst/pack/cv-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/b045586d0532ca0c-cv-1",
+  "file_path": "/home/user/Resume-/applications/g-mass-graduate-credit-control-analyst/pack/cv-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/b045586d0532ca0c-cvimg-0",
+  "file_path": "/home/user/Resume-/applications/g-mass-graduate-credit-control-analyst/pack/cvimg-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/b045586d0532ca0c-cvimg-1",
+  "file_path": "/home/user/Resume-/applications/g-mass-graduate-credit-control-analyst/pack/cvimg-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/b045586d0532ca0c-cvimg-2",
+  "file_path": "/home/user/Resume-/applications/g-mass-graduate-credit-control-analyst/pack/cvimg-2.json"
+ },
+ {
+  "op": "set",
+  "path": "files/b045586d0532ca0c-letter-0",
+  "file_path": "/home/user/Resume-/applications/g-mass-graduate-credit-control-analyst/pack/letter-0.json"
+ },
+ {
+  "op": "set",
+  "path": "packs/b045586d0532ca0c",
+  "file_path": "/home/user/Resume-/applications/g-mass-graduate-credit-control-analyst/pack/pack.json"
+ }
+]

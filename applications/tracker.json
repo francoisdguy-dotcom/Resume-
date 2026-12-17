@@ -323,7 +323,42 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-16T23:58:41.061Z",
+        "at": "2026-12-17T00:05:00Z",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "workable_search:911c7afa-4a16-401d-b360-2d0f199edcaf",
+      "company": "G MASS",
+      "role": "Graduate Credit Control Analyst",
+      "url": "https://jobs.workable.com/view/iVinkCGr7sgee1m2QdGy58/hybrid-graduate-credit-control-analyst-in-london-at-g-mass",
+      "location": "London, England, United Kingdom",
+      "status": "tailored",
+      "first_seen": "2026-12-17",
+      "updated": "2026-12-17",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "tailored",
+          "note": ""
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-17T00:09:42.997Z",
         "status": "preparing"
       }
     },
@@ -358,7 +393,7 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-16T23:58:53.934Z",
+        "at": "2026-12-17T00:05:00Z",
         "status": "preparing"
       }
     },
@@ -393,8 +428,8 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-16T23:59:01.915Z",
-        "status": "preparing"
+        "at": "2026-12-17T00:05:00Z",
+        "status": "tailored"
       }
     },
     {
