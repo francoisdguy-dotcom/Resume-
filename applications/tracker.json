@@ -243,6 +243,41 @@
       }
     },
     {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/graduate-analyst-265127",
+      "company": "Bearingpoint",
+      "role": "Graduate Analyst",
+      "url": "https://targetjobs.co.uk/jobs/graduate-analyst-265127",
+      "location": "London, United Kingdom",
+      "status": "tailored",
+      "first_seen": "2026-12-17",
+      "updated": "2026-12-17",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "tailored",
+          "note": ""
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-17T20:27:03.315Z",
+        "status": "preparing"
+      }
+    },
+    {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/real-estate-data-analyst-internship-programme-2027-265729",
       "company": "Cantor Fitzgerald",
       "role": "Real Estate Data Analyst - Internship Programme 2027",
@@ -273,43 +308,8 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-17T19:49:25.942Z",
+        "at": "2026-12-17T20:30:00Z",
         "status": "preparing"
-      }
-    },
-    {
-      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/portfolio-management-analyst-graduate-265565",
-      "company": "Swiss Reinsurance Company",
-      "role": "Portfolio Management Analyst - Graduate",
-      "url": "https://targetjobs.co.uk/jobs/portfolio-management-analyst-graduate-265565",
-      "location": "London, United Kingdom",
-      "status": "tailored",
-      "first_seen": "2026-12-17",
-      "updated": "2026-12-17",
-      "applied_on": "",
-      "folder": "",
-      "note": "Not confirmed open from the cloud; the fill on his Mac checks the live page.",
-      "history": [
-        {
-          "date": "2026-12-17",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-17",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-17",
-          "status": "tailored",
-          "note": "Not confirmed open from the cloud; the fill on his Mac checks the live page."
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-17T02:41:04.691Z",
-        "status": "tailored"
       }
     },
     {
@@ -1587,6 +1587,46 @@
       "events": [],
       "page": {
         "at": "2026-12-15T21:30:00Z",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/portfolio-management-analyst-graduate-265565",
+      "company": "Swiss Reinsurance Company",
+      "role": "Portfolio Management Analyst - Graduate",
+      "url": "https://targetjobs.co.uk/jobs/portfolio-management-analyst-graduate-265565",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-17",
+      "updated": "2026-12-17",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "tailored",
+          "note": "Not confirmed open from the cloud; the fill on his Mac checks the live page."
+        },
+        {
+          "date": "2026-12-17",
+          "status": "skipped",
+          "note": "from the page"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-17T19:50:24.348Z",
         "status": "skipped"
       }
     }

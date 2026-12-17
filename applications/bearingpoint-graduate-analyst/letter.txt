@@ -1,0 +1,14 @@
+Dear Hiring Team,
+
+I am applying for the Graduate Analyst role in BearingPoint's Core Consulting Team in London, for the September 2027 intake. I have done analysis that fed real lending decisions, built and shipped a live web platform myself, and I am now studying for an MSc in Real Estate Economics and Finance at the London School of Economics.
+
+At Meridian Financial Group, a private real estate mortgage fund in the Turks and Caicos Islands, I produced the market research, comparables and feasibility analysis behind lending decisions, and owned the credit process end-to-end on 2 live loan applications totalling $400k. I took each one from first review to a recommendation that I presented directly to the Managing Director ahead of the board's decision. I stress-tested deals against cost overruns, value decline and construction delays, which taught me to look for what breaks a plan before arguing for it.
+
+As co-founder of TCI Rent, I built the platform myself in Next.js and Supabase, deployed it on Netlify, and took it to a live service used by landlords and tenants. I also structured its commercial model: a landlord-paid fee of 50% of the first month's rent, with no upfront cost, so that price was not a reason for a landlord to hold back from listing. My dissertation (78%) used Stata and Python on WRDS data to model how UK REITs respond to inflation, so I am used to working from a dataset to a conclusion I can defend.
+
+What draws me to BearingPoint is the way the role is framed: finding where data, automation or AI would improve a client outcome, and saying so when a non-AI answer is the better one. With GenAIQ, its agentic AI platform, and the outcome-based BearingPoint Store launched in July 2026, BearingPoint is selling AI as delivered results rather than as advice, and the Core Consulting Team is where that is turned into work for clients. B°School and the Young MCA would give me a structured start in consulting that my finance background does not.
+
+I am a British citizen with full right to work in the UK, and I am available from September 2027, on completion of my MSc. Thank you for considering my application.
+
+Yours sincerely,
+Francois Guy

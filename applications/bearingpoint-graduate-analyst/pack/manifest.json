@@ -1,0 +1,37 @@
+[
+ {
+  "op": "set",
+  "path": "files/f03847fda0e736a3-cv-0",
+  "file_path": "/home/user/Resume-/applications/bearingpoint-graduate-analyst/pack/cv-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/f03847fda0e736a3-cv-1",
+  "file_path": "/home/user/Resume-/applications/bearingpoint-graduate-analyst/pack/cv-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/f03847fda0e736a3-cvimg-0",
+  "file_path": "/home/user/Resume-/applications/bearingpoint-graduate-analyst/pack/cvimg-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/f03847fda0e736a3-cvimg-1",
+  "file_path": "/home/user/Resume-/applications/bearingpoint-graduate-analyst/pack/cvimg-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/f03847fda0e736a3-cvimg-2",
+  "file_path": "/home/user/Resume-/applications/bearingpoint-graduate-analyst/pack/cvimg-2.json"
+ },
+ {
+  "op": "set",
+  "path": "files/f03847fda0e736a3-letter-0",
+  "file_path": "/home/user/Resume-/applications/bearingpoint-graduate-analyst/pack/letter-0.json"
+ },
+ {
+  "op": "set",
+  "path": "packs/f03847fda0e736a3",
+  "file_path": "/home/user/Resume-/applications/bearingpoint-graduate-analyst/pack/pack.json"
+ }
+]
