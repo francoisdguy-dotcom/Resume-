@@ -55,6 +55,7 @@
 
   var S = {
     tab: "todo",
+    q: "",                // search text
     db: null,
     dbLive: false,        // a confirmed (not cached) answer has arrived
     dbOff: false,         // saved data is not available in this view
@@ -141,6 +142,12 @@
     if (n === 1) return "Tomorrow";
     return DAY[date.getDay()] + " " + date.getDate() + " " + MON[date.getMonth()];
   }
+  function ago(iso) {
+    var p = parseWhen(iso);
+    if (!p) return "";
+    var n = -daysFromToday(p.date);
+    return n <= 0 ? "today" : n === 1 ? "yesterday" : n + " days ago";
+  }
   function shortDate(iso) {
     var p = parseWhen(iso);
     return p ? p.date.getDate() + " " + MON[p.date.getMonth()] : "";
@@ -162,7 +169,7 @@
   function eff(job) {
     var o = S.overlay[job.key];
     var status = job.status, events = job.events, applied = job.applied_on || "", signal = "", at = "";
-    var note = typeof job.note === "string" ? job.note : "", formUrl = "";
+    var note = typeof job.note === "string" ? job.note : "", formUrl = "", hidden = false, from = "";
     if (o && typeof o === "object") {
       if (typeof o.form_url === "string") formUrl = o.form_url;
       if (typeof o.status === "string" && STATUS_LABEL[o.status]) status = o.status;
@@ -171,14 +178,19 @@
       if (typeof o.signal === "string") signal = o.signal;
       if (typeof o.at === "string") at = o.at;
       if (typeof o.note === "string") note = o.note;
+      if (o.hidden === true) hidden = true;
+      if (typeof o.skipped_from === "string" && STATUS_LABEL[o.skipped_from]) from = o.skipped_from;
     }
     if (!STATUS_LABEL[status]) status = "shortlisted";
     var pack = S.packs[job.key] || null;
     // A pack that has arrived means it is ready, even if the status has not caught up.
     if (pack && status === "preparing") status = "tailored";
-    return { job: job, status: status, events: cleanEvents(events), applied_on: applied, signal: signal, at: at, pack: pack, note: str(note, 140), form_url: formUrl };
+    return { job: job, status: status, events: cleanEvents(events), applied_on: applied, signal: signal, at: at, pack: pack, note: str(note, 140), form_url: formUrl, hidden: hidden, from: from };
   }
+  var APPLIED = ["submitted", "acknowledged", "test", "interview", "offer", "rejected"];
+  var TABS = ["todo", "doing", "applied", "done"];
   function tabOf(e) {
+    if (APPLIED.indexOf(e.status) >= 0) return "applied";
     if (DONE.indexOf(e.status) >= 0) return "done";
     if (DOING.indexOf(e.status) >= 0) return "doing";
     return "todo";
@@ -470,18 +482,45 @@
     return kids;
   }
 
-  // The x in a card's corner: same as "Not for me", one tap, with Undo.
-  function removeX(j, was) {
+  // The x in a card's corner, on every card, one tap, with Undo.
+  // A job still open or in progress goes to Done (Passed); one already in Done is hidden.
+  function removeX(e) {
+    var j = e.job, finished = DONE.indexOf(e.status) >= 0, was = e.status;
     return h("button", {
-      type: "button", class: "xbtn", "aria-label": "Remove this job", title: "Remove (Not for me)", text: "\u00d7",
-      disabled: !canWrite(),
+      type: "button", class: "xbtn", text: "\u00d7", disabled: !canWrite(),
+      "aria-label": (finished ? "Hide " : "Remove ") + str(j.company, 60),
+      title: finished ? "Hide from the page" : "Remove (moves to Done)",
       onclick: function () {
         if (tooSoon()) return;
-        setStatus(j, "skipped").then(function (ok) {
-          if (ok) toast("Removed.", "Undo", function () { setStatus(j, (!was || was === "skipped") ? "shortlisted" : was); });
+        if (finished) {
+          writeState(j, { hidden: true }).then(function (ok) {
+            if (ok) toast("Hidden.", "Undo", function () { writeState(j, { hidden: false }); });
+          });
+          return;
+        }
+        setStatus(j, "skipped", { skipped_from: was }).then(function (ok) {
+          if (ok) toast("Removed.", "Undo", function () { setStatus(j, was === "skipped" ? "shortlisted" : was); });
         });
       }
     });
+  }
+  // Where "Put it back" sends a passed job: the stage it was at, if that meant anything.
+  function backFrom(e) {
+    var keep = ["tailored", "filled", "submitted", "acknowledged", "test", "interview"];
+    return keep.indexOf(e.from) >= 0 ? e.from : "shortlisted";
+  }
+  // One line of dates: when it was sent, when it closes, when it last changed.
+  function trackLine(e) {
+    var bits = [], j = e.job;
+    var sent = ["submitted", "acknowledged", "test", "interview", "offer", "rejected"].indexOf(e.status) >= 0;
+    if (sent && e.applied_on && parseWhen(e.applied_on)) bits.push("Sent " + shortDate(e.applied_on) + " (" + ago(e.applied_on) + ")");
+    var c = parseWhen(j.closes);
+    if (!sent && c && DONE.indexOf(e.status) < 0 && e.status !== "shortlisted") {
+      var n = daysFromToday(c.date);
+      bits.push(n < 0 ? "Closed " + shortDate(j.closes) : "Closes " + niceDate(c.date) + (n > 1 ? " (" + n + " days)" : ""));
+    }
+    if (e.at && parseWhen(e.at)) bits.push("Updated " + ago(e.at));
+    return bits.length ? h("div", { class: "track", text: bits.join(" · ") }) : null;
   }
 
   function todoCard(e, held) {
@@ -508,7 +547,9 @@
       }
     });
     kids.push(h("div", { class: "row" }, [apply, held ? null : pass, viewLink(j)]));
-    kids.unshift(removeX(j, e.status));
+    var t = trackLine(e);
+    if (t) kids.splice(2, 0, t);
+    kids.unshift(removeX(e));
     card = h("article", { class: "card", "data-key": j.key }, kids);
     return card;
   }
@@ -521,6 +562,7 @@
       j.held_reason ? h("span", { class: "chip", text: str(j.held_reason, 90) }) : null
     ]));
     kids.push(h("div", { class: "row" }, [viewLink(j)]));
+    kids.unshift(removeX(e));
     return h("article", { class: "card", "data-key": j.key }, kids);
   }
 
@@ -641,11 +683,12 @@
     var j = e.job, kids = head(e), card;
     var line = STATUS_LABEL[e.status];
     if (e.status === "submitted" && e.applied_on) {
-      line = "Sent " + shortDate(e.applied_on);
       var p = parseWhen(e.applied_on);
       if (p && -daysFromToday(p.date) >= CHASE_DAYS) kids.push(h("div", { class: "chips" }, [h("span", { class: "chip warn", text: "No reply in " + (-daysFromToday(p.date)) + " days. Chase?" })]));
     }
     kids.splice(0, 0, h("div", { class: "status live", text: line }));
+    var tl = trackLine(e);
+    if (tl) kids.splice(3, 0, tl);
 
     if (e.status === "preparing") {
       var msg = e.signal === "queued" ? "Saved. Claude picks it up at its next check; nothing else for you to do."
@@ -675,7 +718,7 @@
             });
           }
         }),
-        h("button", { type: "button", class: "btn quiet", text: "Not for me", disabled: !canWrite(), onclick: function () { if (tooSoon()) return; setStatus(j, "skipped"); } })
+        h("button", { type: "button", class: "btn quiet", text: "Not for me", disabled: !canWrite(), onclick: function () { if (tooSoon()) return; var w = eff(j).status; setStatus(j, "skipped", { skipped_from: w }).then(function (ok) { if (ok) toast("Moved to Done.", "Undo", function () { setStatus(j, w); }); }); } })
       ]));
     } else if (e.status === "tailored") {
       if (e.pack) kids.push(packBlock(e));
@@ -690,7 +733,7 @@
             });
           }
         }),
-        h("button", { type: "button", class: "btn quiet", text: "Not for me", disabled: !canWrite(), onclick: function () { if (tooSoon()) return; setStatus(j, "skipped"); } })
+        h("button", { type: "button", class: "btn quiet", text: "Not for me", disabled: !canWrite(), onclick: function () { if (tooSoon()) return; var w = eff(j).status; setStatus(j, "skipped", { skipped_from: w }).then(function (ok) { if (ok) toast("Moved to Done.", "Undo", function () { setStatus(j, w); }); }); } })
       ]));
     } else {
       var sel = h("select", { id: "move-" + j.key, "aria-label": "Update " + str(j.company, 60), disabled: !canWrite() }, [
@@ -715,6 +758,7 @@
         kids.push(h("details", null, [h("summary", { text: "What I sent" }), packBlock(e)]));
       }
     }
+    kids.unshift(removeX(e));
     card = h("article", { class: "card", "data-key": j.key }, kids);
     return card;
   }
@@ -723,12 +767,27 @@
     var j = e.job, kids = head(e);
     var cls = e.status === "offer" ? "status live" : e.status === "rejected" ? "status bad" : "status";
     kids.splice(0, 0, h("div", { class: cls, text: STATUS_LABEL[e.status] }));
-    var back = e.status === "skipped" ? "shortlisted" : "submitted";
+    var back = e.status === "skipped" ? backFrom(e) : "submitted";
+    var tl = trackLine(e);
+    if (tl) kids.splice(3, 0, tl);
     kids.push(h("div", { class: "row" }, [
-      h("button", { type: "button", class: "btn quiet small", text: e.status === "skipped" ? "Put it back" : "Undo", disabled: !canWrite(), onclick: function () { if (tooSoon()) return; setStatus(j, back); } }),
+      h("button", { type: "button", class: "btn quiet small", text: e.status === "skipped" ? "Put it back" : "Back to waiting", disabled: !canWrite(), onclick: function () { if (tooSoon()) return; setStatus(j, back); } }),
       viewLink(j)
     ]));
+    kids.unshift(removeX(e));
     return h("article", { class: "card", "data-key": j.key }, kids);
+  }
+
+  // A hidden job: only reachable from the Hidden list at the bottom of Done.
+  function hiddenCard(e) {
+    var j = e.job;
+    return h("article", { class: "card slim", "data-key": j.key }, [
+      h("div", { class: "where", text: [str(j.role, 120), str(j.company, 80)].filter(Boolean).join(" · ") }),
+      h("div", { class: "row" }, [h("button", {
+        type: "button", class: "btn quiet small", text: "Show again", disabled: !canWrite(),
+        onclick: function () { if (tooSoon()) return; writeState(j, { hidden: false }, "Back in Done."); }
+      })])
+    ]);
   }
 
   // After a card's own field saved: redraw it even though it holds focus, then
@@ -747,7 +806,7 @@
 
   // What a card shows, as a string: if it has not changed, the card is left alone.
   function sig(e, kind) {
-    return JSON.stringify([kind, e.status, e.events, e.applied_on, e.signal, e.note, e.form_url, e.pack ? [e.pack.built_at, e.pack.cv_parts, e.pack.letter_parts, e.pack.cv_preview_parts, e.pack.cv_preview_bytes, (e.pack.answers || []).length] : 0,
+    return JSON.stringify([kind, e.status, e.events, e.applied_on, e.signal, e.note, e.form_url, e.hidden, e.from, e.at, e.pack ? [e.pack.built_at, e.pack.cv_parts, e.pack.letter_parts, e.pack.cv_preview_parts, e.pack.cv_preview_bytes, (e.pack.answers || []).length] : 0,
       canWrite(), !!S.caps.downloads, !!S.adding[e.job.key], todayIso()]);
   }
   function holdsFocus(el) {
@@ -790,45 +849,124 @@
     if (!box || !list) return;
     var rows = [];
     all.forEach(function (e) {
-      if (e.status === "rejected" || e.status === "skipped") return;
+      if (DONE.indexOf(e.status) >= 0) return;
+      var seenDeadline = {};
       e.events.forEach(function (ev) {
         var p = parseWhen(ev.when);
         var n = daysFromToday(p.date);
-        if (n >= 0 && n <= 14) rows.push({ when: ev.when, n: n, p: p, ev: ev, e: e });
+        if (ev.kind === "deadline") seenDeadline[ev.when.slice(0, 10)] = true;
+        if (n >= 0 && n <= 14) rows.push({ when: ev.when, n: n, p: p, label: EVENT_LABEL[ev.kind], e: e });
       });
+      // The posting's own closing date, while he has not sent it yet.
+      var c = parseWhen(e.job.closes);
+      var unsent = ["preparing", "tailored", "filled"].indexOf(e.status) >= 0 ||
+        (e.status === "shortlisted" && e.job.tier === "main" && e.job.listed !== false);
+      if (c && unsent && !seenDeadline[e.job.closes.slice(0, 10)]) {
+        var n2 = daysFromToday(c.date);
+        if (n2 >= 0 && n2 <= 14) rows.push({ when: e.job.closes.slice(0, 10), n: n2, p: c, label: "Closes", e: e });
+      }
     });
     rows.sort(function (a, b) { return a.when < b.when ? -1 : a.when > b.when ? 1 : 0; });
     list.textContent = "";
     rows.slice(0, 8).forEach(function (r) {
       list.appendChild(h("li", { class: r.n === 0 ? "today" : "" }, [
         h("span", { class: "when", text: niceDate(r.p.date) + (r.p.time ? " " + r.p.time : "") }),
-        h("span", { class: "what", text: EVENT_LABEL[r.ev.kind] + " · " + str(r.e.job.company, 60) })
+        h("span", { class: "what", text: r.label + " · " + str(r.e.job.company, 40) + " · " + str(r.e.job.role, 50) })
       ]));
     });
     box.hidden = rows.length === 0;
   }
 
+  // The numbers across the top. Each one opens the tab it counts.
+  function renderStats(all) {
+    var box = document.getElementById("stats");
+    if (!box) return;
+    var n = function (list) { return all.filter(function (e) { return list.indexOf(e.status) >= 0; }).length; };
+    var sent = n(["submitted", "acknowledged", "test", "interview", "offer", "rejected"]);
+    var heard = n(["acknowledged", "test", "interview", "offer", "rejected"]);
+    var tiles = [
+      { label: "Needs you", v: n(["tailored", "filled"]), tab: "doing", hot: true },
+      { label: "Applied", v: sent, tab: "applied" },
+      { label: "Waiting", v: n(["submitted", "acknowledged"]), tab: "applied" },
+      { label: "Tests & interviews", v: n(["test", "interview"]), tab: "applied" },
+      { label: "Offers", v: n(["offer"]), tab: "applied" }
+    ];
+    box.textContent = "";
+    tiles.forEach(function (t) {
+      box.appendChild(h("button", {
+        type: "button", class: "stat" + (t.hot && t.v ? " hot" : ""),
+        onclick: function () { selectTab(t.tab); }
+      }, [h("span", { class: "v", text: String(t.v) }), h("span", { class: "l", text: t.label })]));
+    });
+    var line = document.getElementById("stats-line");
+    if (line) {
+      line.textContent = sent ? "Heard back from " + heard + " of " + sent + " sent" + (n(["rejected"]) ? " · " + n(["rejected"]) + " said no" : "") : "";
+      line.hidden = !sent;
+    }
+  }
+
+  function matches(e) {
+    if (!S.q) return true;
+    var j = e.job;
+    var hay = [j.role, j.company, j.place, e.note, STATUS_LABEL[e.status]].join(" ").toLowerCase();
+    return S.q.split(/\s+/).every(function (w) { return !w || hay.indexOf(w) >= 0; });
+  }
+
+  // A group is a heading plus a list. It hides itself when it has nothing in it.
+  function fillGroup(id, items, kind, build, force) {
+    reconcile(document.getElementById("list-" + id), items.map(function (e) { return { e: e, kind: kind, build: build }; }), force);
+    var g = document.getElementById("g-" + id);
+    if (g) {
+      g.hidden = items.length === 0;
+      var c = g.querySelector(".gcount");
+      if (c) c.textContent = String(items.length);
+    }
+  }
+
   function renderAll(force) {
-    var all = DATA.jobs.map(eff);
-    var todo = [], held = [], notopen = [], doing = [], done = [];
-    all.forEach(function (e) {
-      var t = tabOf(e);
-      if (t === "doing") doing.push(e);
-      else if (t === "done") done.push(e);
+    var everything = DATA.jobs.map(eff);
+    var all = everything.filter(function (e) { return !(e.hidden && DONE.indexOf(e.status) >= 0); });
+    var hiddenJobs = everything.filter(function (e) { return e.hidden && DONE.indexOf(e.status) >= 0; });
+    var shown = all.filter(matches);
+    var todo = [], held = [], notopen = [], act = [], prep = [], stage = [], wait = [], offer = [], no = [], passed = [];
+    shown.forEach(function (e) {
+      var s = e.status;
+      if (s === "tailored" || s === "filled") act.push(e);
+      else if (s === "preparing") prep.push(e);
+      else if (s === "test" || s === "interview") stage.push(e);
+      else if (s === "submitted" || s === "acknowledged") wait.push(e);
+      else if (s === "offer") offer.push(e);
+      else if (s === "rejected") no.push(e);
+      else if (s === "skipped") passed.push(e);
       else if (e.job.tier === "notopen") notopen.push(e);
       else if (e.job.tier === "held") held.push(e);
       else if (e.job.listed !== false) todo.push(e);
     });
     var rank = function (a, b) { return (+b.job.score || 0) - (+a.job.score || 0); };
-    todo.sort(rank); held.sort(rank); notopen.sort(rank);
-    var order = { interview: 0, test: 1, filled: 2, tailored: 3, acknowledged: 4, preparing: 5, submitted: 6 };
-    doing.sort(function (a, b) { return (order[a.status] - order[b.status]) || rank(a, b); });
-    var dorder = { offer: 0, rejected: 1, skipped: 2 };
-    done.sort(function (a, b) { return (dorder[a.status] - dorder[b.status]) || rank(a, b); });
+    // Closing within two weeks goes first, soonest first; then best match.
+    var soon = function (e) {
+      var c = parseWhen(e.job.closes);
+      if (!c) return Infinity;
+      var d = daysFromToday(c.date);
+      return d >= 0 && d <= 14 ? d : Infinity;
+    };
+    var urgent = function (a, b) { var x = soon(a), y = soon(b); return x !== y ? (x < y ? -1 : 1) : rank(a, b); };
+    todo.sort(urgent); held.sort(rank); notopen.sort(rank); act.sort(urgent); prep.sort(rank);
+    var byEvent = function (a, b) {
+      var x = a.events.length ? a.events[0].when : "9", y = b.events.length ? b.events[0].when : "9";
+      return x < y ? -1 : x > y ? 1 : rank(a, b);
+    };
+    stage.sort(byEvent);
+    var oldest = function (a, b) { return (a.applied_on || "9") < (b.applied_on || "9") ? -1 : (a.applied_on || "9") > (b.applied_on || "9") ? 1 : rank(a, b); };
+    wait.sort(oldest);
+    var newest = function (a, b) { return (a.at || "") > (b.at || "") ? -1 : (a.at || "") < (b.at || "") ? 1 : 0; };
+    offer.sort(newest); no.sort(newest); passed.sort(newest);
+    hiddenJobs.sort(newest);
 
     renderNext(all);
-    var counts = { todo: todo.length, doing: doing.length, done: done.length };
-    ["todo", "doing", "done"].forEach(function (t) {
+    renderStats(everything);      // hiding a finished job tidies the list; it still counts
+    var counts = { todo: todo.length, doing: act.length + prep.length, applied: stage.length + wait.length + offer.length + no.length, done: passed.length };
+    TABS.forEach(function (t) {
       var b = document.getElementById("tab-" + t);
       if (!b) return;
       b.setAttribute("aria-selected", S.tab === t ? "true" : "false");
@@ -842,8 +980,14 @@
     reconcile(document.getElementById("list-todo"), todo.map(function (e) { return { e: e, kind: "todo", build: function (x) { return todoCard(x, false); } }; }), force);
     reconcile(document.getElementById("list-held"), held.map(function (e) { return { e: e, kind: "held", build: function (x) { return todoCard(x, true); } }; }), force);
     reconcile(document.getElementById("list-notopen"), notopen.map(function (e) { return { e: e, kind: "notopen", build: notOpenCard }; }), force);
-    reconcile(document.getElementById("list-doing"), doing.map(function (e) { return { e: e, kind: "doing", build: doingCard }; }), force);
-    reconcile(document.getElementById("list-done"), done.map(function (e) { return { e: e, kind: "done", build: doneCard }; }), force);
+    fillGroup("act", act, "doing", doingCard, force);
+    fillGroup("stage", stage, "applied", doingCard, force);
+    fillGroup("wait", wait, "applied", doingCard, force);
+    fillGroup("prep", prep, "doing", doingCard, force);
+    fillGroup("offer", offer, "applied", doneCard, force);
+    fillGroup("no", no, "applied", doneCard, force);
+    fillGroup("passed", passed, "done", doneCard, force);
+    fillGroup("hidden", S.q ? hiddenJobs.filter(matches) : hiddenJobs, "hidden", hiddenCard, force);
 
     var heldBox = document.getElementById("held");
     if (heldBox) {
@@ -858,28 +1002,37 @@
       if (ns) ns.textContent = "Not open yet · " + notopen.length;
     }
     var show = function (id, on) { var el = document.getElementById(id); if (el) el.hidden = !on; };
-    show("empty-todo", todo.length === 0);
-    show("empty-doing", doing.length === 0);
-    show("empty-done", done.length === 0);
+    var searching = S.q ? "Nothing matches “" + S.q + "”." : "";
+    var empty = function (id, n, text) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      el.hidden = n !== 0;
+      el.textContent = searching || text;
+    };
+    empty("empty-todo", todo.length, "Nothing new today.");
+    empty("empty-doing", counts.doing, "Nothing in progress. Press Apply on a job.");
+    empty("empty-applied", counts.applied, "Nothing sent yet. After you press Submit on a form, press “I sent it” and it shows here.");
+    empty("empty-done", counts.done + hiddenJobs.length, "Nothing here yet.");
+    show("search-clear", !!S.q);
   }
 
   // --------------------------------------------------------------------- tabs
   function selectTab(t, focus) {
-    if (["todo", "doing", "done"].indexOf(t) < 0) t = "todo";
+    if (TABS.indexOf(t) < 0) t = "todo";
     S.tab = t;
     try { localStorage.setItem("jobsearch.tab", t); } catch (e) { /* fine without it */ }
     renderAll();
     if (focus) { var b = document.getElementById("tab-" + t); if (b) b.focus(); }
   }
   function wireTabs() {
-    var names = ["todo", "doing", "done"];
+    var names = TABS;
     names.forEach(function (t, i) {
       var b = document.getElementById("tab-" + t);
       if (!b) return;
       b.addEventListener("click", function () { selectTab(t); });
       b.addEventListener("keydown", function (evt) {
-        if (evt.key === "ArrowRight") { evt.preventDefault(); selectTab(names[(i + 1) % 3], true); }
-        if (evt.key === "ArrowLeft") { evt.preventDefault(); selectTab(names[(i + 2) % 3], true); }
+        if (evt.key === "ArrowRight") { evt.preventDefault(); selectTab(names[(i + 1) % names.length], true); }
+        if (evt.key === "ArrowLeft") { evt.preventDefault(); selectTab(names[(i + names.length - 1) % names.length], true); }
       });
     });
     try { var saved = localStorage.getItem("jobsearch.tab"); if (names.indexOf(saved) >= 0) S.tab = saved; } catch (e) { /* fine */ }
@@ -958,8 +1111,16 @@
     } catch (e) { onDead(); }
   }
 
+  function wireSearch() {
+    var box = document.getElementById("search"), clear = document.getElementById("search-clear");
+    if (!box) return;
+    box.addEventListener("input", function () { S.q = box.value.trim().toLowerCase().slice(0, 60); renderAll(); });
+    if (clear) clear.addEventListener("click", function () { box.value = ""; S.q = ""; renderAll(); box.focus(); });
+  }
+
   function boot() {
     wireTabs();
+    wireSearch();
     var meta = document.getElementById("meta");
     if (meta) {
       var bits = [];

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Job search</title>
-<meta name="claude:search" content="A personal job search tracker. It lists real estate jobs found each day, with an Apply button that asks Claude to prepare a tailored CV, cover letter and form answers. Three tabs show jobs to do, applications in progress and finished ones, with upcoming tests and interviews at the top.">
+<meta name="claude:search" content="A personal job search tracker. It lists real estate jobs found each day, with an Apply button that asks Claude to prepare a tailored CV, cover letter and form answers. Four tabs show jobs to do, applications being prepared, applications sent and finished ones, with upcoming tests and interviews at the top.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600;700&display=swap">
 <style>
@@ -18,6 +18,10 @@
     <div class="meta" id="meta"></div>
   </header>
   <div class="note" id="note" role="status" hidden></div>
+  <section class="stats-wrap" aria-label="Where things stand">
+    <div class="stats" id="stats"></div>
+    <div class="stats-line" id="stats-line" hidden></div>
+  </section>
   <section class="next" id="next" aria-labelledby="next-h" hidden>
     <h2 id="next-h">Next up</h2>
     <ul id="next-list"></ul>
@@ -25,7 +29,12 @@
   <div class="tabs" role="tablist" aria-label="Jobs">
     <button type="button" role="tab" id="tab-todo" aria-controls="panel-todo" aria-selected="true">To do <span class="count">0</span></button>
     <button type="button" role="tab" id="tab-doing" aria-controls="panel-doing" aria-selected="false" tabindex="-1">Doing <span class="count">0</span></button>
+    <button type="button" role="tab" id="tab-applied" aria-controls="panel-applied" aria-selected="false" tabindex="-1">Applied <span class="count">0</span></button>
     <button type="button" role="tab" id="tab-done" aria-controls="panel-done" aria-selected="false" tabindex="-1">Done <span class="count">0</span></button>
+  </div>
+  <div class="search">
+    <input type="search" id="search" placeholder="Search jobs, firms, places" aria-label="Search jobs" autocomplete="off">
+    <button type="button" class="xbtn" id="search-clear" aria-label="Clear search" hidden>&times;</button>
   </div>
   <section id="panel-todo" role="tabpanel" aria-labelledby="tab-todo">
     <div class="list" id="list-todo"></div>
@@ -40,11 +49,26 @@
     </details>
   </section>
   <section id="panel-doing" role="tabpanel" aria-labelledby="tab-doing" hidden>
-    <div class="list" id="list-doing"></div>
+    <div id="list-doing">
+      <div class="group" id="g-act" hidden><h2>Needs you <span class="gcount"></span></h2><p class="ghint">Check the filled form, press Submit on their site, then “I sent it”.</p><div class="list" id="list-act"></div></div>
+      <div class="group" id="g-prep" hidden><h2>Being prepared <span class="gcount"></span></h2><div class="list" id="list-prep"></div></div>
+    </div>
     <div class="empty" id="empty-doing" hidden>Nothing in progress. Press Apply on a job.</div>
   </section>
+  <section id="panel-applied" role="tabpanel" aria-labelledby="tab-applied" hidden>
+    <div id="list-applied">
+      <div class="group" id="g-stage" hidden><h2>Tests and interviews <span class="gcount"></span></h2><div class="list" id="list-stage"></div></div>
+      <div class="group" id="g-wait" hidden><h2>Waiting to hear back <span class="gcount"></span></h2><div class="list" id="list-wait"></div></div>
+      <div class="group" id="g-offer" hidden><h2>Offers <span class="gcount"></span></h2><div class="list" id="list-offer"></div></div>
+      <div class="group" id="g-no" hidden><h2>They said no <span class="gcount"></span></h2><div class="list" id="list-no"></div></div>
+    </div>
+    <div class="empty" id="empty-applied" hidden>Nothing sent yet. After you press Submit on a form, press “I sent it” and it shows here.</div>
+  </section>
   <section id="panel-done" role="tabpanel" aria-labelledby="tab-done" hidden>
-    <div class="list" id="list-done"></div>
+    <div id="list-done">
+      <details class="group held" id="g-passed" open hidden><summary>Passed or closed · <span class="gcount"></span></summary><div class="list" id="list-passed"></div></details>
+      <details class="group held" id="g-hidden" hidden><summary>Hidden · <span class="gcount"></span></summary><div class="list" id="list-hidden"></div></details>
+    </div>
     <div class="empty" id="empty-done" hidden>Nothing here yet.</div>
   </section>
 </main>
