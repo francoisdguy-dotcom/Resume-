@@ -64,6 +64,17 @@ def plain(evidence: str) -> tuple[str, str]:
     return m.group(1), evidence[m.end():]
 
 
+def mail_moved_on(entry: Any) -> str:
+    """The day his email moved this entry to the stage it is at now, or "" if it was not his email."""
+    for step in reversed(entry.history or []):
+        if not isinstance(step, dict) or step.get("status") != entry.status:
+            continue
+        if str(step.get("note") or "").startswith("mail:"):
+            return (str(step.get("date") or "")[:10] if re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(step.get("date") or "")[:10]) else "")
+        return ""
+    return ""
+
+
 def job_key(job_id: str) -> str:
     """A short, path-safe name for a job, the same every time for the same id.
 
@@ -311,6 +322,7 @@ def build_data(day: str, entries: dict[str, Any] | None = None, today: date | No
             "events": list(entry.events) if entry else [],
             "applied_on": entry.applied_on if entry else "",
             "note": (entry.note if entry else "")[:140],
+            "mail_on": mail_moved_on(entry) if entry else "",
         })
 
     # Anything he has acted on stays on the page after it drops off the daily list.
@@ -336,6 +348,7 @@ def build_data(day: str, entries: dict[str, Any] | None = None, today: date | No
             "events": list(entry.events),
             "applied_on": entry.applied_on,
             "note": entry.note[:140],
+            "mail_on": mail_moved_on(entry),
         })
 
     try:

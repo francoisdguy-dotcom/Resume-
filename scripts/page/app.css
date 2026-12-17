@@ -176,3 +176,12 @@ details.held > summary { font-size: 15px; padding: 10px 2px; }
   .stat { padding-inline: 2px; }
   .stat .l { font-size: 11px; }
 }
+
+/* Stage bar on sent applications */
+.stagewrap { display: flex; flex-direction: column; gap: 4px; }
+.stages { list-style: none; margin: 0; padding: 0; display: flex; gap: 4px; flex-wrap: wrap; }
+.stage { font-size: 12px; font-weight: 600; padding: 4px 9px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+.stage.done { background: var(--accent-soft); border-color: transparent; color: var(--accent); }
+.stage.now { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.stage.now.no { background: transparent; border-color: var(--bad); color: var(--bad); }
+.frommail { font-size: 13px; color: var(--muted); }

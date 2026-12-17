@@ -28,7 +28,7 @@ from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import tracker as T  # noqa: E402
-from render_page import POSTINGS_DIR, current_records, job_key, latest_day, load_records  # noqa: E402
+from render_page import POSTINGS_DIR, current_records, job_key, latest_day, load_records, mail_moved_on  # noqa: E402
 
 MAX_EVENTS = 40
 # Housekeeping notes that mean nothing to him and should not appear on a card.
@@ -233,7 +233,7 @@ def pull(entries: dict[str, T.Entry], docs: dict[str, dict[str, Any]], today: st
 
 def desired_state(entry: T.Entry) -> dict[str, Any]:
     return {"id": entry.id, "status": entry.status, "applied_on": entry.applied_on or "", "events": list(entry.events),
-            "note": NOTE_HIDDEN.sub("", entry.note or "").strip()[:140]}
+            "note": NOTE_HIDDEN.sub("", entry.note or "").strip()[:140], "mail_on": mail_moved_on(entry)}
 
 
 def push_ops(entries: dict[str, T.Entry], docs: dict[str, dict[str, Any]], now: str | None = None,
@@ -269,6 +269,8 @@ def push_ops(entries: dict[str, T.Entry], docs: dict[str, dict[str, Any]], now: 
             diff["events"] = want["events"]
         if str(have.get("note") or "") != want["note"]:
             diff["note"] = want["note"]
+        if str(have.get("mail_on") or "") != want["mail_on"]:
+            diff["mail_on"] = want["mail_on"]
         if not diff:
             continue
         if not doc.get("version"):

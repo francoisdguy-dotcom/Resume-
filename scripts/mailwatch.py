@@ -92,6 +92,7 @@ class Finding:
     needs_look: bool            # True whenever he should read the mail himself
     reason: str                 # one short plain sentence, shown to him
     action_needed: str          # short, e.g. "Book a slot", or ""
+    received: str = ""          # day the mail came, YYYY-MM-DD, or ""
 
 
 # ------------------------------------------------------------- reading input
@@ -2116,7 +2117,12 @@ def _finding(msg: Message, entry_id: str | None, kind: str, new_status: str | No
              confidence: str, needs_look: bool, reason: str, action: str = "") -> Finding:
     return Finding(message_id=msg.id, entry_id=entry_id, kind=kind, new_status=new_status, event=event,
                    confidence=confidence, needs_look=bool(needs_look), reason=_safe(reason),
-                   action_needed=_safe(action))
+                   action_needed=_safe(action), received=_received_day(msg))
+
+
+def _received_day(msg: Message) -> str:
+    when = _received(msg)
+    return when.date().isoformat() if when is not None else ""
 
 
 _LOW_NOTE = {
@@ -2227,8 +2233,12 @@ def _assess_one(msg: Message, ents: dict[str, Any], keys: dict[str, _Key], statu
             action = action if event else ""
 
     if new_status and current in PRE_SENT:
-        look = True
-        tail = "it was not marked as sent - check"
+        # His rule (17 Dec 2026): a mail confirming they have his application means he
+        # applied, so a pack he was working on moves to Applied without a question.
+        # Without such a mail it stays where it is until he moves it himself.
+        if not (current == "tailored" and v.kind == "acknowledged"):
+            look = True
+            tail = "it was not marked as sent - check"
 
     if v.kind == "acknowledged":
         head = "confirmed they have your application"
@@ -2348,6 +2358,9 @@ def apply(findings: Iterable[Finding], entries: Any, *, on: str | None = None) -
         if f.new_status and _can_move(current, f.new_status):
             kept = getattr(entry, "note", "")
             entry.touch(f.new_status, _NOTE[f.new_status], on)
+            if current in PRE_SENT and not getattr(entry, "applied_on", ""):
+                # Sent before the mail came: the mail's day is the best date there is.
+                entry.applied_on = f.received or on or date.today().isoformat()
             if kept and not str(kept).startswith("mail:"):
                 entry.note = kept    # his own note outlives ours
             before = T.STATUS_LABEL.get(current, current)

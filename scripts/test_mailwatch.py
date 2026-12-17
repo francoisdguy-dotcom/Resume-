@@ -635,10 +635,19 @@ check("a test after an interview: status stays, the test is still recorded",
       f.new_status is None and f.event is not None and f.event["kind"] == "test")
 f = one(INVITE, entries=with_status("interview"))
 check("a second interview: status stays, the event is recorded", f.new_status is None and when_of(f) == "2025-12-18T14:00")
-for status in ("shortlisted", "preparing", "tailored"):
+for status in ("shortlisted", "preparing"):
     f = one(ACK, entries=with_status(status))
     check(f"{status} + acknowledgement moves forward but is flagged",
           f.new_status == "acknowledged" and f.needs_look and "not marked as sent" in f.reason)
+f = one(ACK, entries=with_status("tailored"))
+check("tailored + acknowledgement: he applied, so it moves to Applied without a flag",
+      f.new_status == "acknowledged" and not f.needs_look and "not marked as sent" not in f.reason)
+_ents = with_status("tailored")
+_e = _ents["t:clu"]
+_e.applied_on = ""
+M.apply([one(ACK, entries=_ents)], _ents, on="2026-12-20")
+check("tailored + acknowledgement: sent date is the mail's day",
+      _e.status == "acknowledged" and bool(_e.applied_on) and _e.applied_on <= "2026-12-20")
 f = one(INVITE, entries=with_status("tailored"))
 check("tailored + interview moves forward, flagged, event kept",
       f.new_status == "interview" and f.needs_look and when_of(f) == "2025-12-18T14:00")

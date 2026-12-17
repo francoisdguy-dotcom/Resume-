@@ -169,7 +169,7 @@
   function eff(job) {
     var o = S.overlay[job.key];
     var status = job.status, events = job.events, applied = job.applied_on || "", signal = "", at = "";
-    var note = typeof job.note === "string" ? job.note : "", formUrl = "", hidden = false, from = "";
+    var note = typeof job.note === "string" ? job.note : "", formUrl = "", hidden = false, from = "", mailOn = typeof job.mail_on === "string" ? job.mail_on : "";
     if (o && typeof o === "object") {
       if (typeof o.form_url === "string") formUrl = o.form_url;
       if (typeof o.status === "string" && STATUS_LABEL[o.status]) status = o.status;
@@ -179,13 +179,14 @@
       if (typeof o.at === "string") at = o.at;
       if (typeof o.note === "string") note = o.note;
       if (o.hidden === true) hidden = true;
+      if (typeof o.mail_on === "string") mailOn = o.mail_on;
       if (typeof o.skipped_from === "string" && STATUS_LABEL[o.skipped_from]) from = o.skipped_from;
     }
     if (!STATUS_LABEL[status]) status = "shortlisted";
     var pack = S.packs[job.key] || null;
     // A pack that has arrived means it is ready, even if the status has not caught up.
     if (pack && status === "preparing") status = "tailored";
-    return { job: job, status: status, events: cleanEvents(events), applied_on: applied, signal: signal, at: at, pack: pack, note: str(note, 140), form_url: formUrl, hidden: hidden, from: from };
+    return { job: job, status: status, events: cleanEvents(events), applied_on: applied, signal: signal, at: at, pack: pack, note: str(note, 140), form_url: formUrl, hidden: hidden, from: from, mail_on: parseWhen(mailOn) ? mailOn.slice(0, 10) : "" };
   }
   var APPLIED = ["submitted", "acknowledged", "test", "interview", "offer", "rejected"];
   var TABS = ["todo", "doing", "applied", "done"];
@@ -478,8 +479,27 @@
       h("h3", { text: str(j.role, 160) || "Untitled role" }),
       h("div", { class: "where", text: [str(j.company, 100), str(j.place, 100)].filter(Boolean).join(" · ") })
     ];
-    if (e.note) kids.push(h("div", { class: "jobnote", text: e.note }));
+    // Once it is sent, the old preparing/filling note is history: the stage bar says where it stands.
+    if (e.note && APPLIED.indexOf(e.status) < 0) kids.push(h("div", { class: "jobnote", text: e.note }));
     return kids;
+  }
+
+  // Where a sent application stands: Sent > Replied > Test > Interview > Offer (or No).
+  var STAGES = [["submitted", "Sent"], ["acknowledged", "Replied"], ["test", "Test"], ["interview", "Interview"], ["offer", "Offer"]];
+  function stageBar(e) {
+    if (APPLIED.indexOf(e.status) < 0) return null;
+    var at = -1;
+    STAGES.forEach(function (st, i) { if (st[0] === e.status) at = i; });
+    var no = e.status === "rejected";
+    var steps = STAGES.map(function (st, i) {
+      var cls = i === at ? "stage now" : i < at ? "stage done" : "stage";
+      return h("li", { class: cls, text: st[1] });
+    });
+    if (no) steps = [h("li", { class: "stage done", text: "Sent" }), h("li", { class: "stage now no", text: "They said no" })];
+    var kids = [h("ol", { class: "stages", "aria-label": "Stage: " + STATUS_LABEL[e.status] }, steps)];
+    if (e.mail_on) kids.push(h("div", { class: "frommail", text: "Moved here by your email, " + shortDate(e.mail_on) }));
+    else if (/^mail:/i.test(e.note || "")) kids.push(h("div", { class: "frommail", text: "Moved here by your email" }));
+    return h("div", { class: "stagewrap" }, kids);
   }
 
   // The x in a card's corner, on every card, one tap, with Undo.
@@ -686,9 +706,11 @@
       var p = parseWhen(e.applied_on);
       if (p && -daysFromToday(p.date) >= CHASE_DAYS) kids.push(h("div", { class: "chips" }, [h("span", { class: "chip warn", text: "No reply in " + (-daysFromToday(p.date)) + " days. Chase?" })]));
     }
-    kids.splice(0, 0, h("div", { class: "status live", text: line }));
+    var sb = stageBar(e);
+    if (!sb) kids.splice(0, 0, h("div", { class: "status live", text: line }));
     var tl = trackLine(e);
-    if (tl) kids.splice(3, 0, tl);
+    if (tl) kids.splice(sb ? 2 : 3, 0, tl);
+    if (sb) kids.push(sb);
 
     if (e.status === "preparing") {
       var msg = e.signal === "queued" ? "Saved. Claude picks it up at its next check; nothing else for you to do."
@@ -766,10 +788,12 @@
   function doneCard(e) {
     var j = e.job, kids = head(e);
     var cls = e.status === "offer" ? "status live" : e.status === "rejected" ? "status bad" : "status";
-    kids.splice(0, 0, h("div", { class: cls, text: STATUS_LABEL[e.status] }));
+    var sb = stageBar(e);
+    if (!sb) kids.splice(0, 0, h("div", { class: cls, text: STATUS_LABEL[e.status] }));
     var back = e.status === "skipped" ? backFrom(e) : "submitted";
     var tl = trackLine(e);
-    if (tl) kids.splice(3, 0, tl);
+    if (tl) kids.splice(sb ? 2 : 3, 0, tl);
+    if (sb) kids.push(sb);
     kids.push(h("div", { class: "row" }, [
       h("button", { type: "button", class: "btn quiet small", text: e.status === "skipped" ? "Put it back" : "Back to waiting", disabled: !canWrite(), onclick: function () { if (tooSoon()) return; setStatus(j, back); } }),
       viewLink(j)
@@ -806,7 +830,7 @@
 
   // What a card shows, as a string: if it has not changed, the card is left alone.
   function sig(e, kind) {
-    return JSON.stringify([kind, e.status, e.events, e.applied_on, e.signal, e.note, e.form_url, e.hidden, e.from, e.at, e.pack ? [e.pack.built_at, e.pack.cv_parts, e.pack.letter_parts, e.pack.cv_preview_parts, e.pack.cv_preview_bytes, (e.pack.answers || []).length] : 0,
+    return JSON.stringify([kind, e.status, e.events, e.applied_on, e.signal, e.note, e.mail_on, e.form_url, e.hidden, e.from, e.at, e.pack ? [e.pack.built_at, e.pack.cv_parts, e.pack.letter_parts, e.pack.cv_preview_parts, e.pack.cv_preview_bytes, (e.pack.answers || []).length] : 0,
       canWrite(), !!S.caps.downloads, !!S.adding[e.job.key], todayIso()]);
   }
   function holdsFocus(el) {
@@ -928,13 +952,15 @@
     var all = everything.filter(function (e) { return !(e.hidden && DONE.indexOf(e.status) >= 0); });
     var hiddenJobs = everything.filter(function (e) { return e.hidden && DONE.indexOf(e.status) >= 0; });
     var shown = all.filter(matches);
-    var todo = [], held = [], notopen = [], act = [], prep = [], stage = [], wait = [], offer = [], no = [], passed = [];
+    var todo = [], held = [], notopen = [], act = [], prep = [], interview = [], test = [], heard = [], wait = [], offer = [], no = [], passed = [];
     shown.forEach(function (e) {
       var s = e.status;
       if (s === "tailored" || s === "filled") act.push(e);
       else if (s === "preparing") prep.push(e);
-      else if (s === "test" || s === "interview") stage.push(e);
-      else if (s === "submitted" || s === "acknowledged") wait.push(e);
+      else if (s === "interview") interview.push(e);
+      else if (s === "test") test.push(e);
+      else if (s === "acknowledged") heard.push(e);
+      else if (s === "submitted") wait.push(e);
       else if (s === "offer") offer.push(e);
       else if (s === "rejected") no.push(e);
       else if (s === "skipped") passed.push(e);
@@ -956,16 +982,16 @@
       var x = a.events.length ? a.events[0].when : "9", y = b.events.length ? b.events[0].when : "9";
       return x < y ? -1 : x > y ? 1 : rank(a, b);
     };
-    stage.sort(byEvent);
+    interview.sort(byEvent); test.sort(byEvent);
     var oldest = function (a, b) { return (a.applied_on || "9") < (b.applied_on || "9") ? -1 : (a.applied_on || "9") > (b.applied_on || "9") ? 1 : rank(a, b); };
-    wait.sort(oldest);
+    wait.sort(oldest); heard.sort(oldest);
     var newest = function (a, b) { return (a.at || "") > (b.at || "") ? -1 : (a.at || "") < (b.at || "") ? 1 : 0; };
     offer.sort(newest); no.sort(newest); passed.sort(newest);
     hiddenJobs.sort(newest);
 
     renderNext(all);
     renderStats(everything);      // hiding a finished job tidies the list; it still counts
-    var counts = { todo: todo.length, doing: act.length + prep.length, applied: stage.length + wait.length + offer.length + no.length, done: passed.length };
+    var counts = { todo: todo.length, doing: act.length + prep.length, applied: interview.length + test.length + heard.length + wait.length + offer.length + no.length, done: passed.length };
     TABS.forEach(function (t) {
       var b = document.getElementById("tab-" + t);
       if (!b) return;
@@ -981,7 +1007,9 @@
     reconcile(document.getElementById("list-held"), held.map(function (e) { return { e: e, kind: "held", build: function (x) { return todoCard(x, true); } }; }), force);
     reconcile(document.getElementById("list-notopen"), notopen.map(function (e) { return { e: e, kind: "notopen", build: notOpenCard }; }), force);
     fillGroup("act", act, "doing", doingCard, force);
-    fillGroup("stage", stage, "applied", doingCard, force);
+    fillGroup("interview", interview, "applied", doingCard, force);
+    fillGroup("test", test, "applied", doingCard, force);
+    fillGroup("heard", heard, "applied", doingCard, force);
     fillGroup("wait", wait, "applied", doingCard, force);
     fillGroup("prep", prep, "doing", doingCard, force);
     fillGroup("offer", offer, "applied", doneCard, force);
