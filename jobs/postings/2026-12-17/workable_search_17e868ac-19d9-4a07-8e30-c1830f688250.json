@@ -1,0 +1,38 @@
+{
+  "source": "workable_search",
+  "source_id": "17e868ac-19d9-4a07-8e30-c1830f688250",
+  "title": "Corporate Finance Intern",
+  "company": "Enfinity Global",
+  "url": "https://jobs.workable.com/view/3Xem1TTgTM4cDTTDNLu3bC/corporate-finance-intern-in-miami-at-enfinity-global",
+  "description": "About Enfinity Global\nEnfinity Global is a renewable energy company that develops, builds, owns, and operates solar, storage, and wind projects across multiple continents. The company is in an active growth phase, currently executing a major capital raise and expanding its global portfolio of operating and development-stage assets.\nAbout the Role\nThe Corporate Finance team is responsible for raising capital, evaluating investments, and supporting the strategic planning that enables the company’s growth. This covers everything from institutional fundraising and lender relationships to Investment Committee processes and company-level financial modeling.\nThis intern will sit within that team, reporting directly to the Director of Corporate Finance. The role is assistance-based — you will support senior team members across live workstreams — but it is designed to give you genuine hands-on exposure to how capital decisions get made at a growth-stage energy company. You will work on real deliverables, handle real investor materials, and see the full lifecycle of transactions and investment approvals. The role is flexible and ongoing, not limited to a fixed summer window.\nResponsibilities\n•        Assist with the preparation and maintenance of investor-facing materials for the company’s capital raise, including teasers, presentations, and data room content\n•        Help manage investor and lender communications, tracking outreach, follow-ups, and information requests across the fundraising process\n•        Support due diligence workflows and coordinate responses to incoming requests from institutional investors and financial advisors\n•        Assist with the coordination and review of Investment Committee submissions, including IC memos, supporting exhibits, and approval packages — gaining direct visibility into how project-level capital allocation decisions are made\n•        Participate in hands-on financial modeling work at the company level, including scenario analysis, valuation support, and recurring reporting models\n•        Perform ad hoc financial analysis and reporting across the platform as needed, supporting cross-functional coordination between finance, legal, and development teams\n•        Help build, test, and refine AI-powered workflows and tools to improve team efficiency — from document generation to data extraction to investor tracking\n•        Assist in evaluating new AI capabilities as they become available, helping the team stay current on what tools can practically improve day-to-day finance operations\n\n•        Currently pursuing or recently completed a degree in finance, economics, engineering, mathematics, or another quantitative or STEM discipline — non-traditional academic backgrounds are welcome if paired with relevant skills\n•        Some financial modeling experience preferred (Excel-based DCF, scenario analysis, or similar); you don’t need to be an expert, but baseline comfort with spreadsheets and financial logic is important\n•        Clear, precise written communication — you’ll help prepare materials that go to institutional investors and senior leadership\n•        Familiarity with AI tools (Claude, ChatGPT, Copilot, or similar) and an interest in applying them to real workflows, not just casual use\n•        Self-directed work style — able to take a loosely defined task and deliver a structured output without heavy supervision\n•        Prior experience or interest in energy, infrastructure, or project finance is a plus but not required",
+  "city": "Miami",
+  "region": "Florida",
+  "country": "United States",
+  "posted": "2026-04-21T15:38:29.304Z",
+  "closes": null,
+  "employment_type": "",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-17T01:17:28+00:00",
+  "query": "debt capital markets analyst",
+  "extra": {
+    "geo_weight": 0.62
+  },
+  "assessment": {
+    "score": 4.79,
+    "signals": [
+      "lending",
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (banking)",
+      "US role - US citizenship is a genuine differentiator here (S1)"
+    ],
+    "verdict": "flag",
+    "flag_reason": "US role, not London",
+    "starts_now": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/graduate-intraday-power-trading-mfd-259859",
+  "title": "Graduate - Intraday Power Trading (m/f/d)",
+  "company": "SEFE",
+  "url": "https://targetjobs.co.uk/jobs/graduate-intraday-power-trading-mfd-259859",
+  "description": "Start date: 01/09/2027.\n\nWhat's Your Possible?\n\nTake on a role where your ideas, analytical thinking and ambition can make a real difference, helping shape a secure and evolving energy future.\n\nAs an Intraday Power Trading Graduate, you'll gain hands-on experience analysing power markets, developing quantitative models and creating data-driven tools that support trading decisions and risk management. You'll learn how market fundamentals, data analytics and technology combine to create trading opportunities within one of Europe's most dynamic energy markets.\n\nThis is an excellent opportunity for graduates who enjoy complex problem-solving, quantitative analysis and programming. Through structured training and development, you'll gradually build towards participating in live intraday trading activities while developing specialist expertise in power markets, analytics and trading technology.\n\nWhat Will You Do?\n\n- Analyse complex market and operational challenges involving uncertainty, physical constraints and competing commercial priorities.\n\n- Use data to investigate market developments, test hypotheses and provide actionable insights that support trading decisions.\n\n- Develop quantitative models and analytical tools for forecasting, optimisation, scenario analysis and risk assessment.\n\n- Evaluate and improve existing models and solutions to ensure they remain effective as market conditions evolve.\n\n- Apply AI technologies responsibly to accelerate analysis, improve efficiency and support commercial decision-making while maintaining appropriate controls and governance.\n\n- Monitor short-term power markets and produce timely analysis to support trading activity and position management.\n\n- Build automated reporting, monitoring and decision-support tools using programming and data analysis techniques.\n\n- Collaborate with Trading, Portfolio Management, Quantitative Analytics, Data Science and Technology teams to develop solutions that improve trading performance and operational efficiency.\n\n- Following structured training, gradually transition into live intraday trading responsibilities as part of a shift-based trading desk rota.\n\n- Review trading outcomes and identify opportunities to enhance processes, models, strategies and market insights.\n\nWhat Will You Bring?\n\nWe're looking for highly analytical and intellectually curious graduates who enjoy solving complex problems and applying technology to real-world commercial challenges. You'll be excited by data, quantitative analysis and energy markets, while demonstrating a strong desire to learn and develop within a fast-paced trading environment.\n\nYou'll ideally have:\n\n- A Bachelor's or Master's degree (completed or due to be completed before the programme starts) in Computer Science, Artificial Intelligence, Data Science, Mathematics, Physics, Engineering, Statistics or a related quantitative discipline.\n\n- Strong analytical and problem-solving skills, with the ability to tackle complex challenges, assess evidence and make decisions in uncertain or incomplete information environments.\n\n- Programming experience, preferably in Python, and an interest in developing analytical models, automation solutions and decision-support tools.\n\n- A strong interest in artificial intelligence and the practical application of AI technologies to business, data and trading challenges.\n\n- Excellent communication skills, with the ability to translate complex technical and analytical concepts into clear, actionable insights for different audiences.\n\n- Strong collaboration skills and the ability to work effectively across Trading, Analytics, Technology and Operations teams.\n\n- Curiosity, resilience, strong organisational skills and the ability to adapt and perform effectively in a fast-moving environment where priorities can change quickly.\n\n- A genuine interest in intraday power trading, energy markets and continuous learning, with a willingness to participate in a shift-based trading desk rota, including weekends and public holidays, following appropriate training.\n\nApplications are open until 16 December 2026. After the application deadline, no further submissions will be accepted.\n\nAbout Us\n\nSEFE is an international energy company anchored in Europe, delivering energy solutions that ensure reliable and affordable supply. Our activities span the entire energy value chain – from origination and trading to sales, transport and storage. With decades of trading expertise and a growing LNG portfolio, SEFE is one of Europe’s leading suppliers to industrial customers, providing more than 200 TWh of gas and power each year. We supply over 50,000 clients, from small businesses to municipalities and multinational organisations. By investing in clean energies, we support our customers on their decarbonisation journey and contribute to the energy transition. SEFE employs over 2,000 people worldwide and is owned by the Federal Government of Germany.\n\nSecuring energy – now and for the future.\n\nOur Benefits\n\nIn return we offer a competitive salary supported by a comprehensive range of financial, lifestyle and wellness benefits with the flexibility to follow a hybrid working model.\n\n- Bonus earning potential\n\n- Non-contributory pension with 10% employer contribution\n\n- 25 days holiday plus bank holidays and volunteering days\n\n- Buy / sell holidays\n\n- Life assurance\n\n- Medical and dental insurance (family cover)\n\n- Range of optional flexible benefits\n\nWe are committed to supporting your career growth with opportunities to develop both your knowledge and experience through a blended approach to learning.\n\nJoin SEFE and help us secure energy supply across Europe and shape a better, more sustainable tomorrow.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-11-20T12:25:17.000Z",
+  "closes": "2026-12-16",
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-17T01:19:44+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 6.1,
+    "signals": [
+      "lending",
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (markets)"
+    ],
+    "verdict": "flag",
+    "flag_reason": "Closed 16 Dec 2026",
+    "starts_now": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/mufg-global-corporate-investment-banking-rotational-analyst-program-263365",
+  "title": "MUFG Global Corporate & Investment Banking Rotational Analyst Program",
+  "company": "MUFG",
+  "url": "https://targetjobs.co.uk/jobs/mufg-global-corporate-investment-banking-rotational-analyst-program-263365",
+  "description": "Start date: 01/07/2027.\n\nDo you want your voice heard and your actions to count?\n\nDiscover your opportunity with Mitsubishi UFJ Financial Group (MUFG), one of the world’s leading financial groups. Across the globe, we’re 150,000 colleagues, striving to make a difference for every client, organization, and community we serve. We stand for our values, building long-term relationships, serving society, and fostering shared and sustainable growth for a better world.\n\nWith a vision to be the world’s most trusted financial group, it’s part of our culture to put people first, listen to new and diverse ideas and collaborate toward greater innovation, speed and agility. This means investing in talent, technologies, and tools that empower you to own your career.\n\nJoin MUFG, where being inspired is expected and making a meaningful impact is rewarded.\n\nGlobal Corporate and Investment Banking covers two specialisms within our business – Global Corporate and Investment Banking Products. As a part of our rotational programme, you will have the opportunity to complete three rotations across three areas to help you decide which area you would like to specialise in.\n\nApplications are open until 28th February 2027. We review applications on a rolling basis and may close this opportunity before the advertised deadline. We encourage you to apply to ensure your application is considered.\n\nWho We Are\n\nWe are MUFG. With over 360 years of heritage and more than 150,000 employees in 40 countries, we’ve grown to become one of the top ten banks in the world.\n\nCombining our global network and financial strength with a dedication to becoming the world's most trusted financial group, we pride ourselves on exceeding client expectations and building long-term relationships. We support our clients and protect their interests with the highest levels of professionalism and expertise, while also serving society and fostering a sustainable vision for growth.\n\nWe’re looking for ambitious, driven individuals to join our team, and help us to become the world’s most trusted financial group. With graduate schemes and internships available around the world, you will have the opportunity to learn from some of the best experts in the industry.\n\nGlobal Corporate and Investment Banking\n\nCorporate and Investment Banking covers two specialisms within our business – Global Corporate and Investment Banking products.\n\nOur coverage team is responsible for building strong client relationships to ensure we provide the best possible service. To do this, our coverage teams need to develop an in-depth understanding of a client’s business, their needs and how MUFG can best help them.\n\nOn the Product side, we have a number of different teams, each of which specialises in a specific financing product such as Aviation, Commodity Finance, Corporate Advisory, Leveraged Finance, Project Finance and Securitisation.\n\nWhat to expect\n\nThe 18-month Analyst Programme begins with a comprehensive training curriculum designed to build your understanding of our products, clients and business strategy. This foundation will provide the knowledge and confidence you need as you transition into your role.\n\nYou will complete three rotations across Global Corporate and Investment Banking. The rotations will give you practical experience across coverage and product areas, broaden your understanding of client needs and help you identify where you would like to specialise.\n\nAs part of a select Analyst cohort, you will learn from experienced professionals and build connections with peers across the programme. MUFG’s collaborative culture encourages teamwork while giving you opportunities to make an individual impact. You will also receive support from a buddy and mentor, alongside an ongoing commitment to your development and long-term career.\n\nKey Dates\n\nInterviews: March 2027 onwards\n\nStart Date: 1st July 2027\n\nJoin our Team\n\nWe look for talented, motivated and ambitious people who will be able to help drive our business forward. Successful candidates will:\n\n-\nHave a strong interest in financial markets\n\n-\nHave excellent communication and interpersonal skills\n\n-\nHave high levels of motivation and integrity\n\n-\nHave strong analytical and problem-solving skills\n\n-\nHave excellent attention to detail and accuracy\n\n-\nBe innovative and have the ability to generate new and creative ideas\n\n-\nBe in their final year of study or have graduated in the last 12 months\n\nWe are open to considering flexible working requests in line with organisational requirements.\n\nMUFG is committed to embracing diversity and building an inclusive culture where all employees are valued, respected and their opinions count. We support the principles of equality, diversity and inclusion in recruitment and employment, and oppose all forms of discrimination on the grounds of age, sex, gender, sexual orientation, disability, pregnancy and maternity, race, gender reassignment, religion or belief and marriage or civil partnership.\n\nWe make our recruitment decisions in a non-discriminatory manner in accordance with our commitment to identifying the right skills for the right role and our obligations under the law.",
+  "city": "Dubai - United Arab Emirates",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-12-07T17:31:12.000Z",
+  "closes": "2027-01-31",
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-17T01:19:10+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 6.17,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (banking)"
+    ],
+    "verdict": "flag",
+    "flag_reason": "Based in Dubai, not London",
+    "starts_now": false
+  }
+}

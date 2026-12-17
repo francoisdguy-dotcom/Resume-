@@ -1,0 +1,35 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/graduate-analyst-intake-2027-251959",
+  "title": "Graduate Analyst Intake 2027",
+  "company": "Quick Release",
+  "url": "https://targetjobs.co.uk/jobs/graduate-analyst-intake-2027-251959",
+  "description": "This intake isn't just for recent graduates. We genuinely welcome applicants with all levels of experience on the team. So, whether you've just finished university, you're returning to work after time out, or you're looking for a new challenge in a new sector, the ongoing growth of our team means we have opportunities to join QR throughout the year.\n\nWhy Be an Analyst at QR?\n\n- Join the core of the Quick Release business, delivering smart solutions to data-driven problems.\n\n- Have the opportunity to become an expert in particular fields, sharing knowledge and training others.\n\n- Build long-term relationships with clients and make a meaningful impact on projects.\n\nWhat You'll Do\n\n- Complete first-class induction training, then continue your learning through working with industry-leading talent on real, client-facing projects.\n\n- Work alongside client teams (on location) to understand their challenges, then use your expertise to find and deliver technical solutions to help them get new products to market faster, more efficiently, and more sustainably.\n\n- Develop technical product data management expertise and systematically address and improve the way these clients manage their product data, solving problems and shaping solutions to deliver the right outcomes.\n\n- Experience a range of projects, businesses, sectors, and workplaces, getting to know and understand how our clients operate.\n\n- Develop strong trusting relationships with clients and team-mates.\n\n- Support deployments and development of our technical/software tools and solutions.\n\n- Support a wide range of (QR internal) business improvement projects and initiatives (e.g., team building, events, CSR, diversity, pride, mental health, innovation labs, sports, and music).\n\nSome projects will be challenging, but they will always be rewarding, and you'll be surrounded by a team of talented people who will support you all the way!\n\nPlease note that you will be expected to work from your assigned client site/regional office up to five days per week.\n\nRequirements\n\n- A first-class or high 2:1 bachelor’s degree, master's degree or PhD in any discipline (it doesn’t need to be STEM).\n\n- Emerging people and project management skills and the drive to take on responsibility, determination to be the best and genuinely make things better.\n\n- Strong communication skills, accompanied by self-awareness and emotional intelligence. You enjoy helping people.\n\n- The ability to make sense of complexity and present compelling data-driven stories and solutions that resonate with stakeholders.\n\nBenefits\n\n- A starting salary of £33,000 plus other rewards and benefits.\n\n- A highly motivated, diverse, talented, and supportive team with a positive, people-focused company culture.\n\n- Extensive induction training and ongoing learning and development.\n\n- Projects with a variety of clients, locations, and workplaces, all with real-world impact.\n\n- Career progression based on merit and a choice of pathways.\n\n- Lots of team events, sports clubs, CSR, mental health, diversity, and well-being initiatives, and a direct line to management and leadership for your ideas.\n\n- The knowledge, skills, and experience to ensure you’ll always be in demand, wherever your career may take you.\n\nQR Values\n\nAs an equal opportunities employer, Quick Release will never discriminate based on gender, race, religion, ethnicity, sexual orientation, age, socio-economic background, marital status, or disability status.\n\nQuick Release (Automotive) Limited are an Armed Forces friendly employer. We welcome applications from reservists, former or existing Armed Forces personnel who are interested in a career in Product Data Management.\n\nIf at any point throughout the recruitment process you require any reasonable adjustments to be made, please do let us know and we will be happy to help.\n\nAI and Your Application\n\nWe're aware that many candidates these days are using AI language models to help with their job applications. Whilst we understand the use of this kind of technology to assist with applications, it's worth noting that answers copied directly from AI tend to come across very generic and detract from the quality of applications. To give yourself the best chance of letting yourself shine in your application, we strongly recommend personalising your answers based on your own skills and experience.\n\nThis role may require you to have or be willing to go through National Security Vetting. As part of the onboarding process, candidates will be asked to complete a Baseline Personnel Security Standard. If you are unable to meet this and any associated criteria, then your employment may be delayed or rejected. Details of this will be discussed with you at the interview.",
+  "city": "Basildon",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-10-14T19:05:03.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-17T01:21:44+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 4.37,
+    "signals": [
+      "real_estate"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [],
+    "verdict": "flagged",
+    "flag_reason": "Scored 4.37, below the 4.5 threshold",
+    "starts_now": false
+  }
+}

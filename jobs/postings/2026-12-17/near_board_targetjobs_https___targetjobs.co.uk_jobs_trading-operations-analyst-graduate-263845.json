@@ -1,0 +1,38 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/trading-operations-analyst-graduate-263845",
+  "title": "Trading Operations Analyst Graduate",
+  "company": "Susquehanna International Group",
+  "url": "https://targetjobs.co.uk/jobs/trading-operations-analyst-graduate-263845",
+  "description": "Overview\n\nSusquehanna is a global quantitative trading firm powered by scientific rigor, curiosity, and innovation. Our culture is intellectually driven and highly collaborative, bringing together researchers, engineers, and traders to design and deploy impactful strategies in our systematic trading environment. To meet the unique challenges of global markets, Susquehanna applies machine learning and advanced quantitative research to vast datasets in order to uncover actionable insights and build effective strategies. By uniting deep market expertise with cutting-edge technology, we excel in solving complex problems and pushing boundaries together.\n\nTrading Operations Analyst Programme 2027\n\nOur 2027 Trading Operations Analyst Programme (OA) is a 6-month rotational programme for soon-to-be and recent graduates. This programme provides a blend of education, skill building, and exposure to Susquehanna and the financial services industry. It will prepare you for a full-time position that immediately impacts Susquehanna's business. Through 4-week rotations, you will have the opportunity to gain exposure to every desk within Trading Operations such as Trade Support, Risk Operations, Stock Loan, and Settlements. Once the programme is complete, you will be placed on a fast-paced desk that directly impacts Susquehanna's performance.\n\nThis role is based in the UK; however, the first three months of the programme (September to December 2027) will take place in our Dublin office as part of an immersive graduate training experience. During this time, you will join peers from across Europe for in-depth learning and hands-on development before returning to the UK to complete the programme. You will have the necessary support to make this transition smooth and focused on your learning and development.\n\nOur Programme\n\nAs a Trading Operations Analyst, you will be exposed to the full life cycle of Susquehanna’s trading activity and develop a fundamental understanding of the industry and trading environment in which Susquehanna operates. Trading Operations work at the intersection of trading, technology, and external counterparties, where you are empowered to develop strong relationships and work on exciting, valuable projects that have a real impact and contribute to our success. Working alongside our team, you will develop an in-depth exposure to all the different trading desks and business areas at Susquehanna, with each rotation incorporating hands-on experience and real-time projects to add value.\n\nIf you have a keen interest in the financial markets, collaborating with traders while up-skilling technically, then Trading Operations could be the role for you.\n\nWhat we're looking for\n\n- Problem Solver: You enjoy solving puzzles and love when you discover a solution to difficult problems. You’re not afraid to discuss ideas and work with others to find the optimal solution.\n\n- Communicator: You enjoy building relationships with those you work closely with. You enjoy sharing ideas, expressing your thoughts and listening to the views of others.\n\n- Ambitious: You constantly set yourself goals in life and give your all to achieve them. Be it in Arts, Sports, Academics, or another passion you have, you’re not afraid to put in the effort to reach your full potential.\n\n- Numerical & Logical: When it comes to decision-making, you use clear and sound reasoning. You’re rational and like to use numbers and data to come up with sensible solutions.\n\n- Curious: You’re eager to find out more about what it’s like to work in the Finance sector, and specifically Trading Operations. Have a passion and identifiable interest in the financial markets and current affairs.\n\n- Soon-to-be or recent graduate: Our programme starts in early September 2027.\n\nWhat's in it for you\n\n- Education: Susquehanna’s in-house education programme is widely recognised as being the best in the industry. You will attend regular seminars to learn about in-house business, products, and tech (Excel, SQL, Python, etc.).\n\n- Support: You will be assigned a mentor from our trading operations team for each of your rotations. You will also be assigned a buddy who was a previous OA to guide you along the way.\n\n- Real Impact: You will work collaboratively with the technology team and traders on your desk to develop trade ideas and provide real-time opinions throughout the trading day. You will collaborate on daily tasks and improvements which are key to the ongoing success of the business.\n\n- Culture: Our culture allows employees of every level to thrive. We are not your typical trading firm – the environment is casual, collaborative, and we focus on continuous development, no matter how long you’ve been in Susquehanna.\n\nInterview Process\n\nApply > Recruiter Interview > Interview > Final Interview > Offer\n\nFinal tip - We hire for this programme on a rolling basis, therefore interested candidates are strongly encouraged to apply early.\n\nSusquehanna is an equal opportunity employer, and we are committed to diversity and inclusion throughout our recruitment process. If you need assistance and/or a reasonable accommodation due to a disability during the application or recruitment process, please contact us.\n\nIf you're a recruiting agency and want to partner with us, please reach out to us. Any resume or referral submitted in the absence of a signed agreement will not be eligible for an agency fee.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-12-09T20:00:53.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-17T01:19:05+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 6.2,
+    "signals": [
+      "lending",
+      "quantitative_research"
+    ],
+    "evidence": [
+      "A3 - dissertation (78%): SVAR, DCC-MGARCH, threshold regression in Stata and Python"
+    ],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "research",
+    "notes": [],
+    "verdict": "flagged",
+    "flag_reason": "Not real estate or a finance area you picked - it matched only on lending, quantitative_research",
+    "starts_now": false
+  }
+}

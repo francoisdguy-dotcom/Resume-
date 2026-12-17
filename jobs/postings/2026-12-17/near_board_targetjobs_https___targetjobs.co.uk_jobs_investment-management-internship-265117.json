@@ -1,0 +1,40 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/investment-management-internship-265117",
+  "title": "Investment Management Internship",
+  "company": "Vanguard",
+  "url": "https://targetjobs.co.uk/jobs/investment-management-internship-265117",
+  "description": "Start date: 29.\n\nAbout Vanguard\n\nVanguard is an investment company unlike any other. It was founded by Jack Bogle in the US in 1975 on a simple but revolutionary idea: that an investment company should manage its funds solely in the interests of its clients. Jack helped bring investing to the masses and we have stood for low-cost, uncomplicated investing ever since. Over the last 51 years people have come round to our way of thinking and more than 50 million investors worldwide now trust us with their money.\n\nJob Description\n\nIn this internship you will work in our Investment Management Team, at the heart of our efforts to achieve great investment outcomes for our clients. This internship will provide a tremendous learning opportunity to get close to financial markets and develop a foundational understanding of all stages of the investment process. You will have an opportunity to learn from colleagues across our Portfolio Management, Trading, Investment Risk/Research, ETF Capital Markets, Investment Stewardship, and Portfolio Review Department Teams.\n\nApplicants must be smart, curious, and highly motivated self-starters, who demonstrate a passion for the asset management industry and Vanguard’s mission to improve outcomes for all investors. Assessment for the role will include an online psychometric test followed by a skills assessment and two rounds of interviews. The Internships will start in June 2027 and run for 10 weeks, with successful interns given the potential to apply for permanent roles in 2028. Once you have applied, the next stage of the process will begin in January 2027, at which point all applicants will receive an email with details regarding the psychometric assessment.\n\nAbout the Opportunity\n\nThrough the internship you will be given the following learning and development opportunities:\n\n- Build an overview of the financial markets and investing.\n\n- Understand how to interpret the data that forms the background to trading and portfolio management.\n\n- Learn how to undertake investment research, with the potential to focus on strategic and macro research as well as micro credit research resulting in investment decisions.\n\n- Develop an understanding of the ETF market and landscape.\n\n- Experience portfolio management and trading through interaction with the equity and/or fixed income active and passive teams.\n\n- Develop an understanding of our product management life-cycle.\n\n- Software used throughout the working day and on ad hoc projects includes Microsoft Office (Excel, PowerPoint, Visio, Word, Power BI), Tableau, and trading and portfolio management systems.\n\nWhat it Takes\n\n- Applicants should be penultimate year undergraduate or graduate students.\n\n- A stellar intellectual profile; we will assess for abstract and numerical reasoning skills.\n\n- First rate communication skills, great judgement and resilience.\n\n- Attention to detail with strong organisational, interpersonal and relationship management skills.\n\n- Our organisational values are Care, Inclusion, Integrity and Tenacity. The successful candidate will demonstrate these values every day.\n\n- You will be required to be in our London office five days per week.\n\nHow to Apply\n\nPlease apply online by submitting a CV as a named PDF document.\n\nClosing Date: 10th January 2027\n\nStart Date: 29th June 2027\n\nApplication Process\n\n- After submitting your CV, you will be invited to complete a short online assessment called 'Arctic Shores'.\n\n- If you score highly in your assessment, you will be contacted by telephone by a member of our Talent Acquisition team who will ask you a few questions to add to your application.\n\n- If selected, you will then complete an Assessment Day that will take place at our London office where you will interview with future managers in February.\n\n- Following the selection process, successful candidates will be offered a place on the programme.\n\nPlease Note\n\nApplicants must have the right to work in the UK and not require visa sponsorship to be eligible for Vanguard’s internship programme. Vanguard has a limited number of visa allocations and are unable to sponsor for this opportunity and any following potential graduate positions.\n\nInclusion Statement\n\nVanguard's continued commitment to diversity and inclusion is firmly rooted in our culture. Every decision we make to best serve our clients, crew (internally employees are referred to as crew), and communities is guided by one simple statement: “Do the right thing.”\n\nWe believe that a critical aspect of doing the right thing requires building diverse, inclusive, and highly effective teams of individuals who are as unique as the clients they serve. We empower our crew to contribute their distinct strengths to achieving Vanguard's core purpose through our values.\n\nWhen all crew members feel valued and included, our ability to collaborate and innovate is amplified, and we are united in delivering on Vanguard's core purpose: to take a stand for all investors, to treat them fairly, and to give them the best chance for investment success.\n\nHow We Work\n\nVanguard has implemented a hybrid working model for the majority of our crew members, designed to capture the benefits of enhanced flexibility while enabling in-person learning, collaboration, and connection. We believe our mission-driven and highly collaborative culture is a critical enabler to support long-term client outcomes and enrich the employee experience.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-12-16T20:00:32.000Z",
+  "closes": "2027-01-10",
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-17T01:18:42+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 6.6,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [
+      "Only for students who graduate in 2028 - he finishes in 2027"
+    ],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (asset management)",
+      "Rules out sponsorship - a positive signal given British and US citizenship (S1)"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Only for students who graduate in 2028 - he finishes in 2027",
+    "starts_now": false
+  }
+}

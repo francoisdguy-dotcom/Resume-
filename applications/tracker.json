@@ -243,41 +243,6 @@
       }
     },
     {
-      "id": "web_search:bny:2027-bny-analyst-program-credit-lending-london",
-      "company": "BNY",
-      "role": "2027 BNY Analyst Program - Credit & Lending (London)",
-      "url": "https://www.gradcracker.com/hub/1489/bny/graduate-job/83559/2027-bny-analyst-program-credit-and-lending",
-      "location": "London, United Kingdom",
-      "status": "skipped",
-      "first_seen": "2026-12-16",
-      "updated": "2026-12-17",
-      "applied_on": "",
-      "folder": "",
-      "note": "Gone: the Gradcracker posting was removed and BNY's hub lists no roles now.",
-      "history": [
-        {
-          "date": "2026-12-16",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-16",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-17",
-          "status": "tailored",
-          "note": ""
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-17T00:05:00Z",
-        "status": "skipped"
-      }
-    },
-    {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/latimer-clarion-housing-group-construction-delivery-graduate-programme-2027-259571",
       "company": "Latimer (Clarion Housing Group)",
       "role": "Latimer by Clarion Housing Group Construction Delivery Graduate Programme 2027",
@@ -333,166 +298,8 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-17T01:06:15.794Z",
-        "status": "preparing"
-      }
-    },
-    {
-      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/financial-solutions-analyst-graduate-253933",
-      "company": "SCOR",
-      "role": "Financial Solutions Analyst Graduate",
-      "url": "https://targetjobs.co.uk/jobs/financial-solutions-analyst-graduate-253933",
-      "location": "London, United Kingdom",
-      "status": "skipped",
-      "first_seen": "2026-12-16",
-      "updated": "2026-12-17",
-      "applied_on": "",
-      "folder": "",
-      "note": "Closed: SCOR has taken it down. Not among the 180 jobs on SCOR's own careers site (checked 17 Dec 2026); TargetJobs' listing is stale and its Apply leads to a dead SCOR address.",
-      "history": [
-        {
-          "date": "2026-12-16",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-16",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-17",
-          "status": "tailored",
-          "note": ""
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-17T00:45:00Z",
-        "status": "skipped"
-      }
-    },
-    {
-      "id": "web_search:citi:institutional-credit-management-full-time-analyst-london-202",
-      "company": "Citi",
-      "role": "Institutional Credit Management, Full Time Analyst, London 2027",
-      "url": "https://jobs.citi.com/job/london/client-citi-institutional-credit-management-full-time-analyst-london-uk-2027/287/104173339504",
-      "location": "London, United Kingdom",
-      "status": "submitted",
-      "first_seen": "2026-12-16",
-      "updated": "2026-12-16",
-      "applied_on": "2026-12-16",
-      "folder": "",
-      "note": "All 6 steps filled, on the Review page in Chrome. Check TCI Rent dates (Jan 2025–Jan 2026 is a guess), then press Submit.",
-      "history": [
-        {
-          "date": "2026-12-16",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-16",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-16",
-          "status": "tailored",
-          "note": "Pack ready. Not confirmed open from the cloud; the fill on his Mac checks the live page."
-        },
-        {
-          "date": "2026-12-16",
-          "status": "submitted",
-          "note": "from the page"
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-16T23:58:24.358Z",
-        "status": "submitted",
-        "applied_on": "2026-12-16"
-      }
-    },
-    {
-      "id": "workable_search:911c7afa-4a16-401d-b360-2d0f199edcaf",
-      "company": "G MASS",
-      "role": "Graduate Credit Control Analyst",
-      "url": "https://jobs.workable.com/view/iVinkCGr7sgee1m2QdGy58/hybrid-graduate-credit-control-analyst-in-london-at-g-mass",
-      "location": "London, England, United Kingdom",
-      "status": "submitted",
-      "first_seen": "2026-12-17",
-      "updated": "2026-12-17",
-      "applied_on": "2026-12-17",
-      "folder": "",
-      "note": "All filled in Chrome (contact, LSE + Durham, 5 jobs, CV, salary £30,000, consent). Check and press Submit application. Durham start Oct 2023 and LSE end date blank (Workable won't take future dates).",
-      "history": [
-        {
-          "date": "2026-12-17",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-17",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-17",
-          "status": "tailored",
-          "note": ""
-        },
-        {
-          "date": "2026-12-17",
-          "status": "submitted",
-          "note": "from the page"
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-17T00:30:55.817Z",
-        "status": "submitted",
-        "applied_on": "2026-12-17"
-      }
-    },
-    {
-      "id": "trackr_paste:jefferies:2027-private-credit-investment-analyst-programme",
-      "company": "Jefferies",
-      "role": "2027 Private Credit Investment Analyst Programme",
-      "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-016c915b0a67/candidate/jobboard/vacancy/2/adv/",
-      "location": "London, United Kingdom",
-      "status": "submitted",
-      "first_seen": "2026-12-16",
-      "updated": "2026-12-17",
-      "applied_on": "2026-12-17",
-      "folder": "",
-      "note": "All 9 pages filled; waiting at Declaration. Left for you: tick 'I agree' and press Submit. Check: start date says September 2027 (programme starts July/Aug); TCI Rent start set to January 2025 (month unknown). One application per cycle.",
-      "history": [
-        {
-          "date": "2026-12-16",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-16",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-17",
-          "status": "tailored",
-          "note": ""
-        },
-        {
-          "date": "2026-12-17",
-          "status": "submitted",
-          "note": "from the page"
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-17T00:17:10.605Z",
-        "status": "submitted",
-        "applied_on": "2026-12-17"
+        "at": "2026-12-17T01:09:33+00:00",
+        "status": "tailored"
       }
     },
     {
@@ -582,6 +389,156 @@
       }
     },
     {
+      "id": "workable_search:911c7afa-4a16-401d-b360-2d0f199edcaf",
+      "company": "G MASS",
+      "role": "Graduate Credit Control Analyst",
+      "url": "https://jobs.workable.com/view/iVinkCGr7sgee1m2QdGy58/hybrid-graduate-credit-control-analyst-in-london-at-g-mass",
+      "location": "London, England, United Kingdom",
+      "status": "acknowledged",
+      "first_seen": "2026-12-17",
+      "updated": "2026-12-17",
+      "applied_on": "2026-12-17",
+      "folder": "",
+      "note": "All filled in Chrome (contact, LSE + Durham, 5 jobs, CV, salary £30,000, consent). Check and press Submit application. Durham start Oct 2023 and LSE end date blank (Workable won't take future dates).",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-17",
+          "status": "submitted",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "acknowledged",
+          "note": "mail: they confirmed receipt"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-17T00:30:55.817Z",
+        "status": "submitted",
+        "applied_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "trackr_paste:jefferies:2027-private-credit-investment-analyst-programme",
+      "company": "Jefferies",
+      "role": "2027 Private Credit Investment Analyst Programme",
+      "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-016c915b0a67/candidate/jobboard/vacancy/2/adv/",
+      "location": "London, United Kingdom",
+      "status": "acknowledged",
+      "first_seen": "2026-12-16",
+      "updated": "2026-12-17",
+      "applied_on": "2026-12-17",
+      "folder": "",
+      "note": "All 9 pages filled; waiting at Declaration. Left for you: tick 'I agree' and press Submit. Check: start date says September 2027 (programme starts July/Aug); TCI Rent start set to January 2025 (month unknown). One application per cycle.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-16",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-17",
+          "status": "submitted",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "acknowledged",
+          "note": "mail: they confirmed receipt"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-17T00:17:10.605Z",
+        "status": "submitted",
+        "applied_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "web_search:citi:institutional-credit-management-full-time-analyst-london-202",
+      "company": "Citi",
+      "role": "Institutional Credit Management, Full Time Analyst, London 2027",
+      "url": "https://jobs.citi.com/job/london/client-citi-institutional-credit-management-full-time-analyst-london-uk-2027/287/104173339504",
+      "location": "London, United Kingdom",
+      "status": "test",
+      "first_seen": "2026-12-16",
+      "updated": "2026-12-17",
+      "applied_on": "2026-12-16",
+      "folder": "",
+      "note": "Plum profile (online assessment) to complete; link expires 30 Dec",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-16",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-16",
+          "status": "tailored",
+          "note": "Pack ready. Not confirmed open from the cloud; the fill on his Mac checks the live page."
+        },
+        {
+          "date": "2026-12-16",
+          "status": "submitted",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "acknowledged",
+          "note": "mail: they confirmed receipt"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "test",
+          "note": "Plum profile (online assessment) to complete; link expires 30 Dec"
+        }
+      ],
+      "events": [
+        {
+          "kind": "test",
+          "when": "2026-12-30T23:00",
+          "detail": "Plum profile: link expires 14 days after the 16 Dec email",
+          "source": "gmail:1a28119ddacc5e0b"
+        }
+      ],
+      "page": {
+        "at": "2026-12-16T23:58:24.358Z",
+        "status": "submitted",
+        "applied_on": "2026-12-16"
+      }
+    },
+    {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-client-and-product-graduate-rotational-program-231956",
       "company": "BlackRock",
       "role": "2027 Client and Product Graduate Rotational Program",
@@ -608,6 +565,41 @@
       "events": [],
       "page": {
         "at": "2026-12-15T22:20:00Z",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "web_search:bny:2027-bny-analyst-program-credit-lending-london",
+      "company": "BNY",
+      "role": "2027 BNY Analyst Program - Credit & Lending (London)",
+      "url": "https://www.gradcracker.com/hub/1489/bny/graduate-job/83559/2027-bny-analyst-program-credit-and-lending",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-16",
+      "updated": "2026-12-17",
+      "applied_on": "",
+      "folder": "",
+      "note": "Gone: the Gradcracker posting was removed and BNY's hub lists no roles now.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-16",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "tailored",
+          "note": ""
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-17T00:05:00Z",
         "status": "skipped"
       }
     },
@@ -1282,6 +1274,41 @@
       "events": [],
       "page": {
         "at": "2026-12-15T22:05:00Z",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/financial-solutions-analyst-graduate-253933",
+      "company": "SCOR",
+      "role": "Financial Solutions Analyst Graduate",
+      "url": "https://targetjobs.co.uk/jobs/financial-solutions-analyst-graduate-253933",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-16",
+      "updated": "2026-12-17",
+      "applied_on": "",
+      "folder": "",
+      "note": "Closed: SCOR has taken it down. Not among the 180 jobs on SCOR's own careers site (checked 17 Dec 2026); TargetJobs' listing is stale and its Apply leads to a dead SCOR address.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-16",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "tailored",
+          "note": ""
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-17T00:45:00Z",
         "status": "skipped"
       }
     },

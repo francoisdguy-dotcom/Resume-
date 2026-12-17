@@ -1,0 +1,38 @@
+{
+  "source": "workable_search",
+  "source_id": "28c11570-4d78-43a7-9d8a-f938f6d63e63",
+  "title": "Private Equity & Venture Capital Domain Expert",
+  "company": "Prointegrate",
+  "url": "https://jobs.workable.com/view/62TmptzLnZAfjnkBxApHWc/remote-private-equity-%26-venture-capital-domain-expert-in-seattle-at-prointegrate",
+  "description": "Private Equity & Venture Capital Domain Expert\nlocation is seattle WA, remote if candidate is not able to come onsite\n\nKey Responsibilities\n- Review AI-generated investment memos for factual accuracy, sound reasoning, completeness, and appropriate treatment of risk and valuation.\n- Evaluate cap table scenarios, including dilution, option pool expansion, liquidation preferences, anti-dilution terms, and exit waterfalls, and flag errors in the math or assumptions.\n- Assess AI-produced due diligence checklists and diligence content for coverage gaps, misprioritized items, and deal-stage fit across commercial, financial, legal, and operational workstreams.\n- Test investment theses and portfolio analysis for logical consistency, market realism, and defensible use of comparables and return metrics (IRR, MOIC, DPI, TVPI).\n- Provide expert annotations and written rationales explaining why an output is right, wrong, or misleading.\n- Apply and help refine scoring rubrics so that evaluations are consistent across reviewers and task types.\n- Identify recurring failure patterns, such as hallucinated figures, misread deal terms, or generic analysis, and report them to the project team.\n- Meet quality, accuracy, and turnaround standards on assigned evaluation batches.\nQualifications\nRequired\n- Professional experience in Private Equity or Venture Capital (investing, deal execution, or portfolio management), at least 5 years.\n- Strong grasp of deal structuring, including term sheets, preferred equity, convertible instruments, and capitalization mechanics.\n- Demonstrated skill in investment analysis: valuation, financial modeling, market assessment, and return analysis.\n- Hands-on experience with due diligence processes and investment committee materials.\n- Clear, precise written communication; able to justify judgments in a few well-reasoned sentences.\n- Reliable internet connection and the ability to work independently to deadlines.",
+  "city": "Seattle",
+  "region": "Washington",
+  "country": "United States",
+  "posted": "2026-12-16T08:14:13.561Z",
+  "closes": null,
+  "employment_type": "Contract",
+  "workplace": "remote",
+  "fetched_at": "2026-12-17T01:17:28+00:00",
+  "query": "debt capital markets analyst",
+  "extra": {
+    "geo_weight": 0.62
+  },
+  "assessment": {
+    "score": 2.53,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (private equity)",
+      "US role - US citizenship is a genuine differentiator here (S1)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Scored 2.53, below the 4.5 threshold",
+    "starts_now": true
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "source": "workable_search",
+  "source_id": "b5696b47-d282-41c9-b8eb-abb951c4c5a3",
+  "title": "Private Credit Professional, AI Expert",
+  "company": "Weekday AI",
+  "url": "https://jobs.workable.com/view/ophDMydPScezw6xCsZgWHr/remote-private-credit-professional%2C-ai-expert-in-united-states-at-weekday-ai",
+  "description": "This role is for one of our clients\nCompensation: $150 per hour\n\nWe are seeking experienced Private Credit Professionals to contribute their investment and credit expertise to an AI research and development initiative. This project focuses on evaluating AI-generated investment-review materials and improving the ability of advanced AI models to perform realistic private credit deal analysis.\nAs a subject matter expert, you will review AI-generated credit memos, transaction term analyses, and due diligence findings for lending transactions within your area of specialisation. You will assess the quality and accuracy of the analysis, identify errors in underwriting and deal structuring, and provide clear, well-reasoned feedback.\nThis is a short-term, focused engagement for US-based professionals with hands-on private credit underwriting experience.\n\nKey Responsibilities\n- Review AI-generated investment materials related to private credit transactions.\n- Evaluate credit memos, transaction structures, covenant packages, diligence findings, and financial models against defined quality standards.\n- Identify inaccuracies in credit analysis, underwriting assumptions, financial projections, deal structuring, and risk assessment.\n- Assess the quality of lending recommendations and determine whether the analysis reflects sound investment judgment.\n- Provide detailed, structured, and well-reasoned explanations supporting each evaluation.\n- Complete all assigned reviews within the designated project timeline.\n- Maintain accuracy, consistency, and attention to detail throughout the evaluation process.\nRequired Qualifications & Experience\n- Currently working, or recently worked, as a Senior Associate or Vice President at a private credit or direct lending fund, Business Development Company (BDC), or private equity firm's credit division.\n- Minimum 4 years of experience in private credit, including at least 2 years with a private credit or private equity firm.\n- Hands-on experience in underwriting and evaluating private credit transactions.\n- Specialisation in at least one of the following areas:\n- Software / Recurring-Revenue Lending: ARR-based lending, growth loans, and financing solutions for software businesses.\n- Consumer Unitranche: Sponsor-backed lending and unitranche financing for consumer and retail businesses.\n- Stressed / Special-Situations Refinancing: Rescue financing, liability management, distressed credit, and complex refinancing transactions.\n- Strong analytical, written communication, and critical evaluation skills.\n- Ability to identify financial, structural, and underwriting issues and explain findings clearly.\nGood-to-Have Skills\n- Experience independently building credit models and preparing investment committee memorandums.\n- Previous experience in restructuring, leveraged finance, or investment banking before transitioning to a buy-side role.\n- Prior experience in data annotation, AI model evaluation, or reviewing AI-generated content.\n- Strong understanding of private credit investment processes, risk assessment, and transaction documentation.\nEngagement Details\n- Location: Fully remote – US-based applicants only.\n- Engagement Type: Independent Contractor.\n- Time Commitment: Approximately 8 hours during the week of December 14.\n- Schedule: Flexible; work can be completed independently within the designated review window.\n- Project Duration: Short-term engagement, with the possibility of extension, reduction, or early conclusion depending on project requirements and performance.\n- Payment Frequency: Weekly payments through Stripe or Wise, based on services rendered.\nImportant Conditions:\n- Completion of all assigned reviews is mandatory, as the project depends on every reviewer completing the full set.\n- The engagement will not require access to confidential or proprietary information belonging to any current or former employer, client, or institution.\n- H-1B and STEM OPT candidates cannot be supported for this engagement at present.\nIdeal Candidate Profile\nThe ideal candidate is an experienced private credit investment professional with strong underwriting judgment and deep knowledge of lending transactions. They should be capable of critically assessing complex financial and investment materials, identifying gaps in AI-generated analysis, and translating their expertise into clear, structured feedback that helps improve the accuracy and reliability of advanced AI systems.",
+  "city": "",
+  "region": null,
+  "country": "United States",
+  "posted": "2026-12-08T08:22:58.552Z",
+  "closes": null,
+  "employment_type": "Contract",
+  "workplace": "remote",
+  "fetched_at": "2026-12-17T01:17:10+00:00",
+  "query": "private credit analyst",
+  "extra": {
+    "geo_weight": 0.62
+  },
+  "assessment": {
+    "score": 2.87,
+    "signals": [
+      "lending",
+      "credit_analysis",
+      "finance",
+      "enforcement_workout"
+    ],
+    "evidence": [
+      "M7 - loan default taken through court to power of sale, and onward disposal"
+    ],
+    "blockers": [
+      "States ~4+ years' experience - he has placement-level experience"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (private equity, private credit)",
+      "US role - US citizenship is a genuine differentiator here (S1)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~4+ years' experience - he has placement-level experience",
+    "starts_now": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "source": "workable_search",
+  "source_id": "f6371fdf-3dcc-4830-b1ed-02a29611b43a",
+  "title": "Property Investment Consultant",
+  "company": "RWinvest",
+  "url": "https://jobs.workable.com/view/wpq7mgrturD8HBHt9QqdNw/property-investment-consultant-in-london-at-rwinvest",
+  "description": "Description\nRWinvest is looking for its next generation of high achievers. Whether you're a recent graduate or looking to build a career in sales, we're looking for ambitious individuals who want to become experts in property investment and be exceptionally rewarded for their success.\nEstablished in 2004, RWinvest is an award-winning market leader in UK property investment.\nOne of our newest recruits has earned over £100,000 in their first 12 months, alongside a brand-new Rolex and three all-expenses-paid holidays.\nYou'll be surrounded by highly successful consultants, working with some of the UK's most exciting property developments and learning directly from experienced investment professionals.\nOur industry-leading, best-in-class training programme provides a clear progression pathway from entry-level consultant through to senior and management roles. We actively promote from within, with our sales managers having progressed through the very role you're applying for.\n\nWe welcome applications from ambitious graduates, existing sales professionals and individuals who can demonstrate the qualities needed to succeed in a high-performance sales environment.﻿\n\n- Excellent communicators: Confident, articulate and able to build rapport and trust naturally.\n- Persuasive: Able to influence decisions, overcome objections and negotiate effectively.\n- Commercially minded: Curious about business, finance, property and investment.\n- Competitive and ambitious: Motivated by targets, achievement and personal success.\n- Resilient: Able to handle rejection, maintain a positive attitude and thrive under pressure.\n- Coachable: Receptive to feedback and committed to continually improving their performance.\n- Proactive: Strong work ethic, initiative and a desire to take ownership of their success.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-16T14:00:22.578Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-17T01:12:12+00:00",
+  "query": "property investment analyst",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 4.6,
+    "signals": [
+      "real_estate"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Starts now - your MSc runs to August 2027",
+    "starts_now": true
+  }
+}

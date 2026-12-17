@@ -1,0 +1,39 @@
+{
+  "source": "workable_search",
+  "source_id": "af1d5202-2a89-4a76-b03f-32fd1ad0adc8",
+  "title": "Infrastructure Services Analyst",
+  "company": "Phoenix Software",
+  "url": "https://jobs.workable.com/view/nCbLeP4NGKpcAKWJCK8P2J/hybrid-infrastructure-services-analyst-in-pocklington-at-phoenix-software",
+  "description": "Overview of the role\n\nPhoenix enables digital transformation in the workplace, empowering UK organisations to innovate and transform with cloud and hybrid infrastructures, data, AI, security, and collaboration tools.\nWe are now looking for an Infrastructure Services Analyst to join our team and help deliver comprehensive 3rd line support services, including patching, monitoring, and maintenance of customer IT infrastructure.\n\nWhat will you be doing?\n\n- Provide 3rd line support to customers, resolving complex technical issues related to their IT infrastructure.\n- Perform regular patching, monitoring, and maintenance activities to ensure the stability and security of client systems.\n- Collaborate with team members and customers to troubleshoot and diagnose issues promptly, ensuring timely resolution.\n- Work with technologies including the Microsoft stack, VMware, firewall vendors, storage vendors, backup vendors, and networking equipment.\n- Utilize ITSM tools to log, track, and manage customer tickets, ensuring accurate documentation and timely updates.\n- Maintain high levels of incident ownership through the incident lifecycle to a satisfactory customer resolution.\n\nWhy you should apply?\n\nAt Phoenix, our philosophy is simple – we aim to be the UK’s leading IT solution and managed service provider and that means we recognise that it’s our people who are the heart of everything we do.\nWe do this by providing the encouragement, support and skill development that you need to be the very best you can be at work. We are proud of our culture, so much so that we have developed our Culture Blueprint which you can read here.\n\nWhat are we looking for?\n\n- Current experience in a similar 3rd line support role, or experience in a  2nd line role within an MSP environment would also be considered for the right candidate.\n- Broad and up to date technical knowledge of key vendor products\n- Understanding of ITIL\n- Ability to prioritise work, with minimum supervision and use initiative to ensure that deadlines are met.\n- Strong attention to detail in logging/updating support tickets and technical documentation.\n- Personable with excellent customer service skills & problem-solving skills\n- Experience and knowledge working with an ITSM tool.\n- Ability to work in a fast-paced work environment, and to adapt to changing priorities and demands.\n- Ability to work on a rota with staggered shift start times (working hours between 8am-6pm Monday to Friday) and with an occasional on call requirement\n\nPractical stuff\n\nWhere is the role based?\nThis role is located from home and at our HQ in Pocklington (YO42) on a hybrid basis, however there is a strong degree of flexibility around frequency of office visits\nWhat about Security Clearance?\nSC clearance is a requirement for this role, you do not need to have it already but must have the ability to gain it. (5+ years living in the UK, no criminal record)\nHow many interviews?\nFollowing a screen with the Recruitment Team you can expect a two-stage interview process.\nWhat are the benefits?\nYou can read about the benefits on offer here 😊\n\n*Important* BPSS Check\nAs part of our recruitment process due to the nature of the work we do, all employees are required to undertake a Baseline Personal Security Standard (BPSS) check. While some employees require further security clearance, the BPSS check is a must-have requirement and all offers of employment are conditional pending the passing of this check\n\nHave you made it this far?\n\nIf you’re still reading, we think there’s a strong chance you might be our kind of person.\n\nHere’s the thing, though — research suggests that 60% of women and underrepresented people might have already talked themselves out of applying. Even if you don’t check every box above, we want to encourage you to introduce yourself.\n\nWe believe a diversity of perspectives and experiences makes a team stronger — and the stronger our team, the more successful we will be.",
+  "city": "Pocklington",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-11-17T11:49:04.081Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-17T01:13:46+00:00",
+  "query": "property investment analyst",
+  "extra": {
+    "geo_weight": 0.82
+  },
+  "assessment": {
+    "score": 3.52,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [
+      "Requires security clearance or a licence not in the fact bank"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (infrastructure)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Requires security clearance or a licence not in the fact bank",
+    "starts_now": true
+  }
+}

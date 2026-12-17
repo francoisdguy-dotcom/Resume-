@@ -1,0 +1,37 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/2027-equity-research-cycle-internship-program-265415",
+  "title": "2027 – Equity Research – Off-Cycle Internship Program",
+  "company": "Jpmorgan Chase",
+  "url": "https://targetjobs.co.uk/jobs/2027-equity-research-cycle-internship-program-265415",
+  "description": "Description\n\nEquity Research is part of J.P. Morgan’s number 1 ranked Global Research franchise. Each team is grouped by sector expertise and aims to provide actionable ideas and thematic insights that empower our institutional clients to make well-informed and strategic investment decisions. We bring clarity to complex situations through extensive sector knowledge and a deep understanding of global markets.\n\nAs an Equity Research Off-Cycle Intern within the Equity Research team at J.P. Morgan, you will develop a deep understanding of equities, markets, and companies while working closely with senior analysts to produce insightful research on companies, sectors, and thematic trends.\n\nYou will gain hands-on experience analysing sophisticated financial solutions, build strong technical and practical skills, and take on meaningful responsibility within a collaborative and inquisitive team. You will also build a strong professional network and develop the skills and experience to support your long-term career progression. The programme serves as a key pipeline to immediate conversion into a full-time Analyst role, with successful participants potentially receiving an offer based on their performance and achievements.\n\nThis off-cycle internship is a three-month programme and is the pipeline to an immediate conversion as a full-time analyst (performance-dependent). This programme is an opportunity to take your career to the next level through hands-on experience, relevant skills training, and valuable professional networking. Based on your personal and collaborative achievements, those who successfully complete the program may receive offers of full-time employment for the analyst programme.\n\nJob Responsibilities\n\n- Work with senior colleagues in the team to provide thought-leadership to institutional clients\n\n- Maintain and update valuation models and databases\n\n- Prepare materials for the regular publication of research reports, including data analysis and presentation\n\n- Contribute to the writing of research reports, including quarterly results alerts, stock reports, and thematic pieces\n\n- Communicate with internal clients (Sales, Traders and Sales-Traders)\n\n- Stay abreast of company and industry developments\n\nRequired Qualifications, Capabilities and Skills\n\n- Excellent communication skills, both verbal and written; you can engage and influence partners and stakeholders\n\n- Enthusiasm for a team-focused environment where each individual’s insight and expertise is valued\n\n- An analytical approach to building and maintaining financial models\n\n- Strong numeracy skills\n\n- Great attention to detail\n\n- Relationship-building skills — you should feel comfortable connecting with a wide range of individuals, have the ability to communicate clearly, concisely, and confidently both to colleagues and external clients, and possess a talent for distilling complex issues into specific conclusions\n\n- Graduation date of May 2025 or later\n\nPreferred Qualifications, Capabilities and Skills\n\n- Strong modelling skills, with the ability to forecast\n\nTo be eligible for this off-cycle internship, you must be available to work from March 2027.\n\nApplication Deadline\n\n24th December\n\nAbout Us\n\nJ.P. Morgan has operated in Europe for nearly 200 years and has a sophisticated local market presence across Europe, the Middle East and Africa (EMEA). Within the region, J.P. Morgan has an unparalleled client base and leadership across the spectrum of financial services products. The regional head office in London is complemented by a strong regional footprint, with offices in all major financial centres.\n\nWe recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, colour, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants’ and employees’ religious practices and beliefs, as well as mental health or physical disability needs.\n\nJ.P. Morgan Commercial & Investment Bank is a global leader across banking, markets, securities services, and payments. Corporations, governments, and institutions throughout the world entrust us with their business in more than 100 countries. The Commercial & Investment Bank provides strategic advice, raises capital, manages risk, and extends liquidity in markets around the world.\n\nWhat’s Next?\n\nHelp us learn about you by submitting a complete and thoughtful application, which includes your resume. Your application and resume is a way for us to initially get to know you, so it’s important to complete all relevant application questions so we have as much information about you as possible.\n\nTo start the application, you will be prompted to enter your email address. Your email address will be used to create and maintain your profile. If you advance to the next step of the process, you’ll receive an email invitation to complete (1) a video interview and (2) a math test, powered by HireVue. This is your opportunity to further bring your resume to life and showcase your experience and skills for our recruiting team and hiring managers. Completion of the HireVue video interview and math test is required, and your application will not be considered for further review until you have completed both. We strongly encourage that you apply and complete these as soon as possible since programs will close as positions are filled.\n\nJPMorgan Chase is committed to creating an inclusive work environment that respects all people for their unique skills, backgrounds, and experiences. We strive to hire qualified, diverse candidates, and we will provide accommodations for known disabilities.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-12-16T20:01:24.000Z",
+  "closes": "2026-12-24",
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-17T01:18:29+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 6.1,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (research)"
+    ],
+    "verdict": "flag",
+    "flag_reason": "Same JPMorgan internship listed twice; see the other card",
+    "starts_now": false
+  }
+}

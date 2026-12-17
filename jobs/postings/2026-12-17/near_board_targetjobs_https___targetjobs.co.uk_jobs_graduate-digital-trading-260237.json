@@ -1,0 +1,38 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/graduate-digital-trading-260237",
+  "title": "Graduate - Digital Trading",
+  "company": "Sefe Securing Energy For Europe Gmbh",
+  "url": "https://targetjobs.co.uk/jobs/graduate-digital-trading-260237",
+  "description": "WHAT'S YOUR POSSIBLE?\n\nTake on a role where your ideas, analytical thinking and ambition can make a real difference, helping shape a secure and evolving energy future.\n\nAs a Digital Trading Graduate, you'll rotate across teams involved in systematic and algorithmic trading, gaining hands-on experience of how technology, data and operational controls support trading activity across fast-moving energy markets. You'll develop an understanding of trading processes, data quality, technology platforms and regulatory controls while contributing to initiatives that improve performance and efficiency.\n\nThis is an excellent opportunity for graduates who enjoy working with technology, analysing data and solving complex problems. You'll gain broad exposure to both commercial and technical aspects of energy trading while developing specialist knowledge that can lead to future careers in Digital Trading, Trading Technology or related disciplines.\n\nWHAT WILL YOU DO\n\n- Rotate across Trading, Development and IT teams to understand how technology, data and operational processes combine to support successful trading activities.\n\n- Perform quality assurance activities on data, processes and controls, identifying exceptions and ensuring issues are escalated appropriately.\n\n- Analyse datasets and operational information to identify trends, inconsistencies and opportunities for process improvement.\n\n- Maintain accurate documentation, audit trails and records relating to analysis, controls, process changes and operational activities.\n\n- Investigate and help resolve issues relating to digital and algorithmic trading systems and tools.\n\n- Contribute to projects that improve the efficiency, reliability and effectiveness of Digital Trading processes and controls.\n\n- Collaborate with colleagues across Trading, Quantitative Research, Technology, Risk and Compliance teams to better understand business requirements and market operations.\n\n- Gain exposure to regulatory controls and governance requirements that support responsible trading activities.\n\n- Take ownership of your learning and development, applying new skills and knowledge throughout the graduate programme.\n\nWHAT WILL YOU BRING\n\nWe're looking for curious, analytical and technically-minded graduates who enjoy understanding how technology can be used to solve business challenges. You'll have a natural interest in data, systems and financial or energy markets, alongside a willingness to learn and develop in a fast-moving commercial environment.\n\nYou'll ideally have:\n\n- A Bachelor's or Master's degree, completed or due to be completed before the programme starts, in Economics, Mathematics, Computer Science or another quantitative discipline.\n\n- Strong analytical and problem-solving skills, with the ability to investigate issues, interpret data and draw logical conclusions.\n\n- Excellent attention to detail and the ability to follow defined processes while maintaining accurate records and documentation.\n\n- Strong IT skills, including Microsoft Excel and other tools used to analyse, manipulate and present data.\n\n- An interest in developing technical skills in areas such as SQL, Python, software development, data engineering or data visualisation. Previous coding experience would be beneficial but is not essential.\n\n- Strong communication skills, with the confidence to explain findings, issues and recommendations clearly to different audiences.\n\n- Good judgement and a responsible approach to controls, governance and risk management.\n\n- The ability to collaborate effectively with colleagues across Trading, Technology, Risk, Compliance and Data teams.\n\n- Strong organisational skills and the ability to manage multiple priorities while delivering high-quality work.\n\n- A genuine interest in energy markets, digital innovation and the role of technology in improving trading performance and decision-making.\n\n- Curiosity, adaptability and a strong desire to continuously learn and develop new skills throughout your career.\n\nApplications are open until 16 December 2026. After the application deadline, no further submissions will be accepted.\n\nABOUT US\n\nSEFE is an international energy company anchored in Europe, delivering energy solutions that ensure reliable and affordable supply. Our activities span the entire energy value chain – from origination and trading to sales, transport and storage. With decades of trading expertise and a growing LNG portfolio, SEFE is one of Europe’s leading suppliers to industrial customers, providing more than 200 TWh of gas and power each year. We supply over 50,000 clients, from small businesses to municipalities and multinational organisations. By investing in clean energies, we support our customers on their decarbonisation journey and contribute to the energy transition. SEFE employs over 2,000 people worldwide and is owned by the Federal Government of Germany.\n\nSecuring energy – now and for the future.\n\nOUR BENEFITS\n\nIn return, we offer a competitive salary supported by a comprehensive range of financial, lifestyle and wellness benefits with the flexibility to follow a hybrid working model.\n\n- Bonus earning potential\n\n- Non-contributory pension with 10% employer contribution\n\n- 25 days holiday plus bank holidays and volunteering days\n\n- Buy / sell holidays\n\n- Life assurance\n\n- Medical and dental insurance (family cover)\n\n- Range of optional flexible benefits\n\nWe are committed to supporting your career growth with opportunities to develop both your knowledge and experience through a blended approach to learning.\n\nJoin SEFE and help us secure energy supply across Europe and shape a better, more sustainable tomorrow.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-11-25T06:00:44.000Z",
+  "closes": "2026-12-16",
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-17T01:19:41+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 5.8,
+    "signals": [
+      "lending",
+      "quantitative_research"
+    ],
+    "evidence": [
+      "A3 - dissertation (78%): SVAR, DCC-MGARCH, threshold regression in Stata and Python"
+    ],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "research",
+    "notes": [],
+    "verdict": "flagged",
+    "flag_reason": "Not real estate or a finance area you picked - it matched only on lending, quantitative_research",
+    "starts_now": false
+  }
+}

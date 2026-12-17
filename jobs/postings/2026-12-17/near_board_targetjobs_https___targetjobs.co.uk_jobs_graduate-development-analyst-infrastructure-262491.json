@@ -1,0 +1,40 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/graduate-development-analyst-infrastructure-262491",
+  "title": "Graduate Development Analyst (Infrastructure)",
+  "company": "RHAELM",
+  "url": "https://targetjobs.co.uk/jobs/graduate-development-analyst-infrastructure-262491",
+  "description": "THIS ROLE\n\nAI is driving a major build-out of digital infrastructure, and RHAELM is developing the data centres behind its sovereign AI cloud, with large-scale projects across Europe and APAC. The pace is fast and the projects are large, so graduates get stuck in from day one. You will work on live projects across several markets, join site visits and partner meetings, and produce analysis that feeds real decisions.\n\nAs a Graduate Development Analyst, you will help find and assess the sites that become RHAELM’s next data centres, working on site appraisal, due diligence and market research, and see how an early-stage opportunity becomes a deliverable project. You will learn directly from people who have developed and delivered major infrastructure, with plenty of room to take on more as you find your feet. You will report to the Senior Development Manager and be based in London, with a minimum of three days a week in the office. This role can be filled immediately, and we can be flexible on start date for the right candidate.\n\nKey Responsibilities\n\n- Help assess prospective sites, gathering and analysing information on land, power, planning and other constraints.\n\n- Support due diligence and concept design workstreams, tracking consultant deliverables and checking them for completeness.\n\n- Research markets, planning and permitting frameworks to inform site selection.\n\n- Help maintain programmes, risk registers and stage-gate reporting for development sites.\n\n- Contribute to live data centre projects across multiple sites and markets from your first weeks.\n\n- Support work across the wider infrastructure team as priorities shift, building breadth beyond your own area.\n\n- Build and maintain the trackers, models and analysis the team relies on, using AI tools to work faster and to a higher standard.\n\n- Prepare materials and record actions for internal and partner meetings, workshops and site visits.\n\n- Take tasks through from start to finish, flag issues early, and agree development objectives with your line manager.\n\nSkills Knowledge & Expertise\n\nExperience\n\n- Experience after graduation, including graduate schemes, internships, placements or other relevant work.\n\n- A technical or analytical project, from study or work, where you gathered and analysed data and presented recommendations.\n\n- Experience working in a team to deadlines.\n\n- Exposure to energy, infrastructure, engineering consultancy, property development or construction is preferable.\n\n- Exposure to data centres or power networks is helpful but not required.\n\nSkills\n\n- Confident with Excel, and keen to learn new tools, including mapping and project controls software.\n\n- Understands what current AI tools can and cannot do, and how to apply them to research, analysis and day-to-day work.\n\n- Clear written and verbal communication.\n\n- Organised and proactive, taking ownership of tasks and following them through.\n\n- Curious and quick to learn, and comfortable in a fast-moving start-up where priorities change.\n\n- Adaptable, and comfortable working across teams, cultures and time zones.\n\nQualifications\n\n- Degree (2:1 or equivalent) in engineering, planning, geography, environmental science, quantity surveying or a related discipline; applicants from other disciplines with a strong analytical or technical grounding will also be considered.\n\n- Master’s degree in a relevant discipline is an advantage.\n\n- Student or graduate membership of a relevant professional body (e.g. RICS, RTPI, ICE or IET) is an advantage.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-12-03T15:39:15.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-17T01:19:16+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 6.6,
+    "signals": [
+      "real_estate",
+      "asset_and_development",
+      "valuation_agency",
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Starts now - your MSc runs to August 2027",
+    "starts_now": true
+  }
+}

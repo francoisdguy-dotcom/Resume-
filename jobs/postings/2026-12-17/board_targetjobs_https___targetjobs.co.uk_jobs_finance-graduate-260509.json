@@ -1,0 +1,37 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/finance-graduate-260509",
+  "title": "Finance Graduate",
+  "company": "Harbour Energy",
+  "url": "https://targetjobs.co.uk/jobs/finance-graduate-260509",
+  "description": "Date: 17 Nov 2026\n\nLocation: London, GB, SW1W 9SZ\n\nAdvertised Salary: Competitive\n\nOnshore/Offshore: Onshore\n\nWorking arrangement: Full Time\n\nCompany Overview\n\nSince its creation in 2014, Harbour has grown to become one of the world's largest and most geographically diverse independent oil and gas companies. Today, Harbour is producing between 475,000 and 485,000 barrels of oil equivalent per day with significant production in Norway, the UK, Germany, Argentina, and North Africa. Harbour benefits from competitive operating costs and resilient margins, and a broad set of growth options including near-infrastructure opportunities in Norway, unconventional scalable opportunities in Argentina and conventional offshore projects in Mexico and Indonesia. With low GHG emissions intensity and a leading CO2 storage position in Europe, Harbour remains committed to producing oil and gas safely and responsibly to help meet the world’s energy needs. Harbour is headquartered in London with approximately 5,000 staff and contractors across its operations and offices.\n\nWorkplace Culture\n\nOurs is an inclusive workplace where individuals can bring their whole selves to their job and feel recognised for the value they add. We are committed to creating a genuinely inclusive and supportive working environment to ensure everyone has a positive experience at work.\n\nRecruitment Philosophy\n\nAt Harbour Energy, we aim to recruit, retain, and promote our people based on their unique skills, regardless of race, gender, or background. We need excellent people to help shape and develop the future of our company. Could this be you? If so, we want to hear from you.\n\nPurpose of Role\n\n- Gain hands-on experience and develop your skills in various areas of finance, including financial planning and analysis, investment management, financial reporting, and risk management.\n\n- You will work closely with senior finance professionals and have the chance to contribute to key projects and initiatives within the company. You’ll move around key Finance functions, gaining knowledge and skill as you progress.\n\nCritical Responsibilities\n\n- Ensuring that all activities are carried out in a safe manner complying with all regulatory requirements, legislation and Harbour Energy HSES Procedures\n\nAreas of Accountability, Responsibility and Competence\n\n- Assist in financial planning and analysis and modelling to support strategic decision-making\n\n- Conduct research on market trends, economic indicators, and industry developments\n\n- Prepare and analyse financial reports, including income statements, balance sheets, and cash flow statements\n\n- Support the investment management team in evaluating potential investment opportunities\n\n- Assist in the development and maintenance of financial forecasting models\n\n- Collaborate with cross-functional teams to support budgeting and planning processes\n\n- Contribute to the preparation of presentations and reports for internal and external stakeholders\n\n- Assist with risk assessment and management activities\n\n- Stay up-to-date on industry regulations and best practices in finance\n\nEthics and Compliance Responsibilities\n\n- Ensure that all activities and behaviours are carried out in accordance with Harbour Energy’s Ethics and Compliance Policies and Procedures, and to complete any compulsory compliance training as required\n\nCritical Skills, Qualifications, Experience\n\n- Bachelor's degree in finance or a related field\n\n- Strong academic record with a focus on finance, accounting, economics, or a relevant discipline\n\n- Proficiency in financial modelling and Microsoft Excel\n\n- Curiosity, willingness to work hard and commitment to deliver.\n\n- Excellent verbal and written communication skills\n\n- Ability to work both independently and collaboratively in a team environment\n\n- Highly motivated and eager to learn and grow in a fast-paced, dynamic industry\n\n- Internship or relevant work experience in finance is a plus\n\nInclusive recruitment is a vital part of our diversity, equity and inclusion strategy. Whatever your background, if you feel you need an adjustment during our selection process to suit your needs, please let us know, and we will be happy to help.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-11-25T06:01:17.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-17T01:19:35+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 5.1,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (asset management)"
+    ],
+    "verdict": "shortlist",
+    "flag_reason": "",
+    "starts_now": false
+  }
+}

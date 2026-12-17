@@ -1,0 +1,37 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/operational-graduate-analyst-264455",
+  "title": "Operational Graduate Analyst",
+  "company": "Record",
+  "url": "https://targetjobs.co.uk/jobs/operational-graduate-analyst-264455",
+  "description": "Position\n\nGraduate Analyst\n\nWe are currently recruiting for two graduates to join our Operations and Reporting teams. We are looking for someone who has graduated in 2026 from a STEM subject and is keen to join Record in December 2026. We are keen to speak to anyone who would describe themselves and their working preferences as analytical, with high attention to detail and process-oriented. At Record, we also expect employees to learn their role from first principles and take responsibility to become experts in their field.\n\nLocation\n\nPaddington, London\n\nWorking pattern\n\nFull-time (37.5 hours per week). Tuesdays, Wednesdays, and Thursdays in the Paddington office.\n\nRecord Financial Group\n\nRecord is a leading specialist currency and asset manager with $130.3 billion (as of 30th September 2026) in Assets Under Management Equivalent. Record’s services include currency management, sustainable finance, and asset management. Our clients are largely institutions, including pension funds, charities, foundations, endowments, and family offices. Record has around 100 employees, and the offices are in London, Zürich, New York, and Hamburg.\n\nOperations Analyst\n\nThe operations team manages numerous critical processes which support the operations of our currency management business. The successful candidate will proactively contribute to settlements, trade confirmations, reconciliations, and notifications. Responsible for daily agreement and processing of cash and collateral management activities alongside making sure we are completing all regulatory reporting requirements.\n\nReporting Analyst\n\nAs a Reporting Analyst, you will play a crucial role in supporting and facilitating the team to provide a high-quality reporting service on all client portfolios. The Reporting Services team together is responsible for:\n\n- (a) Accurately updating databases by collecting and uploading data from various sources,\n\n- (b) Compiling reports for internal distribution, as well as regular monthly reports to be distributed to clients across all product types, and\n\n- (c) Reconciliation of performance with third parties by providing supporting documents and information as required.\n\nRequirements\n\n- First or upper second class degree (or international equivalent) in a STEM subject.\n\n- Strong numerical and problem-solving skills.\n\n- Ability to learn and retain complex information.\n\n- Confident and able to work with new technologies.\n\n- Strong analytical, numerical, and problem-solving skills.\n\n- Excellent attention to detail.\n\n- Effective communication skills, working well within a team.\n\n- Experience in automation projects (Excel, VBA, Xceptor) is desirable but not essential.\n\n- An interest in financial markets and investment and a desire to learn more in this area.\n\nBenefits\n\n- Bonus scheme\n\n- Pension – 11% employer contribution\n\n- Study support for further qualifications.\n\n- Private medical (BUPA) employee cover\n\n- Dental insurance\n\n- Life insurance and permanent health insurance\n\n- Medical health assessments\n\n- Ride2Work cycle scheme\n\n- Salary sacrifice car scheme\n\n- Train travel season ticket loan\n\n- Subsidised gym membership\n\n- Share Incentive Plan (SIP) with Record matching\n\n- 20 Days minimum holiday, discretionary additional holiday may be taken\n\nEqual Opportunities Statement\n\nRecord is proud to be an Equal Opportunities Employer. For our employees to reach their full potential, they need to feel valued, included, and respected. This is the culture that Record works towards, and, as part of this, we celebrate individual differences and aim to promote a sense of belonging.\n\nDisability Confident\n\nAs a Disability Confident employer, we have an inclusive recruitment process and will hire anyone from any background. Where there are barriers to applying, we are committed to discussing options with you to make the process more accessible and provide reasonable adjustments.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-12-09T20:02:44.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-17T01:18:50+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 4.6,
+    "signals": [
+      "lending"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Not real estate or a finance area you picked - it matched only on lending",
+    "starts_now": true
+  }
+}

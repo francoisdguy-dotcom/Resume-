@@ -1,0 +1,40 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/quantitative-trading-internship-summer-2027-263847",
+  "title": "Quantitative Trading Internship: Summer 2027",
+  "company": "Susquehanna International Group",
+  "url": "https://targetjobs.co.uk/jobs/quantitative-trading-internship-summer-2027-263847",
+  "description": "Overview\n\nSusquehanna’s 10-week quantitative trading internship offers a rare insight into working at one of the world’s leading quantitative trading firms. Designed for intellectually curious and driven individuals with strong quantitative skillsets, our internship combines rigorous classroom-based education with real-world trading experience.\n\nRun by a team of dedicated senior traders, our education programme is widely recognised as being the best in the industry. Our classroom-based education covers topics such as ETF and options trading, game theory, and programming. Don’t worry if you don’t have a finance background – we will teach you everything you need to succeed.\n\nA core strength of our internship is that we combine our education with hands-on project work and trading simulations. Working alongside a dedicated mentor, you will have the opportunity to work on a real-world trading problem, which has the potential to impact our trading strategies, improve tools, or uncover new market insights.\n\nWhat we’re looking for\n\nProblem solver\n\nYou enjoy solving puzzles and love it when you discover solutions to complex problems.\n\nClear communicator\n\nYou enjoy building relationships with those you work closely with and are comfortable sharing ideas, expressing your thoughts, and listening to the views of others.\n\nAmbitious\n\nYou’re someone that enjoys setting personal goals and giving your all to achieve them. Be it in Arts, Sports, Academics, or another passion, you’re not afraid to put in the effort to reach your full potential.\n\nPenultimate-year or recently graduated student\n\nYou should have completed 3 years at university by June 2027. Successful interns will be invited to join our full-time graduate programme in either September 2027, January 2028 or August 2028, depending on availability.\n\nWhat's in it for you\n\nEducation\n\nYou will attend classes covering a vast range of topics (Finance, Options, Mock Trading, Game Theory, Tech, Trader Talks, Poker, Speaker Seminars, In-house trading games… the list goes on!) from some of the most experienced employees at Susquehanna.\n\nCollaboration\n\nYou will get to work with a wide range of people in the classroom and through your project work; people who share a passion for mathematics, problem-solving, game theory, and technology.\n\nDecision-making\n\nGame theory is central to Susquehanna’s history as a firm and our trading philosophy. Weekly poker classes, strategy board games, and proprietary trading games will challenge you to optimise outcomes, anticipate moves, and maximise your winnings.\n\nCulture\n\nOur non-hierarchical, casual, and collaborative culture allows employees of every level to thrive.\n\nPerks\n\nWe offer a highly competitive compensation package to our interns. Located in our brand new office in London’s city centre, our office features free onsite catering, a games room and dedicated education space.\n\nAbout Susquehanna\n\nSusquehanna is a global quantitative trading firm powered by scientific rigor, curiosity, and innovation. Our culture is intellectually driven and highly collaborative, bringing together researchers, engineers, and traders to design and deploy impactful strategies in our systematic trading environment. To meet the unique challenges of global markets, Susquehanna applies machine learning and advanced quantitative research to vast datasets in order to uncover actionable insights and build effective strategies. By uniting deep market expertise with cutting-edge technology, we excel in solving complex problems and pushing boundaries together.\n\nWe hire for our quantitative trading internship on a rolling basis, therefore interested candidates are strongly encouraged to apply early.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-12-09T20:00:53.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-17T01:19:04+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 7.3,
+    "signals": [
+      "finance",
+      "quantitative_research"
+    ],
+    "evidence": [
+      "A3 - dissertation (78%): SVAR, DCC-MGARCH, threshold regression in Stata and Python"
+    ],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "research",
+    "notes": [
+      "Finance, not real estate (markets)"
+    ],
+    "verdict": "flag",
+    "flag_reason": "Quant trading internship, summer 2027 during your MSc",
+    "starts_now": false
+  }
+}

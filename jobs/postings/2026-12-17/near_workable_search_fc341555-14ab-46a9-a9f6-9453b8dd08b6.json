@@ -1,0 +1,38 @@
+{
+  "source": "workable_search",
+  "source_id": "fc341555-14ab-46a9-a9f6-9453b8dd08b6",
+  "title": "Land Acquisitions and Development Analyst",
+  "company": "LGI Homes",
+  "url": "https://jobs.workable.com/view/x9izGEHcozB9iBF3Fh6HhJ/land-acquisitions-and-development-analyst-in-charlotte-at-lgi-homes",
+  "description": "LGI Homes is seeking a Land Acquisitions and Development Analyst in the Charlotte area.\nAs one of the World’s Most Trustworthy Companies and a Top Workplace in the USA, LGI Homes has a notable legacy of homebuilding excellence. We are seeking professionals who are self-motivated and eager to dive in to the LGI Homes system and culture.\nThe Land Acquisitions and Development Analyst will assist with multi-million dollar development deals by conducting all due diligence pre and post-contract for targeted properties and lots. This position will meet with state, county, and city officials and engineers to gather all governmental regulations to ensure compliance. This position will maintain all due diligence materials and underwrite all acquisitions the LGI way.\nThe Land Acquisitions and Development Analyst will assist in the development of residential lots and land for LGI Homes. This role will support multi-million dollar development deals by maintaining land budgets, monitoring lot costs, updating development and lot inventory logs, and obtaining agency plat and plan approvals.\n\nA Bachelor's Degree and 1 year of relevant experience is highly preferred for this role.",
+  "city": "Charlotte",
+  "region": "North Carolina",
+  "country": "United States",
+  "posted": "2026-12-15T22:22:37.012Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-17T01:16:43+00:00",
+  "query": "property investment analyst",
+  "extra": {
+    "geo_weight": 0.62
+  },
+  "assessment": {
+    "score": 2.46,
+    "signals": [
+      "real_estate",
+      "credit_analysis"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "US role - US citizenship is a genuine differentiator here (S1)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Scored 2.46, below the 4.5 threshold",
+    "starts_now": true
+  }
+}

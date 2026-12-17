@@ -1,0 +1,40 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/restructuring-advisory-graduate-252023",
+  "title": "Restructuring Advisory Graduate",
+  "company": "K3 Advisory Group",
+  "url": "https://targetjobs.co.uk/jobs/restructuring-advisory-graduate-252023",
+  "description": "About KR8 Advisory\n\nKR8 Advisory sits within the restructuring division of K3 Advisory Group, providing support to clients when presented with either opportunities or complex financial and operational challenges. Services across KR8 include business and capital advisory, restructuring, personal insolvency and real estate restructuring and valuation services.\n\nWe are committed to attracting, developing, and retaining high-potential graduates through our structured Graduate Programme, which builds a long-term talent pipeline for the Group.\n\nAbout the Graduate Programme\n\nOur Graduate Programme is a three-year structured journey designed to give you both breadth and depth of experience across business and capital advisory, with opportunities to gain experience in other areas throughout the Group.\n\nWe work closely with our stakeholders to get businesses back on track. Whether that is undertaking financial forecast and strategic reviews within Business Advisory, or undertaking debt advisory, pre-lend due diligence and financial modelling within Capital Advisory, we have the tools and expertise to help stakeholders pinpoint the optimal business and funding solutions.\n\n- Supporting the team with delivering on various engagements across both Business and Capital Advisory including:\n\n- Financial analysis of company performance, with the support of the team\n\n- Preparing reports and deliverables for the client\n\n- Engaging with stakeholders both internally and externally throughout the engagement to support delivery\n\n- Working on multiple engagements simultaneously and ensuring communication is open and transparent to facilitate completing engagements within timeframes\n\n- Preparing pitch documents to support work winning\n\n- Supporting on ad hoc internal business development tasks\n\nYou will also have access to:\n\n- Professional Qualifications: Support ACCA qualification\n\n- Mentorship & Buddying: Senior guidance and peer support\n\n- Networking: Opportunities across all divisions of the Group and externally\n\nPosition Details\n\nPosition: Business and Capital Advisory Graduate\n\nLocation: London\n\nProgramme: KR8 Graduate Programme (3 years)\n\nCandidate Profile\n\nCandidates will have the following skills and attributes:\n\n- Minimum of a 2:1 degree in a relevant subject (Including but not limited to: Accountancy & Finance, Economics, Maths, Sciences, Engineering)\n\n- Computer skills – proficient in the use of Microsoft Excel and Microsoft PowerPoint\n\n- Key skills – strong communication skills with experience to support this and a willingness to learn\n\nWhat We Offer\n\nKR8 Advisory is a newly established team of business professionals, focused on delivering exceptional client service across key advisory services. We currently have offices in London, Manchester and Leeds covering service lines in Business Advisory, Capital Advisory, Personal Insolvency, Real Estate and Restructuring. We have exciting and highly ambitious plans to continue our growth across the UK. You will be supporting the development of a new Corporate Restructuring practice with direct access to senior leaders across other K3 Advisory Group divisions.\n\n- Hands-on experience in a new team within a high-growth professional services Group\n\n- Structured training and career development\n\n- Mentorship and buddy support\n\n- Clear progression into permanent roles within K3 Advisory Group",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-10-14T19:05:16.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-17T01:21:43+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 6.6,
+    "signals": [
+      "real_estate",
+      "lending",
+      "valuation_agency",
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [
+      "Requires a qualified accountant (ACA/ACCA/CIMA) - not held"
+    ],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [],
+    "verdict": "flagged",
+    "flag_reason": "Requires a qualified accountant (ACA/ACCA/CIMA) - not held",
+    "starts_now": false
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "source": "workable_search",
+  "source_id": "db0f482f-5487-422f-8994-739b846ceb7c",
+  "title": "Private Equity Excel Expert, AI Expert",
+  "company": "Weekday AI",
+  "url": "https://jobs.workable.com/view/t3VCx3WQVwZ5gYffH5GLzS/remote-private-equity-excel-expert%2C-ai-expert-in-united-states-at-weekday-ai",
+  "description": "This role is for one of our clients\nCompensation: $70 - $100 per hour\n\nLocation: Remote, United States\nEmployment Type: Part-Time, W-2\nWork Commitment: Approximately 20 hours per week\nWorking Days: Weekdays\nStart Date: December\nExperience: 5+ Years\nRole Overview\nWe are looking for experienced Private Equity professionals with advanced Excel and financial modelling expertise to contribute to the development and evaluation of next-generation AI models. The role involves working closely with technology research and program management teams to improve how advanced AI systems understand, execute, and evaluate real-world private equity workflows in Excel.\nThe ideal candidate will bring deep practical investment experience and strong financial modelling capabilities. You will review AI-generated financial analyses, assess the accuracy of investment models, develop detailed task instructions, and create reference workbooks that establish benchmarks for high-quality outputs.\nThis opportunity is best suited for professionals who have independently built, managed, and reviewed real private equity models and investment analyses, rather than general finance professionals without direct deal experience.\n\nKey Responsibilities\n1. Private Equity Model Review & Quality Assurance\n- Evaluate private equity Excel tasks and AI-generated model outputs for accuracy, completeness, and commercial relevance.\n- Identify errors in LBO models, returns calculations, operating assumptions, debt schedules, capital structures, IRR, and MOIC computations.\n- Review financial analyses to ensure they reflect practical investment standards and meet investment committee expectations.\n- Assess the quality and reliability of AI-generated financial models and recommendations.\n2. Instruction Development & Reference Workbooks\n- Develop clear, structured instructions and specifications for private equity-related Excel tasks.\n- Build detailed reference solutions and benchmark workbooks using Excel.\n- Create practical tasks that accurately reflect real-world private equity investment activities.\n- Define expected outputs, calculation methodologies, assumptions, and evaluation criteria.\n3. Benchmarking & Domain Expertise\n- Design complex Excel-based tasks and evaluation datasets across key private equity functions, including:\n- Leveraged Buyout (LBO) and investment returns modelling.\n- Financial due diligence and operating models.\n- Debt schedules and capital structure analysis.\n- Portfolio company performance monitoring.\n- Value creation planning and financial analysis.\n- Fund-level analysis and investment performance evaluation.\n- Apply practical investment judgment to assess the quality of AI-generated outputs.\n4. Collaboration & Evaluation Calibration\n- Collaborate with AI researchers, program managers, and finance specialists to establish consistent evaluation standards.\n- Translate practical investment knowledge and judgment into clear, measurable evaluation criteria.\n- Provide structured feedback to improve model accuracy, reasoning, and financial analysis capabilities.\n- Identify recurring gaps in AI-generated outputs and recommend improvements.\nRequired Qualifications & Experience\n- Bachelor's degree or higher in Finance, Economics, Accounting, or a closely related discipline.\n- MBA or other relevant postgraduate qualification is an added advantage.\n- Minimum 5 years of hands-on professional experience in Private Equity, Private Credit, Growth Equity, or Principal Investing.\n- Experience typically gained following an Investment Banking Analyst or Associate program.\n- Demonstrated ownership of real investment activities, such as building LBO models for live transactions, managing due diligence workstreams, preparing investment committee presentations, or monitoring portfolio companies.\n- Experience at a senior professional level, such as Senior Associate, Vice President, Principal, or Director, with direct responsibility for deals or portfolio companies.\n- CFA charterholder status is preferred but not mandatory.\nMust-Have Skills\n- Private Equity and investment analysis.\n- Advanced Excel and financial modelling.\n- Leveraged Buyout (LBO) modelling and investment returns analysis.\n- IRR, MOIC, debt schedules, and capital structure analysis.\n- Strong investment judgment and financial analysis capabilities.\n- Experience reviewing and validating complex financial models.\n- Excellent written communication and structured feedback skills.\nGood-to-Have Skills\n- Private Credit and Growth Equity experience.\n- Portfolio company monitoring and value creation planning.\n- Fund-level performance analysis.\n- Advanced Excel capabilities, including dynamic-array formulas, XLOOKUP, INDEX/MATCH, PivotTables, data tables, scenario analysis, Power Query, and VBA/macros.\n- Hands-on experience using Large Language Models (LLMs) in professional workflows.\n- Previous exposure to AI training, model evaluation, or AI-generated financial analysis.\n- CFA qualification or MBA.\nAdditional Requirements\n- Strong practical understanding of how AI models can produce plausible but inaccurate financial outputs.\n- Ability to distinguish technically correct financial analysis from misleading or commercially unrealistic results.\n- Excellent attention to detail and ability to provide precise, well-organized written feedback.\n- Availability to commit approximately 20 hours per week on weekdays, starting in December.\n- Ability to work independently while collaborating with research and program management teams.\nEngagement Details\nThis is a part-time W-2 employment opportunity with the possibility of placement at a leading technology company as part of its extended workforce. The role offers an opportunity to apply real-world private equity expertise to the development, training, and evaluation of advanced AI systems.",
+  "city": "",
+  "region": null,
+  "country": "United States",
+  "posted": "2026-11-20T10:31:16.487Z",
+  "closes": null,
+  "employment_type": "Part-time",
+  "workplace": "remote",
+  "fetched_at": "2026-12-17T01:17:09+00:00",
+  "query": "private equity internship",
+  "extra": {
+    "geo_weight": 0.62
+  },
+  "assessment": {
+    "score": 2.87,
+    "signals": [
+      "lending",
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [
+      "States ~5+ years' experience - he has placement-level experience",
+      "Requires CFA progress - fact bank is explicit there is no CFA and no exam sat"
+    ],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (private equity, banking)",
+      "US role - US citizenship is a genuine differentiator here (S1)"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~5+ years' experience - he has placement-level experience; Requires CFA progress - fact bank is explicit there is no CFA and no exam sat",
+    "starts_now": false
+  }
+}

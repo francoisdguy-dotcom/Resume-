@@ -1,0 +1,41 @@
+{
+  "source": "workable_search",
+  "source_id": "6e7557ea-d5a3-4a8d-9f67-d54f9d0291c8",
+  "title": "Investment Banking & M&A Domain Expert",
+  "company": "Prointegrate",
+  "url": "https://jobs.workable.com/view/eD7wt6KWSSHDDfudrZApBw/remote-investment-banking-%26-m%26a-domain-expert-in-united-states-at-prointegrate",
+  "description": "Investment Banking & M&A Domain Expert\nAre you an Investment Banking or M&A professional with expertise in financial modelling, business valuation, and deal advisory? Here's an opportunity to leverage your industry knowledge to help improve next-generation AI solutions.\nKey Responsibilities\n- Evaluate AI-generated investment banking and M&A deal analysis.\n- Review valuation methodologies, including DCF, comparable company analysis, and precedent transactions.\n- Assess deal structuring, financial models, and transaction-related content.\n- Review investment banking pitch decks and presentation materials.\n- Identify technical inaccuracies and evaluate the realism of AI-generated financial outputs.\n- Provide expert feedback to enhance AI accuracy and industry relevance.\n\nRequired Qualifications\n- Professional experience in Investment Banking, M&A Advisory, or Transaction Advisory.\n- Strong expertise in business valuation and financial modelling.\n- Knowledge of M&A transactions, deal structuring, and financial analysis.\n- Ability to critically assess complex financial information.\n- Strong analytical and communication skills.",
+  "city": "",
+  "region": null,
+  "country": "United States",
+  "posted": "2026-12-15T21:54:05.041Z",
+  "closes": null,
+  "employment_type": "Contract",
+  "workplace": "remote",
+  "fetched_at": "2026-12-17T01:16:39+00:00",
+  "query": "real estate investment banking",
+  "extra": {
+    "geo_weight": 0.62,
+    "also_in": [
+      "Redmond, Washington, United States"
+    ]
+  },
+  "assessment": {
+    "score": 3.08,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (banking)",
+      "US role - US citizenship is a genuine differentiator here (S1)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Scored 3.08, below the 4.5 threshold",
+    "starts_now": true
+  }
+}

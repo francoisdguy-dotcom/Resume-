@@ -1,0 +1,38 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/graduate-associate-national-markets-251931",
+  "title": "Graduate Associate, National Markets",
+  "company": "Interpath Advisory",
+  "url": "https://targetjobs.co.uk/jobs/graduate-associate-national-markets-251931",
+  "description": "Interpath Advisory is a leading financial advisory firm that offers critical restructuring and advisory services to clients across various sectors. With a strong international presence, we pride ourselves on our expertise in navigating complex financial challenges and delivering tailored solutions for our clients.\n\nThis role presents the opportunity for a graduate to join Interpath’s Restructuring team and, with the opportunity to undertake formal accountancy training, to forge a career in restructuring and insolvency.\n\nAs a Graduate Associate in the Restructuring team, you will work in a dynamic, stimulating and busy environment, where – in a client-facing role – you will be involved with the statutory and technical aspects of insolvency processes and commercial matters, such as realising assets.\n\nYou will report to the managers responsible for the cases to which you are allocated – and you will be part of case teams collaborating closely with legal and other professionals to deliver optimal outcomes for clients and other stakeholders.\n\nThe role will be based in our Glasgow or Edinburgh office – albeit, the nature of the work is likely to necessitate some multi-office and on-site working across Scotland.\n\nKey responsibilities:\n\n- Working alongside Case Managers to provide support on corporate insolvency engagements.\n\n- Ownership of a portfolio of cases, with responsibility for: statutory compliance; proactive case progression; and responding to case correspondence.\n\n- Working with clients and colleagues to identify, ingather and safeguard assets – and, thereafter, to assist with execution of asset realisation strategies.\n\n- Producing correspondence and other case work of a consistently high standard – including assisting with preparation of reports for the attention of creditors and other stakeholders.\n\n- Interacting closely with colleagues and third-party agents and stakeholders (including directors, employees and creditors) in order to achieve case aims and objectives.\n\n- Participating in business development events.\n\n- Attending to any other administrative tasks required by the role.\n\nRequirements\n\n- Four Highers (or the equivalent) – B Grades or above, including Maths and English.\n\n- A minimum 2:1 university degree is required.\n\n- Previous experience or internships in financial or legal service is advantageous but not essential.\n\n- Keen interest in financial and commercial matters – and drive, enthusiasm and commitment to lean and develop – individually and as part of a team.\n\n- Good time management and organisational skills, and an ability to remain calm and focused whilst addressing competing priorities.\n\n- An ability to critically assess tasks and to present solutions.\n\n- Outgoing personality traits and an ability to communicate confidently, articulately and effectively – where stakeholder conversations could be taking place under difficult circumstances.\n\n- An ability to deliver a consistently high standard of written work – and proficiency in Microsoft Office Suite (ie. Outlook, Word, Excel and PowerPoint) is preferable but not essential.\n\nThe individual will require to be flexible in their working environment, with a mixture of working from Interpath offices and client sites, as required.\n\nAs part of your application, please submit a covering letter detailing your interest in the Graduate Associate role at Interpath and your relevant experiences.\n\nApplications close on a rolling basis\n\nBenefits\n\nAt Interpath, our people lie at the heart of our business. That's why we provide employees with a competitive and comprehensive reward package including compelling salaries and a range of core and optional benefits.",
+  "city": "Glasgow",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-10-14T19:04:57.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-17T01:21:46+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 5.22,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (deals and restructuring)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Starts now - your MSc runs to August 2027",
+    "starts_now": true
+  }
+}

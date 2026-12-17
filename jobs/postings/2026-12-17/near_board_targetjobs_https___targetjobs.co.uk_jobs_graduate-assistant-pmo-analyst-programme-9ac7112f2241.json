@@ -1,0 +1,39 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/graduate-assistant-pmo-analyst-programme-management-260545",
+  "title": "Graduate Assistant PMO Analyst (Programme Management)",
+  "company": "Gardiner & Theobald LLP",
+  "url": "https://targetjobs.co.uk/jobs/graduate-assistant-pmo-analyst-programme-management-260545",
+  "description": "Summary:\n\nAt Gardiner & Theobald, PMO professionals play a vital role in supporting the successful delivery of construction, infrastructure, and transformation programmes. Working as part of a Programme Management Office (PMO), they help establish effective governance, monitor project performance, coordinate reporting and provide the information and controls needed to support successful decision-making across projects and programmes.\n\nPMO professionals work closely with Project Managers, Programme Managers, clients, and wider project teams to ensure projects remain aligned to agreed objectives, schedules, budgets, and governance requirements. Effective communication, stakeholder engagement, reporting, and analytical skills are central to the role.\n\nRole Overview:\n\nAs a Graduate Assistant PMO Analyst, you will be working towards becoming a PMO and programme management professional while gaining valuable experience across a range of projects, sectors, and clients. You will develop an understanding of programme controls, project governance, performance reporting, planning, risk management, and stakeholder engagement. This role provides an excellent foundation for individuals interested in programme management, project controls, project management, or PMO consultancy careers.\n\nYou will join the G&T Accelerate Programme, combining real responsibility, expert mentoring, and structured professional development to help you accelerate your career. Throughout the programme, you will gain practical exposure to PMO delivery while developing the technical, commercial, and interpersonal skills required to become a successful PMO professional.\n\nThe role will be varied, and the actual experience gained will depend on the team, programme, and sector you are supporting. Working within a collaborative environment, you will assist experienced PMO and programme management professionals while progressively taking ownership of tasks and deliverables. You will be encouraged to develop your knowledge, confidence, and capability through practical experience and continuous learning.\n\nGeneral Responsibilities:\n\n- Assisting with the establishment and maintenance of PMO processes, governance frameworks, and programme controls.\n\n- Supporting project and programme reporting activities by collecting, validating, and analysing performance data.\n\n- Assisting in the preparation of dashboards, management reports, and progress updates using Excel, Power BI, and other reporting tools.\n\n- Supporting cost management activities, including monitoring actual, committed, and forecast spend against budgets, interfacing with client finance departments and QS functions.\n\n- Supporting the monitoring of programme schedules, milestones, and key deliverables.\n\n- Supporting the preparation of business case and stage gate information for projects, assuring completeness of data and alignment with client strategy.\n\n- Assisting with schedule development and maintenance using Microsoft Project and/or Primavera P6.\n\n- Monitoring programme performance against approved baselines and supporting variance analysis activities.\n\n- Supporting risk, issue, and change management processes and helping maintain associated registers and documentation.\n\n- Assisting with resource planning and the maintenance of resource allocation information.\n\n- Recording actions, decisions, and key outputs from programme governance and project meetings.\n\n- Supporting governance reviews and ensuring documentation is maintained in accordance with agreed procedures.\n\n- Liaising with project teams and stakeholders to gather programme information, updates, and performance data.\n\n- Supporting the collection and communication of lessons learned and continuous improvement initiatives.\n\n- Assisting in the preparation and maintenance of programme documentation, trackers, and reporting packs.\n\n- Attending project, programme, and planning meetings and contributing to discussions where appropriate.\n\n- Building positive relationships with clients, colleagues, and other stakeholders.\n\n- Developing an understanding of programme management methodologies, governance principles, and project controls best practice.\n\nSkills, Knowledge and Expertise:\n\n- Achieved or expected to achieve a 2:1 degree or above.\n\n- Strong interest in programme management, PMO, project controls, or the wider construction and infrastructure industry.\n\n- Excellent written and verbal communication skills.\n\n- Strong numerical, analytical, and problem-solving abilities.\n\n- Comfortable working with data and presenting information clearly and accurately.\n\n- Good working knowledge of Microsoft Office applications, particularly Excel and PowerPoint.\n\n- Excellent organisational skills with the ability to prioritise workload effectively.\n\n- Ability to work efficiently and deliver to deadlines.\n\n- Strong attention to detail and commitment to producing high-quality work.\n\n- Comfortable working both independently and as part of a collaborative team.\n\n- Proactive, adaptable, and flexible when responding to changing priorities.\n\n- Trustworthy, reliable, and professional in approach.\n\n- Demonstrates dedication, commitment, and a positive attitude.\n\n- Eagerness to learn and continually develop professionally.\n\n- Interest in developing reporting and data visualisation skills, including Power BI.\n\n- Genuine interest in the construction, property, and infrastructure sectors.\n\nPlease note the following prior to applying for this role:\n\n- We are unable to sponsor or support work visa applications for Early Talent roles. Applicants must have the right to work in the UK for the duration of their employment.\n\n- We recruit on a rolling basis and reserve the right to close applications early if all available positions have been filled before the advertised closing date.\n\n- Due to the high volume of applications received for our Early Talent opportunities, we can only consider one application per candidate per academic year. If multiple applications are submitted, only the first application received will be reviewed and progressed through the recruitment process.",
+  "city": "Galway",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-11-25T06:01:21.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-17T01:19:34+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 6.27,
+    "signals": [
+      "real_estate",
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Rules out sponsorship - a positive signal given British and US citizenship (S1)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Starts now - your MSc runs to August 2027",
+    "starts_now": true
+  }
+}

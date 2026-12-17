@@ -1,0 +1,37 @@
+{
+  "source": "workable_search",
+  "source_id": "8be8f32f-941d-486b-8c6e-4464bf458c47",
+  "title": "Intern - Project Finance EIS (Spring 2027) (ET26096)",
+  "company": "TMEIC Corporation Americas",
+  "url": "https://jobs.workable.com/view/ih3KhdgMz9MNHZNrPYbZgM/intern---project-finance-eis-(spring-2027)-(et26096)-in-houston-at-tmeic-corporation-americas",
+  "description": "General Role Description\n\nAssist in the development and implementation of financial models and analyses that support strategic decision-making and gain practical experience in financial forecasting, budgeting, and performance analysis, working closely with experienced finance professionals.\n\nRole Accountabilities\n\n·        The Intern will work in one or more of the following areas:\n\n·        Conduct financial analysis and modeling to support business decisions\n\n·        Assist in the development of annual budgets and forecasts\n\n·        Monitor and analyze financial performance against budget and forecast\n\n·        Identify and communicate financial risks and opportunities\n\n·        Analyze the trends of key performance indicators (KPIs), especially relating to financial metrics such as sales, expenses, and profit margin\n\n·        Monitor KPIs and identify the cause of any unexpected variances\n\n·        Develop and continually improve budgeting, financial projections, and operating forecasts\n\n·        Ad-hoc business performance reporting\n\n·        Ensure completion of assignments within the defined scope, quality, and time\n\n·        Provide regular, accurate and considered status reports to parties deemed appropriate to the situation\n\nGeneral Employee Accountabilities\n\n·        Bring full effort to bear on tasks assigned by manager\n\n·        Give manager best advice\n\n·        Give earliest notice when work cannot be delivered as specified\n\n·        Cooperate and collaborate with peers and interact cross-organizationally as specified by manager\n\n·        Exemplify Company Core Values: Integrity, Client Focus, Team Orientation, and Personal Commitment\n\n·        Comply with all Company policies, practices, and procedures and all regulations and laws\n\n·        Recommend viable improvements proactively\n\n·        Ensure effective utilization of business tools and processes\n\nMinimum Qualifications\n\n- ·        High school diploma\n- ·        Enrolled in Bachelor of Science in Finance, Accounting, Business Administration, or Economics program, or related field, with related coursework\n- ·        Demonstrated problem solving skills\n- ·        Demonstrated successful working relationships with others in educational or employment settings\n- ·        Relocation and housing assistance are not available for this position\n- ·        This is not a benefits eligible position\n- ·        Demonstrated successful working relationships with clients, suppliers, and other internal and external contacts\n- ·        Demonstrated successful and positive personal leadership, interpersonal, organizational, administrative, and communication skills\n- ·        Demonstrated continuous improvement in areas of responsibility\n- ·        Proficiency in MS Office suite\n- ·        Availability to travel domestically, up to 5%, sometimes with limited notice\n\nPreferred Qualifications\n\n·        Bachelor of Science in Finance, Accounting, Business Administration, or Economics\n\n·        Enrolled in Master of Science in Finance, Accounting, or Economics, or Master of Business Administration\n\n·        Work experience as an intern or co-op in the above areas\n\nLink to TMEIC Corporation Americas website\n\nhttps://www.tmeic.com/ . To be considered an applicant for any available positions, individuals must complete an online job application for each posting. A resume may be attached to the online application but is not considered a substitute for the information in the application. Applications will be considered only for the specific position for which the application is submitted.\n\nEEO/AA/M/F/Vet/Disability Employer",
+  "city": "Houston",
+  "region": "Texas",
+  "country": "United States",
+  "posted": "2026-09-02T15:37:39.446Z",
+  "closes": null,
+  "employment_type": "Temporary",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-17T01:17:21+00:00",
+  "query": "graduate analyst finance",
+  "extra": {
+    "geo_weight": 0.62
+  },
+  "assessment": {
+    "score": 4.79,
+    "signals": [
+      "real_estate",
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "US role - US citizenship is a genuine differentiator here (S1)"
+    ],
+    "verdict": "flag",
+    "flag_reason": "US role, not London",
+    "starts_now": false
+  }
+}

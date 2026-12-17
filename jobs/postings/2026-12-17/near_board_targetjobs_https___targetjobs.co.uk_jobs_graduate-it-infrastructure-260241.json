@@ -1,0 +1,40 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/graduate-it-infrastructure-260241",
+  "title": "Graduate - IT Infrastructure",
+  "company": "SEFE Securing Energy For Europe GmbH",
+  "url": "https://targetjobs.co.uk/jobs/graduate-it-infrastructure-260241",
+  "description": "WHAT'S YOUR POSSIBLE?\n\nTake on a role where your ideas, expertise and ambition can make a real difference, helping shape a secure and evolving energy future.\n\nAs an IT Infrastructure Graduate, you'll help support and develop the technology platforms that power our global energy trading business. Working alongside experienced engineers, you'll gain exposure to cloud technologies, enterprise networks, databases and critical infrastructure while developing the technical expertise needed to build a successful career in Infrastructure Engineering.\n\nThrough a structured development programme, you'll work across a variety of technology disciplines, gaining hands-on experience whilst discovering where your interests and strengths lie.\n\nWHAT WILL YOU DO\n\n- Rotate through multiple infrastructure teams, gaining experience across compute, database, network and cloud technologies.\n\n- Work alongside experienced engineers to help maintain secure, resilient and high-performing technology services.\n\n- Support day-to-day operational activities including service requests, system monitoring, troubleshooting and routine health checks.\n\n- Contribute to infrastructure projects, automation initiatives and continuous improvement activities.\n\n- Develop practical experience with technologies including Windows and Linux servers, Microsoft SQL Server, networking platforms and Microsoft Azure.\n\n- Assist with the monitoring, maintenance and optimisation of business-critical systems that support a 24/7 operational environment.\n\n- Create and maintain technical documentation, reports and operational procedures.\n\n- Use tooling such as PowerShell, Python and SQL to analyse data and automate manual processes.\n\n- Participate in incident, change and problem management activities while learning industry best practices.\n\n- Deliver a meaningful project during each rotation and present your achievements to colleagues and senior stakeholders.\n\nWHAT WILL YOU BRING\n\nWe're looking for graduates who are naturally curious about technology, enjoy solving problems and are keen to learn how large-scale IT environments operate behind the scenes.\n\n- A Bachelor's or Master's degree (completed or due to be completed before the programme starts) in Computer Science, Information Technology, Engineering, Mathematics, Physics or a related discipline.\n\n- A genuine interest in infrastructure technologies, enterprise systems and how complex IT environments operate and integrate.\n\n- Strong analytical and problem-solving skills, with a structured approach to investigating issues and identifying effective solutions.\n\n- Strong communication and collaboration skills, with the ability to explain technical concepts clearly and work effectively both independently and as part of a team.\n\n- A willingness to learn, seek feedback, take ownership of your development and continuously build your technical expertise.\n\n- Knowledge gained through studies, projects, home labs or personal learning in areas such as networking, operating systems, databases, cloud technologies or related infrastructure disciplines.\n\n- Exposure to scripting or programming languages such as PowerShell, Python, SQL or Bash would be advantageous, as would an interest in cloud platforms such as Microsoft Azure or AWS.\n\n- Curiosity about the energy sector and the role technology plays in supporting critical business operations.\n\nApplications are open until 16 December 2026. After the application deadline, no further submissions will be accepted.\n\nABOUT US\n\nSEFE is an international energy company anchored in Europe, delivering energy solutions that ensure reliable and affordable supply. Our activities span the entire energy value chain – from origination and trading to sales, transport and storage. With decades of trading expertise and a growing LNG portfolio, SEFE is one of Europe’s leading suppliers to industrial customers, providing more than 200 TWh of gas and power each year. We supply over 50,000 clients, from small businesses to municipalities and multinational organisations. By investing in clean energies, we support our customers on their decarbonisation journey and contribute to the energy transition. SEFE employs over 2,000 people worldwide and is owned by the Federal Government of Germany.\n\nSecuring energy – now and for the future.\n\nOUR BENEFITS\n\n- Bonus earning potential\n\n- Non-contributory pension with 10% employer contribution\n\n- 25 days holiday plus bank holidays and volunteering days\n\n- Buy / sell holidays\n\n- Life assurance\n\n- Medical and dental insurance (family cover)\n\n- A range of optional flexible benefits",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-11-25T06:00:44.000Z",
+  "closes": "2026-12-16",
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-17T01:19:40+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 5.4,
+    "signals": [
+      "lending",
+      "technical_build"
+    ],
+    "evidence": [
+      "T1 - built and shipped a production Next.js/Supabase rental platform"
+    ],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Not real estate or a finance area you picked - it matched only on lending, technical_build",
+    "starts_now": true
+  }
+}

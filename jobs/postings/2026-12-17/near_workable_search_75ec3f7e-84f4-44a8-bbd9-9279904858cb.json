@@ -1,0 +1,39 @@
+{
+  "source": "workable_search",
+  "source_id": "75ec3f7e-84f4-44a8-bbd9-9279904858cb",
+  "title": "Sr. C&I Credit Analyst - To 100K + Bonus - Hybrid Remote (Boston, MA) - Job # 2",
+  "company": "The Symicor Group",
+  "url": "https://jobs.workable.com/view/fyzgVrTXuCtqdTmrSqD1Zr/sr.-c%26i-credit-analyst---to-100k-%2B-bonus---hybrid-remote-(boston%2C-ma)---job-%23-2-in-boston-at-the-symicor-group",
+  "description": "The Position\nOur Massachusetts-based bank client is seeking to fill a Hybrid Remote Sr. C&I Credit Analyst role in the Boston, MA area. The position is responsible for obtaining loan request information from commercial lenders or borrowers to analyze credit information, financial statements, and other related information pertaining to the loan.\nThe opportunity has a generous salary of up to $100K plus a bonus and a benefits package including 100% medical premiums paid by the bank and up to 8% 401K match. (This is a hybrid remote position – must live in the Boston, MA area).\nSr. C&I Credit Analyst responsibilities include:\n- Supporting the commercial lending functions in managing existing loan relationships and pursuing new loan opportunities primarily by analyzing financial information and identifying credit risks.\n- Analyzing and monitoring the creditworthiness of the Bank’s customers.\n- Assisting commercial loan officers in addressing customer inquiries and servicing requests.\n- Assisting the commercial lenders by interacting with select existing and new customers of the commercial lending team with new loan requests and maintenance of existing customers.\n- Analyzing financial statements, tax returns and bank references to evaluate the financial condition of individuals and businesses applying for credit with the bank.\n- Preparing various written loan reports including loan presentations, annual reviews, credit file comments, and classified asset reports as needed in accordance with the Bank’s loan policy and procedures\n- Recommending credit facilities and structures within the established bank guidelines.\n- Researching background documentation and review personal and business financial statements and tax returns.\n- Reviewing loan files to ensure the completeness of the file and that all collateral has been secured properly.\n- Updating collateral values, as needed on delinquent loans.\n- Requesting and obtaining financial statements on existing borrowers.\n- Preparing, monitoring, and maintaining credit files for the Bank’s commercial loan customers.\n- Performing additional duties as requested, needed, or assigned.\n\nWho Are You?\nYou’re someone who wants to influence your own development. You’re looking for an opportunity where you can pursue your interests and your passion. Where a job title is not considered the final definition of who you are, but merely the starting point for your future.\nYou also bring the following skills and experience:\n- Bachelor’s degree in Accounting/Finance or related area.\n- Five or more years of Commercial and Industrial Lending credit experience with loan exposures ranging from $500K to $35MM.\n- Extensive knowledge of commercial real estate lending practices and related areas.\n- Extensive knowledge of financial institution policies and procedures.\n- Strong knowledge of department support structures, resources, and personnel.\n- SBA underwriting experience preferred.\n- Formal Credit Training preferred.",
+  "city": "Boston",
+  "region": "Massachusetts",
+  "country": "United States",
+  "posted": "2023-06-02T16:45:54.000Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-17T01:17:10+00:00",
+  "query": "private credit analyst",
+  "extra": {
+    "geo_weight": 0.62
+  },
+  "assessment": {
+    "score": 3.15,
+    "signals": [
+      "real_estate",
+      "lending",
+      "credit_analysis"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "US role - US citizenship is a genuine differentiator here (S1)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Scored 3.15, below the 4.5 threshold",
+    "starts_now": true
+  }
+}

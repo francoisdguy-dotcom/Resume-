@@ -1,0 +1,39 @@
+{
+  "source": "workable_search",
+  "source_id": "e3520506-ef2e-4be1-874c-3ba2be4599ee",
+  "title": "Capital Markets Analyst",
+  "company": "Coventry",
+  "url": "https://jobs.workable.com/view/u568ABjFrVByPrfzFC1GbJ/capital-markets-analyst-in-fort-washington-at-coventry",
+  "description": "At Coventry, we look at things from an entirely different perspective. It’s what has enabled us to find new value where it didn’t exist before. And in the process, ignite a transformation in the financial services industry. Today, our efforts represent one of the most important financial innovations of the past 40 years. As the leader and creator of the secondary market for life insurance, Coventry has delivered more than $5.4 billion to policyowners who no longer have a need for their life insurance policies.\nThe continued success of our company is the result of the hard work and dedication of our employees and the continued pursuit of top candidates. We know that without the best team, we cannot be the best firm. Our organization is built on strong values designed to foster leadership and reward success. We’re proud of the fact that more than 80% of our management team were promoted from within, and we strive to provide an environment supportive of career progression.\nAbout the role:\nThe Capital Markets Analyst will support Coventry’s capital markets initiative to establish, maintain, and grow relationships with existing and potential investors, and assist in the planning, analysis, and execution of our growth initiatives.\n\nTHE IDEAL CANDIDATE WILL HAVE:\n- General knowledge of capital markets infrastructure and products.\n- Ability to speak confidently and establish new business relationships.\n- Familiarity with financial modeling concepts, such as discounted cash flow analysis.\n- Proficiency in PowerPoint, Word, and Excel.\n- Not less than 2 years of experience in a similar role.\n\nKEY JOB RESPONSIBILITIES:\n- Researching companies, investors, and markets.\n- Attending conferences in the U.S. and internationally.\n- Performing outreach.\n- Analyzing potential investment opportunities.\n- Preparing materials, deal summaries, and term sheets.\n- Preparing financial models, analyses, and charts.\n- Project management including coordinating internal and external resources.\n- Assisting in due diligence and modeling for M&A activity.\n- Writing call reports and maintaining the company database.",
+  "city": "Fort Washington",
+  "region": "Pennsylvania",
+  "country": "United States",
+  "posted": "2026-04-29T13:18:51.470Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-17T01:17:27+00:00",
+  "query": "debt capital markets analyst",
+  "extra": {
+    "geo_weight": 0.62
+  },
+  "assessment": {
+    "score": 2.74,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Mentions ~2 years' experience - borderline, worth reading",
+      "Finance, not real estate (banking, markets)",
+      "US role - US citizenship is a genuine differentiator here (S1)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Scored 2.74, below the 4.5 threshold",
+    "starts_now": true
+  }
+}

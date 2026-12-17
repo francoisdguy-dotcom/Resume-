@@ -1,0 +1,36 @@
+{
+  "source": "workable_search",
+  "source_id": "f4f26004-567d-498c-b84d-0d7f6567efc2",
+  "title": "SFTR Business Analyst / Subject Matter Expert",
+  "company": "G MASS",
+  "url": "https://jobs.workable.com/view/wfk9Mpj8TDktiVcAEZ3uaG/hybrid-sftr-business-analyst-%2F-subject-matter-expert-in-london-at-g-mass",
+  "description": "We’re partnering with a regulatory reporting platform, as it strengthens the SFTR subject matter expertise behind its client-facing teams.\nThis is a client-facing advisory role rather than an in-house one. Instead of owning a single firm’s reporting framework, you will be deployed into client engagements, working alongside institutional clients to resolve SFTR reporting issues, validate their scope against ESMA guidance, and map their source data to the platform’s SFTR specification.\nThe work is primarily remediation. You will be helping clients resolve SFTR reporting issues - scoping the extent of a problem, correcting and resubmitting historic reporting, and supporting them where regulatory notification is required. This is an initial 12-month contract.\nThe defining requirement is the ability to translate between the business and the regulation. Regulatory knowledge alone is not the differentiator: the scarcer and more valuable profile is someone who has worked in securities finance and can sit with a client, discuss the products they trade, and explain clearly what those products mean for what they must report. This is a mid-to-senior business analyst position, based in London or elsewhere in Europe, with most clients European and predominantly sell-side.\n\nKey Responsibilities\n- Act as the SFTR subject matter expert on client engagements, providing hands-on business analysis support to institutions resolving SFTR reporting issues.\n- Scope and size issues identified through internal or external audit - establishing how many trades and which fields are affected, and the true extent of the exposure.\n- Lead back-reporting exercises, correcting and resubmitting historic misreported or unreported transactions.\n- Support clients in preparing for regulator notification and in responding to regulatory enquiries arising from reporting failures.\n- Engage clients directly on the securities finance products they trade, translating those products into clear reporting obligations.\n- Validate reporting scope and requirements against ESMA guidance, assessed specifically against each client’s investable universe.\n- Analyse client source system datasets, including BRS Aladdin, to determine which attributes will service their SFTR reporting requirements.\n- Map client data artefacts to the platform’s SFTR specification, identifying gaps, ambiguities, and fields requiring attention.\n- Lead working sessions with key client stakeholders to resolve specific data gaps and interpretive questions, providing expertise directly in the room.\n- Prioritise the fields and data elements requiring attention in conjunction with the client, and document the resulting analysis and recommendations.\n- Produce Business Requirements Documents and test scripts built around each client’s business scenarios.\n- Provide documented subject matter expertise on specific concerns raised over the course of an engagement, and prepare clear, high-level summaries of engagement activity and outcomes for client distribution.\n\n- Mid-to-senior business analyst experience gained in capital markets, with a track record in regulatory reporting change. Sell-side and banking backgrounds are preferred, given the client base.\n- Deep, hands-on SFTR expertise, including direct experience of scope validation, field-level mapping, back-reporting, and data quality remediation.\n- Front or middle office experience in securities finance - securities lending, repo, or collateral management - rather than regulatory interpretation alone. The ability to discuss a client’s product set with authority and translate it into reporting obligations is the single most valuable attribute for this role.\n- Experience of remediation work driven by internal or external audit findings, including back-reporting and regulator notification, is a strong advantage.\n- Strong business analysis and project management discipline covering scoping, gap assessment, requirements documentation, and QA / UAT testing.\n- Familiarity with the source systems and order management platforms used across the client base - BRS Aladdin, Charles River (CRIMS), or Thinkfolio - is valuable.\n- Broader regulatory reporting exposure across EMIR, MiFID II / MiFIR, or CFTC / SEC regimes.\n- A track record of producing client-ready documentation - BRDs, test scripts, and analysis summaries - to a standard that withstands scrutiny.\n- Comfortable running engagements with a high degree of autonomy, managing more than one client at a time and adapting as review and sign-off cycles dictate.\n- Excellent stakeholder management and consulting presence, with the confidence to lead sessions with senior client stakeholders and represent subject matter expertise credibly.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-11-12T11:51:21.474Z",
+  "closes": null,
+  "employment_type": "Contract",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-17T01:12:18+00:00",
+  "query": "property investment analyst",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 2.2,
+    "signals": [
+      "lending"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Not real estate or a finance area you picked - it matched only on lending",
+    "starts_now": true
+  }
+}

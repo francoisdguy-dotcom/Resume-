@@ -1,0 +1,45 @@
+{
+  "source": "greenhouse",
+  "source_id": "northmarq:5450981008",
+  "title": "Business Analyst III - Data, Automation & AI",
+  "company": "Northmarq",
+  "url": "https://job-boards.greenhouse.io/northmarq/jobs/5450981008",
+  "description": "At Northmarq, you can be part of something special. Northmarq is a unique capital markets resource for commercial real estate investors, providing our clients access to experts in debt, equity, investment sales, loan servicing, and fund management. We offer you a career path with best-in-class training, and we foster inclusive teams committed to collaboration, mentoring, and growth. At Northmarq, we will help you unlock your potential – whether you are an industry veteran or you’re just getting started. Your new career is waiting. Start something special today.  Northmarq was voted by Real Estate Forum as one of The Best Places to Work in Commercial Real Estate!\n\nNorthmarq is seeking an experienced Business Analyst III in its Bloomington, MN headquarters office. The Business Analyst III owns discovery and requirements for large, complex, or cross-functional initiatives, bringing structure to ambiguous problems, aligning senior stakeholders, and documenting the decisions, assumptions, dependencies, risks, and tradeoffs that shape delivery. This role also strengthens the analysis discipline by mentoring other analysts, improving standards and practices, and influencing solution direction, with success measured by independent ownership, complexity handled, stronger team capability, durable stakeholder alignment, and sustained requirements quality.\n\nNorthmarq does not provide immigration sponsorship for this position. Candidates must possess unrestricted authorization to work in the U.S. for any employer, without the need for sponsorship now or in the future, to be considered for this position.\n\n*This role supports a flexible schedule that prioritizes in ‑ office teamwork, with flexibility for remote work when appropriate.\n\nSpecialization: Data, Automation & AI\nDemonstrated expertise in:\n• Data platforms, integration, analytics, and reporting.\n• Workflow automation and intelligent process improvement.\n• AI-enabled products, copilots, and agent-based capabilities.\n• Data governance, quality, privacy, and responsible AI practices.\n• AI evaluation, risk management, and human oversight.\n• Applying data, automation, and AI to improve business outcomes.\n\nResponsibilities\n• Own end-to-end discovery and requirements for large, complex, or cross-functional initiatives, from initial framing through delivery and adoption.\n• Structure ambiguous or loosely defined problems into a clear analysis approach, sequence of decisions, and set of deliverables.\n• Produce and maintain the requirements artifacts a complex initiative needs, including user stories, acceptance criteria, process and data flows, business rules, and integration or data mappings.\n• Anticipate downstream impacts, exception paths, integration needs, and organizational dependencies before they affect delivery.\n• Facilitate alignment among senior stakeholders with different needs, constraints, and priorities, and drive open questions to closure.\n• Present analysis, options, and recommendations clearly to business and technology leaders, including the implications of each option.\n• Influence solution direction by framing tradeoffs in terms of business outcome, risk, effort, and downstream cost.\n• Support roadmap and prioritization discussions with evidence, impact assessments, and clearly stated dependencies.\n• Mentor Junior Business Analysts and Business Analysts in discovery facilitation, story structuring, and documentation standards.\n• Review the work of other analysts and provide specific, constructive feedback that measurably improves quality.\n• Improve analysis standards, templates, and practices, and help the team adopt them consistently.\n• Contribute to onboarding and knowledge sharing so that domain expertise is not concentrated in one person.\n\nRequired Qualifications\n• A degree in business, information technology, analytics, or a related field, or an equivalent combination of education, certification, and relevant experience.\n• 5-7 years of experience in business analysis, data analytics, automation, AI initiatives, technology implementations, or related disciplines.\n• Experience mentoring or coaching other analysts and improving team practices.\n• Experience leading requirements for programs involving several teams, vendors, or business units.\n• Experience with data platform, integration, reporting and analytics, workflow automation, or AI-enabled initiatives.\n\nPreferred Qualifications\n• Depth in process analysis, data analysis, and requirements practices, including integration, exception, and downstream impact analysis.\n• Fluency with backlog and work management tools such as Azure DevOps, Jira, or Asana, and with process mapping tools such as Visio, Lucidchart, or Miro.\n• Ability to query and analyze data independently using SQL or comparable methods.\n• Familiarity with design collaboration tools such as Figma, and with AI assistants or automation platforms used to accelerate analysis work.\n• Advanced facilitation and negotiation skills, including experience aligning senior stakeholders with competing priorities.\n• Strong written communication, with a record of documentation that others rely on to make and defend decisions.\n• Sound judgment about scope, risk, and tradeoffs, with the credibility to raise concerns to senior audiences.\n• Advanced certification in business analysis or agile delivery, such as CBAP, CCBA, PMI-PBA, or a recognized agile credential.\n\nNorthmarq offers a highly competitive benefits package including: medical, dental, vision, paid time off, 401K match and an annual discretionary contribution based on business performance, paid parental leave and adoption assistance, education assistance, volunteer paid time off, charitable contribution match and so much more!\n\nNorthmarq carefully considers multiple factors to determine compensation, including a candidate’s education, training, and experience. The salary range for the Business Analyst III position is $90,000.00 to $130,000.00 annually. This range is a good faith estimate and the actual compensation that is offered to a successful candidate will depend on the candidate’s skills, qualifications, and experience.\n\n#LI-Onsite #LI-LA1",
+  "city": "Minneapolis",
+  "region": null,
+  "country": "United States",
+  "posted": "2026-12-16T11:21:39-05:00",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-17T01:09:35+00:00",
+  "query": null,
+  "extra": {
+    "tenant": "northmarq",
+    "location": "Minneapolis, Minnesota, United States"
+  },
+  "assessment": {
+    "score": 3.69,
+    "signals": [
+      "real_estate",
+      "lending",
+      "investment_transactions",
+      "asset_management"
+    ],
+    "evidence": [
+      "M6 - live construction loan intervention and phased completion advice"
+    ],
+    "blockers": [
+      "States ~5+ years' experience - he has placement-level experience"
+    ],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "US role - US citizenship is a genuine differentiator here (S1)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~5+ years' experience - he has placement-level experience",
+    "starts_now": true
+  }
+}
