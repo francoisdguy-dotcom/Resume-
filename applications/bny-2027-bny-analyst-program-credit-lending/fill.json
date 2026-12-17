@@ -1,0 +1,158 @@
+{
+ "first_name": "Francois",
+ "last_name": "Guy",
+ "full_name": "Francois Guy",
+ "email": "francoisdguy@gmail.com",
+ "phone": "+44 7886 191376",
+ "address_line1": "28 Martin Lane",
+ "city": "London",
+ "postcode": "EC4R 0DR",
+ "country": "United Kingdom",
+ "linkedin": "linkedin.com/in/francoisdguy",
+ "right_to_work_uk": "yes",
+ "needs_sponsorship_uk": "no",
+ "right_to_work_us": "yes",
+ "needs_sponsorship_us": "no",
+ "university": "Durham University",
+ "degree": "BSc Finance",
+ "degree_class": "First",
+ "graduation_date": "2026-07-02",
+ "current_course": "MSc Real Estate Economics and Finance, London School of Economics and Political Science",
+ "current_course_end": "2027-08-31",
+ "availability": "September 2027, on completion of the MSc",
+ "notice_period": "None",
+ "salary_expectation": "",
+ "how_heard": [
+  "LinkedIn",
+  "/linkedin/",
+  "/job board|jobs board|job site|online job/",
+  "/website|online|internet|web search/",
+  "/indeed|glassdoor|bright network|targetjobs|gradcracker|prospects|milkround/"
+ ],
+ "gender": "Male",
+ "ethnicity": [
+  "Black Caribbean",
+  "Black or Black British - Caribbean",
+  "Black / African / Caribbean / Black British - Caribbean",
+  "/black.*caribbean|caribbean.*black/i",
+  "Mixed - White and Black Caribbean",
+  "/mixed.*black caribbean/i",
+  "Black or African American"
+ ],
+ "disability": "No",
+ "employment": [
+  {
+   "employer": "Meridian Financial Group",
+   "title": "Credit & Underwriting Analyst",
+   "start": "2026-06-01",
+   "end": "2026-09-01",
+   "description": "Private real estate mortgage fund, Providenciales, TCI."
+  },
+  {
+   "employer": "Meridian Financial Group",
+   "title": "Credit & Underwriting Analyst",
+   "start": "2025-06-01",
+   "end": "2025-09-01",
+   "description": "Private real estate mortgage fund, Providenciales, TCI."
+  },
+  {
+   "employer": "Coriats HSMA",
+   "title": "Compliance Assistant",
+   "start": "2024-07-01",
+   "end": "2024-09-01",
+   "description": "Providenciales, TCI."
+  },
+  {
+   "employer": "Baker Tilly",
+   "title": "Accounting Intern",
+   "start": "2022-06-01",
+   "end": "2022-07-01",
+   "description": "Providenciales, TCI."
+  }
+ ],
+ "custom": [
+  {
+   "match": "Education (current)",
+   "answer": "London School of Economics and Political Science - MSc Real Estate Economics and Finance, September 2026 to 31 August 2027"
+  },
+  {
+   "match": "Education (previous)",
+   "answer": "Durham University (St Chad's College) - BSc Finance, First Class Honours, awarded 2 July 2026"
+  },
+  {
+   "match": "Dissertation",
+   "answer": "Demand-Pull vs. Cost-Push Inflation and the Dynamic Inflation Beta of UK REITs, 2005-2024 (78%)"
+  },
+  {
+   "match": "Employment 1",
+   "answer": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2026"
+  },
+  {
+   "match": "Employment 2",
+   "answer": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2025"
+  },
+  {
+   "match": "Employment 4",
+   "answer": "Coriats HSMA, Providenciales, TCI - Compliance Assistant - July to September 2024"
+  },
+  {
+   "match": "Professional memberships",
+   "answer": "RICS Student Member (ID 0987507); NAIOP Student Member (ID 965337); A.CRE Real Estate Financial Modeling Accelerator"
+  },
+  {
+   "match": "/why (do you want to |would you like to |are you )?(join|work (for|at|with)|apply (to|for)|choose|interested in) (us|our|the (firm|company|bank|fund|team|group))|why us\\b|why (this|our) (firm|company|organisation|organization)|why .*bny/i",
+   "answer": "BNY's Credit and Lending Practice supports clients' financing needs while holding to credit discipline and risk management, and its analysts work across credit analysis, underwriting, portfolio monitoring and transaction support rather than one narrow step. My lending experience so far is in real estate; a 24-month rotational programme with structured mentorship is the route I want into broader corporate credit, and the posting's focus on how lending decisions balance growth, risk and client needs is the judgement I started learning at Meridian."
+  },
+  {
+   "match": "Why Credit & Lending?",
+   "answer": "At Meridian Financial Group, a private real estate mortgage fund, I owned the credit process on 2 live loan applications totalling $400k: reviewing borrower financials, sizing debt against collateral, testing each loan against LTV, LTC and DSCR thresholds, and presenting my recommendation to the Managing Director ahead of the board's decision. I also carried out site visits for ongoing monitoring and supported a default through court proceedings to obtain power of sale. Seeing both the underwriting and what happens when a loan fails is why I want to build a career in credit."
+  },
+  {
+   "match": "Ethnicity (if asked)",
+   "answer": "Black Caribbean - or, if not offered, the first option that names Black Caribbean (e.g. Black or Black British - Caribbean; Mixed - White and Black Caribbean)"
+  },
+  {
+   "match": "/\\b(select|which|choose)\\b.{0,30}\\b(university|institution)\\b|\\buniversity you.{0,20}graduat/",
+   "answer": [
+    "London School of Economics",
+    "/london school of economics|\\bLSE\\b/",
+    "Durham University",
+    "/\\bdurham\\b/",
+    "Other – not listed",
+    "/other.{0,5}not listed|not listed|not in (the )?list/"
+   ],
+   "override": true
+  },
+  {
+   "match": "/\\b(faculty|field of study|area of study|subject area|degree subject|discipline|major)\\b/",
+   "answer": [
+    "Finance",
+    "/^finance\\b/",
+    "Economics",
+    "/^business\\b/"
+   ],
+   "override": true
+  },
+  {
+   "match": "/\\bavailable\\b.{0,30}\\b(full|whole|entire) (duration|length|programme|program)\\b/",
+   "answer": "Yes",
+   "override": true
+  },
+  {
+   "match": "/\\b(preferred|earliest|desired|intended)\\b.{0,15}\\bstart\\b|\\bwhen (can|could|would) you (start|join)\\b/",
+   "answer": [
+    "/sep\\w* 2027/",
+    "/(autumn|fall) 2027/",
+    "/late 2027|2027.{0,5}\\(?jul/",
+    "/^2027$/"
+   ],
+   "override": true
+  },
+  {
+   "match": "/\\b(previously|ever|before)\\b.{0,25}\\b(employed|worked)\\b.{0,10}\\b(by|for|at)\\b/",
+   "answer": "No",
+   "override": true
+  }
+ ],
+ "cover_letter": "Dear Hiring Team,\n\nI am applying for the 2027 BNY Analyst Program - Credit & Lending in London. I have worked on the credit side of a private real estate mortgage fund, hold a First in Finance from Durham, and am studying for an MSc in Real Estate Economics and Finance at the London School of Economics.\n\nAt Meridian Financial Group, I owned the credit process end-to-end on 2 live loan applications totalling $400k. I reviewed each borrower's financials, sized debt against collateral, tested each loan against LTV, LTC and DSCR thresholds, and stress-tested deals against cost overruns, value decline and construction delays. I then presented my analysis and recommendation to the Managing Director ahead of the board's decision. Preparing that credit case taught me that a lending decision is a balance between what the client needs and what the lender can safely carry, which is the judgement your posting says analysts learn to make.\n\nThe work did not stop once a loan was made. I carried out site visits as part of ongoing monitoring, flagged budget shortfalls on live construction loans, and supported a default that went through court proceedings to obtain power of sale, then worked on the sale of the property. Seeing a loan fail showed me why portfolio reviews and early warning on risk indicators matter as much as the original underwriting.\n\nWhat draws me to the Credit and Lending Practice is that it supports clients' financing needs while holding to credit discipline, and that its analysts work across credit analysis, underwriting, portfolio monitoring and transaction support rather than one narrow step. My experience so far is in real estate lending; a 24-month rotational programme with structured mentorship is the route I want into broader corporate credit. My dissertation, marked 78%, used a structural VAR, DCC-MGARCH and threshold regression in Stata and Python, so working with financial data is familiar to me.\n\nI am available from September 2027, on completion of my MSc on 31 August 2027. I am a British citizen with full right to work in the UK. Thank you for considering my application.\n\nYours sincerely,\nFrancois Guy"
+}
