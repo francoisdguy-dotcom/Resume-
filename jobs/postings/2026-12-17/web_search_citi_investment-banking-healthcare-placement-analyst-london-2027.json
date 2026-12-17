@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "citi:investment-banking-healthcare-placement-analyst-london-2027",
+ "title": "Investment Banking - Healthcare, Placement Analyst, London 2027",
+ "company": "Citi",
+ "url": "https://jobs.citi.com/job/london/banking-investment-banking-healthcare-placement-analyst-london-united-kingdom-2027/287/102509266800",
+ "description": "Citi - Investment Banking - Healthcare, Placement Analyst, London 2027. Found by the daily web search on 2026-12-17. 3-6 month placement in the IB Healthcare team, London (25 Canada Square), starting February 2027. Open to students whose degree allows a 3-6 month placement, or graduates; 2:1 expected. Citi's page: rolling basis, no deadline.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-17T19:35:26+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-17"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "banking"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "3-6 month placement in the IB Healthcare team, London (25 Canada Square), starting February 2027. Open to students whose degree allows a 3-6 month placement, or graduates; 2:1 expected. Citi's page: rolling basis, no deadline."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "IB placement at Citi from Feb 2027, open to graduates, rolling."
+}

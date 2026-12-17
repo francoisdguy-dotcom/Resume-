@@ -66,7 +66,15 @@ FINDS = {
          "10-week summer analyst programme starting June 2027, one week of training then the UK, Europe & MEA FIG team. "
          "Citi's page: rolling basis, no deadline. Penultimate or final year, 2:1 expected.",
          "https://jobs.citi.com/job/london/banking-investment-banking-financial-institution-group-fig-summer-analyst-london-united-kingdom-2027/287/102161060416",
-         "FIG investment banking internship at Citi, London, rolling, no deadline.", "Internship"),
+         "FIG IB internship at Citi; asks for a 2nd language (you list English only).", "Internship"),
+        # 19:12 London run. Read on Citi's own page: posted 27 Oct 2026, rolling,
+        # "There is no deadline for applications", Apply button live (req 261003080).
+        ("Citi", "Investment Banking - Healthcare, Placement Analyst, London 2027", "banking", "",
+         "3-6 month placement in the IB Healthcare team, London (25 Canada Square), starting February 2027. "
+         "Open to students whose degree allows a 3-6 month placement, or graduates; 2:1 expected. "
+         "Citi's page: rolling basis, no deadline.",
+         "https://jobs.citi.com/job/london/banking-investment-banking-healthcare-placement-analyst-london-united-kingdom-2027/287/102509266800",
+         "IB placement at Citi from Feb 2027, open to graduates, rolling.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
