@@ -128,8 +128,10 @@ Every run ends the same way: see "Finishing a run".
    `jobs/postings/<today>/`, read it against `profile/master.md`. Where your honest view is that it
    is not worth one of his applications, say why in the digest. Optionally add a short plain
    `"why"` line to the record (under 80 characters, no jargon) - the page shows it on the card.
-   London first; real estate first, then the finance areas he picked (private equity, asset
-   management, private credit, infrastructure, corporate and private banking, credit ratings);
+   London first. Since 17 Dec 2026 ("more finance roles") finance ranks level with real estate:
+   investment banking and M&A, markets and sales & trading, asset management, private equity,
+   private credit, infrastructure, corporate and private banking, credit ratings, deals and
+   restructuring, equity and credit research;
    no compliance roles, and no support jobs at finance firms; a role that starts now is held
    back. Trackr's terms forbid automated reading: never fetch it, but a Trackr link he pastes
    is a normal Apply request.

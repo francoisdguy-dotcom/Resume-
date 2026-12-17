@@ -563,6 +563,15 @@ for _t, _d, _want in [
 check("finance areas named from the title", finance_areas("Private Credit Analyst", ""), ["private credit"])
 check("finance areas from the team the role sits in", "asset management" in finance_areas("Analyst", "You will join our asset management team."), True)
 check("finance areas: boilerplate alone does not count", finance_areas("Analyst", "We are a global private equity firm."), [])
+# More finance, 17 Dec 2026: markets, deals and restructuring, research.
+check("markets: Sales & Trading is front office, not a sales job",
+      "markets" in finance_areas("Sales & Trading Graduate Programme 2027", ""), True)
+check("deals: restructuring named in the title", "deals and restructuring" in finance_areas("Restructuring Analyst - Graduate 2027", ""), True)
+check("research: equity research named in the title", "research" in finance_areas("Equity Research Summer Analyst 2027", ""), True)
+check("a plain sales job is still not finance", finance_areas("Sales Executive Graduate", ""), [])
+for _t in ("Global Markets Summer Analyst 2027 - London", "Restructuring Graduate Programme 2027", "Sales & Trading Graduate Programme 2027"):
+    _a = assess(_t, "Graduate programme in London starting September 2027.", 1.0, "United Kingdom")
+    check(f"more finance shortlists: {_t!r}", decide(_a, 4.5), "shortlist")
 check("finance areas: a support title ignores the body", finance_areas("Software Engineer", "Join our private equity team."), [])
 check("finance areas: a support title ignores a division in the title too", finance_areas("Asset Management: COO Internship", ""), [])
 check("finance areas: client group and product is not investment work", finance_areas("Asset Management: Client Group & Product Internship", ""), [])

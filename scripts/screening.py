@@ -272,6 +272,9 @@ TITLE_ROLE_TERMS = [
     r"\bprivate equity\b", r"\bbuy[- ]?outs?\b", r"\binfrastructure (investment|fund|equity|debt|finance)",
     r"\bproject finance\b", r"\bcredit ratings?\b", r"\bratings analyst\b", r"\bM&A\b",
     r"\bcapital markets\b", r"\bleveraged finance\b", r"\bdirect lending\b",
+    # More finance, 17 Dec 2026.
+    r"\bmarkets\b", r"\btrading\b", r"\bstructuring\b", r"\bfixed income\b", r"\brestructuring\b",
+    r"\bdeals\b", r"\bdue diligence\b", r"\bequity research\b", r"\bcorporate finance\b", r"\bsummer analyst\b",
 ]
 
 # --------------------------------------------------------------------------
@@ -475,9 +478,19 @@ FINANCE_AREAS: dict[str, list[str]] = {
                 r"transaction (services|advisory)", r"financial sponsors?", r"global banking", r"lending (team|analyst|graduate)"],
     "credit ratings": [r"credit ratings?", r"ratings? agenc", r"ratings? (analyst|associate|intern|team|group)",
                        r"\bratings\b"],
+    # Added 17 Dec 2026 ("more finance roles"): the rest of the front office his
+    # daily search already asks for - markets, deals and restructuring, research.
+    "markets": [r"global markets", r"sales (and|&) trading", r"\bS&T\b", r"fixed income", r"\bFICC\b",
+                r"\bmarkets (analyst|associate|graduate|intern|internship|programme|program|division|desk)",
+                r"\b(rates|credit|equities|fx|commodities) (trading|sales|desk|structuring)", r"\bstructuring\b",
+                r"\btrading (analyst|associate|graduate|intern|desk|programme)"],
+    "deals and restructuring": [r"restructuring", r"\bdeals?\b (team|advisory|graduate|analyst|associate|programme)",
+                                r"financial due diligence", r"valuations? (advisory|services)", r"lead advisory",
+                                r"\b(turnaround|insolvency)\b", r"debt advisory"],
+    "research": [r"equity research", r"credit research", r"investment research", r"\bmacro (research|strategy)"],
 }
 # The wording that puts an area in the role rather than the firm's blurb.
-_AREA_ROLE = (r"[^.;\n]{0,40}\b(team|division|group|desk|business|function|department|analyst|associate|"
+_AREA_ROLE = (r"[^.;\n]{0,40}\b(team|division|group|desk|function|department|analyst|associate|"
               r"intern|internship|programme|program|rotation|graduate|placement)\b")
 _ROLE_AREA = r"\b(join|within|in|on|support|supporting|across) (our|the|a)\b[^.;\n]{0,30}"
 # Titles naming a job that is not investment work, wherever it sits.
@@ -493,12 +506,16 @@ NON_FINANCE_FUNCTION_TITLE = re.compile(
 )
 
 
+# Front-office titles that contain a support-function word ("Sales & Trading").
+FRONT_OFFICE_TITLE = re.compile(r"sales (and|&) trading|\bS&T\b|(rates|credit|equities|fx|fixed income) sales", re.I)
+
+
 def finance_areas(title: str, description: str) -> list[str]:
     """The finance areas this role itself is in, real estate aside."""
     title = title or ""
     body = description or ""
     found: list[str] = []
-    title_function_elsewhere = bool(NON_FINANCE_FUNCTION_TITLE.search(title))
+    title_function_elsewhere = bool(NON_FINANCE_FUNCTION_TITLE.search(FRONT_OFFICE_TITLE.sub("", title)))
     if title_function_elsewhere:
         # A support job at a finance firm, even when the title also names the
         # division ("Asset Management: COO Internship").
@@ -864,7 +881,8 @@ def assess(
     if result.finance_areas and not real_estate:
         # Real estate first, as he asked: a finance role ranks below an equally
         # good real estate one.
-        bonus -= 0.25  # 15 Dec 2026: he wants finance roles too, not only real estate
+        # 17 Dec 2026: "more finance roles". Finance now ranks level with real
+        # estate (it was 0.25 behind since 15 Dec).
         result.notes.append(f"Finance, not real estate ({', '.join(result.finance_areas)})")
     if _matches(NO_SPONSORSHIP_TERMS, text):
         bonus += 0.5

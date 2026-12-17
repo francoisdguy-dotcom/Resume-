@@ -66,7 +66,7 @@ def plain(evidence: str) -> tuple[str, str]:
 
 def mail_moved_on(entry: Any) -> str:
     """The day his email moved this entry to the stage it is at now, or "" if it was not his email."""
-    for step in reversed(entry.history or []):
+    for step in reversed(getattr(entry, "history", None) or []):
         if not isinstance(step, dict) or step.get("status") != entry.status:
             continue
         if str(step.get("note") or "").startswith("mail:"):

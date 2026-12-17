@@ -119,6 +119,24 @@ queries:
   - economics graduate analyst
   - summer analyst 2027
   - off-cycle internship finance
+  # More finance, 17 Dec 2026: "more finance roles". Markets, deals and
+  # restructuring, research, and the generic graduate-scheme names banks use.
+  - global markets graduate
+  - sales and trading graduate
+  - markets summer analyst
+  - fixed income analyst
+  - restructuring graduate
+  - restructuring analyst
+  - deals graduate
+  - financial due diligence graduate
+  - valuations graduate
+  - credit analyst graduate
+  - investment analyst graduate
+  - hedge fund analyst
+  - private markets analyst
+  - structured finance analyst
+  - mergers and acquisitions analyst
+  - investment banking summer analyst
 
 # Named employers on reachable boards. Reachability and terms for each are
 # recorded in references/sources.md with the date they were verified.
@@ -184,7 +202,7 @@ limits:
   max_per_query: 100          # API page size ceiling
   shortlist_size: 90          # how many reach his page from one day's search
   # On employer boards, only titles matching this are read in full.
-  employer_title_filter: "real estate|property|surveyor|valuation|analyst|graduate|intern|trainee|associate|credit|lending|underwrit|acquisition|asset manage|invest|research|capital markets|debt|mortgage|development|private equity|infrastructure|banking|rating|portfolio|fund|finance|M&A"
+  employer_title_filter: "markets|trading|restructuring|deals|structur|real estate|property|surveyor|valuation|analyst|graduate|intern|trainee|associate|credit|lending|underwrit|acquisition|asset manage|invest|research|capital markets|debt|mortgage|development|private equity|infrastructure|banking|rating|portfolio|fund|finance|M&A"
   flagged_size: 40            # near misses listed; the rest are counted, not listed
   min_score_for_shortlist: 4.5
   request_delay_seconds: 1.5  # politeness; eFC's crawl-delay was 10, see sources.md
@@ -280,8 +298,8 @@ boards:
     order: newest
     country: United Kingdom
     weight: 0.95
-    max_detail_fetches: 120
-    time_budget_seconds: 600
+    max_detail_fetches: 160    # 17 Dec 2026: more finance titles pass the filter now
+    time_budget_seconds: 720
     closed_pattern: "\\bExpired\\b\\s*Applications closed"
     closes_pattern: "Apply by:\\s*([0-9/]+)"
     starts_pattern: "Start date:\\s*([0-9/]+)"
@@ -294,7 +312,10 @@ boards:
                     asset management, capital markets, infrastructure, investment management, investment bank,
                     corporate bank, private bank, private credit, leveraged finance, credit rating, ratings, M&A,
                     fund, portfolio, summer analyst, off-cycle, investment banking, corporate finance,
-                    equity research, transaction services, graduate analyst, finance graduate, economist]
+                    equity research, transaction services, graduate analyst, finance graduate, economist,
+                    global markets, markets, sales and trading, trading, fixed income, structuring, restructuring,
+                    deals, due diligence, valuations, hedge fund, private markets, structured finance,
+                    analyst programme, credit analyst, risk analyst, treasury, banking]
     title_exclude: [quantity, building survey, engineer, software, apprentice, placement, solicitor, paralegal, " law",
                     compliance, intellectual property, sales development, fire survey, land survey, geomatics,
                     hong kong, singapore, insight, spring week]
