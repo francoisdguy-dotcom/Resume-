@@ -1,0 +1,170 @@
+{
+ "first_name": "Francois",
+ "last_name": "Guy",
+ "full_name": "Francois Guy",
+ "email": "francoisdguy@gmail.com",
+ "phone": "+44 7886 191376",
+ "address_line1": "28 Martin Lane",
+ "city": "London",
+ "postcode": "EC4R 0DR",
+ "country": "United Kingdom",
+ "linkedin": "linkedin.com/in/francoisdguy",
+ "right_to_work_uk": "yes",
+ "needs_sponsorship_uk": "no",
+ "right_to_work_us": "yes",
+ "needs_sponsorship_us": "no",
+ "university": "Durham University",
+ "degree": "BSc Finance",
+ "degree_class": "First",
+ "graduation_date": "2026-07-02",
+ "current_course": "MSc Real Estate Economics and Finance, London School of Economics and Political Science",
+ "current_course_end": "2027-08-31",
+ "availability": "September 2027, on completion of the MSc",
+ "notice_period": "None",
+ "salary_expectation": "",
+ "how_heard": [
+  "LinkedIn",
+  "/linkedin/",
+  "/job board|jobs board|job site|online job/",
+  "/website|online|internet|web search/",
+  "/indeed|glassdoor|bright network|targetjobs|gradcracker|prospects|milkround/"
+ ],
+ "gender": "Male",
+ "ethnicity": [
+  "Black Caribbean",
+  "Black or Black British - Caribbean",
+  "Black / African / Caribbean / Black British - Caribbean",
+  "/black.*caribbean|caribbean.*black/i",
+  "Mixed - White and Black Caribbean",
+  "/mixed.*black caribbean/i",
+  "Black or African American"
+ ],
+ "disability": "No",
+ "employment": [
+  {
+   "employer": "Meridian Financial Group",
+   "title": "Credit & Underwriting Analyst",
+   "start": "2026-06-01",
+   "end": "2026-09-01",
+   "description": "Private real estate mortgage fund, Providenciales, TCI."
+  },
+  {
+   "employer": "Meridian Financial Group",
+   "title": "Credit & Underwriting Analyst",
+   "start": "2025-06-01",
+   "end": "2025-09-01",
+   "description": "Private real estate mortgage fund, Providenciales, TCI."
+  },
+  {
+   "employer": "Coriats HSMA",
+   "title": "Compliance Assistant",
+   "start": "2024-07-01",
+   "end": "2024-09-01",
+   "description": "Providenciales, TCI."
+  },
+  {
+   "employer": "Baker Tilly",
+   "title": "Accounting Intern",
+   "start": "2022-06-01",
+   "end": "2022-07-01",
+   "description": "Providenciales, TCI."
+  }
+ ],
+ "custom": [
+  {
+   "match": "Education (current)",
+   "answer": "London School of Economics and Political Science - MSc Real Estate Economics and Finance, September 2026 to 31 August 2027"
+  },
+  {
+   "match": "Education (previous)",
+   "answer": "Durham University (St Chad's College) - BSc Finance, First Class Honours, awarded 2 July 2026"
+  },
+  {
+   "match": "Dissertation",
+   "answer": "Demand-Pull vs. Cost-Push Inflation and the Dynamic Inflation Beta of UK REITs, 2005-2024 (78%)"
+  },
+  {
+   "match": "Employment 1",
+   "answer": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2026"
+  },
+  {
+   "match": "Employment 2",
+   "answer": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2025"
+  },
+  {
+   "match": "Employment 4",
+   "answer": "Coriats HSMA, Providenciales, TCI - Compliance Assistant - July to September 2024"
+  },
+  {
+   "match": "Professional memberships",
+   "answer": "RICS Student Member (ID 0987507); NAIOP Student Member (ID 965337); A.CRE Real Estate Financial Modeling Accelerator"
+  },
+  {
+   "match": "/why (do you want to |would you like to |are you )?(join|work (for|at|with)|apply (to|for)|choose|interested in) (us|our|the (firm|company|bank|fund|team|group))|why us\\b|why (this|our) (firm|company|organisation|organization)|why .*newmark/i",
+   "answer": "Analytics sits at the centre of the firm, building the models, maps and tools that Valuation, Planning, Rating, Development, Capital Markets and Occupier Solutions use. That breadth is what I want from a first data role in real estate: one team whose work is used across the whole property cycle, within Newmark's international platform. The structure of the internship, a first week learning how each business line uses data and then five weeks owning one real brief, is the reason I am applying here."
+  },
+  {
+   "match": "/why (this|the|our) (role|position|programme|program|scheme|internship)|why (are you|do you want to) appl(y|ying) for (this|the) (role|position|programme|scheme)/i",
+   "answer": "It joins the two things I have done most: real estate analysis and building with data and code. At Meridian Financial Group, a private real estate mortgage fund, I produced the market research, comparables and feasibility analysis feeding lending decisions and adapted the fund's Excel cash-flow models to each deal. For TCI Rent I built and shipped a property rental platform end to end in Next.js and Supabase, used by real landlords and tenants. My dissertation (78%) modelled UK REIT inflation sensitivity in Stata and Python."
+  },
+  {
+   "match": "/why (a career in |are you interested in |)(property|real estate)/i",
+   "answer": "I have worked on property from several sides: lending against it at a private real estate mortgage fund, pricing a 34-unit, c.$50m residential development, and building a lettings platform that reached 14 properties under management. I chose an MSc in Real Estate Economics and Finance at LSE because I want a career in it, and data is where I can add the most."
+  },
+  {
+   "match": "Coding experience",
+   "answer": "Python (working knowledge: Pandas, NumPy for data analysis) and Stata (advanced). I built my dissertation models in Stata and Python. I also built and shipped a web application end to end for TCI Rent in Next.js and Supabase, deployed on Netlify."
+  },
+  {
+   "match": "Describe a project where you explored a question, checked your results or improved a process",
+   "answer": "My dissertation asked whether UK REITs hedge inflation, and whether the answer depends on what is causing the inflation. I separated demand-pull from cost-push shocks with a structural VAR, estimated time-varying inflation betas with DCC-MGARCH and located the regime break with threshold regression, then checked the result with forecast error variance decomposition and rolling-window estimation. The finding was a structural tipping point at 4% annualised inflation: below it REITs preserve real value, above it the monetary policy response neutralises the hedge. It was marked 78%."
+  },
+  {
+   "match": "Ethnicity (if asked)",
+   "answer": "Black Caribbean - or, if not offered, the first option that names Black Caribbean (e.g. Black or Black British - Caribbean; Mixed - White and Black Caribbean)"
+  },
+  {
+   "match": "/\\b(select|which|choose)\\b.{0,30}\\b(university|institution)\\b|\\buniversity you.{0,20}graduat/",
+   "answer": [
+    "London School of Economics",
+    "/london school of economics|\\bLSE\\b/",
+    "Durham University",
+    "/\\bdurham\\b/",
+    "Other – not listed",
+    "/other.{0,5}not listed|not listed|not in (the )?list/"
+   ],
+   "override": true
+  },
+  {
+   "match": "/\\b(faculty|field of study|area of study|subject area|degree subject|discipline|major)\\b/",
+   "answer": [
+    "Finance",
+    "/^finance\\b/",
+    "Economics",
+    "/^business\\b/"
+   ],
+   "override": true
+  },
+  {
+   "match": "/\\bavailable\\b.{0,30}\\b(full|whole|entire) (duration|length|programme|program)\\b/",
+   "answer": "Yes",
+   "override": true
+  },
+  {
+   "match": "/\\b(preferred|earliest|desired|intended)\\b.{0,15}\\bstart\\b|\\bwhen (can|could|would) you (start|join)\\b/",
+   "answer": [
+    "/sep\\w* 2027/",
+    "/(autumn|fall) 2027/",
+    "/late 2027|2027.{0,5}\\(?jul/",
+    "/^2027$/"
+   ],
+   "override": true
+  },
+  {
+   "match": "/\\b(previously|ever|before)\\b.{0,25}\\b(employed|worked)\\b.{0,10}\\b(by|for|at)\\b/",
+   "answer": "No",
+   "override": true
+  }
+ ],
+ "cover_letter": "Dear Hiring Team,\n\nI am applying for the Real Estate Data Analyst - Internship Programme 2027 with the Analytics team in your West End office. I hold a First in Finance from Durham, I am studying for an MSc in Real Estate Economics and Finance at the London School of Economics, and I have built and used property data tools in practice, not only in coursework.\n\nFor TCI Rent, a lettings business I co-founded, I built and shipped the platform end to end in Next.js and Supabase, deployed on Netlify, taking it from nothing to a live service used by landlords and tenants and scaling it to 14 properties under management. It is the closest thing I have done to the project your posting describes: a working tool built for real users.\n\nMy undergraduate dissertation, marked 78%, modelled the inflation sensitivity of UK REITs from 2005 to 2024 using a structural VAR, DCC-MGARCH and threshold regression, built in Stata and Python. The finding, a structural tipping point at 4% annualised inflation, was validated with forecast error variance decomposition and rolling-window estimation before I relied on it.\n\nAt Meridian Financial Group, a private real estate mortgage fund, I produced the market research, comparables and feasibility analysis that fed lending decisions, adapted the fund's Excel cash-flow models to each deal, and presented my recommendations to the Managing Director ahead of the board's decision. That is where I saw how much a decision depends on data that has been checked and explained clearly.\n\nWhat draws me to this internship is its shape. Analytics sits between Valuation, Planning, Rating, Capital Markets and Occupier Solutions, and the chance to spend a first week learning how each of them uses data, then own one real brief for five weeks, is the kind of work I want to do with my real estate economics. Being part of the former Gerald Eve business, now within Newmark's international platform, adds a breadth of property data that a smaller firm could not offer.\n\nI can take the internship alongside my MSc. I am a British citizen with full right to work in the UK. Thank you for considering my application.\n\nYours sincerely,\nFrancois Guy"
+}
