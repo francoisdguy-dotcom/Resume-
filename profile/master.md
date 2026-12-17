@@ -557,3 +557,6 @@ from "June 2026 – Present".
 
 **OQ-16 — Superlative evidence.** Per R-4, the backing for both superlatives has not yet been
 recorded. Needed for interview preparation, not for CV issuance.
+
+## AI project (confirmed by Francois, 17 Dec 2026)
+- AI1: Built a job-search agent using Anthropic's Claude (2026): searches job boards, screens postings against fixed rules (location, start date, eligibility), drafts tailored CVs and cover letters, and prepares application forms. Guardrails: only facts from a single verified record of his experience; never submits (he reviews and submits each application himself); never enters passwords or verification codes.

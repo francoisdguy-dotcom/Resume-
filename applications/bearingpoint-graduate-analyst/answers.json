@@ -130,7 +130,7 @@
   },
   {
    "q": "Why BearingPoint?",
-   "a": "Your posting asks graduates to find where data, automation or AI would improve a client outcome, and to recognise when a non-AI solution is the better one. With GenAIQ, its agentic AI platform, and the outcome-based BearingPoint Store launched in July 2026, BearingPoint is selling AI as delivered results rather than as advice. I have built and shipped a live web platform myself and done analysis that fed real lending decisions, and I want to learn consulting where both matter. B°School and the Young MCA would give me a structured start that my finance background does not."
+   "a": "Your posting asks graduates to find where data, automation or AI would improve a client outcome, and to recognise when a non-AI solution is the better one. With GenAIQ, its agentic AI platform, and the outcome-based BearingPoint Store launched in July 2026, BearingPoint is selling AI as delivered results rather than as advice. I have built and shipped a live web platform myself and done analysis that fed real lending decisions, and I want to learn consulting where both matter. B\u00b0School and the Young MCA would give me a structured start that my finance background does not."
   },
   {
    "q": "Why the Graduate Analyst role in the Core Consulting Team?",
@@ -151,6 +151,11 @@
   {
    "q": "Ethnicity (if asked)",
    "a": "Black Caribbean (first matching option: 'Black or Black British - Caribbean'; else the mixed option naming Black Caribbean)"
+  },
+  {
+   "q": "Tell us about a time when you used or explored an AI tool (AI question)",
+   "a": "Applying for graduate roles while starting my MSc at LSE, I wanted to cut the time spent on repetitive work without lowering the quality of each application. I set myself a test: could I build a simple AI agent, using Anthropic's Claude, to run the workflow while I kept control of every decision that mattered?\n\nI approached it as a process-design problem. I mapped the workflow into steps (search job boards, screen postings against my criteria, tailor a CV and cover letter, prepare the application form) and asked at each step whether AI added value or whether a simpler rule was better. Screening by location, start date and eligibility worked best as fixed rules, not AI judgement. Drafting tailored documents is where AI saved the most time.\n\nThe main risk was accuracy: a model can confidently state things that are not true. So I built a guardrail: the agent may only use facts from a single verified record of my experience, and every claim must trace back to it. I also kept human oversight at the points that carry risk. The agent never submits anything; I review and submit each application myself, and it never enters passwords or verification codes.\n\nWhat I learned: AI output has to be tested and challenged, not trusted. The value came less from the model than from structuring the problem, setting clear rules on data and privacy, and deciding where a person must stay in the loop. That is the judgement I want to bring to clients at BearingPoint.",
+   "source": "Francois, 17 Dec 2026: his job-search agent built with Claude"
   }
  ],
  "flags": [
