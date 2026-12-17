@@ -1,0 +1,39 @@
+{
+  "source": "workable_search",
+  "source_id": "a6861c76-1b1d-4a3e-ba89-be20ac3a2aef",
+  "title": "Graduate building surveyor",
+  "company": "Cluttons",
+  "url": "https://jobs.workable.com/view/myEccB9c2FDDGdfYR5LcNX/hybrid-graduate-building-surveyor-in-london-at-cluttons",
+  "description": "The role\nThis is an excellent opportunity for an experienced Building Surveyor, a graduate looking to commence their APC, or someone already working towards chartership, to develop their career within a collaborative and supportive environment.\nThe role offers the opportunity to take ownership of building surveying instructions and portfolio surveys for key clients, building trusted relationships while delivering advice across a diverse range of properties and sectors.\nThe position includes a strong emphasis on core traditional building surveying duties, with project work across multiple sectors alongside a full range of professional building surveying services. You will have the opportunity to take ownership of portfolio surveys and key client instructions, manage client relationships and gain exposure to a wide variety of instructions while working closely with experienced Partners and Chartered Surveyors.\nFor graduates and APC candidates, full APC support is provided and is a key part of the role. You will benefit from a structured APC programme, dedicated mentoring from experienced Chartered Surveyors, regular progress reviews and exposure to a broad range of professional and project work. The team is committed to providing the breadth of experience, responsibility and coaching required to support successful progression to MRICS.\n\nResponsibilities\nPeople\n- Actively contribute to the effectiveness of the team, sharing knowledge and supporting colleagues.\n- Work collaboratively with graduates, APC candidates and experienced surveyors.\n- Support and mentor less experienced colleagues where appropriate.\n- Attend industry and networking events, keeping abreast of market developments and innovations and sharing insights with the wider team.\n- Comply with Cluttons' policies, procedures and management systems.\n\nClients and Business Development\n- Deliver building surveying services across a broad range of instructions and property sectors.\n- Undertake core building surveying duties, including contract administration and refurbishment projects across a range of property types.\n- Take ownership of portfolio surveys and building surveying instructions for key clients, managing delivery, reporting and client communication appropriate to experience level.\n- Develop strong and lasting client relationships, becoming a trusted point of contact and contributing to exceptional client service.\n- Contribute to the management and growth of the client base.\n- Assist in identifying and progressing new business opportunities.\n- Deliver a broad range of building surveying instructions with support from senior colleagues where required.\n- Manage assignments or workstreams within larger projects, appropriate to experience level.\n- Build strong relationships across service lines and disciplines.\n- Enhance Cluttons' reputation through excellent technical delivery and client service.\n\nFinancial\n- Deliver fee income commensurate with role and level of experience.\n- Deliver work in accordance with client and contractual requirements.\n- Assist with fee forecasting and project financial management where appropriate.\n- Provide accurate management information to Partners as required.\n- Contribute to initiatives focused on improving profitability and service delivery.\n\nSystems and Process\n- Adhere to company policies, procedures and quality standards.\n- Support the continuous improvement of working practices, standards and processes.\n- Contribute to team, departmental and business-wide initiatives as required.\n\nEssential Qualifications\n- Degree in Building Surveying.\n- Full UK driving licence.\n\nEssential Experience\n- Experience within a building surveying, property consultancy or construction environment.\n- Excellent communication and interpersonal skills, with the ability to communicate technical and complex matters clearly and concisely.\n- Good presentation and client-facing skills.\n- Ability to work effectively as part of a client-focused team.\n- Experience of collaborating with internal teams, stakeholders and external clients.\n- A sound technical understanding of building surveying principles and services appropriate to career stage.\n- Strong organisational skills and a proactive approach to work.\n\nDesirable Experience\n- Experience in contract administration and refurbishment projects.\n- Experience undertaking professional building surveying instructions, including surveys, dilapidations, planned maintenance and technical due diligence.\n- Experience working across commercial, residential or mixed-use property sectors.\n- Progress towards APC qualification or MRICS status.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-17T12:13:24.335Z",
+  "closes": null,
+  "employment_type": "",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-17T13:17:50+00:00",
+  "query": "graduate surveyor",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 5.6,
+    "signals": [
+      "real_estate",
+      "valuation_agency"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Trains towards RICS chartership (APC) - Student Member is the starting point",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027",
+      "Building or quantity surveying - a construction discipline with its own degree"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Building or quantity surveying - asks for that degree",
+    "starts_now": true
+  }
+}

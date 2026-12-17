@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "citi:banking-financing-summer-analyst-london-2027",
+ "title": "Banking, Financing, Summer Analyst, London 2027",
+ "company": "Citi",
+ "url": "https://jobs.citi.com/job/london/banking-financing-summer-analyst-london-united-kingdom-2027/287/102161051408",
+ "description": "Citi - Banking, Financing, Summer Analyst, London 2027. Found by the daily web search on 2026-12-17. 10-week summer analyst programme starting June 2027, Canary Wharf. Financing works with corporate and government clients. Citi's page: rolling basis, no deadline. Penultimate or final year, 2:1 expected.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-17T13:33:34+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-17"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "banking"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "10-week summer analyst programme starting June 2027, Canary Wharf. Financing works with corporate and government clients. Citi's page: rolling basis, no deadline. Penultimate or final year, 2:1 expected."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Financing internship at Citi, London, rolling, no deadline."
+}

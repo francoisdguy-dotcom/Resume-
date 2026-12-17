@@ -30,8 +30,8 @@
     "notes": [
       "Rules out sponsorship - a positive signal given British and US citizenship (S1)"
     ],
-    "verdict": "flag",
-    "flag_reason": "Consulting graduate role, not finance",
+    "verdict": "shortlist",
+    "flag_reason": "",
     "starts_now": false
   }
 }

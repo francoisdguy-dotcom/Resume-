@@ -47,6 +47,20 @@ FINDS = {
          "https://www.grantthornton.co.uk/careers/early-careers-job-search/debt-capital-advisory-graduate-programme-autumn-2027---london_trn27_190/",
          "Debt advisory graduate scheme, London, autumn 2027 start."),
     ],
+    # Found 17 Dec 2026 (13:12 London run). Both read on Citi's own page: posted 19 Oct 2026,
+    # rolling, "There is no deadline for applications", Apply button live.
+    "2026-12-17": [
+        ("Citi", "Banking, Investment Banking, Real Estate, Summer Analyst, London 2027", "real_estate", "",
+         "10-week summer analyst programme starting June 2027. Citi's page: rolling basis, no deadline. "
+         "For penultimate or final year students, 2:1 expected.",
+         "https://jobs.citi.com/job/london/banking-investment-banking-real-estate-summer-analyst-london-united-kingdom-2027/287/102161060528",
+         "Real estate investment banking internship, London, rolling, no deadline.", "Internship"),
+        ("Citi", "Banking, Financing, Summer Analyst, London 2027", "banking", "",
+         "10-week summer analyst programme starting June 2027, Canary Wharf. Financing works with corporate "
+         "and government clients. Citi's page: rolling basis, no deadline. Penultimate or final year, 2:1 expected.",
+         "https://jobs.citi.com/job/london/banking-financing-summer-analyst-london-united-kingdom-2027/287/102161051408",
+         "Financing internship at Citi, London, rolling, no deadline.", "Internship"),
+    ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
               "advisory": 5.2, "corporate_finance": 5.0}
@@ -64,17 +78,19 @@ def main():
     folder.mkdir(parents=True, exist_ok=True)
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     rows = FINDS.get(args.day, [])
-    for company, role, area, closes, note, link, why in rows:
+    for row in rows:
+        company, role, area, closes, note, link, why = row[:7]
+        emp_type = row[7] if len(row) > 7 else "Graduate programme"
         sid = slug(company) + ":" + slug(role)
         rec = {
             "source": "web_search", "source_id": sid, "title": role, "company": company, "url": link,
             "description": f"{company} - {role}. Found by the daily web search on {args.day}. {note}",
             "city": "London", "region": None, "country": "United Kingdom", "posted": None,
-            "closes": closes or None, "employment_type": "Graduate programme", "workplace": None,
+            "closes": closes or None, "employment_type": emp_type, "workplace": None,
             "fetched_at": now, "query": None, "extra": {"from": f"daily web search, {args.day}"},
             "assessment": {
                 "score": AREA_SCORE[area], "signals": [area], "evidence": [], "blockers": [],
-                "target": "graduate-2027", "cv_track": "lending", "notes": [note],
+                "target": "off-cycle-internship" if emp_type == "Internship" else "graduate-2027", "cv_track": "lending", "notes": [note],
                 "verdict": "shortlist", "flag_reason": "", "starts_now": False,
             },
             "why": why[:80],

@@ -1,0 +1,44 @@
+{
+  "source": "workable_search",
+  "source_id": "8cadc964-b9ee-4808-aa29-4eb6ade2e37d",
+  "title": "Associate, Capital Markets Risk",
+  "company": "BlackRock",
+  "url": "https://jobs.workable.com/view/iny9r7git2XUzHtq35kRcB/associate%2C-capital-markets-risk-in-london-at-blackrock",
+  "description": "About this role\nCapital Markets Risk, Associate – RQA\n\nWhat team will you be on?\nBlackRock's Risk & Quantitative Analysis (RQA) group provides independent oversight of fiduciary and enterprise risks, ensuring risks within client portfolios are understood and aligned with clients' investment objectives. The group also develops quantitative models and analytics that inform risk-taking and portfolio construction.\nWithin RQA, the Capital Markets Risk team oversees trading and counterparty credit risks across global markets. Working closely with trading desks and BlackRock's securities lending business, the team supports the firm's role as an agent lender and helps protect client interests.\n\nWhy is your role important?\nWe are seeking an Associate to join our Capital Markets Risk team, supporting the oversight of trading and counterparty risks across client portfolios and enterprise activities, including securities, derivatives and securities lending.\nYou will combine financial market knowledge, quantitative analysis and risk management expertise to identify emerging risks, enhance monitoring capabilities and support informed decision-making.\nWorking with global risk specialists and trading desks, you will gain exposure to diverse capital markets activities while contributing to the development of analytical tools and risk management practices.\n\nWhat will you be doing?\nIn every role at BlackRock, you'll be expected to apply sound judgement and critical thinking to solve complex problems, adapt as the business evolves, and combine the curiosity to explore new approaches and technologies with the rigor to challenge the results. The scope of this role also includes the following responsibilities:\n- Identify, assess and monitor trading and counterparty credit risks across securities, derivatives and securities lending, at both trade and portfolio levels.\n- Evaluate risks arising from new financial products, market developments and changes in trading practices.\n- Enhance risk methodologies, monitoring frameworks and analytical tools, working with technology and business teams to improve efficiency and scalability.\n- Assess the implications of evolving market structures, including settlement cycles, margin requirements and electronic trading.\n- Apply quantitative and statistical techniques to analyse trading patterns, assess risk indicators and support risk management decisions.\n- Collaborate with global risk teams, trading desks and stakeholders to communicate findings, influence decisions and protect client interests.\n\nWhat are we looking for?\n- Demonstrated experience in financial services, with exposure to trading, financing or counterparty risk management and a working understanding of quantitative risk methodologies, including stress testing and scenario analysis.\n- Strong analytical skills, including experience interpreting complex financial datasets, developing risk analytics and translating findings into actionable insights.\n- Effective communication and collaboration skills, with the ability to explain complex risk concepts to technical and non-technical stakeholders.\n- Programming and analytical capabilities, including experience with Python or comparable tools.\n- Bachelor's degree in finance, economics, mathematics or a related quantitative discipline.\n- Preferred: Advanced degree or professional certification, such as Chartered Financial Analyst (CFA) or Financial Risk Manager (FRM).\n- Preferred: Familiarity with capital markets documentation, including International Swaps and Derivatives Association (ISDA) agreements, Global Master Securities Lending Agreements (GMSLA) and Master Securities Forward Transaction Agreements (MSFTA), and an understanding of exchange-traded fund (ETF) primary and secondary markets.\nOur benefits\nTo help you stay energized, engaged and inspired, we offer a wide range of employee benefits including: retirement investment and tools designed to help you in building a sound financial future; access to education reimbursement; comprehensive resources to support your physical health and emotional well-being; family support programs; and Flexible Time Off (FTO) so you can relax, recharge and be there for the people you care about.\nOur hybrid work model\nBlackRock’s hybrid work model is designed to enable a culture of collaboration and apprenticeship that enriches the experience of our employees, while supporting flexibility for all. Employees are currently required to work at least 4 days in the office per week, with the flexibility to work from home 1 day a week. Some business groups may require more time in the office due to their roles and responsibilities. We remain focused on increasing the impactful moments that arise when we work together in person – aligned with our commitment to performance and innovation. As a new joiner, you can count on this hybrid model to accelerate your learning and onboarding experience here at BlackRock.\n\nGuidance on AI use for candidates\n\nAt BlackRock, AI has long been part of how we work – enhancing decision-making, improving operations, and helping us deliver better outcomes for clients. We encourage candidates to use AI thoughtfully to learn, prepare, and work more effectively; but during our interview process, we want to focus on getting to know you through your own experiences, thinking, and judgment. To support you, we’ve provided guidance on when and how to use AI during our hiring process so you can approach each step with confidence and showcase your best self.\n\nAbout BlackRock\n\nAt BlackRock, we are all connected by one mission: to help more and more people experience financial well-being. Our clients, and the people they serve, are saving for retirement, paying for their children’s educations, buying homes and starting businesses. Their investments also help to strengthen the global economy: support businesses small and large; finance infrastructure projects that connect and power cities; and facilitate innovations that drive progress.\n\nThis mission would not be possible without our smartest investment – the one we make in our employees. It’s why we’re dedicated to creating an environment where our colleagues feel welcomed, valued and supported with networks, benefits and development opportunities to help them thrive.\n\nTo learn more about BlackRock, please visit Careers.BlackRock.com . We also encourage you to get to know us on , Instagram , YouTube , X , and TikTok .\n\nBlackRock is proud to be an Equal Opportunity Employer. We evaluate qualified applicants without regard to age, disability, race, religion, sex, sexual orientation and other protected characteristics at law.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-17T09:21:50.802Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-17T13:22:37+00:00",
+  "query": "infrastructure investment analyst",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 5.8,
+    "signals": [
+      "lending",
+      "credit_analysis",
+      "finance",
+      "private_client"
+    ],
+    "evidence": [
+      "C1/C2/C4 - trust and holding company administration, Viewpoint certified"
+    ],
+    "blockers": [
+      "Requires CFA progress - fact bank is explicit there is no CFA and no exam sat"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (banking)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Requires CFA progress - fact bank is explicit there is no CFA and no exam sat",
+    "starts_now": true
+  }
+}
