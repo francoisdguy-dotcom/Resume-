@@ -1,0 +1,37 @@
+[
+ {
+  "op": "set",
+  "path": "files/ca3bbe7c325636f6-cv-0",
+  "file_path": "/home/user/Resume-/applications/bny-2027-bny-analyst-program-credit-lending/pack/cv-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/ca3bbe7c325636f6-cv-1",
+  "file_path": "/home/user/Resume-/applications/bny-2027-bny-analyst-program-credit-lending/pack/cv-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/ca3bbe7c325636f6-cvimg-0",
+  "file_path": "/home/user/Resume-/applications/bny-2027-bny-analyst-program-credit-lending/pack/cvimg-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/ca3bbe7c325636f6-cvimg-1",
+  "file_path": "/home/user/Resume-/applications/bny-2027-bny-analyst-program-credit-lending/pack/cvimg-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/ca3bbe7c325636f6-cvimg-2",
+  "file_path": "/home/user/Resume-/applications/bny-2027-bny-analyst-program-credit-lending/pack/cvimg-2.json"
+ },
+ {
+  "op": "set",
+  "path": "files/ca3bbe7c325636f6-letter-0",
+  "file_path": "/home/user/Resume-/applications/bny-2027-bny-analyst-program-credit-lending/pack/letter-0.json"
+ },
+ {
+  "op": "set",
+  "path": "packs/ca3bbe7c325636f6",
+  "file_path": "/home/user/Resume-/applications/bny-2027-bny-analyst-program-credit-lending/pack/pack.json"
+ }
+]

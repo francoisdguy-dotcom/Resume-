@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "entries": [
     {
       "id": "workable_search:0f80a0f2-c476-44bb-bd9c-631bd2321189",
@@ -293,17 +293,122 @@
       }
     },
     {
+      "id": "web_search:bny:2027-bny-analyst-program-credit-lending-london",
+      "company": "BNY",
+      "role": "2027 BNY Analyst Program - Credit & Lending (London)",
+      "url": "https://www.gradcracker.com/hub/1489/bny/graduate-job/83559/2027-bny-analyst-program-credit-and-lending",
+      "location": "London, United Kingdom",
+      "status": "tailored",
+      "first_seen": "2026-12-16",
+      "updated": "2026-12-17",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-16",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "tailored",
+          "note": ""
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-16T23:58:41.061Z",
+        "status": "preparing"
+      }
+    },
+    {
+      "id": "trackr_paste:jefferies:2027-private-credit-investment-analyst-programme",
+      "company": "Jefferies",
+      "role": "2027 Private Credit Investment Analyst Programme",
+      "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-016c915b0a67/candidate/jobboard/vacancy/2/adv/",
+      "location": "London, United Kingdom",
+      "status": "tailored",
+      "first_seen": "2026-12-16",
+      "updated": "2026-12-17",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-16",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "tailored",
+          "note": ""
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-16T23:58:53.934Z",
+        "status": "preparing"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/financial-solutions-analyst-graduate-253933",
+      "company": "SCOR",
+      "role": "Financial Solutions Analyst Graduate",
+      "url": "https://targetjobs.co.uk/jobs/financial-solutions-analyst-graduate-253933",
+      "location": "London, United Kingdom",
+      "status": "tailored",
+      "first_seen": "2026-12-16",
+      "updated": "2026-12-17",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-16",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "tailored",
+          "note": ""
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-16T23:59:01.915Z",
+        "status": "preparing"
+      }
+    },
+    {
       "id": "web_search:citi:institutional-credit-management-full-time-analyst-london-202",
       "company": "Citi",
       "role": "Institutional Credit Management, Full Time Analyst, London 2027",
       "url": "https://jobs.citi.com/job/london/client-citi-institutional-credit-management-full-time-analyst-london-uk-2027/287/104173339504",
       "location": "London, United Kingdom",
-      "status": "tailored",
+      "status": "submitted",
       "first_seen": "2026-12-16",
       "updated": "2026-12-16",
-      "applied_on": "",
+      "applied_on": "2026-12-16",
       "folder": "",
-      "note": "Pack ready. Not confirmed open from the cloud; the fill on his Mac checks the live page.",
+      "note": "",
       "history": [
         {
           "date": "2026-12-16",
@@ -319,47 +424,18 @@
           "date": "2026-12-16",
           "status": "tailored",
           "note": "Pack ready. Not confirmed open from the cloud; the fill on his Mac checks the live page."
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-16T22:50:09.739Z",
-        "status": "preparing"
-      }
-    },
-    {
-      "id": "workable_search:b2ade355-534b-4882-93a5-3380970b44f6",
-      "company": "Hayfin Capital Management",
-      "role": "Private Credit Intern (London - 6 Months)",
-      "url": "https://jobs.workable.com/view/o4HxUHfrCZdW2dbsLpK3DC/private-credit-intern-(london---6-months)-in-london-at-hayfin-capital-management",
-      "location": "London, England, United Kingdom",
-      "status": "tailored",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
         },
         {
-          "date": "2026-12-15",
-          "status": "preparing",
+          "date": "2026-12-16",
+          "status": "submitted",
           "note": "from the page"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "tailored",
-          "note": ""
         }
       ],
       "events": [],
       "page": {
-        "at": "2026-12-15T20:25:00Z",
-        "status": "preparing"
+        "at": "2026-12-16T23:58:24.358Z",
+        "status": "submitted",
+        "applied_on": "2026-12-16"
       }
     },
     {
@@ -625,6 +701,46 @@
       "events": [],
       "page": {
         "at": "2026-12-15T22:20:00Z",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "workable_search:b2ade355-534b-4882-93a5-3380970b44f6",
+      "company": "Hayfin Capital Management",
+      "role": "Private Credit Intern (London - 6 Months)",
+      "url": "https://jobs.workable.com/view/o4HxUHfrCZdW2dbsLpK3DC/private-credit-intern-(london---6-months)-in-london-at-hayfin-capital-management",
+      "location": "London, England, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-16",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-16",
+          "status": "skipped",
+          "note": "from the page"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-16T23:59:06.487Z",
         "status": "skipped"
       }
     },

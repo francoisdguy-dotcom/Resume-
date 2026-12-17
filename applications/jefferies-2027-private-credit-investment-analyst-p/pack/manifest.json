@@ -1,0 +1,37 @@
+[
+ {
+  "op": "set",
+  "path": "files/5d8afffda9150202-cv-0",
+  "file_path": "/home/user/Resume-/applications/jefferies-2027-private-credit-investment-analyst-p/pack/cv-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/5d8afffda9150202-cv-1",
+  "file_path": "/home/user/Resume-/applications/jefferies-2027-private-credit-investment-analyst-p/pack/cv-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/5d8afffda9150202-cvimg-0",
+  "file_path": "/home/user/Resume-/applications/jefferies-2027-private-credit-investment-analyst-p/pack/cvimg-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/5d8afffda9150202-cvimg-1",
+  "file_path": "/home/user/Resume-/applications/jefferies-2027-private-credit-investment-analyst-p/pack/cvimg-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/5d8afffda9150202-cvimg-2",
+  "file_path": "/home/user/Resume-/applications/jefferies-2027-private-credit-investment-analyst-p/pack/cvimg-2.json"
+ },
+ {
+  "op": "set",
+  "path": "files/5d8afffda9150202-letter-0",
+  "file_path": "/home/user/Resume-/applications/jefferies-2027-private-credit-investment-analyst-p/pack/letter-0.json"
+ },
+ {
+  "op": "set",
+  "path": "packs/5d8afffda9150202",
+  "file_path": "/home/user/Resume-/applications/jefferies-2027-private-credit-investment-analyst-p/pack/pack.json"
+ }
+]

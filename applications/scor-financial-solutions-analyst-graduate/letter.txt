@@ -1,0 +1,14 @@
+Dear Hiring Team,
+
+I am applying for the Financial Solutions Analyst Graduate role in SCOR's EMEA Financial Solutions team in London. I have worked on the credit side of a private real estate mortgage fund, hold a First in Finance from Durham, and am studying for an MSc in Real Estate Economics and Finance at the London School of Economics.
+
+At Meridian Financial Group, I owned the credit process end-to-end on 2 live loan applications totalling $400k. I sized debt against collateral, tested each loan against LTV, LTC and DSCR thresholds, and stress-tested deals against cost overruns, value decline and construction delays. I then presented my analysis and recommendation to the Managing Director ahead of the board's decision. That work taught me to judge a counterparty from its numbers and to explain the risk plainly to the people who decide, which is close to the credit and solvency analysis on target clients that your posting describes.
+
+The quantitative side is where I am most at home. My undergraduate dissertation, marked 78%, modelled the inflation sensitivity of UK REITs from 2005 to 2024 using a structural VAR, DCC-MGARCH and threshold regression, built in Stata and Python. I also built and adapted Excel credit and cash flow models for each deal at Meridian.
+
+What draws me to Financial Solutions is that the work sits where finance, actuarial, accounting and regulation meet: a reinsurance structure is judged by what it does to a client's capital, solvency and earnings, not by risk transfer alone. SCOR's review of European insurers' Solvency II reports makes the same argument, treating reinsurance as a capital-management tool. Running Solvency II benchmark analysis to find those opportunities, then helping to price and structure the transaction, is the kind of problem I want to learn in depth. Insurance would be a new sector for me, and the team's range of markets and regulatory regimes is why I want to start here.
+
+I am available from September 2027, on completion of my MSc on 31 August 2027. I am a British citizen with full right to work in the UK. Thank you for considering my application.
+
+Yours sincerely,
+Francois Guy
