@@ -1,0 +1,37 @@
+[
+ {
+  "op": "set",
+  "path": "files/cb942e6fd368bd16-cv-0",
+  "file_path": "/home/user/Resume-/applications/cantor-fitzgerald-real-estate-data-analyst-internship-prog/pack/cv-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/cb942e6fd368bd16-cv-1",
+  "file_path": "/home/user/Resume-/applications/cantor-fitzgerald-real-estate-data-analyst-internship-prog/pack/cv-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/cb942e6fd368bd16-cvimg-0",
+  "file_path": "/home/user/Resume-/applications/cantor-fitzgerald-real-estate-data-analyst-internship-prog/pack/cvimg-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/cb942e6fd368bd16-cvimg-1",
+  "file_path": "/home/user/Resume-/applications/cantor-fitzgerald-real-estate-data-analyst-internship-prog/pack/cvimg-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/cb942e6fd368bd16-cvimg-2",
+  "file_path": "/home/user/Resume-/applications/cantor-fitzgerald-real-estate-data-analyst-internship-prog/pack/cvimg-2.json"
+ },
+ {
+  "op": "set",
+  "path": "files/cb942e6fd368bd16-letter-0",
+  "file_path": "/home/user/Resume-/applications/cantor-fitzgerald-real-estate-data-analyst-internship-prog/pack/letter-0.json"
+ },
+ {
+  "op": "set",
+  "path": "packs/cb942e6fd368bd16",
+  "file_path": "/home/user/Resume-/applications/cantor-fitzgerald-real-estate-data-analyst-internship-prog/pack/pack.json"
+ }
+]

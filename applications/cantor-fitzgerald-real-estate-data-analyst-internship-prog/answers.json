@@ -1,0 +1,145 @@
+{
+ "answers": [
+  {
+   "q": "First Name",
+   "a": "Francois"
+  },
+  {
+   "q": "Last Name",
+   "a": "Guy"
+  },
+  {
+   "q": "Preferred First Name",
+   "a": "Francois"
+  },
+  {
+   "q": "Email",
+   "a": "francoisdguy@gmail.com"
+  },
+  {
+   "q": "Phone",
+   "a": "+44 7886 191376"
+  },
+  {
+   "q": "LinkedIn",
+   "a": "linkedin.com/in/francoisdguy"
+  },
+  {
+   "q": "Address",
+   "a": "28 Martin Lane, London EC4R 0DR, United Kingdom"
+  },
+  {
+   "q": "Are you legally authorised to work in the UK?",
+   "a": "Yes - British citizen, unrestricted"
+  },
+  {
+   "q": "Will you now or in future require visa sponsorship to work in the UK?",
+   "a": "No"
+  },
+  {
+   "q": "Education (current)",
+   "a": "London School of Economics and Political Science - MSc Real Estate Economics and Finance, September 2026 to 31 August 2027"
+  },
+  {
+   "q": "Education (previous)",
+   "a": "Durham University (St Chad's College) - BSc Finance, First Class Honours, awarded 2 July 2026"
+  },
+  {
+   "q": "Dissertation",
+   "a": "Demand-Pull vs. Cost-Push Inflation and the Dynamic Inflation Beta of UK REITs, 2005-2024 (78%)"
+  },
+  {
+   "q": "When can you start?",
+   "a": "Immediately, alongside my MSc at LSE"
+  },
+  {
+   "q": "Notice period",
+   "a": "None - currently a student"
+  },
+  {
+   "q": "Current employment",
+   "a": "Full-time postgraduate student at LSE - not currently employed"
+  },
+  {
+   "q": "Employment 1",
+   "a": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2026"
+  },
+  {
+   "q": "Employment 2",
+   "a": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2025"
+  },
+  {
+   "q": "Employment 3",
+   "a": "TCI Rent, Providenciales, TCI - Co-Founder (non-operational) - 2025 to 2026"
+  },
+  {
+   "q": "Employment 4",
+   "a": "Coriats HSMA, Providenciales, TCI - Compliance Assistant - July to September 2024"
+  },
+  {
+   "q": "Employment 5",
+   "a": "Baker Tilly, Providenciales, TCI - Accounting Intern - June to July 2022"
+  },
+  {
+   "q": "Professional memberships",
+   "a": "RICS Student Member (ID 0987507); NAIOP Student Member (ID 965337); A.CRE Real Estate Financial Modeling Accelerator"
+  },
+  {
+   "q": "Software",
+   "a": "Excel (advanced), Stata (advanced), Python (working knowledge)"
+  },
+  {
+   "q": "Languages",
+   "a": "English (fluent)"
+  },
+  {
+   "q": "Degree classification",
+   "a": "First Class Honours (BSc Finance, Durham University, July 2026)"
+  },
+  {
+   "q": "Salary expectations (if a text field)",
+   "a": "Open, and guided by the market for the role"
+  },
+  {
+   "q": "Why Newmark?",
+   "a": "Analytics sits at the centre of the firm, building the models, maps and tools that Valuation, Planning, Rating, Development, Capital Markets and Occupier Solutions use. That breadth is what I want from a first data role in real estate: one team whose work is used across the whole property cycle, within Newmark's international platform. The structure of the internship, a first week learning how each business line uses data and then five weeks owning one real brief, is the reason I am applying here."
+  },
+  {
+   "q": "Why this role (Real Estate Data Analyst intern)?",
+   "a": "It joins the two things I have done most: real estate analysis and building with data and code. At Meridian Financial Group, a private real estate mortgage fund, I produced the market research, comparables and feasibility analysis feeding lending decisions and adapted the fund's Excel cash-flow models to each deal. For TCI Rent I built and shipped a property rental platform end to end in Next.js and Supabase, used by real landlords and tenants. My dissertation (78%) modelled UK REIT inflation sensitivity in Stata and Python."
+  },
+  {
+   "q": "Why real estate?",
+   "a": "I have worked on property from several sides: lending against it at a private real estate mortgage fund, pricing a 34-unit, c.$50m residential development, and building a lettings platform that reached 14 properties under management. I chose an MSc in Real Estate Economics and Finance at LSE because I want a career in it, and data is where I can add the most."
+  },
+  {
+   "q": "Coding experience",
+   "a": "Python (working knowledge: Pandas, NumPy for data analysis) and Stata (advanced). I built my dissertation models in Stata and Python. I also built and shipped a web application end to end for TCI Rent in Next.js and Supabase, deployed on Netlify."
+  },
+  {
+   "q": "Describe a project where you explored a question, checked your results or improved a process",
+   "a": "My dissertation asked whether UK REITs hedge inflation, and whether the answer depends on what is causing the inflation. I separated demand-pull from cost-push shocks with a structural VAR, estimated time-varying inflation betas with DCC-MGARCH and located the regime break with threshold regression, then checked the result with forecast error variance decomposition and rolling-window estimation. The finding was a structural tipping point at 4% annualised inflation: below it REITs preserve real value, above it the monetary policy response neutralises the hedge. It was marked 78%."
+  },
+  {
+   "q": "Gender (if asked)",
+   "a": "Male"
+  },
+  {
+   "q": "Disability (if asked)",
+   "a": "No"
+  },
+  {
+   "q": "Ethnicity (if asked)",
+   "a": "Black Caribbean - or, if not offered, the first option that names Black Caribbean (e.g. Black or Black British - Caribbean; Mixed - White and Black Caribbean)"
+  }
+ ],
+ "flags": [
+  "Employer: TargetJobs lists this as Cantor Fitzgerald, but the posting describes Newmark's West End office (One Fitzroy) and Glassdoor lists it under Newmark. The letter is addressed to Newmark. Check the name on the form before you send.",
+  "Availability: the internship is six weeks full-time in the office from April 2027, during your LSE year. Confirm you can do all six weeks before you send.",
+  "Not confirmed open from the cloud: Newmark's site is blocked here. The listing went up on 16 Dec; search results give closing dates of 10 Jan or 13 Apr 2027. The fill on your Mac checks the live page.",
+  "Apply link is the TargetJobs listing, because Newmark's own careers pages could not be reached from here. Follow its Apply button to Newmark's form.",
+  "Salary: if the form forces a number, it is yours to enter.",
+  "Referees, declarations, criminal record, date of birth, ID or bank numbers: yours to answer if the form asks.",
+  "Any diversity question beyond gender, disability and ethnicity: leave blank or answer yourself."
+ ]
+}

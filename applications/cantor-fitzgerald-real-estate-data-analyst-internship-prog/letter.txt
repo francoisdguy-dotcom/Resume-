@@ -1,0 +1,16 @@
+Dear Hiring Team,
+
+I am applying for the Real Estate Data Analyst - Internship Programme 2027 with the Analytics team in your West End office. I hold a First in Finance from Durham, I am studying for an MSc in Real Estate Economics and Finance at the London School of Economics, and I have built and used property data tools in practice, not only in coursework.
+
+For TCI Rent, a lettings business I co-founded, I built and shipped the platform end to end in Next.js and Supabase, deployed on Netlify, taking it from nothing to a live service used by landlords and tenants and scaling it to 14 properties under management. It is the closest thing I have done to the project your posting describes: a working tool built for real users.
+
+My undergraduate dissertation, marked 78%, modelled the inflation sensitivity of UK REITs from 2005 to 2024 using a structural VAR, DCC-MGARCH and threshold regression, built in Stata and Python. The finding, a structural tipping point at 4% annualised inflation, was validated with forecast error variance decomposition and rolling-window estimation before I relied on it.
+
+At Meridian Financial Group, a private real estate mortgage fund, I produced the market research, comparables and feasibility analysis that fed lending decisions, adapted the fund's Excel cash-flow models to each deal, and presented my recommendations to the Managing Director ahead of the board's decision. That is where I saw how much a decision depends on data that has been checked and explained clearly.
+
+What draws me to this internship is its shape. Analytics sits between Valuation, Planning, Rating, Capital Markets and Occupier Solutions, and the chance to spend a first week learning how each of them uses data, then own one real brief for five weeks, is the kind of work I want to do with my real estate economics. Being part of the former Gerald Eve business, now within Newmark's international platform, adds a breadth of property data that a smaller firm could not offer.
+
+I can take the internship alongside my MSc. I am a British citizen with full right to work in the UK. Thank you for considering my application.
+
+Yours sincerely,
+Francois Guy
