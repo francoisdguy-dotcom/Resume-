@@ -1,0 +1,37 @@
+[
+ {
+  "op": "set",
+  "path": "files/b3ce2797a2b84d27-cv-0",
+  "file_path": "/home/user/Resume-/applications/swiss-reinsurance-company-portfolio-management-analyst-graduate/pack/cv-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/b3ce2797a2b84d27-cv-1",
+  "file_path": "/home/user/Resume-/applications/swiss-reinsurance-company-portfolio-management-analyst-graduate/pack/cv-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/b3ce2797a2b84d27-cvimg-0",
+  "file_path": "/home/user/Resume-/applications/swiss-reinsurance-company-portfolio-management-analyst-graduate/pack/cvimg-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/b3ce2797a2b84d27-cvimg-1",
+  "file_path": "/home/user/Resume-/applications/swiss-reinsurance-company-portfolio-management-analyst-graduate/pack/cvimg-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/b3ce2797a2b84d27-cvimg-2",
+  "file_path": "/home/user/Resume-/applications/swiss-reinsurance-company-portfolio-management-analyst-graduate/pack/cvimg-2.json"
+ },
+ {
+  "op": "set",
+  "path": "files/b3ce2797a2b84d27-letter-0",
+  "file_path": "/home/user/Resume-/applications/swiss-reinsurance-company-portfolio-management-analyst-graduate/pack/letter-0.json"
+ },
+ {
+  "op": "set",
+  "path": "packs/b3ce2797a2b84d27",
+  "file_path": "/home/user/Resume-/applications/swiss-reinsurance-company-portfolio-management-analyst-graduate/pack/pack.json"
+ }
+]

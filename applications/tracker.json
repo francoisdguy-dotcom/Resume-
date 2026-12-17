@@ -243,49 +243,24 @@
       }
     },
     {
-      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/latimer-clarion-housing-group-construction-delivery-graduate-programme-2027-259571",
-      "company": "Latimer (Clarion Housing Group)",
-      "role": "Latimer by Clarion Housing Group Construction Delivery Graduate Programme 2027",
-      "url": "https://targetjobs.co.uk/jobs/latimer-clarion-housing-group-construction-delivery-graduate-programme-2027-259571",
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/portfolio-management-analyst-graduate-265565",
+      "company": "Swiss Reinsurance Company",
+      "role": "Portfolio Management Analyst - Graduate",
+      "url": "https://targetjobs.co.uk/jobs/portfolio-management-analyst-graduate-265565",
       "location": "London, United Kingdom",
       "status": "tailored",
-      "first_seen": "2026-12-15",
+      "first_seen": "2026-12-17",
       "updated": "2026-12-17",
       "applied_on": "",
       "folder": "",
-      "note": "Pack ready. Apply on Clarion's Pinpoint page; deadline 31 Dec. Not confirmed open from the cloud; the fill on his Mac checks the live page.",
+      "note": "Not confirmed open from the cloud; the fill on his Mac checks the live page.",
       "history": [
         {
-          "date": "2026-12-15",
+          "date": "2026-12-17",
           "status": "shortlisted",
           "note": "found by the job finder"
         },
         {
-          "date": "2026-12-15",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "tailored",
-          "note": ""
-        },
-        {
-          "date": "2026-12-15",
-          "status": "skipped",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": ""
-        },
-        {
-          "date": "2026-12-16",
-          "status": "shortlisted",
-          "note": "Open on Clarion's own site (checked 15 Dec). Rolling, may close early; starts Sep 2027 — fits."
-        },
-        {
           "date": "2026-12-17",
           "status": "preparing",
           "note": "from the page"
@@ -293,13 +268,13 @@
         {
           "date": "2026-12-17",
           "status": "tailored",
-          "note": "Pack ready. Apply on Clarion's Pinpoint page; deadline 31 Dec. Not confirmed open from the cloud; the fill on his Mac checks the live page."
+          "note": "Not confirmed open from the cloud; the fill on his Mac checks the live page."
         }
       ],
       "events": [],
       "page": {
-        "at": "2026-12-17T01:09:33+00:00",
-        "status": "tailored"
+        "at": "2026-12-17T02:35:54.909Z",
+        "status": "preparing"
       }
     },
     {
@@ -343,7 +318,7 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-15T20:37:25.334Z",
+        "at": "2026-12-17T01:29:09+00:00",
         "status": "submitted",
         "applied_on": "2026-12-15"
       }
@@ -384,7 +359,7 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-16T07:37:47+00:00",
+        "at": "2026-12-17T01:29:09+00:00",
         "status": "acknowledged"
       }
     },
@@ -429,8 +404,8 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-17T00:30:55.817Z",
-        "status": "submitted",
+        "at": "2026-12-17T01:29:09+00:00",
+        "status": "acknowledged",
         "applied_on": "2026-12-17"
       }
     },
@@ -475,8 +450,8 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-17T00:17:10.605Z",
-        "status": "submitted",
+        "at": "2026-12-17T01:29:09+00:00",
+        "status": "acknowledged",
         "applied_on": "2026-12-17"
       }
     },
@@ -533,9 +508,17 @@
         }
       ],
       "page": {
-        "at": "2026-12-16T23:58:24.358Z",
-        "status": "submitted",
-        "applied_on": "2026-12-16"
+        "at": "2026-12-17T01:29:09+00:00",
+        "status": "test",
+        "applied_on": "2026-12-16",
+        "events": [
+          {
+            "kind": "test",
+            "when": "2026-12-30T23:00",
+            "detail": "Plum profile: link expires 14 days after the 16 Dec email",
+            "source": "gmail:1a28119ddacc5e0b"
+          }
+        ]
       }
     },
     {
@@ -819,7 +802,7 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-16T23:59:06.487Z",
+        "at": "2026-12-17T01:29:09+00:00",
         "status": "skipped"
       }
     },
@@ -920,6 +903,71 @@
       "events": [],
       "page": {
         "at": "2026-12-15T22:20:00Z",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/latimer-clarion-housing-group-construction-delivery-graduate-programme-2027-259571",
+      "company": "Latimer (Clarion Housing Group)",
+      "role": "Latimer by Clarion Housing Group Construction Delivery Graduate Programme 2027",
+      "url": "https://targetjobs.co.uk/jobs/latimer-clarion-housing-group-construction-delivery-graduate-programme-2027-259571",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-15",
+      "updated": "2026-12-17",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-15",
+          "status": "skipped",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "shortlisted",
+          "note": ""
+        },
+        {
+          "date": "2026-12-16",
+          "status": "shortlisted",
+          "note": "Open on Clarion's own site (checked 15 Dec). Rolling, may close early; starts Sep 2027 — fits."
+        },
+        {
+          "date": "2026-12-17",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "tailored",
+          "note": "Pack ready. Apply on Clarion's Pinpoint page; deadline 31 Dec. Not confirmed open from the cloud; the fill on his Mac checks the live page."
+        },
+        {
+          "date": "2026-12-17",
+          "status": "skipped",
+          "note": "from the page"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-17T02:35:04.432Z",
         "status": "skipped"
       }
     },
@@ -1238,6 +1286,36 @@
       }
     },
     {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-graduate-programme-quantitative-credit-risk-trader-265703",
+      "company": "Rothesay Graduates",
+      "role": "2027 Graduate Programme - Quantitative Credit Risk Trader",
+      "url": "https://targetjobs.co.uk/jobs/2027-graduate-programme-quantitative-credit-risk-trader-265703",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-17",
+      "updated": "2026-12-17",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "skipped",
+          "note": "from the page"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-17T02:35:34.115Z",
+        "status": "skipped"
+      }
+    },
+    {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-wealth-management-wealth-planning-graduate-programme-239181",
       "company": "Schroders",
       "role": "2027 Wealth Management (Wealth Planning) Graduate Programme",
@@ -1308,7 +1386,7 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-17T00:45:00Z",
+        "at": "2026-12-17T01:29:09+00:00",
         "status": "skipped"
       }
     },
