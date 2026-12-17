@@ -174,6 +174,26 @@ If it has closed, set the job to `skipped` with the note "Closed before we appli
 and stop this job. While there, find the real application address and note what the form asks
 for, as far as it shows without logging in.
 
+**The apply link must work (his rule, 17 Dec 2026: "make sure u find the right link to apply no
+matter what, always have the right link ready").** The address that goes to `--link` and onto his
+page is the employer's own application page for this job, checked today, never a job board's copy:
+
+1. Run `python3 scripts/check_link.py '<link>'`. Anything but OK is not the link.
+2. A board link (TargetJobs, Gradcracker, Bright Network, Indeed, LinkedIn, Glassdoor, zapply) is
+   only a lead. Boards keep listings after the job is gone, and their Apply often needs a login and
+   then sends him to a dead employer address. Find the job on the employer's own site: its careers
+   page, then the "Apply" or "Search jobs" link there, which names the real system (Workday, Oracle
+   `hcmUI/CandidateExperience`, SuccessFactors, Taleo, tal.net, Greenhouse, Lever, Ashby, Workable,
+   SmartRecruiters, Pinpoint). Search that system for the title (most have a JSON search: Workday
+   `/wday/cxs/<tenant>/<site>/jobs`, Oracle `/hcmRestApi/resources/latest/recruitingCEJobRequisitions`
+   with `finder=findReqs;siteNumber=<site>,keyword="<title>"`, Greenhouse/Lever/Ashby public
+   boards APIs) and take the job's own page.
+3. If an old careers address does not resolve, it has moved: start again from the company's main
+   site.
+4. If the job is not on the employer's own site after a full search, it has closed, whatever the
+   board says. Set it to `skipped` with the note "Closed: not on <employer>'s own site (checked
+   <date>)", alert him, and stop. Never put a link on the page that you have not seen working.
+
 A job whose source is `trackr_paste` came from the Trackr list he pasted in himself. Its link is the
 employer's own page, checked on 15 Dec 2026; where it is a careers landing page, find the programme's
 form there (never Trackr: its terms forbid automated reading). If it cannot be
