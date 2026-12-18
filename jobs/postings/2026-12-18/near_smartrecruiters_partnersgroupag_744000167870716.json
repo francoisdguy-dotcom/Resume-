@@ -1,0 +1,42 @@
+{
+  "source": "smartrecruiters",
+  "source_id": "partnersgroupag:744000167870716",
+  "title": "Financial Analyst REAL Directs",
+  "company": "Partners Group AG",
+  "url": "https://jobs.smartrecruiters.com/PartnersGroupAG/744000167870716-financial-analyst-real-directs",
+  "description": "Partners Group is a leading global private markets investment firm, founded in Switzerland in 1996. We invest across private equity, infrastructure, real estate, private credit and royalties combining an entrepreneurial mindset with a hands-on approach to creating lasting value. Our global team is united by a culture of partnership, ownership and a commitment to thinking differently.\n\nIn this position, you will join the Partners Group Real Estate Private Equity team with responsibilities across all aspects of real estate private equity investments, including investment underwriting, due diligence and transaction execution, ongoing asset management and divestitures.\nYour responsibilities will include:\n- Financial modeling of business plans, cash flows, debt structures, underlying drivers and resulting investment returns\n- In depth analysis of investment opportunities across real estate assets, portfolios, and companies in a variety of sectors.\n- Performing and selectively leading due diligence workstreams on prospective investments (e.g. financial, commercial, tax, technical etc.)\n- Drafting of investment recommendation documents\n- Conducting various other tasks related to reporting, monitoring, market research, internal requests and marketing efforts with current and potential investors\n\n- Top academic credentials from a leading university\n- 1-3 years of work experience in private equity, M&A or strategy consulting\n- Professional interest in the real estate space across different sectors (prior work experience in the asset class is a plus)\n- Excellent financial modeling, analytical, interpersonal and written communication skills\n- Substantial prior experience in financial modeling and in drafting investment proposals\n- Superior organizational competence (planning, scheduling, coordinating and time management)\n- Excellent teamwork skills within international settings\n- Excellent language skills — proficiency in English, a second European language is a plus\n- A high energy level coupled with a strong desire to learn and succeed, along with an impeccable work ethic and a professional demeanor\n\nPartners Group is a global financial institution that retains the culture, pace and agility of a start-up. As a growing firm, we are committed to attracting, developing and retaining the very best talent, by offering a workplace where results are truly recognized and rewarded.\n- We offer a fantastic opportunity for you to grow:\n- Professional, international working environment\n- Challenging, rewarding career within a growing company\n- Collaborative environment, with on-the-job training and mentorship opportunities\n- Competitive compensation package, including performance based annual bonus",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-12-18T12:27:53.557Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-18T13:15:34+00:00",
+  "query": null,
+  "extra": {
+    "tenant": "partnersgroupag"
+  },
+  "assessment": {
+    "score": 3.7,
+    "signals": [
+      "real_estate",
+      "lending",
+      "credit_analysis",
+      "investment_transactions",
+      "finance",
+      "-unrelated_trade",
+      "repe_reib"
+    ],
+    "evidence": [
+      "M8 - underwrote a 34-unit development end to end, pricing and absorption alongside the principal"
+    ],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [],
+    "verdict": "flagged",
+    "flag_reason": "Reads as a different job: unrelated_trade",
+    "starts_now": false
+  }
+}

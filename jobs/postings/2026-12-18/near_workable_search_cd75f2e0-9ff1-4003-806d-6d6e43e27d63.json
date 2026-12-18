@@ -1,0 +1,40 @@
+{
+  "source": "workable_search",
+  "source_id": "cd75f2e0-9ff1-4003-806d-6d6e43e27d63",
+  "title": "Financial Controller",
+  "company": "Mayfair & Mayfair",
+  "url": "https://jobs.workable.com/view/rnwBhvLAWksyB8QkDnA9n2/hybrid-financial-controller-in-london-at-mayfair-%26-mayfair",
+  "description": "Location: Hybrid, London\nSalary: Up to £85,000 base, depending on experience, plus equity options to be discussed\nReports to: Rifat Shaikh, CFO and Partner\nContract: Full-time, permanent\n\nWhy this role\n\nHomey is building the platform that runs the whole UK property transaction, from sale agreed to keys in hand. Our platform and AI have already run more than 15,700 conveyancing cases from instruction to completion, revenue has grown 45% year on year, and the first estate agencies go live on our new platform in January 2027. Our plan takes the company from about £5m of revenue to £40m and then £110m.\n\nEvery transaction moves money between client accounts, referrers, service providers, third parties and Homey, across a group that includes an SRA-regulated entity and an FCA-regulated entity. We do not want a finance function that closes the books once a month. We want one that knows where every pound is every day, with no manual entries, and reports to leadership and investors in real time.\n\nThe role\n\nYou will build and run that finance function. You will automate reconciliations, intercompany and reporting end to end, build finance agents with AI, keep every entity compliant and audit-ready, and give the CFO and CEO the numbers they need to grow the business. You will work with Claude, GitHub and other AI tools every day.\n\nYou will report directly to the CFO. This is a Financial Controller role on a clear path to Head of Finance.\n\nWhat success looks like\n\nFirst 30 days: You have mapped how money moves across every entity and product, including client accounts and intercompany flows. Your first automations are live, and you have a plan to remove every manual entry.\n\nFirst 90 days: Daily balance sheet reconciliations, including client accounts, run automatically. Leadership has daily financial reporting. Intercompany transactions are automated. Controls are documented and working to audit standard.\n\nFirst 12 months: The group is investor and audit ready under IFRS, with a clean audit. Investor reporting is built and running. Every product has its own P&L. Treasury, R&D tax credits and grants are working for us. Finance agents handle most routine work, and finance can scale with the business without growing at the same rate.\n\nWe will agree these with you before you accept, not after.\n\nWhat you will do\n\nAutomate finance\n- Help build our Finance Factory: finance agents and automated workflows that run reconciliations, reporting and routine finance work, using Claude, GitHub and other AI tools every day.\n- Automate daily balance sheet reconciliations, including client accounts.\n- Design, implement and automate intercompany transactions across the group's accounting and bank cash flows.\n- Build daily reporting with no manual entries, so leadership always has accurate, useful numbers.\n- Build automated reconciliations for each Homey product, tracking money from client accounts to referrers, service providers, third parties and Homey.\n\nMoney movement and controls\n- Approve payments, with robust, compliant controls and a full audit trail.\n- Ensure compliance across all entities, including our SRA-regulated and FCA-regulated entities, and VAT filings.\n- Bring the group to investor and audit readiness, with all entities in line with IFRS.\n- Own revenue recognition under IFRS.\n\nProducts, forecasting and investors\n- Work with the product team so that revenue mapping matches our agreements, reporting requirements and compliance for every product launch.\n- Build a P&L for each product, with the metrics that matter.\n- Work closely with the CFO and CEO on accurate forecasts and variance analysis.\n- Work with the CFO to build budgets that get the best return on capital and resources.\n- Build investor reporting, and handle financial information requests from investors.\n\nOptimisation\n- Optimise treasury across the group, including interest on cash balances.\n- Own R&D tax credit claims and find grants that support our product and AI work.\n- Find tax efficiencies across the group with our advisers.\n\nCommercial opportunity\nYou will see every pound that moves through Homey, so you will know where we make and lose money. You will work with our commercial, product and partnership leads to build the numbers behind their decisions.\n- Work with product and commercial leads to build and maintain unit economics for each product and channel: revenue, referral costs, supplier costs and margin per case.\n- Help the relevant leads model pricing and fee structures as we launch new products.\n- Support the partnerships team in analysing referral partner and estate agency deals, so commercial terms are backed by solid numbers.\n- Review supplier and third-party costs with the relevant leads, and provide the evidence they need for negotiations.\n- Flag new revenue and margin opportunities you spot in the numbers, and help the relevant lead build the business case.\n\nWho you are\n\n- A qualified accountant (ACA, ACCA or CIMA) with experience as a Financial Controller or senior finance manager.\n- Strong IFRS knowledge, including revenue recognition.\n- You build automations and AI tools yourself, not just ask for them. You are comfortable with tools like Claude and GitHub, and ideally some SQL, Python or APIs.\n- You have owned high-volume reconciliations and payment processes, and you care about getting every penny right.\n- You think commercially and enjoy working with commercial leads to turn numbers into better decisions.\n- You explain numbers clearly to people who are not accountants, and you work well with engineers.\n- You want to grow into a Head of Finance role.\n\nIt would be great if you also have\n\n- Experience in a fast-growing startup or scale-up, ideally Series A to C, or in fintech, payments or marketplaces.\n- A multi-entity or international group.\n- Experience with client money or client account rules in conveyancing, legal services or another regulated market.\n\nIf you do not meet every point but this role excites you, get in touch anyway. We hire for exceptional ability, not a checklist.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-07T15:28:06.834Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-18T13:21:27+00:00",
+  "query": "deals graduate",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 2.0,
+    "signals": [
+      "real_estate",
+      "investment_transactions"
+    ],
+    "evidence": [],
+    "blockers": [
+      "Requires a qualified accountant (ACA/ACCA/CIMA) - not held"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Requires a qualified accountant (ACA/ACCA/CIMA) - not held",
+    "starts_now": true
+  }
+}

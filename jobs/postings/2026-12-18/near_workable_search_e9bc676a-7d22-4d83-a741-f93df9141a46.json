@@ -1,0 +1,38 @@
+{
+  "source": "workable_search",
+  "source_id": "e9bc676a-7d22-4d83-a741-f93df9141a46",
+  "title": "Credit Risk Analyst",
+  "company": "Castle Trust Bank",
+  "url": "https://jobs.workable.com/view/uS3ashZmC1SrvonXRhTvbo/hybrid-credit-risk-analyst-in-london-at-castle-trust-bank",
+  "description": "Credit Risk Analyst\n“Turn data into insight and build your career in credit risk”\nAre you a numerically minded graduate or early-career analyst who enjoys solving problems, investigating patterns and understanding the story behind the data?\nAt Castle Trust Bank, we pride ourselves in being a fintech challenger bank, providing specialist property mortgages, retail finance lending and savings accounts to a variety of customers.\nWe’re looking for a Credit Risk Analyst to join our Risk function at Castle Trust Bank. This is an excellent opportunity to develop hands-on experience across credit risk analytics, IFRS 9 model monitoring and model development within a growing specialist bank.\nThis role is based in London on a hybrid basis working 3 days office and 2 days at home.\n***Please note that applications will not be reviewed until January after the festive period.\nThe role and what you’ll lead and deliver:\nYou’ll work with data held in our Databricks environment, helping the team understand changes in portfolio and model performance. From investigating behavioural shifts and testing model enhancements to producing analysis for senior stakeholders, you’ll gain exposure to the full analytical and governance lifecycle rather than being limited to routine model processing.\nWorking closely with colleagues across Risk, Data, Finance and other areas of the Bank, you’ll:\n- Analyse portfolio and model data to identify trends, anomalies, unexpected movements and emerging areas of risk.\n- Support the monitoring, investigation and ongoing enhancement of the Bank’s IFRS 9 models.\n- Gather, validate, reconcile and manipulate data from a range of sources.\n- Explore behavioural shifts and help the team understand why model or portfolio performance may be changing.\n- Support the development and structured testing of new or amended model components.\n- Use tools such as Python, SQL or other analytical languages to investigate data and implement approved changes.\n- Produce clear reports, presentations and commentary for both technical and non-technical audiences.\n- Maintain accurate documentation covering methodologies, assumptions, testing, limitations and outcomes.\n- Help prepare analytical materials for risk and model governance committees.\n- Identify opportunities to improve and appropriately automate repeatable monitoring and reporting processes.\n- Support audit, assurance and wider governance activity when required.\nWhat you’ll bring:\nYou’ll bring a logical, curious and methodical approach, with the confidence to investigate results rather than simply accepting them at face value.\nIn addition, you will have:\nEssential\n- A degree, normally at 2:1 level or above, in a quantitative or analytical subject such as mathematics, statistics, economics, finance, data science, computer science or engineering.\n- Academic experience involving mathematics, statistics, quantitative problem-solving or data analysis, potentially demonstrated through a relevant module, project or dissertation.\n- Experience of analysing data and translating your findings into clear conclusions or recommendations.\n- Strong numerical, analytical and problem-solving skills.\n- Some practical exposure to Python, SQL, R or another analytical language, together with the ability and motivation to develop your technical capability.\n- Good working knowledge of Microsoft Excel, including organising, reconciling, manipulating and analysing data.\n- A structured approach to testing, with the ability to maintain clear evidence of your methods and results.\n- The ability to explain analytical information clearly, both verbally and in writing.\n- Strong attention to detail and the ability to manage competing priorities\nDesirable\n- Experience gained within banking, financial services, credit risk, modelling or another regulated environment.\n- An understanding of IFRS 9 models or credit risk principles.\n- Experience of model monitoring, model validation or model development.\n- Exposure to Databricks or another cloud-based data and analytics platform.\n- Experience creating repeatable reports, dashboards or automated analytical processes.\n- Confidence using Python or SQL to undertake analytical work.\n- Experience preparing analysis for senior stakeholders, governance committees, audit or assurance review.\nWhy join Castle Trust Bank?\n- Competitive salary\n- Performance bonus (based on individual and company performance)\n- Generous contributory pension through Hargreaves Lansdown\n- Life Assurance\n- 25 days’ holiday + option to buy/sell 5 days\n- Additional paid volunteering day\n- Private healthcare through Equipsme (includes cash back for Dental and Optical treatment)\n- Free access to BHSF Rise EAP to support colleague health and wellbeing\n- Gym discounts\n- Season ticket travel loans (if applicable)\n- A supportive, inclusive culture where your work has real impact\nCaught your attention? If so, we’d love to talk to you and tell you more about what it’s like to work at Castle Trust Bank - The Place To Work!\nCastle Trust Bank is an equal opportunity employer where we celebrate diversity and are committed to creating an inclusive environment for all our colleagues to thrive. We welcome applications from all and will not discriminate against any status/characteristic protected by law and will always base our decisions on merit.\nWe are proud to support people with disabilities and are committed to be a Disability Confident employer. If you are a person with a disability and meet the minimum criteria for the role you will be offered an interview. Should you require any reasonable adjustment to support you in your application for one of our opportunities, please contact talent@castletrust.co.uk\nhttps://www.castletrust.co.uk/careers/who-we-are",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-18T13:09:59.255Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-18T13:15:44+00:00",
+  "query": "development finance",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 7.0,
+    "signals": [
+      "real_estate",
+      "lending",
+      "credit_analysis"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Starts now - your MSc runs to August 2027",
+    "starts_now": true
+  }
+}

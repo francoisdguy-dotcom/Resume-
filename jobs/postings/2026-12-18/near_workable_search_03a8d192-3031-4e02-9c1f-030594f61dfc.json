@@ -1,0 +1,38 @@
+{
+  "source": "workable_search",
+  "source_id": "03a8d192-3031-4e02-9c1f-030594f61dfc",
+  "title": "Customer Success Executive, SMB",
+  "company": "Triptease",
+  "url": "https://jobs.workable.com/view/1sd92VaLNC7FdH4E36DRTS/hybrid-customer-success-executive%2C-smb-in-london-at-triptease",
+  "description": "We're looking for a strategic, commercially-minded Customer Success Executive to join our Global SMB team, based in the UK and working hybrid (two days a week in our London office). You'll own a book of small and medium-sized hotel clients — primarily across EMEA and AMER, with exposure to customers in other regions — guiding them from trial through to long-term partnership.\nThis isn't a ticket-taking role. You'll be responsible for helping hoteliers hit the commercial goals that matter to them — direct bookings, conversion, revenue — and for spotting the moments where Triptease can do more for them. You'll run at scale, which means automation and AI aren't optional extras; they're how the job gets done well.\n💼 What You'll Do\n🚀 Own the Trial — Take ownership of the customer experience through the critical 3-month trial period. Set clear success criteria with each client, drive adoption and performance against them, and convert trials into full-term contracts. You'll continuously refine the onboarding playbook so new hotels see value faster, with less manual effort from you.\n🎯 Be Their Strategic Partner — Act as the trusted advisor for your book of SMB hotels. Understand each client's commercial goals (direct booking revenue, conversion rate, parity position, channel mix) and build a point of view on how Triptease gets them there. Lead performance check-ins, business reviews, and training sessions that tie product usage to business outcomes.\n🔒 Drive Retention and Renewals — Deliver high retention across the SMB base by demonstrating measurable value. You'll identify churn risk early, handle objections head-on, and work with Product and internal stakeholders to clear blockers before they become exits.\n📈 Grow the Book — Spot upsell and cross-sell opportunities across your accounts: additional products, expanded ad spend, new properties. Partner with Sales to land expansion deals and grow net revenue retention across the segment.\n🤖 Scale Yourself with AI — Apply the \"Automate Everything\" mindset to your own work and to the SMB playbook. Use AI tools to multiply your impact — summarizing performance, drafting communications, triaging at-risk accounts — so you spend more time on the strategic work only a human can do.\n🤝 Work Across Teams — Partner with Product, Marketing, and Sales to feed back customer insight, shape the SMB experience, and launch one-to-many campaigns. You'll report on client performance, trial conversion, retention, and expansion to senior management.\n🗂️ Keep the Data Trustworthy — Maintain accurate, current records across Vitally, Salesforce, and our other CS systems so the wider business can rely on your numbers.\n\n- The \"Automate Everything\" Mindset: You are obsessed with efficiency and hate doing the same manual task twice. At SMB scale this is the whole job. With a large book of accounts, the CSE who builds a reusable performance template or an automated risk trigger will always beat the one working account by account. We give you AI tools and the freedom to use them — we expect you to. You approach work with this logic:\n- First time: You solve it and wonder if it will happen again.\n- Second time: You build a template or tool to automate the majority of the task.\n- Third time: You actively work to automate the process from start to finish so you never have to do it manually again.\n- Commercial Instinct: You think about customer success in terms of business outcomes — revenue, conversion, retention — not just usage or sentiment. You're comfortable reading performance data and translating it into a conversation a GM or Revenue Manager actually cares about.\n- Experience: 2+ years in Customer Success, Account Management, or a similar client-facing role, ideally in B2B SaaS. Experience managing SMB books at scale — high account count, recurring automated touchpoints — is a strong plus.\n- International Customer Experience: Previous experience working directly with customers across Europe and/or North America. You understand the different communication styles, service expectations, and commercial dynamics across these markets, and you're comfortable working across time zones (including regular afternoon calls with U.S.-based customers).\n- Location & Right to Work: Based within commuting distance of our London office, available to work from the office two days per week, and with the existing right to work in the UK.\n- Language: Full professional fluency in English, both written and spoken. You'll lead client meetings, deliver presentations, and discuss nuanced commercial and technical topics every day.\n- AI Adopter: You're already using AI tools in your day-to-day work and you're curious about what's next. You see AI as a force multiplier, not a threat.\n- Tooling: Comfort working with modern CS and BI tools — Salesforce, Vitally, Looker, or equivalents. You don't need to be a data analyst, but you should know your way around a dashboard.\n- Communication: Strong written and verbal communication. You can run a video training session, write a tight renewal email, and flag risk to leadership without burying the lede.\n- Adaptability: You thrive in a fast-paced environment where product, process, and priorities evolve.\n\n⭐ Nice-to-Haves\n- Hospitality Experience: Experience supporting customers in hospitality, travel technology, hotel technology, or a related industry — particularly in European or U.S. markets.\n- Hospitality Knowledge: Familiarity with hotel operations, digital marketing, revenue management, distribution, or direct-booking strategies.\n- Additional Languages: Professional working proficiency in a second language, ideally Spanish, to support Spanish-speaking hotel clients across Spain and Latin America. Other European languages are also welcome.\n- Familiarity with issue-tracking tools like Linear or JIRA .\n- A track record of building automations, templates, or small tools to streamline your own work.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-11-30T09:03:12.887Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-18T13:21:42+00:00",
+  "query": "deals graduate",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 1.5,
+    "signals": [
+      "real_estate"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Rules out sponsorship - a positive signal given British and US citizenship (S1)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title names no role in his field, so the body's matches read as coincidence (it would otherwise have scored 1.5)",
+    "starts_now": true
+  }
+}

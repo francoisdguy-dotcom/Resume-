@@ -1,0 +1,40 @@
+{
+  "source": "workable_search",
+  "source_id": "b3360eb4-f53e-44d0-a38e-4df446fe8daa",
+  "title": "Senior Product Manager",
+  "company": "Zoopla",
+  "url": "https://jobs.workable.com/view/o8wvpbjhWKF9rRzp7jxFCf/hybrid-senior-product-manager-in-london-at-zoopla",
+  "description": "We follow a hybrid working style, with three days per week spent in our Tower Bridge office.\nZoopla is one of the UK’s most instantly recognisable property brands. In fact, we’re known and loved by over 91% of the nation (and we’re working hard on the other 9%). Our mission is to help the nation make better home decisions - by connecting everyone to their home and giving them personalised insights to help with moving, managing or financing. Over 50 million people visit Zoopla every month to access exclusive data and information on every UK property, search over 500,000 homes for sale and rent, find the best agents and secure the latest mortgage deals.\nWe’re a growing, dynamic team that embraces innovation and isn’t afraid to push the boundaries. We’re only just starting our journey to redefine the digital property landscape, with much more to explore and achieve. Join us, and transform the way the nation makes home decisions.\nWe are currently looking for a Senior Product Manager who will take ownership of one of our core product lines. You will have the opportunity to drive product strategy, enhance user experiences, and work closely with our cross-functional teams to deliver valuable solutions to our customers.\n\nWhat you'll be doing\n- Define and communicate the product vision and strategy aligned with business objectives.\n- Develop data-informed roadmaps aligned with company OKRs and business priorities.\n- Conduct market, customer, and competitive research to identify opportunities.\n- Translate strategic goals into clear product requirements and success metrics.\n- Collaborate with engineering, design, data, and other stakeholders to deliver impactful features.\n- Manage product lifecycle from concept through to go to market and post-launch optimisation.\n- Define and track key product KPIs (e.g., adoption, retention, revenue, engagement).\n- Use data and experimentation to validate hypotheses and inform decisions.\n- Serve as the voice of the product and customer across the organization\n- Mentor junior PMs or contribute to improving product processes.\n- Build strong cross-functional relationships with GTM (go-to-market), sales, marketing, and support teams.\n\nExperience\n- Strong background in product management, ideally at senior level.\n- Proven record of shipping successful, high-impact products.\n- Experience working in relevant domains (e.g., SaaS, fintech, e-commerce, AI, marketplaces).\n\nSkills\n- Strong product sense and customer empathy.\n- Excellent analytical and problem-solving abilities.\n- Proficiency with product tools (e.g., Jira, Figma, Amplitude, SQL).\n- Strong communication, stakeholder management, and storytelling skills.\n- Ability to lead without direct authority.\n- Strong commercial acumen and proven experience collaborating with commercial teams to drive revenue growth.\n- Good design intuition and ability to collaborate effectively with designers.\n- Experience working cross-functionally across multiple business areas.\n- Strategic thinker that can deliver at pace\n\nWhere you’ll be\nAt Zoopla, we embrace hybrid working but emphasise the importance of also spending time together. You’ll have the opportunity to work remotely (at home) for two days per week with Mondays, Tuesdays and Thursdays as all-Zoopla days in the office together.\n\nOur home in Tower Bridge is a buzzing hub for collaborative and individual working, with areas to socialise and exercise - within easy reach of London Bridge, Tower Hill and Bermondsey stations. On our doorstep there are plenty of great food spots including a new indoor street food market and landscaped areas to sit by the riverside.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-03T14:58:53.163Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-18T13:21:42+00:00",
+  "query": "deals graduate",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 1.0,
+    "signals": [
+      "real_estate",
+      "lending"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Body reads as graduate-2027 but the title does not - early-career bonus withheld",
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title names no role in his field, so the body's matches read as coincidence (it would otherwise have scored 1.0)",
+    "starts_now": true
+  }
+}

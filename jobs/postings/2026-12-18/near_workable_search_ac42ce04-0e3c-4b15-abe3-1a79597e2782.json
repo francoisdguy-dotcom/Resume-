@@ -1,0 +1,42 @@
+{
+  "source": "workable_search",
+  "source_id": "ac42ce04-0e3c-4b15-abe3-1a79597e2782",
+  "title": "Sales Operations Specialist",
+  "company": "Culligan UK limited",
+  "url": "https://jobs.workable.com/view/ngKogLU6ocPMCzHK6eTk8q/hybrid-sales-operations-specialist-in-wolverhampton-at-culligan-uk-limited",
+  "description": "The Sales Operations Specialist serves as a strategic business partner to a designated business unit and enterprise sales vertical, driving operational excellence, forecast accuracy, and revenue performance. Acting as the link between Sales Leadership and the broader Sales Operations function, this role combines deep business unit support with enterprise-wide strategic initiatives.\n\nThis is not a traditional reporting role. The successful candidate will use data, process expertise, and commercial insight to influence decision-making, optimize sales performance, challenge assumptions, and help drive predictable revenue growth.\n\nSales Forecasting & Pipeline Management\n- Own and maintain weekly pipeline and forecast dashboards, providing visibility into coverage, velocity, stage progression, conversion rates, and deal health.\n- Partner closely with Enterprise Sales Leaders during forecast reviews, delivering data-driven insights and recommendations on commit, best-case, and upside opportunities.\n- Monitor pipeline waterfalls against forecast expectations, proactively identifying gaps, risks, and opportunities.\n- Analyse pipeline coverage by segment, territory, account executive, and product line to ensure sufficient pipeline generation and future revenue attainment.\n- Improve forecast accuracy through trend analysis, historical performance reviews, and risk assessment.\nOpportunity Management & Deal Governance\n- Support weekly deal inspection and pipeline review sessions with detailed opportunity analysis and supporting data.\n- Develop and maintain deal health frameworks to identify stalled opportunities, missing sales activities, weak progression signals, and execution risks.\n- Challenge forecast assumptions, close dates, and deal values using historical conversion data and comparable deal analysis.\n- Manage executive-level swing deal tracking for strategic opportunities with significant revenue impact.\n- Analyse customer acquisition costs (CAC), lifetime value (LTV), pricing structures, and deal profitability to support commercial decision-making.\nSales Performance & Business Insights\n- Deliver weekly, monthly, and quarterly business performance reporting for Sales Leadership.\n- Create and maintain sales performance scorecards, including attainment, productivity, activity metrics, pipeline generation, and CRM health indicators.\n- Produce actionable insights that identify performance trends, operational bottlenecks, and revenue acceleration opportunities.\n- Prepare executive-ready materials for Weekly Business Reviews (WBRs), Monthly Business Reviews (MBRs), and Quarterly Business Reviews (QBRs).\n- Conduct ad hoc commercial and operational analysis to support strategic decision-making.\nStrategic Sales Partnership\n- Act as the primary Sales Operations partner for assigned business units and sales leaders.\n- Lead regular business performance reviews, proactively driving discussions rather than responding to reporting requests.\n- Translate business challenges into structured analytical frameworks and operational improvement initiatives.\n- Serve as the trusted source for sales performance data, ensuring consistency, accuracy, and credibility across reporting.\n- Build strong stakeholder relationships through reliable delivery, commercial understanding, and strategic insight.\n- Sales Operations & Revenue Growth Initiatives\n- Contribute to high-impact Sales Operations programmes that improve productivity, scalability, and revenue performance across the organisation:\n\nTerritory & Capacity Planning\n- Model territory structures, account allocation strategies, and sales coverage plans.\n- Support quota setting and headcount planning through data-driven capacity modelling.\n- Identify opportunities to optimise sales resource deployment and productivity.\n- Incentive Compensation & Performance Management\n- Model compensation plan scenarios and assess potential business impact.\n- Build commission and payout calculators to support plan administration and leadership decision-making.\n- Analyse incentive effectiveness and alignment with organisational objectives.\n- Win/Loss & Revenue Effectiveness Analysis\n- Conduct win/loss analysis to identify performance drivers, competitive threats, and sales execution opportunities.\n- Partner with sales teams to understand deal outcomes and recommend improvements to sales strategy.\n- Produce actionable recommendations that improve conversion rates and revenue attainment.\n\nMarket & Commercial Intelligence\n- Support market sizing, TAM/SAM analysis, and sales opportunity planning.\n- Benchmark business performance against internal and external metrics.\n- Provide competitive insights that support go-to-market strategy and sales planning.\n\n- 3-5 years experience in sales operations, revenue operations, FP&A, or commercial analytics\n- Advanced Excel/Google Sheets skills: pivot tables, VLOOKUP/INDEX-MATCH, scenario modelling, data visualization\n- Salesforce or equivalent CRM experience: comfortable building reports, understanding pipeline mechanics, data hygiene\n- AI tech stack experience and exposure: process automation and optimisation\n- Commercial acumen: you understand how sales works - pipeline, forecasting, quotas, territories, comp plans\n- Communication skills: can present insights to executives, write clear recommendations, facilitate difficult conversations\n- Intellectual curiosity: you dig into 'why' not just 'what'; pattern recognition; love solving puzzles\n- Self-directed: don't need handholding; proactive not reactive; manage your own workload",
+  "city": "Wolverhampton",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-16T17:36:30.664Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-18T13:27:12+00:00",
+  "query": "property research forecasting",
+  "extra": {
+    "geo_weight": 0.82
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "credit_analysis",
+      "-commission_sales",
+      "-unrelated_trade"
+    ],
+    "evidence": [],
+    "blockers": [
+      "States ~3+ years' experience - he has placement-level experience"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~3+ years' experience - he has placement-level experience",
+    "starts_now": true
+  }
+}

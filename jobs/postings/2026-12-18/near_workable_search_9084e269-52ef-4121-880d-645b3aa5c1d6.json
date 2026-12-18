@@ -1,0 +1,37 @@
+{
+  "source": "workable_search",
+  "source_id": "9084e269-52ef-4121-880d-645b3aa5c1d6",
+  "title": "Sales Administrator",
+  "company": "Bionic",
+  "url": "https://jobs.workable.com/view/iR4nZr1QAU3sctf8VpiPpd/sales-administrator-in-london-at-bionic",
+  "description": "Role: Sales Administrator\nLocation: London\nSalary: £26,000 + commission\nAt Bionic, we want to make it radically easier for business owners to sort their business essentials. By using a world-class human service, smart technology, and data, our tech-enabled experts help match business owners with the best deals for their energy, connectivity, insurance & finance.\nBy creating a one-stop-shop for all business essentials, our purpose is to ‘earn the lifetime loyalty of British businesses’. We also partner with leading price comparison websites, including Compare the Market, MoneySuperMarket, Uswitch for Business, and Confused.com, who trust us to provide their business energy switching services.\nAbout the Role\nWe are looking for a proactive and detail-focused Sales Administrator to join our Sales Operations team. You will be a vital link between our customers, internal teams, and external energy suppliers - ensuring that all post-sale processes are completed accurately, efficiently, and with excellent service.\nYour primary responsibility will be to manage the journey of each contract from sale to successful processing. From resolving queries and gathering missing information to coordinating with suppliers and updating internal systems, you will play a key role in delivering a smooth and efficient experience for our customers.\nDay-to-Day Responsibilities\n- Act as the main point of contact between customers and energy suppliers to ensure all contracts are processed correctly and without delay.\n- Liaise with customers and suppliers to resolve any issues that arise during the switching process.\n- Gather outstanding customer information required to finalise contracts and ensure accurate submissions.\n- Coordinate supplier terminations and confirm that all necessary information is correctly captured in internal systems.\n- Monitor and address outstanding contracts to keep records accurate and up to date.\n- Identify and recommend process improvements to streamline workflows and enhance efficiency.\n- Support internal teams with training and guidance to help reduce recurring administrative issues.\n- Collaborate with teams across the business to ensure consistent performance and high-quality service delivery.\nWhat We’re Looking For\n- Previous experience in a customer support, contract administration, or sales support role.\n- Confident in resolving customer and supplier queries with professionalism and urgency.\n- Strong multitasking and time management skills; able to prioritise effectively while maintaining attention to detail.\n- Familiarity with contract management processes and an understanding of key contractual terms (desirable).\n- A strong team player who collaborates effectively with colleagues across departments to achieve shared goals.\n- A proactive, solution-focused mindset with a history of driving continuous improvement.\n- Comfortable working in fast-paced, target-driven environments.\n- Proficient with CRM systems and Microsoft Office tools, especially Excel.\nAbout Bionic\nBionic has over 560 colleagues working across three office locations and four businesses; Bionic - London, Bionic Outbound – Luton, Think Business Loans – Chelmsford, and Smart – Field based agents.\nWe have a high energy work environment wherever the location; you can feel the passion the moment you walk through our door! Our work environments are packed with amazing people and energy, hubs of collaboration.\nBenefits\nWe know that our employees are what sets us aside from our competitors, our benefits are just part of the way we say thanks.\nEnhance your health & wellbeing 🌱\n- Private healthcare cover\n- Employee Assistance Programme, including a virtual GP service, priority physio & talking therapies\n- Eyecare scheme\nTaking time away from work 🏖️\n- 25 days annual leave, increasing with tenure\n- 1 paid family & religious day of leave per year - following successful probation period\n- 1 paid charity volunteering day per year\n- Option to buy/sell up to an additional 3 days leave per year\nFamily matters: for the special moments 🏠\n- Enhanced maternity, paternity or shared parental leave\n- 2 days off for your wedding upon joining, and up to 5 days after 2 years' service\nFinancial wellbeing 💸\n- Auto-enrolled salary sacrifice pension scheme\n- Life assurance\n- Season ticket Loans, salary advances & loans to buy/rent a home – based on tenure\n- Cycle to work scheme\nRecognition 🌟\n- Highflyers incentive, a VIP experience for our high performers across Bionic group to celebrate success\n- Company summer & Christmas party celebrations, business and local zonely & annual awards and recognition\n- Long service awards",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-07T15:17:42.397Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-18T13:21:27+00:00",
+  "query": "deals graduate",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 1.0,
+    "signals": [
+      "lending"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Not real estate or a finance area you picked - it matched only on lending",
+    "starts_now": true
+  }
+}
