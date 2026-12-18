@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "kbra-kroll-bond-rating-agency:2027-intern-cmbs-london",
+ "title": "2027 Intern - CMBS (London)",
+ "company": "KBRA (Kroll Bond Rating Agency)",
+ "url": "https://job-boards.greenhouse.io/krollbondratingagency/jobs/8971637002",
+ "description": "KBRA (Kroll Bond Rating Agency) - 2027 Intern - CMBS (London). Found by the daily web search on 2026-12-18. 6-month internship in the CMBS ratings group, London, June 2027 - December 2027. Cash flow analysis of commercial real estate, monitoring CRE loans, transaction reports. Must have the right to work in the UK without sponsorship. Posted 11 Dec 2026; no closing date shown.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-18T07:36:16+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-18"
+ },
+ "assessment": {
+  "score": 6.4,
+  "signals": [
+   "real_estate"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "6-month internship in the CMBS ratings group, London, June 2027 - December 2027. Cash flow analysis of commercial real estate, monitoring CRE loans, transaction reports. Must have the right to work in the UK without sponsorship. Posted 11 Dec 2026; no closing date shown."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "CRE credit ratings internship, London, Jun-Dec 2027. Posted 11 Dec."
+}

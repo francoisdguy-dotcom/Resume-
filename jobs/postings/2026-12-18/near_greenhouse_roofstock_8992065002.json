@@ -1,0 +1,45 @@
+{
+  "source": "greenhouse",
+  "source_id": "roofstock:8992065002",
+  "title": "Trade Specialist",
+  "company": "Roofstock",
+  "url": "https://job-boards.greenhouse.io/roofstock/jobs/8992065002",
+  "description": "About Roofstock\n\nRoofstock is an award-winning proptech platform that helps institutional and individual investors buy, manage and sell single-family rental properties. The company provides full-service property management, asset management and transaction services to drive portfolio performance, combining experienced local teams with proprietary AI-native technology. More than 5,500 owners trust Roofstock to manage nearly 20,000 homes across 72 markets, and the company has facilitated more than $10 billion in transactions since 2015. The Roofstock platform also includes Stessa, financial and portfolio management software used by more than 400,000 landlords and investors, and RentPrep, tenant screening and placement services for landlords. Learn more at  roofstock.com .\n\nAbout the Role\n\nThe Trade Specialist is responsible for the scope and pricing review of our occupied service requests in an assigned region. This person will manage a queue of tasks, support cross-functional operations teams, and contribute to our standardized pricing tools.\n\nResponsibilities:\n\n- Use your maintenance knowledge to review and validate estimates above our standard not to exceed limits\n\n- Share maintenance knowledge with internal teams by leading training and providing context on complex scopes\n\n- Serve as a liaison to vendors for all needs regarding scope and pricing\n\n- Support our R&M team by remaining available and processing onsite increase requests\n\n- Reviewing the quality of work to assist our teams with escalations.\n\n- Assist in projects regarding price books and standardization\n\n- Share maintenance knowledge with internal teams by leading training and providing context on complex scopes\n\n- Serve as a liaison to vendors for all needs regarding scope and pricing\n\n- Review invoice submissions to ensure the work has been completed and pricing is inline with expectations\n\n- Other duties as assigned\n\nQualifications:\n\n- 10+ years of experience in residential maintenance, construction, home insurance, or estimating\n\n- Strong analytical capabilities to evaluate deals and an understanding of fair and optimal pricing structures\n\n- Excellent planning, organization, delivery skills, and comfortable in high-pressure situations\n\n- Excellent attention to detail\n\n- Excellent interpersonal skills and effective communication to work successfully with a range of stakeholders including regional employees, field staff, office staff, executive leadership, and external customers\n\n- Thrives in a fast-paced and startup environment\n\n- Tech-savvy\n\nLocation:\n\nMust be located within 50 miles of one of the following cities: Atlanta, GA | Phoenix, AZ | Houston, TX | Dallas, TX | Charlotte, NC | Tampa, FL | Las Vegas, NV\n\nCompensation:\n\n$60,000 - $74,000 annually. The compensation range may be adjusted based on experience and premium location.\n\nPay Transparency\n\nOur compensation reflects several US geographic markets. The base pay for this position represents the expected salary for this position.  Ultimately, in determining your pay it will be based on several factors including location, job-related knowledge, skills, experience and other job related factors.  Roofstock is a total compensation company; the base salary is only a part of our total compensation package.\n\nCompetitive & Unique Benefits Package\n\n- Generous PTO Policy\n\n- 12 Paid Holidays\n\n- Volunteer Time Off\n\n- Paid Parental Leave\n\n- 401k Program\n\n- Wellness and home office/cell phone subsidies\n\n- Robust health, dental, vision insurance, and more\n\n- Wellness and home office/cell phone subsidies\n\nAuthorization to work in the U.S. is a precondition of employment and we are unable to sponsor H1-B Visas at this time.\n\nAny offer of employment is conditioned upon the successful completion of a background investigation.\n\nCommitment to Equal Employment Opportunity\n\nThe company provides equal opportunity in all of our employment practices to all qualified employees and applicants without regard to race, color, religion, sex, gender, gender expression, gender identity, national origin, ancestry, citizenship, age, physical or mental disability, marital status, sexual orientation, military or veteran status, genetic information or any other category protected by federal, state and local laws. This policy applies to all aspects of the employment relationship, including recruitment, hiring, compensation, promotion, transfer, disciplinary action, layoff, return from layoff, training and social, and recreational programs. All such employment decisions will be made without unlawfully discriminating on any prohibited basis.",
+  "city": "Dallas",
+  "region": null,
+  "country": "United States",
+  "posted": "2026-12-17T23:58:08-05:00",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-18T07:12:50+00:00",
+  "query": null,
+  "extra": {
+    "tenant": "roofstock",
+    "location": "Dallas, Texas, United States; Houston, Texas, United States"
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "real_estate",
+      "technical_build"
+    ],
+    "evidence": [
+      "T1 - built and shipped a production Next.js/Supabase rental platform"
+    ],
+    "blockers": [
+      "States ~10+ years' experience - he has placement-level experience"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Body reads as off-cycle-internship but the title does not - early-career bonus withheld",
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "US role - US citizenship is a genuine differentiator here (S1)"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~10+ years' experience - he has placement-level experience",
+    "starts_now": false
+  }
+}

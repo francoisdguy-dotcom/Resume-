@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "point72:macro-data-analyst-internship-london",
+ "title": "Macro Data Analyst Internship (London)",
+ "company": "Point72",
+ "url": "https://boards.greenhouse.io/point72/jobs/8985097002",
+ "description": "Point72 - Macro Data Analyst Internship (London). Found by the daily web search on 2026-12-18. 10-week summer internship in the Market Intelligence (proprietary research) team, London. Master's in economics or related expected between spring 2027 and spring 2028 qualifies. Asks for strong time series data analysis. Posted 14 Dec 2026; no closing date shown.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-18T07:36:16+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-18"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "10-week summer internship in the Market Intelligence (proprietary research) team, London. Master's in economics or related expected between spring 2027 and spring 2028 qualifies. Asks for strong time series data analysis. Posted 14 Dec 2026; no closing date shown."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Macro research internship, London; asks for time series analysis."
+}

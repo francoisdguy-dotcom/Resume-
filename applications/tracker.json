@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "entries": [
     {
       "id": "workable_search:0f80a0f2-c476-44bb-bd9c-631bd2321189",
@@ -273,7 +273,7 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-17T20:27:03.315Z",
+        "at": "2026-12-17T20:39:08Z",
         "status": "preparing"
       }
     },
@@ -908,6 +908,36 @@
       "events": [],
       "page": {
         "at": "2026-12-15T18:48:18+00:00",
+        "status": "skipped"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-equity-research-cycle-internship-program-265241",
+      "company": "JPMC",
+      "role": "2027 – Equity Research – Off-Cycle Internship Program",
+      "url": "https://targetjobs.co.uk/jobs/2027-equity-research-cycle-internship-program-265241",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-18",
+      "updated": "2026-12-18",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-18",
+          "status": "skipped",
+          "note": "from the page"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-18T00:11:08.394Z",
         "status": "skipped"
       }
     },

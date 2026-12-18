@@ -76,6 +76,23 @@ FINDS = {
          "https://jobs.citi.com/job/london/banking-investment-banking-healthcare-placement-analyst-london-united-kingdom-2027/287/102509266800",
          "IB placement at Citi from Feb 2027, open to graduates, rolling.", "Internship"),
     ],
+    # Found 18 Dec 2026 (07:12 London run). Both read through the employer's own Greenhouse
+    # job board API on 18 Dec 2026 (live listing); the job page host itself is not reachable
+    # from this session, so the link is the board's own address for the job.
+    "2026-12-18": [
+        ("KBRA (Kroll Bond Rating Agency)", "2027 Intern - CMBS (London)", "real_estate", "",
+         "6-month internship in the CMBS ratings group, London, June 2027 - December 2027. Cash flow "
+         "analysis of commercial real estate, monitoring CRE loans, transaction reports. Must have the "
+         "right to work in the UK without sponsorship. Posted 11 Dec 2026; no closing date shown.",
+         "https://job-boards.greenhouse.io/krollbondratingagency/jobs/8971637002",
+         "CRE credit ratings internship, London, Jun-Dec 2027. Posted 11 Dec.", "Internship"),
+        ("Point72", "Macro Data Analyst Internship (London)", "investing", "",
+         "10-week summer internship in the Market Intelligence (proprietary research) team, London. "
+         "Master's in economics or related expected between spring 2027 and spring 2028 qualifies. "
+         "Asks for strong time series data analysis. Posted 14 Dec 2026; no closing date shown.",
+         "https://boards.greenhouse.io/point72/jobs/8985097002",
+         "Macro research internship, London; asks for time series analysis.", "Internship"),
+    ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
               "advisory": 5.2, "corporate_finance": 5.0}
