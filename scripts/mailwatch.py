@@ -2236,7 +2236,9 @@ def _assess_one(msg: Message, ents: dict[str, Any], keys: dict[str, _Key], statu
         # His rule (17 Dec 2026): a mail confirming they have his application means he
         # applied, so a pack he was working on moves to Applied without a question.
         # Without such a mail it stays where it is until he moves it himself.
-        if not (current == "tailored" and v.kind == "acknowledged"):
+        # 18 Dec 2026: "Filled in Chrome" counts too - BearingPoint and Newmark sat there
+        # a day after their receipts arrived.
+        if not (current in ("tailored", "filled") and v.kind == "acknowledged"):
             look = True
             tail = "it was not marked as sent - check"
 

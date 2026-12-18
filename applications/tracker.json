@@ -243,76 +243,6 @@
       }
     },
     {
-      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/graduate-analyst-265127",
-      "company": "Bearingpoint",
-      "role": "Graduate Analyst",
-      "url": "https://targetjobs.co.uk/jobs/graduate-analyst-265127",
-      "location": "London, United Kingdom",
-      "status": "tailored",
-      "first_seen": "2026-12-17",
-      "updated": "2026-12-17",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-17",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-17",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-17",
-          "status": "tailored",
-          "note": ""
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-17T20:39:08Z",
-        "status": "preparing"
-      }
-    },
-    {
-      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/real-estate-data-analyst-internship-programme-2027-265729",
-      "company": "Cantor Fitzgerald",
-      "role": "Real Estate Data Analyst - Internship Programme 2027",
-      "url": "https://targetjobs.co.uk/jobs/real-estate-data-analyst-internship-programme-2027-265729",
-      "location": "London, United Kingdom",
-      "status": "tailored",
-      "first_seen": "2026-12-17",
-      "updated": "2026-12-17",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-17",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-17",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-17",
-          "status": "tailored",
-          "note": ""
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-17T20:30:00Z",
-        "status": "preparing"
-      }
-    },
-    {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/investment-banking-internship-257989",
       "company": "GP Bullhound",
       "role": "Investment Banking Internship",
@@ -391,6 +321,86 @@
         "at": "2026-12-17T01:29:09+00:00",
         "status": "submitted",
         "applied_on": "2026-12-15"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/graduate-analyst-265127",
+      "company": "Bearingpoint",
+      "role": "Graduate Analyst",
+      "url": "https://targetjobs.co.uk/jobs/graduate-analyst-265127",
+      "location": "London, United Kingdom",
+      "status": "acknowledged",
+      "first_seen": "2026-12-17",
+      "updated": "2026-12-17",
+      "applied_on": "",
+      "folder": "",
+      "note": "mail: they confirmed receipt",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-17",
+          "status": "acknowledged",
+          "note": "mail: they confirmed receipt"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-17T20:39:08Z",
+        "status": "preparing"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/real-estate-data-analyst-internship-programme-2027-265729",
+      "company": "Cantor Fitzgerald",
+      "role": "Real Estate Data Analyst - Internship Programme 2027",
+      "url": "https://targetjobs.co.uk/jobs/real-estate-data-analyst-internship-programme-2027-265729",
+      "location": "London, United Kingdom",
+      "status": "acknowledged",
+      "first_seen": "2026-12-17",
+      "updated": "2026-12-17",
+      "applied_on": "",
+      "folder": "",
+      "note": "mail: they confirmed receipt (Newmark)",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-17",
+          "status": "acknowledged",
+          "note": "mail: they confirmed receipt (Newmark)"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-17T20:30:00Z",
+        "status": "preparing"
       }
     },
     {
