@@ -1,0 +1,125 @@
+%% Francois D. Guy – Curriculum Vitae
+%% TAILORED: Burford Capital 2027 Summer Analyst, Strategy & Quantitative Analytics (London)
+%% BASE TARGET: real estate research, strategy, forecasting and economist roles
+%%   (investment-manager Research & Strategy, PMA, Capital Economics, Kolytics,
+%%    CBRE Econometric Advisors, Bank of England, GES)
+%% Companion file: resume.tex (lending / credit / graduate schemes)
+%% Compile with pdfLaTeX on Overleaf
+%%
+%% LAYOUT NOTE: dates are inline (not right-aligned via tabularx) because
+%% right-aligned dates were verified to detach from their entry during PDF
+%% text extraction, which is how applicant tracking systems read this file.
+
+\documentclass[10pt, a4paper]{article}
+
+\usepackage[top=0.9cm, bottom=0.9cm, left=1.35cm, right=1.35cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+
+\hypersetup{colorlinks=false, pdfborder={0 0 0}}
+
+% ── Section headings ─────────────────────────────────────────────────────────
+\titleformat{\section}{\normalsize\bfseries\uppercase}{}{0em}{}
+  [\vspace{-5pt}\rule{\linewidth}{0.5pt}]
+\titlespacing{\section}{0pt}{6pt}{2pt}
+
+% ── Bullet lists ─────────────────────────────────────────────────────────────
+\setlist[itemize]{
+  leftmargin=1.3em, label=\textbullet,
+  itemsep=1pt, topsep=1pt, parsep=0pt
+}
+
+% ── Entry macro: #1 org, #2 location, #3 role, #4 dates ──────────────────────
+\newcommand{\entry}[4]{%
+  \noindent\textbf{#1} \textbar{} {\small #2}\\[-1pt]
+  \textit{#3} \textbar{} {\small #4}\vspace{1pt}%
+}
+
+\pagestyle{empty}
+\parskip=0pt
+\parindent=0pt
+
+% ─────────────────────────────────────────────────────────────────────────────
+\begin{document}
+
+% ── Header ───────────────────────────────────────────────────────────────────
+\begin{center}
+  {\LARGE\bfseries Francois D. Guy}\\[4pt]
+  {\small London, UK\enspace|\enspace
+    \href{mailto:francoisdguy@gmail.com}{francoisdguy@gmail.com}\enspace|\enspace
+    +44 7886 191376\enspace|\enspace
+    \href{https://linkedin.com/in/francoisdguy}{linkedin.com/in/francoisdguy}}\\[2pt]
+  {\small British citizen --- full right to work in the UK, no visa sponsorship required}
+\end{center}
+
+\vspace{3pt}
+
+% ── Education ────────────────────────────────────────────────────────────────
+\section{Education}
+
+\entry{London School of Economics and Political Science}{London, United Kingdom}
+  {MSc Real Estate Economics and Finance --- RICS-accredited, IPF-recognised}{Sept 2026 -- Aug 2027 (expected)}
+
+\vspace{2pt}
+\entry{Durham University (St.\ Chad's College)}{Durham, United Kingdom}
+  {BSc Finance (Hons) --- First Class Honours}{Sept 2023 -- June 2026}
+
+% ── Research ─────────────────────────────────────────────────────────────────
+\section{Real Estate Research}
+
+\noindent\textbf{\textit{Demand-Pull vs.\ Cost-Push Inflation and the Dynamic Inflation Beta of UK REITs, 2005--2024}}\\[-1pt]
+\textit{Undergraduate dissertation, graded 78\% (Durham University)}\vspace{1pt}
+\begin{itemize}
+  \item \textbf{Question:} whether UK listed real estate hedges inflation, and whether the answer depends on what is causing the inflation --- tested against the FTSE EPRA/NAREIT UK Index's \textasciitilde40\% drawdown through the 2022 tightening cycle.
+  \item \textbf{Finding:} a structural tipping point at 4\% annualised inflation. Below it, REITs preserve real value; above it, the monetary policy response neutralises the hedge. UK REITs therefore price as a \textit{regime-dependent monetary policy play}, not a linear inflation hedge --- a materially different input to a house view on real estate's role in a multi-asset portfolio.
+  \item \textbf{Method:} decomposed inflation into demand-pull and cost-push shocks using a structural VAR; estimated time-varying inflation betas via DCC-MGARCH; located the regime break with threshold regression; validated with forecast error variance decomposition and rolling-window estimation. Built in Stata and Python.
+\end{itemize}
+
+% ── Quantitative & Research Skills ───────────────────────────────────────────
+\section{Quantitative \& Research Skills}
+
+\noindent\textbf{Programming \& data:} Advanced Excel, Python (Pandas, NumPy), Stata, large-dataset construction and cleaning, index and time-series data handling (FTSE EPRA/NAREIT, ONS, Bank of England series).\\[1pt]
+\noindent\textbf{AI tools:} built a job-search agent on Anthropic's Claude that screens postings against fixed rules and drafts documents, checking every output against a single verified record of facts.\\[1pt]
+\noindent\textbf{Econometrics:} time-series and panel econometrics, threshold and \mbox{regime-switching} models, structural VAR, multivariate GARCH, impulse response and variance decomposition, rolling-window estimation.\\[1pt]
+\noindent\textbf{Real estate analysis:} market projections and forecasting, comparables and market fundamentals (rents, yields, voids, absorption), development appraisals, DCF, yield on cost, debt sizing, scenario and sensitivity analysis.\\[1pt]
+\noindent\textbf{Other:} PowerPoint, QuickBooks, Viewpoint.
+
+% ── Work Experience ──────────────────────────────────────────────────────────
+\section{Work Experience}
+
+\entry{Meridian Financial Group}{Providenciales, Turks \& Caicos Islands}
+  {Credit \& Underwriting Analyst, private real estate mortgage fund}{June -- Sept 2025 and June -- Sept 2026 (8 months)}
+\begin{itemize}
+  \item Owned the credit process end-to-end on 2 live loan applications totalling \$400k; built and stress-tested the cash-flow models behind borrower review, collateral valuation, and sensitivity analysis.
+  \item Built the pricing strategy and absorption schedule for a 34-unit, c.\$50m residential development, underwriting the scheme on a yield-on-cost basis rather than assuming exit-yield compression.
+  \item Produced the market research, comparables, and feasibility analysis feeding lending decisions on residential, commercial, and hospitality collateral.
+\end{itemize}
+
+\vspace{3pt}
+\entry{TCI Rent}{Providenciales, Turks \& Caicos Islands}
+  {Co-Founder (now passive, non-operational)}{2025 -- 2026}
+\begin{itemize}
+  \item Built and shipped the platform end to end (Next.js, Supabase, Netlify), taking it from nothing to a live service used by landlords and tenants, and scaled it to 14 properties under management.
+  \item Structured the business end-to-end --- fee architecture, commission framework, landlord agreements, incorporation and licensing. Handed operations to a local team in 2026; retain a passive stake.
+\end{itemize}
+
+\vspace{3pt}
+\entry{Coriats HSMA}{Providenciales, Turks \& Caicos Islands}
+  {Compliance Assistant, trust and fiduciary services}{July -- Sept 2024}
+\begin{itemize}
+  \item Managed and validated portfolio data for 30+ HNW clients and drafted client-ready reporting on \$100m+ of multi-asset real estate and investment holdings; certified in Viewpoint.
+\end{itemize}
+
+% ── Leadership & Affiliations ────────────────────────────────────────────────
+\section{Leadership \& Affiliations}
+
+\noindent\textbf{President}, African-Caribbean Society, Durham University \textbar{} {\small June 2025 -- June 2026} --- led a 12-member committee and 200-student society; generated \pounds30k+ organising Durham's Multicultural Ball.\\[2pt]
+\noindent{\small\textbf{RICS} --- Student Member, 2025--Present\enspace|\enspace
+\textbf{NAIOP} --- Student Member, 2025--Present\enspace|\enspace
+\textbf{Durham University Real Estate Finance \& Investment Society} and \textbf{Finance Society} --- Member}
+
+\end{document}

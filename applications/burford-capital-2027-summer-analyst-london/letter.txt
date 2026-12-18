@@ -1,0 +1,14 @@
+Dear Hiring Team,
+
+I am applying for the 2027 Summer Analyst role in the Strategy and Quantitative Analytics team at Burford Capital in London. I am studying for an MSc in Real Estate Economics and Finance at the London School of Economics, hold a First in Finance from Durham, and have modelled and stress-tested real lending decisions at a private real estate mortgage fund.
+
+At Meridian Financial Group, I owned the credit process end-to-end on 2 live loan applications totalling $400k. I tested each loan against LTV, LTC and DSCR thresholds and stress-tested deals against cost overruns, value decline and construction delays, working in the fund's Excel templates and adapting them to the structure of each deal. I also set the pricing strategy and absorption assumptions for a 34-unit, c.$50m residential development. That work taught me that a price is only as good as the assumptions under it, which is why analysing your investment models and term sheets to improve their predictive capability appeals to me.
+
+My dissertation, marked 78%, built a three-stage econometric framework in Stata and Python, using a structural VAR, DCC-MGARCH and threshold regression to estimate the inflation beta of UK REITs from 2005 to 2024. Separately, I built a job-search agent on Anthropic's Claude that screens postings against fixed rules and drafts documents, with every output checked against a single verified record of facts. Your posting asks for AI tools used with independent verification, and that check is built into it.
+
+Burford reports portfolio modeled realizations from its internal modeling of individual matters and of the portfolio as a whole, and that figure rose by $700 million to $5.2 billion at the end of 2025. I would like to learn how a legal asset is modelled and priced, and how the platform behind those numbers is tested and improved. Having supported a loan default through court proceedings to obtain power of sale, I have seen at first hand how a legal process shapes what an investment returns.
+
+I am available for the summer internship alongside my MSc, which I complete on 31 August 2027. I am a British citizen with full right to work in the UK. Thank you for considering my application.
+
+Yours sincerely,
+Francois Guy

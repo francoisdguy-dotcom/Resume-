@@ -243,6 +243,41 @@
       }
     },
     {
+      "id": "web_search:burford-capital:2027-summer-analyst-london",
+      "company": "Burford Capital",
+      "role": "2027 Summer Analyst (London)",
+      "url": "https://apply.workable.com/burford-capital/j/23CB1335AC/",
+      "location": "London, United Kingdom",
+      "status": "tailored",
+      "first_seen": "2026-12-18",
+      "updated": "2026-12-18",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-18",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-18",
+          "status": "tailored",
+          "note": ""
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-18T19:48:01.698Z",
+        "status": "preparing"
+      }
+    },
+    {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/investment-banking-internship-257989",
       "company": "GP Bullhound",
       "role": "Investment Banking Internship",
@@ -273,7 +308,42 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-18T19:47:37.166Z",
+        "at": "2026-12-18T19:50:55+00:00",
+        "status": "tailored"
+      }
+    },
+    {
+      "id": "web_search:kkr:2027-off-cycle-intern-private-equity-london",
+      "company": "KKR",
+      "role": "2027 Off-Cycle Intern - Private Equity (London)",
+      "url": "https://job-boards.greenhouse.io/private_board/jobs/6219166004",
+      "location": "London, United Kingdom",
+      "status": "tailored",
+      "first_seen": "2026-12-18",
+      "updated": "2026-12-18",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-18",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-18",
+          "status": "tailored",
+          "note": ""
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-18T19:48:10.021Z",
         "status": "preparing"
       }
     },
@@ -359,8 +429,9 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-17T20:39:08Z",
-        "status": "preparing"
+        "at": "2026-12-18T19:55:00+00:00",
+        "status": "acknowledged",
+        "applied_on": "2026-12-17"
       }
     },
     {
@@ -399,8 +470,9 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-17T20:30:00Z",
-        "status": "preparing"
+        "at": "2026-12-18T19:55:00+00:00",
+        "status": "acknowledged",
+        "applied_on": "2026-12-17"
       }
     },
     {

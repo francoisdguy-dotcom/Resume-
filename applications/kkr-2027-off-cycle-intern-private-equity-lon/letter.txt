@@ -1,0 +1,14 @@
+Dear Hiring Team,
+
+I am applying for the 2027 Off-Cycle Intern - Private Equity role in KKR's London office, starting in September 2027. I hold a First in Finance from Durham, I am completing an MSc in Real Estate Economics and Finance at the London School of Economics, and I have spent 8 months on the credit side of a private real estate mortgage fund.
+
+At Meridian Financial Group, I owned the credit process end-to-end on 2 live loan applications totalling $400k. I built the case for each one, sizing debt against collateral, testing it against LTV, LTC and DSCR thresholds and stress-testing it against cost overruns, value decline and construction delays, then presented my analysis and recommendation to the Managing Director ahead of the board's decision. That is close to the decision paper your posting describes, and it taught me to write the downside case before the upside one.
+
+The work did not stop at the decision. On live construction loans I identified budget shortfalls and advised borrowers on phased completion strategies to protect the fund's position, and on a 34-unit, c.$50m residential development I worked on the pricing strategy and absorption assumptions alongside the principal. Working with a business after the money goes in is the part of private equity I most want to learn.
+
+KKR's take-private of Spectris interests me for that reason. Winning a contested auction for a London-listed industrial group at about £4.7bn, and then backing an experienced operator such as Andrew Williams as chair, shows how much of the value case rests on what happens after completion. I would like to learn how a small London team builds that case and works with portfolio companies to deliver it. My dissertation, marked 78%, used a structural VAR, DCC-MGARCH and threshold regression in Stata and Python, so thematic research with data behind it is work I am used to.
+
+I complete my MSc on 31 August 2027 and am available from September 2027 for the full internship, on-site in London. I am a British citizen with full right to work in the UK. Thank you for considering my application.
+
+Yours sincerely,
+Francois Guy
