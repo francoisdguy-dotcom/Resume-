@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "kkr:2027-off-cycle-intern-private-equity-london",
+ "title": "2027 Off-Cycle Intern - Private Equity (London)",
+ "company": "KKR",
+ "url": "https://job-boards.greenhouse.io/private_board/jobs/6219166004",
+ "description": "KKR - 2027 Off-Cycle Intern - Private Equity (London). Found by the daily web search on 2026-12-18. Off-cycle private equity internship in KKR's London office, starting September 2027, minimum 3 months, on-site five days a week. Open to penultimate or final year undergraduate or master's students, or 2026 graduates. Sourcing, due diligence, modelling, decision papers. First posted 7 Oct 2026, updated 10 Dec 2026; no closing date shown.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-18T19:34:10+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-18"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Off-cycle private equity internship in KKR's London office, starting September 2027, minimum 3 months, on-site five days a week. Open to penultimate or final year undergraduate or master's students, or 2026 graduates. Sourcing, due diligence, modelling, decision papers. First posted 7 Oct 2026, updated 10 Dec 2026; no closing date shown."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "PE internship at KKR London from Sept 2027; final-year master's qualifies."
+}

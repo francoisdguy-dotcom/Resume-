@@ -1,0 +1,39 @@
+{
+  "source": "smartrecruiters",
+  "source_id": "legalandgeneral:744000167935785",
+  "title": "Senior Research Analyst",
+  "company": "Legal & General",
+  "url": "https://jobs.smartrecruiters.com/LegalAndGeneral/744000167935785-senior-research-analyst",
+  "description": "Legal & General (L&G) is a leading UK financial services group and major global investor.\nWe’ve been safeguarding people’s financial futures since 1836, and strive to build a better society, while improving the lives of our customers and creating value for shareholders.\nWe are one of the world’s largest asset managers and provide powerful asset origination capabilities. Together, these underpin our retirement and protection solutions: we are an international player in pension risk transfer, in UK and US life insurance, and in UK workplace pensions and retirement income.\nOur global asset management business provides our clients and partners with complex, responsible investment solutions, working internationally across public and private markets.\nWho we are\nWe are one of Europe’s largest asset managers and a major global investor across public and private markets.\nAsset Management is a critical driver of our Group strategy. The business aims to work synergistically with our Institutional Retirement and Retail divisions to benefit our clients and customers, and deliver enhanced shareholder returns.\nOur investment philosophy and processes are focused on creating value over the long term. We believe that incorporating financially material sustainability criteria, when relevant to our clients, can create value and drive positive change.\n\nWe’re looking for an experienced equity research professional to join our Research and Active Engagement team in London.\nThis is a senior, hands-on research role for someone who enjoys getting beneath the surface of companies, challenging assumptions and developing clear investment views. You’ll take ownership of global sector coverage, work closely with portfolio managers and help shape how our equity research capability develops.\nYour precise sector remit can reflect your strengths. Experience across industrials, materials or consumer sectors would be particularly relevant, but we’re open to strong analysts from other sectors who can demonstrate transferable research capability.\nWhat you’ll be doing:\n- Conducting detailed fundamental and valuation analysis across global equities\n- Developing clear, high-conviction investment views and sharing them with portfolio managers\n- Taking ownership of agreed global sectors and contributing to thematic research\n- Collaborating with colleagues on long-term structural themes across asset classes\n- Developing company engagement priorities for active portfolios\n- Engaging management teams alongside Investment Stewardship colleagues\n- Leading, managing and developing research analysts, providing coaching, guidance and support to encourage high performance and professional growth\n- Helping strengthen the research process through new thinking, technology and analytical tools\nWho we’re looking for:\n- Significant experience in fundamental equity research, ideally gained in a senior buy-side or sell-side role\n- Strong financial-statement analysis and company-valuation capability\n- Evidence of developing independent, well-supported investment views\n- Current knowledge of global equity markets and relevant sector dynamics\n- The confidence to communicate and challenge constructively with senior investment stakeholders\n- Previous experience managing a team of research analysts, with the ability to lead, coach and develop others\n- Strong written, presentation and organisational skills, alongside an inclusive and collaborative approach\n- An understanding of climate-related investment considerations and ESG factors would be advantageous, but is not essential\nWhatever your role, we reward performance and behaviour with a package that looks after all the things that are important to you. Here are some of the benefits we offer:\n- The opportunity to participate in our annual, performance -related bonus plan and valuable share schemes\n- Generous pension contribution\n- Life assurance\n- Healthcare Plan (permanent employees only)\n- At least 25 days holiday, plus public holidays, 26 days after 2 years’ service. There’s also the option to buy and sell holiday\n- Competitive family leave\n- Participate in our electric car scheme, which offers employees the option to hire a brand-new electric car through tax efficient salary sacrifice (permanent employees only)\n- There are many discounts we offer – both for our own products and at a range of high street stores and online\n- We’re creating net‑zero carbon workplaces by 2030 by investing in our sustainable, modern offices across the UK, all designed to bring people together and elevate the in‑person experience\n\n\n\nAt L&G, we believe it's possible to generate positive returns today while helping to build a better future for all.\nIf you join us, you’ll be part of a welcoming, inclusive culture, with opportunities to collaborate with people of diverse backgrounds, views, and experiences. Guided by leaders with integrity who care about your future and wellbeing. Empowered through initiatives which support people to develop their careers and excel.\nWe care passionately about outcomes rather than attendance and are therefore open to discussing all kinds of flexible working options including part-time and job shares. Although some roles have limited flexibility due to customer demand, we accommodate requests when we can.\nIt doesn’t matter if you don’t meet every single criterion in this advert. Instead, think about what you excel at and what else you can bring in terms of strengths, potential and connection to our purpose.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-12-18T17:08:49.567Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-18T19:13:11+00:00",
+  "query": null,
+  "extra": {
+    "tenant": "legalandgeneral"
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "lending",
+      "finance",
+      "-unrelated_trade"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Finance, not real estate (asset management)"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Reads as a different job: unrelated_trade",
+    "starts_now": false
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "source": "greenhouse",
+  "source_id": "roofstock:8990937002",
+  "title": "Staff Accountant",
+  "company": "Roofstock",
+  "url": "https://job-boards.greenhouse.io/roofstock/jobs/8990937002",
+  "description": "About Roofstock\n\nRoofstock is an award-winning proptech platform that helps institutional and individual investors buy, manage and sell single-family rental properties. The company provides full-service property management, asset management and transaction services to drive portfolio performance, combining experienced local teams with proprietary AI-native technology. More than 5,500 owners trust Roofstock to manage nearly 20,000 homes across 72 markets, and the company has facilitated more than $10 billion in transactions since 2015. The Roofstock platform also includes Stessa, financial and portfolio management software used by more than 400,000 landlords and investors, and RentPrep, tenant screening and placement services for landlords. Learn more at roofstock.com .\n\nAbout the Role\n\nWe are seeking a detail-oriented Staff Accountant to handle day-to-day accounts payable and T&E and support the month-end close. Our finance team runs on Zip, Ramp, NetSuite, and Maxima. This role processes vendor invoices through payment, prepares the weekly payment run, administers Ramp, and supports the close with journal entries, reconciliations, and spend reporting. The ideal candidate works well to weekly deadlines and takes care over detail.\n\nResponsibilities\n\n- Accounts Payable: Process vendor invoices in Zip for multiple legal entities, including a UK subsidiary, from intake through payment: coding, entity and department allocation, approval routing, and follow-up on stalled approvals\n\n- AP Intake: Monitor shared AP and accounting inboxes, resolve invoice intake issues, and route tax and compliance notices to the right owner\n\n- Invoice Controls: Catch duplicates, invoices sent in error, invoices missing support, and invoices already paid by card, and match recurring invoices to their POs and contracts\n\n- Vendor Management: Onboard and maintain vendors in Zip, screen unfamiliar vendors for fraud, verify bank detail changes before payment, and resolve vendor inquiries, billing disputes, and past-due notices\n\n- Procurement: Review purchase order and vendor requests in Zip for coding, support, and policy compliance\n\n- Payment Runs: Prepare the weekly payment run by entity, submit totals for approval, manage payment holds, and coordinate funding, wires, and intercompany transfers with Treasury\n\n- 1099s: Collect W-9s, maintain vendor tax information through the year, and support the annual 1099 filing\n\n- T&E (Ramp): Administer reimbursements, out-of-policy expenses, missing receipts, card issuance, and user access, train employees on card and expense policy, and follow up on stalled travel and expense approvals\n\n- Month-end close: Manage invoice cutoff so expenses land in the correct period, close the AP period in Zip and NetSuite, and maintain the AP and card payment schedules used for cash forecasting\n\n- Journal Entries & Account Reconciliations: Prepare monthly accruals, intercompany reclass entries, and other journal entries with support, flag invoices covering future periods for the prepaid schedule, and reconcile AP, accrued expenses, and card balances\n\n- Subsidiary Revenue & AR: Prepare monthly customer invoices, apply customer payments, and book deposit, payment processor, and accrued revenue entries for our tenant screening subsidiary\n\n- Spend Reporting: Prepare monthly spend reports by business unit and department\n\n- Audit support: Pull invoices, payment support, and schedules for audit requests\n\n- AI & automation: Help build and use AI-driven automation for AP and close workflows\n\nQualifications\n\n- Bachelor's degree in Accounting or Finance, or equivalent experience\n\n- 1-3 years of AP or general accounting experience\n\n- Working knowledge of accruals, journal entries, and balance sheet reconciliations\n\n- Comfort working across multiple entities and intercompany transactions\n\n- Strong attention to detail and clear written communication\n\n- Strong Excel skills (lookups, pivot tables)\n\nNice to Have\n\n- Hands-on experience with NetSuite\n\n- Experience with AP or spend management platforms (Zip, Ramp)\n\n- Experience with close or reconciliation software (Maxima or similar)\n\n- Interest in AI tools and automation\n\nTravel Required\n\nN/A\n\nLocation\n\nSan Francisco, CA preferred. Also open to Roofstock's other talent markets: New York, NY, Atlanta, GA, Phoenix, AZ, Houston, TX, Dallas-Fort Worth, TX, Charlotte, NC, Tampa, FL, and Las Vegas, NV. Must live within 50 miles of the market's city center.\n\nCompensation:\n\n$70,000 - $80,000 on annual base salary.\n\nCompensation may be adjusted based on experience, skills, and interview performance.\n\nPay Transparency\n\nOur compensation reflects several US geographic markets. The base pay for this position represents the expected salary for this position. Ultimately, in determining your pay it will be based on several factors including location, job-related knowledge, skills, experience and other job-related factors. Roofstock is a total compensation company; the base salary is only a part of our total compensation package.\n\nCompetitive & Unique Benefits Package\n\n- Generous PTO Policy\n\n- 12 Paid Holidays\n\n- Volunteer Time Off\n\n- Paid Parental Leave\n\n- 401k Program\n\n- Wellness and home office/cell phone subsidies\n\n- Robust health, dental, vision insurance, and more\n\nMust be authorized to work in the U.S. is a precondition of employment and we are unable to sponsor H1-B Visas at this time.\n\nAny offer of employment is conditioned upon the successful completion of a background investigation.\n\nCommitment to Equal Employment Opportunity\n\nRoofstock is an equal opportunity employer. In keeping with the values of Roofstock, we make all employment decisions including hiring, evaluation, termination, promotional and training opportunities, without regard to race, religion, color, sex, age, national origin, ancestry, sexual orientation, physical handicap, mental disability, medical condition, disability, gender or identity or expression, pregnancy or pregnancy-related condition, marital status, height and/or weight.",
+  "city": "Atlanta",
+  "region": null,
+  "country": "United States",
+  "posted": "2026-12-18T12:35:09-05:00",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-18T19:13:04+00:00",
+  "query": null,
+  "extra": {
+    "tenant": "roofstock",
+    "location": "Atlanta, Georgia, United States; Bay Area, CA; Charlotte, North Carolina, United States; Dallas, Texas, United States; Houston, Texas, United States; Las Vegas, Nevada, United States; Phoenix, Arizona, United States; Tampa, Florida, United States"
+  },
+  "assessment": {
+    "score": 3.05,
+    "signals": [
+      "real_estate",
+      "technical_build"
+    ],
+    "evidence": [
+      "T1 - built and shipped a production Next.js/Supabase rental platform"
+    ],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Rules out sponsorship - a positive signal given British and US citizenship (S1)",
+      "US role - US citizenship is a genuine differentiator here (S1)"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title names no role in his field, so the body's matches read as coincidence (it would otherwise have scored 3.05)",
+    "starts_now": false
+  }
+}

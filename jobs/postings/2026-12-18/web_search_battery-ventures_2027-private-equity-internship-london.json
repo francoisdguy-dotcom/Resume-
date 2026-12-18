@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "battery-ventures:2027-private-equity-internship-london",
+ "title": "2027 Private Equity Internship - London",
+ "company": "Battery Ventures",
+ "url": "https://job-boards.greenhouse.io/batteryventures/jobs/5505717008",
+ "description": "Battery Ventures - 2027 Private Equity Internship - London. Found by the daily web search on 2026-12-18. Full-time investment internship, minimum 4-6 months, in the London software buyout or industrial tech and life science tools PE teams, with a chance to return as an analyst. For students or recent graduates; PE or IB experience preferred, not required. Posted 15 Dec 2026; start month and closing date not shown.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-18T19:34:10+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-18"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Full-time investment internship, minimum 4-6 months, in the London software buyout or industrial tech and life science tools PE teams, with a chance to return as an analyst. For students or recent graduates; PE or IB experience preferred, not required. Posted 15 Dec 2026; start month and closing date not shown."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "PE internship, London, tech buyouts; students or recent grads. Posted 15 Dec."
+}

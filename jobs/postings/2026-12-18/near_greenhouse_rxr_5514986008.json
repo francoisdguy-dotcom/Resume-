@@ -1,0 +1,47 @@
+{
+  "source": "greenhouse",
+  "source_id": "rxr:5514986008",
+  "title": "AVP, Portfolio Manager",
+  "company": "RXR",
+  "url": "https://job-boards.greenhouse.io/rxr/jobs/5514986008",
+  "description": "Headquartered in New York with a nationally-scaled platform, RXR is a 450+ person, vertically integrated investment manager with expertise in a wide array of value creation activities, including acquisitions, asset and portfolio management, property operations, development, construction, leasing, and technological innovation. RXR is an active investor in real estate credit, rental housing, commercial property, and property technology through value-added and opportunistic investment strategies.\n\nJob Summary\n\nThe Assistant Vice President, Portfolio Management plays a critical leadership role across RXR’s existing and new real estate private equity and debt funds. The AVP assists in overseeing fund-level financial performance, portfolio strategy and optimization initiatives, and ensuring the delivery of best-in-class forecasting, analytics, and investor reporting. The role requires real estate fund expertise, the ability to architect and review complex financial models, and the judgment to provide strategic recommendations to senior management. The AVP partners closely with investments, asset management, equity capital markets, finance and accounting while acting as a key point of accountability for fund performance, liquidity management, capital structure decisions, and investor-facing outputs.\n\nKey Responsibilities\n\nFund Management & Forecasting\n\n- Lead the design, architecture, and oversight of sophisticated fund-level and investor-level financial models, ensuring accuracy, scalability, and strategic utility.\n\n- Direct the forecasting of fund performance, including scenario modeling, sensitivity analyses, covenants, liquidity optimization, and capital deployment pacing.\n\n- Oversee fund cash management processes and ensure compliance with fund-level and asset-level covenants.\n\n- Oversee annual budgets, quarterly forecasts, and periodic portfolio reviews, ensuring sound financial assumptions and well-supported conclusions.\n\n- Drive portfolio-level analytics, including hold/sell analyses, refinancing/recap scenarios, return attribution, benchmarking, and market-level performance insights.\n\n- Demonstrate familiarity with fund partnership agreements, joint venture structures, waterfall mechanics, and waterfall modeling.\n\nInvestor Reporting & Communications\n\n- Architect, review, and refine high-impact presentations for senior leadership and investors.\n\n- Synthesize complex financial and operational data into clear insights for executive decision-making.\n\n- Oversee the preparation of quarterly and annual investor reports through coordinated cross‑functional inputs, ensuring high‑quality, consistent, and investor‑ready deliverables.\n\n- Manage and quality-control the responses to investor due diligence requests, ensuring accuracy, consistency, and strategic clarity.\n\n- Ensure that all investor-facing outputs convey a cohesive and accurate view of fund performance, strategy, and positioning.\n\nSystems, Data Quality, and Process Leadership\n\n- Lead fund-level data governance, ensuring accuracy, consistency, and reliability across reporting systems and analytics tools.\n\n- Champion process improvement and automation initiatives using artificial intelligence tools to enhance reporting efficiency and data integrity.\n\n- Maintain oversight of historical performance datasets and ensure they remain complete, clean, and reconciled.\n\nQualifications\n\nTop Competencies\n\n- Expert Excel Modeling : Architect new fund models, evaluate and refine existing models, and mentor team members.\n\n- Expert PowerPoint Communication : Develop compelling presentations for complex financial topics and mentor junior staff.\n\n- Artificial Intelligence Proficiency : Ability to leverage artificial intelligence tools to enhance and automate work product.\n\n- Real Estate Fund Expertise : Deep understanding of real estate fund structures, transactions, asset types, and capital markets.\n\n- Analytical Leadership : Solve complex analytical problems and provide sound recommendations.\n\n- Cross-Functional Influence : Collaborate and influence without direct managerial authority.\n\nExperience & Education\n\n- Minimum 5 years of experience in real estate private equity, investment banking, fund management, or related field.\n\n- Bachelor’s degree in finance, real estate, economics, accounting, or related field.\n\n- Demonstrated mastery of financial modeling (testing required).\n\n- Strong written and verbal communication skills.\n\n- Highly detail-oriented, organized, proactive, and able to manage competing priorities.\n\n- Ability to work under pressure and willingness to work extended hours when needed.\n\nThe salary range and/or hourly rate listed is a good faith determination of potential base compensation that may be offered to a successful applicant for this position at the time of this job advertisement and may be modified in the future. When determining a team member's base salary/rate, several factors may be considered as applicable (e.g. location, years of service, specialty, education, relevant experience).\n\nBonus eligible.\n\nPay Range\n$160,000 — $170,000 USD\n\nRXR is an Equal Opportunity Employer committed to recruiting, hiring and promoting qualified people of all backgrounds regardless of gender, race, color, creed, national origin, religion, age, marital status, pregnancy, physical or mental disability, sexual orientation, gender identity, military or veteran status, or any other basis protected by federal, state, or local law.\n\nRXR is committed to the full inclusion of all qualified individuals. As part of this commitment, RXR will ensure that persons with disabilities are provided reasonable accommodations. If reasonable accommodation is needed to participate in the job application or interview process, to perform essential job functions, and/or to receive other benefits and privileges of employment, please contact 516-506-6847.",
+  "city": "New York",
+  "region": null,
+  "country": "United States",
+  "posted": "2026-12-18T10:01:26-05:00",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-18T19:13:02+00:00",
+  "query": null,
+  "extra": {
+    "tenant": "rxr",
+    "location": "New York"
+  },
+  "assessment": {
+    "score": 2.66,
+    "signals": [
+      "real_estate",
+      "lending",
+      "investment_transactions",
+      "repe_reib"
+    ],
+    "evidence": [
+      "M8 - underwrote a 34-unit development end to end, pricing and absorption alongside the principal"
+    ],
+    "blockers": [
+      "States ~5+ years' experience - he has placement-level experience"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Body reads as graduate-2027 but the title does not - early-career bonus withheld",
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "US role - US citizenship is a genuine differentiator here (S1)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~5+ years' experience - he has placement-level experience",
+    "starts_now": true
+  }
+}

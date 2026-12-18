@@ -1,0 +1,46 @@
+{
+  "source": "greenhouse",
+  "source_id": "roofstock:8992800002",
+  "title": "Property Manager",
+  "company": "Roofstock",
+  "url": "https://job-boards.greenhouse.io/roofstock/jobs/8992800002",
+  "description": "About Roofstock\nRoofstock is an award-winning proptech platform that helps institutional and individual investors buy, manage and sell single-family rental properties. The company provides full-service property management, asset management and transaction services to drive portfolio performance, combining experienced local teams with proprietary AI-native technology. More than 5,500 owners trust Roofstock to manage nearly 20,000 homes across 72 markets, and the company has facilitated more than $10 billion in transactions since 2015. The Roofstock platform also includes Stessa, financial and portfolio management software used by more than 400,000 landlords and investors, and RentPrep, tenant screening and placement services for landlords. Learn more at roofstock.com .\n\nAbout the Role\n\nThe role of the Property Manager is to provide excellent service to our investors. You will become intimately familiar with the unique operating procedures of your portfolio, execute at the highest level and ensure that the portfolio is performing optimally. You are a high performer and will manage the resolution of complex and ever-changing challenges while accurately managing expectations. Adaptability, high attention to detail and impeccable communication are a given. Your portfolio will grow rapidly and across state lines and it’s incumbent upon you to exercise extreme ownership in all areas of the business, including leasing, R&M, resident services, and accounting to ensure everything goes smoothly. You will work collaboratively with, and act as a liaison between, the investor and the rest of the Mynd organization, partnering with other departments and product as needed. This role has the support of the entire Mynd team and is critical to our growth strategy.\n\nResponsibilities\n\n- Manage a portfolio in accordance with investors’ changing goals and objectives\n\n- Provide excellent customer service at all times to our investors\n\n- Resolve complex problems as they arise and permanently resolve the underlying issues to prevent them from happening again, all while appropriately managing the expectations of investors\n\n- Systematically assess, organize, schedule and execute tasks by leveraging proprietary technology and our centralized teams of excellence\n\n- Proactively create tasks for Mynd team members and follow up to ensure satisfactory completion\n\n- Build strong virtual relationships with all other Mynd departments\n\n- Enthusiastically embrace innovation by testing software, processes and organizational changes, while providing actionable feedback in the spirit of continuous improvement\n\n- Ability to discuss and cross-sell Mynd real estate products\n\n- Assist with court appearances and potential utility activation payment delivery\n\n- You may oversee Onsite Managers, who live on the premise of any property with sixteen or more apartments and perform various tasks at the property\n\n- Assist investors with the purchase/sale of income properties\n\n- Serve as a company representative in eviction-related court hearings when required. This includes in-person appearances for contested cases, appeals, or by court or legal request to support case resolution and clarify property management actions.\n\nQualifications\n\n- Must have an active TX Real Estate License\n\n- Bachelor’s degree in business or related field, or equivalent experience\n\n- 3+ years experience preferred in operations, real estate, customer service, or account management\n\n- Prior experience in property management, cost management, or revenue management, a plus\n\n- Extreme attention to detail\n\n- Excellent written and verbal communication skills\n\n- Self-driven and intrinsically motivated with the ability to prioritize and consistently meet deadlines\n\n- Thrives in a fast-paced and startup environment\n\n- Tech savvy\n\nLocation\n\nMust be located in Dallas, TX\n\nTravel Required\n\n- Must be able to travel within the assigned area a minimum of 10% of the time\n\n- Travel may be required for training + offsites\n\n- Valid drivers license and a reliable source of transportation\n\nCompensation\n\n$70,000 annual base salary.  The compensation range may be adjusted based on experience and location. Additionally, this position is eligible for a bonus based upon achievement of performance objectives.\n\nPay Transparency\n\nOur compensation reflects several US geographic markets. The base pay for this position represents the expected salary for this position.  Ultimately, in determining your pay it will be based on several factors including location, job-related knowledge, skills, experience and other job related factors.  Roofstock is a total compensation company; the base salary is only part of our total compensation package.\n\nCompetitive & Unique Benefits Package\n\n- Generous PTO Policy\n\n- 13 Paid Holidays\n\n- Volunteer Time Off\n\n- Paid Parental Leave\n\n- 401k Program\n\n- Wellness and home office/cell phone subsidies\n\n- Robust health, dental, vision insurance, and more\n\nMust be authorized to work in the U.S. is a precondition of employment and we are unable to sponsor H1-B Visas at this time.\n\nAny offer of employment is conditioned upon the successful completion of a background investigation.\n\nCommitment to Equal Employment Opportunity\n\nRoofstock is an equal opportunity employer. In keeping with the values of Roofstock, we make all employment decisions including hiring, evaluation, termination, promotional and training opportunities, without regard to race, religion, color, sex, age, national origin, ancestry, sexual orientation, physical handicap, mental disability, medical condition, disability, gender or identity or expression, pregnancy or pregnancy-related condition, marital status, height and/or weight.",
+  "city": "Dallas",
+  "region": null,
+  "country": "United States",
+  "posted": "2026-12-18T12:36:14-05:00",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-18T19:13:04+00:00",
+  "query": null,
+  "extra": {
+    "tenant": "roofstock",
+    "location": "Dallas, Texas, United States"
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "real_estate",
+      "-unrelated_trade",
+      "technical_build"
+    ],
+    "evidence": [
+      "T1 - built and shipped a production Next.js/Supabase rental platform"
+    ],
+    "blockers": [
+      "States ~3+ years' experience - he has placement-level experience"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Body reads as off-cycle-internship but the title does not - early-career bonus withheld",
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Rules out sponsorship - a positive signal given British and US citizenship (S1)",
+      "US role - US citizenship is a genuine differentiator here (S1)"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~3+ years' experience - he has placement-level experience",
+    "starts_now": false
+  }
+}

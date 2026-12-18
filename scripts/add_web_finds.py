@@ -92,6 +92,29 @@ FINDS = {
          "Asks for strong time series data analysis. Posted 14 Dec 2026; no closing date shown.",
          "https://boards.greenhouse.io/point72/jobs/8985097002",
          "Macro research internship, London; asks for time series analysis.", "Internship"),
+        # 19:12 London run. Read through each employer's own job board API on 18 Dec 2026
+        # (Greenhouse for KKR and Battery, Workable for Burford): all three live listings.
+        ("KKR", "2027 Off-Cycle Intern - Private Equity (London)", "investing", "",
+         "Off-cycle private equity internship in KKR's London office, starting September 2027, "
+         "minimum 3 months, on-site five days a week. Open to penultimate or final year undergraduate "
+         "or master's students, or 2026 graduates. Sourcing, due diligence, modelling, decision papers. "
+         "First posted 7 Oct 2026, updated 10 Dec 2026; no closing date shown.",
+         "https://job-boards.greenhouse.io/private_board/jobs/6219166004",
+         "PE internship at KKR London from Sept 2027; final-year master's qualifies.", "Internship"),
+        ("Battery Ventures", "2027 Private Equity Internship - London", "investing", "",
+         "Full-time investment internship, minimum 4-6 months, in the London software buyout or "
+         "industrial tech and life science tools PE teams, with a chance to return as an analyst. "
+         "For students or recent graduates; PE or IB experience preferred, not required. "
+         "Posted 15 Dec 2026; start month and closing date not shown.",
+         "https://job-boards.greenhouse.io/batteryventures/jobs/5505717008",
+         "PE internship, London, tech buyouts; students or recent grads. Posted 15 Dec.", "Internship"),
+        ("Burford Capital", "2027 Summer Analyst (London)", "investing", "",
+         "Summer analyst in the Strategy and Quantitative Analytics team, London, on-site. Works on "
+         "Burford's litigation finance investment modelling platform and term sheet pricing. For those "
+         "pursuing or recently finishing a bachelor's or master's in finance, economics or STEM; "
+         "Excel required, Python desirable. Posted 16 Dec 2026; no closing date shown.",
+         "https://apply.workable.com/burford-capital/j/23CB1335AC/",
+         "Litigation finance modelling internship, London; open to master's students.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,

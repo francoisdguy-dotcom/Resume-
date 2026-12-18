@@ -24,9 +24,19 @@
     "on": "2026-12-15T16:18:51+00:00",
     "state": "unknown"
   },
+  "web_search:battery-ventures:2027-private-equity-internship-london": {
+    "how": "Live on Battery's own Greenhouse board (API), posted 15 Dec 2026; no closing date shown",
+    "on": "2026-12-18T19:34:15+00:00",
+    "state": "open"
+  },
   "web_search:bny:2027-bny-analyst-program-credit-lending-london": {
     "how": "Listed on Gradcracker (deadline ongoing) and Bright Network (rolling) on 16 Dec; start month not stated",
     "on": "2026-12-16T07:37:20+00:00",
+    "state": "open"
+  },
+  "web_search:burford-capital:2027-summer-analyst-london": {
+    "how": "Live on Burford's own Workable page, published 16 Dec 2026; no closing date shown",
+    "on": "2026-12-18T19:34:15+00:00",
     "state": "open"
   },
   "web_search:citi:banking-financing-summer-analyst-london-2027": {
@@ -67,6 +77,11 @@
   "web_search:kbra-kroll-bond-rating-agency:2027-intern-cmbs-london": {
     "how": "Still live on KBRA's own Greenhouse board, checked 18 Dec 13:30; no closing date",
     "on": "2026-12-18T13:37:05+00:00",
+    "state": "open"
+  },
+  "web_search:kkr:2027-off-cycle-intern-private-equity-london": {
+    "how": "Live on KKR's own Greenhouse board (API), updated 10 Dec 2026; no closing date shown",
+    "on": "2026-12-18T19:34:15+00:00",
     "state": "open"
   },
   "web_search:mha:corporate-finance-analyst-aca-graduate-scheme-september-2027": {

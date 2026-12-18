@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "burford-capital:2027-summer-analyst-london",
+ "title": "2027 Summer Analyst (London)",
+ "company": "Burford Capital",
+ "url": "https://apply.workable.com/burford-capital/j/23CB1335AC/",
+ "description": "Burford Capital - 2027 Summer Analyst (London). Found by the daily web search on 2026-12-18. Summer analyst in the Strategy and Quantitative Analytics team, London, on-site. Works on Burford's litigation finance investment modelling platform and term sheet pricing. For those pursuing or recently finishing a bachelor's or master's in finance, economics or STEM; Excel required, Python desirable. Posted 16 Dec 2026; no closing date shown.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-18T19:34:10+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-18"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Summer analyst in the Strategy and Quantitative Analytics team, London, on-site. Works on Burford's litigation finance investment modelling platform and term sheet pricing. For those pursuing or recently finishing a bachelor's or master's in finance, economics or STEM; Excel required, Python desirable. Posted 16 Dec 2026; no closing date shown."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Litigation finance modelling internship, London; open to master's students."
+}

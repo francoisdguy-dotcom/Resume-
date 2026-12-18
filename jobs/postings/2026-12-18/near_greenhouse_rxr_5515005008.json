@@ -1,0 +1,47 @@
+{
+  "source": "greenhouse",
+  "source_id": "rxr:5515005008",
+  "title": "Analyst, Portfolio Manager",
+  "company": "RXR",
+  "url": "https://job-boards.greenhouse.io/rxr/jobs/5515005008",
+  "description": "Headquartered in New York with a nationally-scaled platform, RXR is a 450+ person, vertically integrated investment manager with expertise in a wide array of value creation activities, including acquisitions, asset and portfolio management, property operations, development, construction, leasing, and technological innovation. RXR is an active investor in real estate credit, rental housing, commercial property, and property technology through value-added and opportunistic investment strategies.\n\nJob Summary\n\nThe Analyst will support the portfolio management of RXR’s existing and new real estate private equity and debt funds. This includes day‑to‑day fund and portfolio management, financial forecasting and reporting, and coordination across internal teams to ensure timely execution of portfolio business plans. The role also supports investor reporting by synthesizing portfolio insights and ensuring timely, accurate delivery of fund updates and materials to LPs. This role balances operational rigor with investment‑level understanding to keep funds running smoothly and investors accurately informed. The Analyst will collaborate closely with investments, asset management, equity capital markets, finance and accounting teams to produce rigorous analytics, maintain portfolio models, and support strategic capital allocation decisions.\n\nKey Responsibilities\n\nFund Management & Forecasting\n\n- Build and maintain detailed fund‑level and investor‑level financial models, including performance forecasts and scenario analyses.\n\n- Prepare and update fund cash flow models; monitor liquidity and covenant compliance.\n\n- Coordinate with asset and accounting teams to gather operational and financial data for valuations, reforecasts, and portfolio analytics.\n\n- Support portfolio optimization analyses such as sale vs. hold, recapitalizations, and refinancing scenarios.\n\n- Conduct return attribution and benchmarking analyses versus relevant indices and peer sets.\n\n- Collaborate with asset managers on fund performance reporting and analysis.\n\nInvestor Reporting\n\n- Enhance and maintain standardized reporting templates to improve reporting quality and consistency.\n\n- Prepare quarterly and annual investor reports, fund fact sheets, and presentation materials for LP updates and meetings.\n\n- Manage investor due diligence requests; draft responses to questionnaires, inquiries, and ad‑hoc analysis requests.\n\n- Gather and synthesize data across teams to update materials and build analyses from raw source information.\n\nSystems & Data Management\n\n- Oversee data integration and quality control for portfolio analytics tools.\n\n- Use artificial intelligence tools to implement process automation to reduce manual reconciliation and improve reporting efficiency.\n\n- Maintain historical fund and asset performance datasets.\n\nQualifications\n\nTop Competencies\n\n- Analytical Thinking : Ability to interpret financial data, build models, and problem‑solve across complex portfolios.\n\n- Excel Proficiency : Strong modeling capabilities, including advanced formulas, lookups, pivot tables, filters, and automation techniques.\n\n- PowerPoint Proficiency : Ability to design clear, compelling presentations for internal and external stakeholders.\n\n- Artificial Intelligence Proficiency : Ability to leverage artificial intelligence tools to enhance and automate work product.\n\n- Real Estate Fund Fundamentals : Understanding of real estate concepts, product types, fund structures, transactions, and market dynamics.\n\nExperience & Education\n\n- 1 to 2 years of experience in real estate finance, investment banking, or fund management.\n\n- Bachelor’s degree in real estate, finance, accounting, economics, or a related field.\n\n- Demonstrated experience building financial models in Excel (testing required).\n\n- Strong attention to detail, both technical and written.\n\n- Organized, proactive, and able to manage multiple priorities independently.\n\n- Ability to work under pressure and willingness to work extended hours when needed.\n\nThe salary range and/or hourly rate listed is a good faith determination of potential base compensation that may be offered to a successful applicant for this position at the time of this job advertisement and may be modified in the future. When determining a team member's base salary/rate, several factors may be considered as applicable (e.g. location, years of service, specialty, education, relevant experience).\n\nBonus eligible.\n\nPay Range\n$85,000 — $95,000 USD\n\nRXR is an Equal Opportunity Employer committed to recruiting, hiring and promoting qualified people of all backgrounds regardless of gender, race, color, creed, national origin, religion, age, marital status, pregnancy, physical or mental disability, sexual orientation, gender identity, military or veteran status, or any other basis protected by federal, state, or local law.\n\nRXR is committed to the full inclusion of all qualified individuals. As part of this commitment, RXR will ensure that persons with disabilities are provided reasonable accommodations. If reasonable accommodation is needed to participate in the job application or interview process, to perform essential job functions, and/or to receive other benefits and privileges of employment, please contact 516-506-6847.",
+  "city": "New York",
+  "region": null,
+  "country": "United States",
+  "posted": "2026-12-18T10:17:57-05:00",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-18T19:13:02+00:00",
+  "query": null,
+  "extra": {
+    "tenant": "rxr",
+    "location": "New York"
+  },
+  "assessment": {
+    "score": 5.26,
+    "signals": [
+      "real_estate",
+      "lending",
+      "investment_transactions",
+      "finance",
+      "repe_reib",
+      "asset_management"
+    ],
+    "evidence": [
+      "M8 - underwrote a 34-unit development end to end, pricing and absorption alongside the principal",
+      "M6 - live construction loan intervention and phased completion advice"
+    ],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "US role - US citizenship is a genuine differentiator here (S1)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Starts now - your MSc runs to August 2027",
+    "starts_now": true
+  }
+}
