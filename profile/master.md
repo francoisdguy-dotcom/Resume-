@@ -560,3 +560,4 @@ recorded. Needed for interview preparation, not for CV issuance.
 
 ## AI project (confirmed by Francois, 17 Dec 2026)
 - AI1: Built a job-search agent using Anthropic's Claude (2026): searches job boards, screens postings against fixed rules (location, start date, eligibility), drafts tailored CVs and cover letters, and prepares application forms. Guardrails: only facts from a single verified record of his experience; never submits (he reviews and submits each application himself); never enters passwords or verification codes.
+- AI2: Uses AI (Anthropic's Claude) to help him study for the LSE MSc (stated by Francois, 17 Dec 2026). Specific methods not yet confirmed by him.

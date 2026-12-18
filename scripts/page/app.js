@@ -56,6 +56,7 @@
   var S = {
     tab: "todo",
     q: "",                // search text
+    country: "uk",        // "uk" or "us": the two are shown apart
     db: null,
     dbLive: false,        // a confirmed (not cached) answer has arrived
     dbOff: false,         // saved data is not available in this view
@@ -929,6 +930,12 @@
     }
   }
 
+  function countryOf(j) {
+    if (j.country === "us" || j.country === "uk") return j.country;
+    return /(,\s*(US|USA|U\.S\.)\s*$)|United States|\bUSA\b/i.test(j.place || "") ? "us" : "uk";
+  }
+  function inCountry(e) { return countryOf(e.job) === S.country; }
+
   function matches(e) {
     if (!S.q) return true;
     var j = e.job;
@@ -948,7 +955,17 @@
   }
 
   function renderAll(force) {
-    var everything = DATA.jobs.map(eff);
+    var every = DATA.jobs.map(eff);
+    // How many are waiting to do in each country, shown on the switch.
+    ["uk", "us"].forEach(function (c) {
+      var b = document.getElementById("c-" + c);
+      if (!b) return;
+      b.setAttribute("aria-pressed", S.country === c ? "true" : "false");
+      var n = every.filter(function (e) { return countryOf(e.job) === c && !e.hidden && tabOf(e) === "todo" && e.job.tier === "main" && e.job.listed !== false; }).length;
+      var cnt = b.querySelector(".count");
+      if (cnt) cnt.textContent = String(n);
+    });
+    var everything = every.filter(inCountry);
     var all = everything.filter(function (e) { return !(e.hidden && DONE.indexOf(e.status) >= 0); });
     var hiddenJobs = everything.filter(function (e) { return e.hidden && DONE.indexOf(e.status) >= 0; });
     var shown = all.filter(matches);
@@ -1139,6 +1156,19 @@
     } catch (e) { onDead(); }
   }
 
+  function wireCountry() {
+    try { var saved = localStorage.getItem("jobsearch.country"); if (saved === "uk" || saved === "us") S.country = saved; } catch (e) { /* fine */ }
+    ["uk", "us"].forEach(function (c) {
+      var b = document.getElementById("c-" + c);
+      if (!b) return;
+      b.addEventListener("click", function () {
+        S.country = c;
+        try { localStorage.setItem("jobsearch.country", c); } catch (e) { /* fine without it */ }
+        renderAll(true);
+      });
+    });
+  }
+
   function wireSearch() {
     var box = document.getElementById("search"), clear = document.getElementById("search-clear");
     if (!box) return;
@@ -1148,6 +1178,7 @@
 
   function boot() {
     wireTabs();
+    wireCountry();
     wireSearch();
     var meta = document.getElementById("meta");
     if (meta) {

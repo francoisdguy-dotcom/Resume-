@@ -147,6 +147,16 @@ def place_of(rec: dict[str, Any]) -> str:
     return ", ".join(bits)
 
 
+_US = re.compile(r"(,\s*(US|USA|U\.S\.)\s*$)|United States|\bUSA\b", re.I)
+
+
+def country_of(place: str, country: str = "") -> str:
+    """'us' for American jobs, 'uk' for everything else: the page shows them apart."""
+    if country.strip() == "United States" or _US.search(place or ""):
+        return "us"
+    return "uk"
+
+
 def why_of(rec: dict[str, Any]) -> str:
     """One short line on what the job is. A line written by the judgement pass wins."""
     written = rec.get("why")
@@ -309,6 +319,7 @@ def build_data(day: str, entries: dict[str, Any] | None = None, today: date | No
             "role": str(rec.get("title") or "Untitled role")[:200],
             "company": str(rec.get("company") or "")[:120],
             "place": place_of(rec)[:120],
+            "country": country_of(place_of(rec), str(rec.get("country") or "")),
             "url": str(rec.get("url") or ""),
             "why": why_of(rec),
             "tier": tier,
@@ -336,6 +347,7 @@ def build_data(day: str, entries: dict[str, Any] | None = None, today: date | No
             "role": entry.role[:200] or "Untitled role",
             "company": entry.company[:120],
             "place": entry.location[:120],
+            "country": country_of(entry.location),
             "url": entry.url,
             "why": "",
             "tier": "main",
