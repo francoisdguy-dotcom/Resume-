@@ -313,6 +313,41 @@
       }
     },
     {
+      "id": "greenhouse:stepstone:8412674",
+      "company": "StepStone Group",
+      "role": "Analyst/Associate, Co-Investment Monitoring - Private Debt",
+      "url": "https://www.stepstonegroup.com/current-opportunities/?gh_jid=8412674",
+      "location": "New York | Charlotte, United States",
+      "status": "tailored",
+      "first_seen": "2026-12-18",
+      "updated": "2026-12-18",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-18",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-18",
+          "status": "tailored",
+          "note": ""
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-18T10:55:19.356Z",
+        "status": "preparing"
+      }
+    },
+    {
       "id": "greenhouse:northmarq:5406134008",
       "company": "Northmarq",
       "role": "Insurance Intern, Summer 2027",

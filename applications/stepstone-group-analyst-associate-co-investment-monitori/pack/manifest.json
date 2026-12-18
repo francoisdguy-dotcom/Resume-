@@ -1,0 +1,37 @@
+[
+ {
+  "op": "set",
+  "path": "files/9ccbfb5db1f2fb88-cv-0",
+  "file_path": "/home/user/Resume-/applications/stepstone-group-analyst-associate-co-investment-monitori/pack/cv-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/9ccbfb5db1f2fb88-cv-1",
+  "file_path": "/home/user/Resume-/applications/stepstone-group-analyst-associate-co-investment-monitori/pack/cv-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/9ccbfb5db1f2fb88-cvimg-0",
+  "file_path": "/home/user/Resume-/applications/stepstone-group-analyst-associate-co-investment-monitori/pack/cvimg-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/9ccbfb5db1f2fb88-cvimg-1",
+  "file_path": "/home/user/Resume-/applications/stepstone-group-analyst-associate-co-investment-monitori/pack/cvimg-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/9ccbfb5db1f2fb88-cvimg-2",
+  "file_path": "/home/user/Resume-/applications/stepstone-group-analyst-associate-co-investment-monitori/pack/cvimg-2.json"
+ },
+ {
+  "op": "set",
+  "path": "files/9ccbfb5db1f2fb88-letter-0",
+  "file_path": "/home/user/Resume-/applications/stepstone-group-analyst-associate-co-investment-monitori/pack/letter-0.json"
+ },
+ {
+  "op": "set",
+  "path": "packs/9ccbfb5db1f2fb88",
+  "file_path": "/home/user/Resume-/applications/stepstone-group-analyst-associate-co-investment-monitori/pack/pack.json"
+ }
+]
