@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "rothschild-co:2027-uk-global-advisory-off-cycle-internship-london",
+ "title": "2027 UK Global Advisory Off-Cycle Internship (London)",
+ "company": "Rothschild & Co",
+ "url": "https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/2027-uk-global-advisory-off-cycle-internship/",
+ "description": "Rothschild & Co - 2027 UK Global Advisory Off-Cycle Internship (London). Found by the daily web search on 2026-12-18. 5-month M&A internship in Global Advisory, London, starting September 2027. For graduates or students eligible for a 5-month internship. On track for a 2:1. Could lead to the Graduate Programme. Applications opened 18 Dec 2026; no closing date shown.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-18T19:40:17+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-18"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "banking"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "5-month M&A internship in Global Advisory, London, starting September 2027. For graduates or students eligible for a 5-month internship. On track for a 2:1. Could lead to the Graduate Programme. Applications opened 18 Dec 2026; no closing date shown."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "M&A internship at Rothschild from Sept 2027; graduates can apply. Opened today."
+}

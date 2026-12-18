@@ -115,6 +115,15 @@ FINDS = {
          "Excel required, Python desirable. Posted 16 Dec 2026; no closing date shown.",
          "https://apply.workable.com/burford-capital/j/23CB1335AC/",
          "Litigation finance modelling internship, London; open to master's students.", "Internship"),
+        # Read on Rothschild & Co's own careers page on 18 Dec 2026 (evening, after Francois allowed
+        # the site): "Applications Open: 18 December 2026", APPLY NOW button live (opens their
+        # tal.net form, opp 1063, which this session cannot open).
+        ("Rothschild & Co", "2027 UK Global Advisory Off-Cycle Internship (London)", "banking", "",
+         "5-month M&A internship in Global Advisory, London, starting September 2027. For graduates or "
+         "students eligible for a 5-month internship. On track for a 2:1. Could lead to the Graduate "
+         "Programme. Applications opened 18 Dec 2026; no closing date shown.",
+         "https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/2027-uk-global-advisory-off-cycle-internship/",
+         "M&A internship at Rothschild from Sept 2027; graduates can apply. Opened today.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
