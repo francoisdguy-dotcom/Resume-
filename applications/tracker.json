@@ -313,6 +313,41 @@
       }
     },
     {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/investment-banking-internship-257989",
+      "company": "GP Bullhound",
+      "role": "Investment Banking Internship",
+      "url": "https://targetjobs.co.uk/jobs/investment-banking-internship-257989",
+      "location": "London, United Kingdom",
+      "status": "tailored",
+      "first_seen": "2026-12-18",
+      "updated": "2026-12-18",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-18",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-18",
+          "status": "tailored",
+          "note": ""
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-18T19:47:37.166Z",
+        "status": "preparing"
+      }
+    },
+    {
       "id": "greenhouse:northmarq:5406134008",
       "company": "Northmarq",
       "role": "Insurance Intern, Summer 2027",
@@ -526,8 +561,9 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-18T11:07:45Z",
-        "status": "preparing"
+        "at": "2026-12-18T19:36:01+00:00",
+        "status": "acknowledged",
+        "applied_on": "2026-12-18"
       }
     },
     {

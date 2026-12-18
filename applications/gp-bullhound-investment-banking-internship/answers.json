@@ -1,0 +1,137 @@
+{
+ "answers": [
+  {
+   "q": "First Name",
+   "a": "Francois"
+  },
+  {
+   "q": "Last Name",
+   "a": "Guy"
+  },
+  {
+   "q": "Preferred First Name",
+   "a": "Francois"
+  },
+  {
+   "q": "Email",
+   "a": "francoisdguy@gmail.com"
+  },
+  {
+   "q": "Phone",
+   "a": "+44 7886 191376"
+  },
+  {
+   "q": "LinkedIn",
+   "a": "linkedin.com/in/francoisdguy"
+  },
+  {
+   "q": "Address",
+   "a": "28 Martin Lane, London EC4R 0DR, United Kingdom"
+  },
+  {
+   "q": "Are you legally authorised to work in the UK?",
+   "a": "Yes - British citizen, unrestricted"
+  },
+  {
+   "q": "Will you now or in future require visa sponsorship to work in the UK?",
+   "a": "No"
+  },
+  {
+   "q": "Education (current)",
+   "a": "London School of Economics and Political Science - MSc Real Estate Economics and Finance, September 2026 to 31 August 2027"
+  },
+  {
+   "q": "Education (previous)",
+   "a": "Durham University (St Chad's College) - BSc Finance, First Class Honours, awarded 2 July 2026"
+  },
+  {
+   "q": "Dissertation",
+   "a": "Demand-Pull vs. Cost-Push Inflation and the Dynamic Inflation Beta of UK REITs, 2005-2024 (78%)"
+  },
+  {
+   "q": "When can you start?",
+   "a": "Immediately, alongside my MSc (which I complete on 31 August 2027); flexible on the start date"
+  },
+  {
+   "q": "Notice period",
+   "a": "None - currently a student"
+  },
+  {
+   "q": "Current employment",
+   "a": "Full-time postgraduate student at LSE - not currently employed"
+  },
+  {
+   "q": "Employment 1",
+   "a": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2026"
+  },
+  {
+   "q": "Employment 2",
+   "a": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2025"
+  },
+  {
+   "q": "Employment 3",
+   "a": "TCI Rent, Providenciales, TCI - Co-Founder (non-operational) - 2025 to 2026"
+  },
+  {
+   "q": "Employment 4",
+   "a": "Coriats HSMA, Providenciales, TCI - Compliance Assistant - July to September 2024"
+  },
+  {
+   "q": "Employment 5",
+   "a": "Baker Tilly, Providenciales, TCI - Accounting Intern - June to July 2022"
+  },
+  {
+   "q": "Professional memberships",
+   "a": "RICS Student Member (ID 0987507); NAIOP Student Member (ID 965337); A.CRE Real Estate Financial Modeling Accelerator"
+  },
+  {
+   "q": "Software",
+   "a": "Excel (advanced), Stata (advanced), Python (working knowledge)"
+  },
+  {
+   "q": "Languages",
+   "a": "English (fluent)"
+  },
+  {
+   "q": "Salary expectations (if a text field)",
+   "a": "Open, and guided by the market for the role"
+  },
+  {
+   "q": "Why GP Bullhound?",
+   "a": "GP Bullhound works with technology founders, and the deals are ones I want to learn from: advising Origo and its shareholders on the sale of a UK pensions technology provider to iPipeline, and the founders of BrightAnalytics on PSG Equity's majority investment. I want to learn how a software business is valued by a buyer and how its founders are taken through a sale."
+  },
+  {
+   "q": "Why investment banking / this internship?",
+   "a": "At Meridian Financial Group, a private real estate mortgage fund, I executed the commercial workstream on a 34-unit, c.$50m residential development alongside the principal, owning the pricing strategy, absorption assumptions and go-to-market plan, and presented my analysis to the Managing Director ahead of the board's decision. I enjoyed the transaction work most, and this internship puts pitches, sector research, financial models and M&A processes in one role."
+  },
+  {
+   "q": "Passion for technology (if asked)",
+   "a": "I co-founded TCI Rent, a lettings marketplace, and built and shipped the platform myself in Next.js and Supabase, taking it from nothing to a live service used by landlords and tenants. In 2026 I also built a job-search agent on Anthropic's Claude that screens postings against fixed rules and drafts tailored applications from a single verified record of my experience."
+  },
+  {
+   "q": "Prior experience in investment banking, consulting, PE or VC (if asked)",
+   "a": "No internship at a bank or advisory firm. 8 months as Credit & Underwriting Analyst at Meridian Financial Group, a private real estate mortgage fund (June - September 2025 and June - September 2026)."
+  },
+  {
+   "q": "Gender (if asked)",
+   "a": "Male"
+  },
+  {
+   "q": "Disability (if asked)",
+   "a": "No"
+  },
+  {
+   "q": "Ethnicity (if asked)",
+   "a": "Black Caribbean - or, if not offered, the first option that names Black Caribbean (e.g. Black or Black British - Caribbean; Mixed - White and Black Caribbean)"
+  }
+ ],
+ "flags": [
+  "Not confirmed open from the cloud: GP Bullhound's careers site is blocked here, and two trackers list a London internship that closed in November 2026. The fill on your Mac checks the live page; if it says closed, skip it.",
+  "The posting asks for a prior internship at a bulge bracket bank or advisory firm. You have none, and the answers say so plainly.",
+  "Start date: the posting gives none. Answers say immediately, alongside your MSc. Check what start the live page names.",
+  "The GP Bullhound deals in the letter (Origo, BrightAnalytics) came from search summaries; their site could not be read from here. Glance at them before you send.",
+  "Salary: if the form forces a number, it is yours to enter.",
+  "Referees, declarations, criminal record, date of birth, ID or bank numbers: yours to answer if the form asks.",
+  "Any diversity question beyond gender, disability and ethnicity: leave blank or answer yourself."
+ ]
+}

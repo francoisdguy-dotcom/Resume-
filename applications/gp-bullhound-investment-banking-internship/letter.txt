@@ -1,0 +1,14 @@
+Dear Hiring Team,
+
+I am applying for the Investment Banking Internship at GP Bullhound in London. I hold a First in Finance from Durham, am studying for an MSc in Real Estate Economics and Finance at the London School of Economics, and have spent eight months in credit and underwriting at a private real estate mortgage fund.
+
+At Meridian Financial Group, I executed the commercial workstream on a 34-unit, c.$50m residential development alongside the principal, owning the pricing strategy, absorption assumptions and go-to-market plan; the first building is now complete and on the market. I also owned the credit process end-to-end on 2 live loan applications totalling $400k, building on the fund's Excel models to test each against LTV, LTC and DSCR thresholds, and presented my recommendations to the Managing Director ahead of the board's decision. That taught me to connect a view on a business to what its numbers will actually support.
+
+My interest in technology comes from building it. As co-founder of TCI Rent, a lettings marketplace, I built and shipped the platform myself in Next.js and Supabase, taking it from nothing to a live service used by landlords and tenants, and structured its commercial model: a landlord-paid fee of 50% of the first month's rent, with no upfront cost. This year I also built a job-search agent on Anthropic's Claude that screens postings against fixed rules and drafts tailored applications from a single verified record of my experience.
+
+GP Bullhound's focus on technology founders is what draws me. Advising Origo and its shareholders on the sale of a UK pensions technology provider to iPipeline, and the founders of BrightAnalytics on PSG Equity's majority investment, is the kind of work I want to learn: judging what a software business is worth to a buyer, and helping its founders through the process.
+
+I can take up the internship alongside my MSc, which I complete on 31 August 2027. I am a British citizen with full right to work in the UK. Thank you for considering my application.
+
+Yours sincerely,
+Francois Guy
