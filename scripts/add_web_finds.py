@@ -125,6 +125,25 @@ FINDS = {
          "https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/2027-uk-global-advisory-off-cycle-internship/",
          "M&A internship at Rothschild from Sept 2027; graduates can apply. Opened today.", "Internship"),
     ],
+    # Found 19 Dec 2026 (13:12 London run). Both read through the employer's own Greenhouse
+    # board API on 19 Dec 2026: live listings, no closing date shown.
+    "2026-12-19": [
+        ("Verition Fund Management", "2027 Investment Internship (London)", "investing", "",
+         "10-week summer internship on an investment team alongside a portfolio manager at a "
+         "multi-strategy hedge fund (fixed income and macro, event and multi-asset relative value, "
+         "equity long/short, quant). For those pursuing a bachelor's, master's or PhD in finance, "
+         "economics, statistics or a related field; asks for interest in hedge funds and familiarity "
+         "with machine learning and AI. First posted 7 Oct 2026, updated 17 Nov 2026; no closing date shown.",
+         "https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5260610007",
+         "Hedge fund investment internship, London, summer 2027; master's students qualify.", "Internship"),
+        ("Graham Capital Management", "2027 Graham Capital Summer Internship (London)", "investing", "",
+         "Paid in-person summer internship in Graham's London office (macro hedge fund). Areas include "
+         "discretionary portfolio management and risk management. For bachelor's, master's or PhD "
+         "candidates interested in markets and investment management; asks for a minimum cumulative "
+         "GPA of 3.5 (US scale). First posted 14 Sep 2026, updated 30 Nov 2026; no closing date shown.",
+         "https://job-boards.greenhouse.io/grahamcapitalmanagement/jobs/4733835005",
+         "Macro hedge fund internship, London, summer 2027; master's students qualify.", "Internship"),
+    ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
               "advisory": 5.2, "corporate_finance": 5.0}

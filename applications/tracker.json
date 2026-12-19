@@ -751,7 +751,12 @@
         }
       ],
       "events": [],
-      "page": {}
+      "page": {
+        "at": "2026-12-19T07:50:07+00:00",
+        "status": "skipped",
+        "applied_on": "",
+        "events": []
+      }
     },
     {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-client-and-product-graduate-rotational-program-231956",
@@ -993,7 +998,12 @@
         }
       ],
       "events": [],
-      "page": {}
+      "page": {
+        "at": "2026-12-19T07:50:07+00:00",
+        "status": "skipped",
+        "applied_on": "",
+        "events": []
+      }
     },
     {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2026-emea-london-ficc-equities-structuring-seasonaloff-cycle-internship-243099",
@@ -1020,7 +1030,12 @@
         }
       ],
       "events": [],
-      "page": {}
+      "page": {
+        "at": "2026-12-19T07:50:07+00:00",
+        "status": "skipped",
+        "applied_on": "",
+        "events": []
+      }
     },
     {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-asset-management-private-investing-private-equity-seasonaloff-cycle-243049",
@@ -1047,7 +1062,12 @@
         }
       ],
       "events": [],
-      "page": {}
+      "page": {
+        "at": "2026-12-19T07:50:07+00:00",
+        "status": "skipped",
+        "applied_on": "",
+        "events": []
+      }
     },
     {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-ficc-and-equities-sales-and-trading-quantitative-strats-internship-243041",
@@ -1074,7 +1094,12 @@
         }
       ],
       "events": [],
-      "page": {}
+      "page": {
+        "at": "2026-12-19T07:50:07+00:00",
+        "status": "skipped",
+        "applied_on": "",
+        "events": []
+      }
     },
     {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-ficc-equities-sales-trading-seasonaloffcycle-243095",
@@ -1101,7 +1126,12 @@
         }
       ],
       "events": [],
-      "page": {}
+      "page": {
+        "at": "2026-12-19T07:50:07+00:00",
+        "status": "skipped",
+        "applied_on": "",
+        "events": []
+      }
     },
     {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-global-investment-research-equity-research-seasonaloff-cycle-internship-243123",
@@ -1128,7 +1158,12 @@
         }
       ],
       "events": [],
-      "page": {}
+      "page": {
+        "at": "2026-12-19T07:50:07+00:00",
+        "status": "skipped",
+        "applied_on": "",
+        "events": []
+      }
     },
     {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-global-investment-research-macro-research-portfolio-strategy-seasonaloff-cycle-internship-243115",
@@ -1155,7 +1190,12 @@
         }
       ],
       "events": [],
-      "page": {}
+      "page": {
+        "at": "2026-12-19T07:50:07+00:00",
+        "status": "skipped",
+        "applied_on": "",
+        "events": []
+      }
     },
     {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-asset-management-change-management-summer-analyst-243029",
@@ -1182,7 +1222,12 @@
         }
       ],
       "events": [],
-      "page": {}
+      "page": {
+        "at": "2026-12-19T07:50:07+00:00",
+        "status": "skipped",
+        "applied_on": "",
+        "events": []
+      }
     },
     {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-corporate-and-workplace-solutions-summer-analyst-243061",
@@ -1209,7 +1254,12 @@
         }
       ],
       "events": [],
-      "page": {}
+      "page": {
+        "at": "2026-12-19T07:50:07+00:00",
+        "status": "skipped",
+        "applied_on": "",
+        "events": []
+      }
     },
     {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/finance-graduate-260509",
