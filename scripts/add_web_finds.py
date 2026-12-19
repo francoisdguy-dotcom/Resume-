@@ -143,6 +143,17 @@ FINDS = {
          "GPA of 3.5 (US scale). First posted 14 Sep 2026, updated 30 Nov 2026; no closing date shown.",
          "https://job-boards.greenhouse.io/grahamcapitalmanagement/jobs/4733835005",
          "Macro hedge fund internship, London, summer 2027; master's students qualify.", "Internship"),
+        # 19:12 London run. Read through DV Trading's own Greenhouse board API on 19 Dec 2026:
+        # live listing, first published 12 Aug 2026, no closing date shown.
+        ("DV Commodities (DV Trading)", "Trading Intern - Summer 2027 (London)", "investing", "",
+         "Summer 2027 trading internship in London at a proprietary commodities trading firm (oil products, "
+         "European gas and power, metals, agriculture); rotation across at least 2 desks, building analytics "
+         "and back-testing ideas. For students graduating by Summer 2027 or Summer 2028 in maths, statistics, "
+         "economics, computer science, engineering or a related field. Asks for a high level of proficiency "
+         "with Python and Excel, and 5 days a week in the London office. Strong interns considered for "
+         "full-time roles on graduation. First published 12 Aug 2026; no closing date shown.",
+         "https://job-boards.greenhouse.io/dvtrading/jobs/4719135005",
+         "Commodities trading internship; asks for strong Python (yours is working level).", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,

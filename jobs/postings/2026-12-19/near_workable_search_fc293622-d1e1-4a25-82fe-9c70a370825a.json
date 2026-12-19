@@ -1,0 +1,40 @@
+{
+  "source": "workable_search",
+  "source_id": "fc293622-d1e1-4a25-82fe-9c70a370825a",
+  "title": "Vice President, Global Corporate Costs",
+  "company": "BlackRock",
+  "url": "https://jobs.workable.com/view/x8ZWvd2adKLypnPGoUm9DY/vice-president%2C-global-corporate-costs-in-edinburgh-at-blackrock",
+  "description": "About this role\nYour team\n\nBlackRock's Finance & Strategy function brings together professionals across Controllers, Financial Planning & Analysis (FP&A), Treasury, Strategy, Corporate Development, Tax, Financial Controls and Global Strategic Sourcing.\nWithin the Controllers' Group, the Global Corporate Costs team is responsible for non-compensation-related expense accounting across BlackRock's global operations. The team operates across New York, Edinburgh, Budapest and Gurgaon, partnering with stakeholders to maintain accurate financial reporting, strong controls and efficient accounting processes.\n\nYour role and impact\n\nWe are seeking a proactive and analytical Vice President to join our Global Corporate Costs team in Edinburgh.\nIn this role, you will oversee the day-to-day accounting and analysis of several corporate cost categories, including BlackRock's global fixed assets. You will play a key role in maintaining financial accuracy, strengthening controls and driving process improvements.\nWorking closely with global stakeholders across Real Estate, Finance Control, Financial & Prudential Reporting (FPR) and Cross-Functional Technology (xFT), you will help ensure effective financial operations and support informed business decisions.\n\nYour responsibilities\n\n- Oversee accurate and timely recording of corporate costs in Oracle across the Americas (AMRS), Europe, the Middle East and Africa (EMEA), and Asia-Pacific (APAC).\n- Prepare and review monthly balance sheet and profit and loss (P&L) analyses and balance sheet reconciliations.\n- Maintain robust general ledger controls, identify risks and strengthen accounting procedures.\n- Collaborate with Financial Planning & Analysis (FP&A), Financial & Prudential Reporting (FPR) and other stakeholders to resolve accounting queries.\n- Support internal and external audits, ensuring timely and accurate responses.\n- Drive process improvements to enhance efficiency, strengthen controls and support business initiatives.\n\nYour experience\n\nRequired qualifications and experience\n\n- Qualified accountant (CA, ACA, ACCA or CIMA) with post-qualification experience in accounting, controllership or finance.\n- Demonstrated knowledge of accounting principles, financial controls and general ledger processes.\n- Advanced Microsoft Excel skills, including practical experience with formulas and financial analysis.\n- Proficiency in Microsoft Office applications and willingness to adopt new technologies, including AI-powered tools.\n- Ability to analyze financial information, identify issues and recommend practical solutions.\n- Ability to organize work effectively, maintain accuracy and manage competing priorities and deadlines.\n- Effective written and verbal communication skills, with the ability to collaborate across teams and seniority levels.\n\nDesirable experience\n\n- Experience in financial services, preferably investment management.\n- Familiarity with accounting systems, processes and controls.\n- Experience identifying and implementing process improvements.\nOur benefits\nTo help you stay energized, engaged and inspired, we offer a wide range of employee benefits including: retirement investment and tools designed to help you in building a sound financial future; access to education reimbursement; comprehensive resources to support your physical health and emotional well-being; family support programs; and Flexible Time Off (FTO) so you can relax, recharge and be there for the people you care about.\nOur hybrid work model\nBlackRock’s hybrid work model is designed to enable a culture of collaboration and apprenticeship that enriches the experience of our employees, while supporting flexibility for all. Employees are currently required to work at least 4 days in the office per week, with the flexibility to work from home 1 day a week. Some business groups may require more time in the office due to their roles and responsibilities. We remain focused on increasing the impactful moments that arise when we work together in person – aligned with our commitment to performance and innovation. As a new joiner, you can count on this hybrid model to accelerate your learning and onboarding experience here at BlackRock.\n\nGuidance on AI use for candidates\n\nAt BlackRock, AI has long been part of how we work – enhancing decision-making, improving operations, and helping us deliver better outcomes for clients. We encourage candidates to use AI thoughtfully to learn, prepare, and work more effectively; but during our interview process, we want to focus on getting to know you through your own experiences, thinking, and judgment. To support you, we’ve provided guidance on when and how to use AI during our hiring process so you can approach each step with confidence and showcase your best self.\n\nAbout BlackRock\n\nAt BlackRock, we are all connected by one mission: to help more and more people experience financial well-being. Our clients, and the people they serve, are saving for retirement, paying for their children’s educations, buying homes and starting businesses. Their investments also help to strengthen the global economy: support businesses small and large; finance infrastructure projects that connect and power cities; and facilitate innovations that drive progress.\n\nThis mission would not be possible without our smartest investment – the one we make in our employees. It’s why we’re dedicated to creating an environment where our colleagues feel welcomed, valued and supported with networks, benefits and development opportunities to help them thrive.\n\nTo learn more about BlackRock, please visit Careers.BlackRock.com . We also encourage you to get to know us on , Instagram , YouTube , X , and TikTok .\n\nBlackRock is proud to be an Equal Opportunity Employer. We evaluate qualified applicants without regard to age, disability, race, religion, sex, sexual orientation and other protected characteristics at law.",
+  "city": "Edinburgh",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "posted": "2026-12-18T17:47:40.117Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-19T19:26:13+00:00",
+  "query": "investment agency surveyor",
+  "extra": {
+    "geo_weight": 0.82
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "real_estate"
+    ],
+    "evidence": [],
+    "blockers": [
+      "Title implies seniority above analyst level - inferred from wording, verify",
+      "Requires a qualified accountant (ACA/ACCA/CIMA) - not held"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title implies seniority above analyst level - inferred from wording, verify; Requires a qualified accountant (ACA/ACCA/CIMA) - not held",
+    "starts_now": true
+  }
+}

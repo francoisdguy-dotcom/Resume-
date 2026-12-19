@@ -1,0 +1,37 @@
+{
+  "source": "web_search",
+  "source_id": "dv-commodities-dv-trading:trading-intern-summer-2027-london",
+  "title": "Trading Intern - Summer 2027 (London)",
+  "company": "DV Commodities (DV Trading)",
+  "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719135005",
+  "description": "DV Commodities (DV Trading) - Trading Intern - Summer 2027 (London). Found by the daily web search on 2026-12-19. Summer 2027 trading internship in London at a proprietary commodities trading firm (oil products, European gas and power, metals, agriculture); rotation across at least 2 desks, building analytics and back-testing ideas. For students graduating by Summer 2027 or Summer 2028 in maths, statistics, economics, computer science, engineering or a related field. Asks for a high level of proficiency with Python and Excel, and 5 days a week in the London office. Strong interns considered for full-time roles on graduation. First published 12 Aug 2026; no closing date shown.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": null,
+  "closes": null,
+  "employment_type": "Internship",
+  "workplace": null,
+  "fetched_at": "2026-12-19T19:17:42+00:00",
+  "query": null,
+  "extra": {
+    "from": "daily web search, 2026-12-19"
+  },
+  "assessment": {
+    "score": 6.1,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (markets)"
+    ],
+    "verdict": "shortlist",
+    "flag_reason": "",
+    "starts_now": false
+  },
+  "why": "Commodities trading internship; asks for strong Python (yours is working level)."
+}
