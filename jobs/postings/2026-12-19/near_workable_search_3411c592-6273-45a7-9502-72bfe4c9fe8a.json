@@ -1,0 +1,38 @@
+{
+  "source": "workable_search",
+  "source_id": "3411c592-6273-45a7-9502-72bfe4c9fe8a",
+  "title": "Accounts Payable & Accounts Receivable Manager",
+  "company": "Evolution Security",
+  "url": "https://jobs.workable.com/view/7qVGbnku3Ew7CFkPQrFDg9/accounts-payable-%26-accounts-receivable-manager-in-marlow-at-evolution-security",
+  "description": "Lead the accounts payable (AP) and accounts receivable (AR) functions, ensuring accurate, timely supplier payments, customer billing and cash collection. Manage the team, strengthen financial controls and improve processes to support reliable reporting, effective working capital management and a positive experience for suppliers and customers.\n\nResponsibilities:\n- Oversee supplier invoice processing, coding, purchase order matching and approval in accordance with company policies.\n- Manage payment runs, ensuring payments are authorised, accurate and made in line with agreed terms and cash priorities.\n- Maintain supplier account reconciliations, resolve invoice discrepancies and oversee aged creditor balances.\n- Ensure supplier onboarding and bank detail changes are independently verified, with appropriate segregation of duties.\n- Work with procurement and budget holders to resolve issues and maintain effective purchasing controls.\n- Oversee accurate, timely customer invoicing, credit notes and allocation of receipts.\n- Oversee debt collection activity, prioritising overdue balances and resolving disputes with sales and operational teams.\n- Oversee credit checks are performed regularly, credit limits and payment terms within delegated authority and the onboarding process is followed for customers\n- Review aged receivables, escalate collection risks and recommend bad debt provisions or write-offs for approval.\n- Maintain customer account reconciliations and support constructive customer relationships while enforcing agreed payment terms.\n- Deliver AP and AR month-end activities to agreed deadlines, including ledger reconciliations, cut-off checks and supporting schedules.\n- Provide payment and collection forecasts to support cash flow planning.\n- Report on debtor and creditor ageing, collection performance, processing volumes and exceptions, highlighting risks and corrective actions.\n- Maintain documented procedures, approval controls and audit trails; support internal and external audits.\n- Ensure transactions are handled in accordance with applicable tax, accounting and data protection requirements.\n- Identify and investigate duplicate payments, unusual transactions and potential fraud, escalating concerns promptly.\n- Manage, coach and develop the AP and AR team, setting clear objectives and maintaining adequate cover for critical activities.\n- Coordinate workloads and service standards across both functions.\n- Improve processes, reporting and system use to reduce manual work, errors and delays.\n- Build effective relationships with finance, procurement, sales and operational stakeholders.\n- Support finance system upgrades, automation initiatives and changes to business processes.\n\n- Demonstrable experience managing AP, AR or a transactional finance function, with practical knowledge of both payables and receivables.\n- Experience leading a team and managing deadlines in a busy finance environment.\n- Strong understanding of credit control, ledger reconciliations, month-end processes and financial controls.\n- Proficiency in finance systems and Excel, including analysis and reconciliation of financial data.\n- Strong organisational skills, attention to detail and the ability to resolve issues using sound judgement.\n- Clear communication and negotiation skills, with the ability to work constructively with customers, suppliers and colleagues.\n- Professional integrity and a responsible approach to confidential financial information.\n- AAT qualification, relevant accounting or credit management qualification, or equivalent practical experience.\n- Experience in a multi-entity or multi-currency environment.\n- Experience implementing process improvements, automation or finance system changes",
+  "city": "Marlow",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-17T11:38:47.790Z",
+  "closes": null,
+  "employment_type": "",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-19T07:32:39+00:00",
+  "query": "real estate credit",
+  "extra": {
+    "geo_weight": 0.82
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "lending"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Not real estate or a finance area you picked - it matched only on lending",
+    "starts_now": true
+  }
+}

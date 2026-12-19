@@ -1,0 +1,41 @@
+{
+  "source": "board:cushman",
+  "source_id": "https://careers.cushmanwakefield.com/en/jobs/r-aop-0480/cograduate-consultant-public-sector-advisory/",
+  "title": "CoGraduate Consultant – Public Sector Advisory",
+  "company": "Cushman & Wakefield",
+  "url": "https://careers.cushmanwakefield.com/en/jobs/r-aop-0480/cograduate-consultant-public-sector-advisory/",
+  "description": "Job Title\nCoGraduate Consultant – Public Sector Advisory\nJob Description Summary\nJob Description\nConsultant / Graduate Consultant – Public Sector Advisory\nLocation: Leeds\n\nAre you a recent graduate or an early-career professional looking to build a career in property consultancy, working on projects that make a real difference?\n\nCushman & Wakefield is looking for an enthusiastic and ambitious Consultant or Graduate Consultant to join our Public Sector Advisory team in Leeds.\n\nThis is a fantastic opportunity to develop your career within a specialist national consultancy team, working with some of the UK's most significant public sector organisations, including universities, central government departments and local authorities.\n\nOur Public Sector Advisory team forms part of Cushman & Wakefield's wider Strategic Advisory business, bringing together expertise in real estate, finance, management consultancy and procurement to help clients make informed decisions about their property portfolios.\n\nYou'll gain exposure to a diverse range of projects across sectors including healthcare, housing, student accommodation and wider public sector estates, helping clients explore opportunities, overcome challenges and deliver innovative property solutions.\n\nWhether you're a recent graduate or have already gained some experience in a related field, this role offers the opportunity to develop valuable consultancy skills, work alongside experienced professionals and build a long-term career in real estate advisory.\n\nWhat You'll Be Doing\n\nAs a Consultant or Graduate Consultant, you'll play an important role in supporting the delivery of strategic advisory projects, gaining hands-on experience and exposure to clients from an early stage.\n\nYour responsibilities will include:\n- Strategic Advisory: Support the development of property and estate strategies, feasibility studies, business cases and financial appraisals for public sector clients.\n- Project Delivery: Assist with the management and delivery of consultancy projects, undertaking research, analysis and the preparation of client recommendations.\n- Client Engagement: Work directly with clients, supporting meetings, presentations and the delivery of professional advice.\n- Research & Analysis: Gather, interpret and present property, financial and market information to inform strategic decisions.\n- Report Writing: Prepare clear, professional reports, business cases and presentations to communicate findings and recommendations.\n- Collaboration: Work closely with colleagues across Cushman & Wakefield's national network, as well as external consultants and project partners.\n- Professional Development: Build your technical knowledge and consultancy skills through practical experience, structured training and support from experienced team members.\n\nWhat We're Looking For\n\nWe're interested in hearing from motivated graduates and early-career professionals who are curious, analytical and enthusiastic about developing a career in property and strategic consultancy.\n\nIdeally, you'll bring:\n- A degree in Real Estate, Property, Economics, Geography, Business or another relevant discipline. We're also open to graduates from other backgrounds who can demonstrate strong analytical skills and an interest in the property sector.\n- Strong numerical and analytical skills, with the ability to interpret information and develop practical recommendations.\n- Excellent written and verbal communication skills, with confidence in presenting ideas clearly.\n- Strong organisational skills, attention to detail and the ability to manage multiple priorities.\n- A proactive approach, with the confidence to use your initiative and take ownership of tasks.\n- A curious mindset and enthusiasm for tackling new challenges and learning about different areas of property consultancy.\n- Strong interpersonal skills and the ability to build positive relationships with clients and colleagues.\n- Confidence using Microsoft Office applications, particularly Excel, Word and PowerPoint.\n- A full UK driving licence would be advantageous but is not essential.\n\nPrevious property consultancy experience is not essential. We're equally interested in your potential, enthusiasm and willingness to learn.\n\nWhy Join Cushman & Wakefield?\nThis is more than just a graduate opportunity. It's a chance to develop a rewarding career within a leading global real estate consultancy, working on projects that shape how public sector organisations use and manage their property.\n\nYou'll benefit from:\n- Fully Funded Qualifications: For those without a RICS-accredited degree, we offer the opportunity to complete a fully funded Master's degree in Real Estate, alongside support towards achieving MRICS qualification.\n- High-Profile Projects: Gain experience working with universities, government departments and local authorities on meaningful projects across the UK.\n- Hands-On Experience: Develop practical consultancy skills from day one, with opportunities for client interaction and involvement in complex advisory instructions.\n- Career Development: Benefit from structured training, mentoring and clear opportunities to progress within our Strategic Advisory business.\n- Variety & Exposure: Work across a broad range of property disciplines, including estate strategy, financial appraisal, development opportunities and business case preparation.\n- Collaborative Environment: Join a supportive, experienced national team where you'll have the opportunity to learn, contribute and build your professional network.\n\nIf you're looking to start or develop your career in property consultancy, with the opportunity to learn from experienced professionals and make a genuine impact, we'd love to hear from you.\n\nCushman & Wakefield is an equal opportunity / affirmative action employer. All qualified candidates will receive consideration for employment without regard to ethnicity, gender, gender identity or expression, sexual orientation, age, disability, religion, marital status, or any other legally protected characteristic. Cushman & Wakefield is committed to equity in employment, and our goal is to have a diverse, inclusive and barrier-free workplace. If you are a person with a disability and need any other accessible accommodations during the hiring process, you are invited to bring this to the Talent Acquisition Advisor’s attention once they have made contact.\n\nINCO: “Cushman & Wakefield”",
+  "city": "Leeds",
+  "region": "West Yorkshire",
+  "country": "United Kingdom",
+  "posted": "2026-12-17",
+  "closes": null,
+  "employment_type": "FULL_TIME",
+  "workplace": null,
+  "fetched_at": "2026-12-19T07:43:39+00:00",
+  "query": null,
+  "extra": {
+    "board": "cushman",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 4.75,
+    "signals": [
+      "real_estate",
+      "valuation_agency",
+      "research_strategy"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "research",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Trains towards RICS chartership (APC) - Student Member is the starting point",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title names no role in his field, so the body's matches read as coincidence (it would otherwise have scored 4.75)",
+    "starts_now": true
+  }
+}

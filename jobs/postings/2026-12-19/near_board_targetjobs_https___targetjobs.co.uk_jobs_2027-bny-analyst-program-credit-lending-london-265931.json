@@ -1,0 +1,39 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/2027-bny-analyst-program-credit-lending-london-265931",
+  "title": "2027 BNY Analyst Program – Credit & Lending (London)",
+  "company": "BNY",
+  "url": "https://targetjobs.co.uk/jobs/2027-bny-analyst-program-credit-lending-london-265931",
+  "description": "BNY’s Credit and Lending Practice plays a key role in supporting client financing needs while maintaining strong credit discipline and risk management across the firm. The Credit Analyst Program offers driven students hands-on exposure to the practice through strategic projects aligned to credit analysis, underwriting, portfolio monitoring, transaction support and process improvement. In a fast-paced environment, analysts will gain insight into the credit lifecycle, support financial analysis, reporting and documentation, and build an understanding of lending fundamentals, credit risk and the role sound judgment and partnership play in effective credit decisions.\n\nWhat you will do\n\n-\nAnalyze company financials, industry trends, and key risk indicators to support borrower and transaction assessments.\n\n-\nAssist with credit materials, portfolio reviews, and reporting that help teams evaluate opportunities and monitor exposures.\n\n-\nLearn how deal structures are built and how lending decisions balance growth, risk, and client needs.\n\n-\nPartner with experienced professionals to understand how disciplined underwriting supports resilient client relationships.\n\nSkills you will build\n\n-\nFinancial statement and ratio analysis\n\n-\nCredit and risk assessment\n\n-\nAnalytical judgment and structured problem solving\n\n-\nUnderwriting and deal-structuring fundamentals\n\n-\nRegulatory and risk-awareness mindset\n\nImpact you will have at BNY\n\n-\nSupport informed lending decisions that are grounded in analysis and sound risk management.\n\n-\nHelp teams monitor portfolio health and surface insights that matter to decision-makers.\n\n-\nSee how finance and risk disciplines enable BNY to serve clients responsibly.\n\nWhy this could be a fit for you\n\nThis role is ideal if you enjoy digging into the “why” behind numbers, making evidence-based recommendations, and building finance skills with clear real-world relevance.\n\nAnalyst Program\n\nOur 24-month rotational Analyst Program is designed to set you up for success from day one. New joiners take part in a structured induction experience to help them assimilate into BNY, learn about the organization, connect with peers and leaders, and build the core skills needed to navigate their early career with confidence.\n\nFrom day one, analysts are immersed in BNY's collaborative and innovative culture through:\n\n-\nEnterprise-wide onboarding and development programming, including an in person immersive induction experience, executive speaker series, skill development, and networking opportunities.\n\n-\nMeaningful project work aligned to key business practices and platforms, providing hands-on experience, skill development, and real-world business impact.\n\n-\nStructured mentorship and career support from managers, senior leaders, peer mentors, business stakeholders, and dedicated program managers.\n\n-\nExposure across practices, platforms, and teams, building a broad understanding of BNY's integrated business model.\n\n-\nProfessional, technical, and financial services training designed to strengthen business acumen and prepare participants for long-term career success.\n\n-\nA premier early-career experience, backed by senior leadership and designed to develop the next generation of talent for BNY's global workforce.\n\nProgram eligibility:\n\n-\nEnrollment in a 3 or 4-year undergraduate degree program with a strong focus on business-related and/or technology-related degrees preferred\n\n-\nGraduating in Summer 2027\n\n-\nMinimum 2:1 or Higher\n\n-\nDoes not require sponsorship for employment visa status (now or in the future) in the country where applying.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-12-18T12:38:32.000Z",
+  "closes": "2027-01-31",
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-19T07:39:39+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 7.2,
+    "signals": [
+      "lending",
+      "credit_analysis",
+      "asset_management"
+    ],
+    "evidence": [
+      "M6 - live construction loan intervention and phased completion advice"
+    ],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [],
+    "verdict": "flagged",
+    "flag_reason": "Not real estate or a finance area you picked - it matched only on lending, credit_analysis, asset_management",
+    "starts_now": false
+  }
+}

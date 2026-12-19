@@ -1,0 +1,38 @@
+{
+  "source": "board:cushman",
+  "source_id": "https://careers.cushmanwakefield.com/en/jobs/r346054/eic-spring-intern-dallas/",
+  "title": "EIC Spring Intern, Dallas",
+  "company": "Cushman & Wakefield",
+  "url": "https://careers.cushmanwakefield.com/en/jobs/r346054/eic-spring-intern-dallas/",
+  "description": "Job Title\nEIC Spring Intern, Dallas\nJob Description Summary\nJob Description Summary\n\nNever settle for the world that's been built, but relentlessly drive it forward. A full service global commercial real estate company driven to solve complex strategic problems along with the technical expertise and ability to bring those solutions to life.\n\nCushman & Wakefield is a global leader in commercial real estate services, helping clients transform the way people work, shop, and live.\n\nThe firm's 51,000 employees in more than 70 countries provide deep local and global insights that create significant value for occupiers and investors around the world.\n\nOur Interns will be paid hourly and work up to 40 hours per week during this program. Interns will act as a part of the service line team learning and engaging each step of the way. You will gain knowledge of commercial industry terms, laws and regulations, processes and market trends, taking your experience and knowledge back to share with your classmates and organizations.\nJob Description\nJob Description\n\nResponsibilities:\n· Gather information, conduct research and analyze data to provide relevant advice and information\n· Assist the business in the execution of their daily tasks\n· Respond to day-to-day requests, providing information and advice and ensuring that issues are properly addressed\n· Deliver through established processes, systems and procedures ensuring work standards and requirements are met\n· Develop own professional expertise through on the job training and observation\n· Review, reconcile, and resolve client issues\n· Track project timelines\n· Generate monthly reports\n· Assist managers with department objectives\n· Complete special projects\nQualifications and Required Skills:\n· At least two years completed toward bachelor's degree\n· Minimum cumulative 3.0 GPA\n· Legal authorization to work in U.S. (Visa sponsorship unavailable for this position)\n· Proficiency with Microsoft Office Suite\n· Excellent oral and written communication skills\n· Proven record of providing excellent customer service\n· A self-starter, who is reliable, and gets things done as efficiently as possible\n· Detail-oriented while also being able to handle multiple projects simultaneously\n· Ability to work individually as well as a team player\nCushman & Wakefield provides equal employment opportunity. Discrimination of any type will not be tolerated. Cushman & Wakefield is an\nEqual Opportunity / Affirmative Action employer. All qualified applicants will receive consideration for employment without regard to race,\ncolor, religion, sex, national origin, sexual orientation, gender identity, disability, protected veteran status or any other characteristic protected\nby state, federal, or local law.\nCushman & Wakefield provides equal employment opportunity. Discrimination of any type will not be tolerated. Cushman & Wakefield is an\nEqual Opportunity / Affirmative Action employer. All qualified applicants will receive consideration for employment without regard to race,\ncolor, religion, sex, national origin, sexual orientation, gender identity, disability, protected veteran status or any other characteristic protected\nby state, federal, or local law. Cushman & Wakefield is an Equal Opportunity / Affirmative Action employer. All qualified applicants will receive\nconsideration for employment without regard to race, color, religion, sex, national origin, disability, sexual orientation, gender identity,\nprotected veteran status or any other characteristic protected by law.\n\nCushman & Wakefield also provides eligible employees with an opportunity to enroll in a variety of benefit programs, generally including health, vision, and dental insurance, flexible spending accounts, health savings accounts, retirement savings plans, life, and disability insurance programs, and paid and unpaid time away from work. In addition to a comprehensive benefits package, Cushman and Wakefield provide eligible employees with competitive pay, which may vary depending on eligibility factors such as geographic location, date of hire, total hours worked, job type, business line, and applicability of collective bargaining agreements.\n\nThe compensation that will be offered to the successful candidate will depend on factors such as whether the position is covered by a collective bargaining agreement, the geographic area in which the work will be performed, market pay rates in that area, and the candidate’s experience and qualifications.\n\nThe company will not pay less than minimum wage for this role.\n\nThe compensation for the position is: $21.25 - $25.00\nCushman & Wakefield is an Equal Opportunity employer to all protected groups, including protected veterans and individuals with disabilities. Discrimination of any type will not be tolerated.\nIn compliance with the Americans with Disabilities Act Amendments Act (ADAAA), if you have a disability and would like to request an accommodation in order to apply for a position at Cushman & Wakefield, please call the ADA line at 1-888-365-5406 or email Accommodations@cushwake.com . Please refer to the job title and job location when you contact us.\nINCO: “Cushman & Wakefield”",
+  "city": "Dallas",
+  "region": "Texas",
+  "country": "United States",
+  "posted": "2026-12-18",
+  "closes": null,
+  "employment_type": "FULL_TIME",
+  "workplace": null,
+  "fetched_at": "2026-12-19T07:43:43+00:00",
+  "query": null,
+  "extra": {
+    "board": "cushman",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 3.56,
+    "signals": [
+      "real_estate",
+      "research_strategy"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "research",
+    "notes": [
+      "US role - US citizenship is a genuine differentiator here (S1)"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Scored 3.56, below the 4.5 threshold",
+    "starts_now": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "source": "workable_search",
+  "source_id": "bb1be4fe-f5a9-42e2-98d8-aa5cb289f4cf",
+  "title": "Senior Insights & AI Analyst - Savings",
+  "company": "Castle Trust Bank",
+  "url": "https://jobs.workable.com/view/p76gbMrnKabHQm8gP6TR9T/hybrid-senior-insights-%26-ai-analyst---savings-in-london-at-castle-trust-bank",
+  "description": "\"Turn data into commercial insight and help shape the future of Savings at Castle Trust Bank.\"\nAt Castle Trust Bank, we pride ourselves on being a fintech challenger bank, providing specialist property mortgages, retail finance lending and savings accounts to a wide range of customers.\nWe are looking for an experienced Senior Insights & AI Analyst to join our Savings team, playing a key role in developing our analytical capabilities and using data, modelling and AI to support smarter commercial decisions.\nThis is an exciting opportunity to combine your knowledge of retail savings and deposits with advanced analytics and emerging AI technologies, helping us optimise pricing, improve forecasting and identify opportunities for growth.\nThis role is based in London, with hybrid working arrangements.\nThe role and what you'll deliver\nReporting to the Head of Savings, you will lead the development of commercial insight and analytical tools that support our Savings strategy, working closely with Treasury, Finance, Technology and other teams across the Bank. Your key responsibilities will include:\n- Developing analytical models to support savings pricing decisions, customer acquisition, retention and profitability.\n- Analysing deposit portfolio performance, funding costs, market trends and competitor activity to identify commercial opportunities.\n- Building forecasting and scenario models to support funding optimisation, financial planning and strategic decisions.\n- Exploring and implementing AI and machine learning solutions to improve analytics, forecasting and decision-making.\n- Developing automated reporting, dashboards and management information to provide clear, actionable business insights.\n- Using customer data and market intelligence to identify trends, understand behaviours and inform product and distribution strategies.\n- Working collaboratively across the Bank to ensure analytical tools and AI solutions are implemented responsibly and effectively.\n- Supporting senior stakeholders with commercial recommendations and insights that contribute to the Bank's growth objectives.\nWhat you'll bring\nWe're looking for someone who combines strong technical and analytical capabilities with commercial awareness and a good understanding of the UK savings market.\nEssential:\n- Significant experience in retail savings, deposits, pricing or funding analytics within financial services.\n- Strong quantitative and financial modelling skills, including forecasting, scenario analysis and commercial interpretation.\n- Advanced Excel and SQL skills, alongside experience using Power BI or similar business intelligence tools.\n- Practical experience using Python, R or equivalent analytical programming languages.\n- Experience developing or implementing AI, machine learning or automation solutions to address business challenges.\n- Strong commercial judgement, with the ability to translate complex data into clear recommendations.\n- Excellent communication and stakeholder management skills, including presenting insights to senior audiences.\nExperience with deposit aggregators, Treasury funding models, cloud data platforms or advanced statistical modelling would be advantageous.\nWhy join Castle Trust Bank?\n- Competitive salary\n- Performance bonus (based on individual and company performance)\n- Generous contributory pension through Hargreaves Lansdown\n- Life Assurance\n- 25 days’ holiday + option to buy/sell 5 days\n- Additional paid volunteering day\n- Private healthcare through Equipsme (includes cash back for Dental and Optical treatment)\n- Free access to BHSF Rise EAP to support colleague health and wellbeing\n- Gym discounts\n- Season ticket travel loans (if applicable)\n- A supportive, inclusive culture where your work has real impact\nCaught your attention? If so, we’d love to talk to you and tell you more about what it’s like to work at Castle Trust Bank - The Place To Work!\nCastle Trust Bank is an equal opportunity employer where we celebrate diversity and are committed to creating an inclusive environment for all our colleagues to thrive. We welcome applications from all and will not discriminate against any status/characteristic protected by law and will always base our decisions on merit.\nWe are proud to support people with disabilities and are committed to be a Disability Confident employer. If you are a person with a disability and meet the minimum criteria for the role you will be offered an interview. Should you require any reasonable adjustment to support you in your application for one of our opportunities, please contact talent@castletrust.co.uk\nhttps://www.castletrust.co.uk/careers/who-we-are",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-18T16:53:56.638Z",
+  "closes": null,
+  "employment_type": "",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-19T07:18:22+00:00",
+  "query": "property investment analyst",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 2.2,
+    "signals": [
+      "real_estate",
+      "lending"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Scored 2.2, below the 4.5 threshold",
+    "starts_now": true
+  }
+}

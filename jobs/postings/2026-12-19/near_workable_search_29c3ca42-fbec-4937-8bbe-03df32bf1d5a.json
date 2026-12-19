@@ -1,0 +1,37 @@
+{
+  "source": "workable_search",
+  "source_id": "29c3ca42-fbec-4937-8bbe-03df32bf1d5a",
+  "title": "Development Officer",
+  "company": "Academy of Medical Sciences",
+  "url": "https://jobs.workable.com/view/6a89ny3YKxpuPSqoXCaF2u/hybrid-development-officer-in-london-at-academy-of-medical-sciences",
+  "description": "Salary: £35,560\nRole duration: Permanent (37.5 hours per week)\nLocation: W1B London (Hybrid - 50% office attendance)\n\nSummary Purpose - What you will be achieving\nThe Academy of Medical Sciences is looking for a Development Officer to join their team. As the independent, expert voice of biomedical and health research in the UK, the Academy's vision is good health for all, supported by the best research and evidence.\nThe successful candidate will support the Academy’s fundraising activity by delivering excellent stewardship and engagement for potential and existing supporters. Working closely with the Development Manager and colleagues across the Academy, they will help grow and sustain fundraising income, coordinate communications and events and maintain accurate records on the CRM (Salesforce), ensuring donors receive a consistent and positive experience.\n\nAbout the Role - what you will be doing\n- Experience of delivering fundraising, supporter engagement or comparable relationship-building activity in a paid or voluntary role.\n- Excellent written and verbal communication skills in English, with the ability to produce concise, persuasive communications and with strong attention to detail.\n- The ability to communicate clearly and confidently with donors, colleagues, Fellows and external contacts.\n- A proactive, organised and task-focused approach, with the ability to manage your own projects and seek appropriate input and sign-off as required.\n- Experience using Microsoft Office, and a fundraising or comparable CRM database to maintain accurate records, run reports and use the findings to plan follow-up activity.\n- A collaborative approach and the ability to work effectively as part of a team.\n- Strong self-management skills, with the ability to prioritise your workload, manage competing demands and meet deadlines.\n- Pride in your work and personal motivation to achieve high-quality standards.\n- Respect for the diverse values, views and experiences of others.\n- The ability to reflect the Academy's vision, strategic direction and values in your communications.\n- A proactive approach to identifying improvements to day-to-day processes, and an openness to changes that add value.\n- A commitment to helping and supporting colleagues in their work to achieve impactful outcomes.\n\nIndividual giving\n- Co-ordinate day-to-day delivery of the agreed annual individual giving programme, including activities to recruit new donors and engage existing supporters, including drafting the annual donor newsletter and regular supporter communications, and organising an annual event to thank supporters.\n- Work with the Development Manager to support the Academy’s legacy and mid-value donor strategies, including the production of stewardship communications for legacy pledgers, and individual givers.\n- Maintain individual donor records on Salesforce, track agreed measure for individual giving, such as new donors recruited, repeat giving and appeal response. Review results with the Development Manager and suggest practical improvements for the next round of activity.\n\nOrganisational giving\n- Support the income generating aspect of the Academy’s FORUM, which brings in annual income from organisations in the medical research arena, by managing the administration of the annual invoicing cycle.\n- Research potential funders, including trusts, foundations and companies, draft agreed sections of funding proposals and reports for funders as required.\n\nDonor stewardship\n- Ensure all donors are acknowledged, in a manner appropriate to their level of support. Be a day-to-day point of contact for donors, respond to enquiries and follow up with supporters at agreed points in line with the annual giving cycle.\n- Plan and deliver events that ask for support or thank and engage supporters.  These events may be in person, online or hybrid. Coordinate logistics, invitations and communications, working with the Events team where appropriate.\n- Work with colleagues to produce relevant literature, including case studies, to support development activities, adapting content for use across digital and print channels, and maintain the Salesforce case study bank.\n- Handle donor and supporter information confidentially and in accordance with UK GDPR, the Data Protection Act 2018, fundraising regulations and Academy policies and procedures.\n\nFundraising operations\n- Work with Development team colleagues, the Finance team and the Business Information team to make sure donations are received and accurately recorded in Salesforce, in line with GDPR requirements. Identify and help make improvements to fundraising records and produce Salesforce reports to support fundraising activities.\n- Collaborate across the organisation for the effective delivery of objectives, ensuring Development activities are visible and connected across the Academy, particularly working with the Engagement team with regards to Fellows and alumni. Deliver regular Development inductions for new starters.\n- Contribute to the smooth running of the Development team; managed the shared Development inbox, prepare briefings, and organise and minute meetings in line with priorities agreed with the Development Manager.\n- Actively participate in the activities of the Operations Directorate, providing support and assistance to colleagues for Academy projects and events as required.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-18T10:38:59.088Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-19T07:20:07+00:00",
+  "query": "development manager real estate",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 1.0,
+    "signals": [
+      "asset_and_development"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title names no role in his field, so the body's matches read as coincidence (it would otherwise have scored 1.0)",
+    "starts_now": true
+  }
+}

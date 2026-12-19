@@ -1,0 +1,37 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/2027-emea-london-ficc-and-equities-sales-and-trading-quantitative-strats-internship-243041",
+  "title": "2027 | EMEA | London | FICC and Equities (Sales and Trading) Quantitative Strats | Internship",
+  "company": "Goldman Sachs",
+  "url": "https://targetjobs.co.uk/jobs/2027-emea-london-ficc-and-equities-sales-and-trading-quantitative-strats-internship-243041",
+  "description": "Corporate Title\n\nSeasonal\n\nDivision\n\nEngineering Division\n\nLocation(s)\n\nLondon, Greater London, England, United Kingdom\n\nAbout the Program\n\nOur Off-Cycle Program varies in length based on program/university for undergraduate students. You will be fully immersed in our day-to-day activities. As a participant, you will:\n\n- Receive training designed to help you succeed\n\n- Have the opportunity to work on real responsibilities alongside fellow interns and our people\n\nSubmitting Your Application\n\nEach applicant has the opportunity to apply to up to 4 separate business/location combinations in any given recruiting year. Any additional application will be auto withdrawn. In order to apply to an additional opportunity, you must withdraw a current application that has not been turned down. A single applicant should not create multiple email addresses to apply to additional opportunities.\n\nAbout the Division\n\nGlobal Banking & Markets (Public) / FICC and Equities (Sales and Trading) enables our clients to buy and sell financial products, raise funding and manage risk. We make markets and facilitate client transactions in fixed income, equity, currency and commodity products. We make markets in and clear client transactions on major stock, options and futures exchanges worldwide.\n\nThrough our global sales force, we maintain relationships with our clients, receiving orders and distributing investment research, trading ideas, market information and analysis.\n\nOur quantitative strategists are at the cutting edge of our business, solving real-world problems through a variety of analytical methods. As a member of our team, you will use your advanced training in mathematics, programming and logical thinking to construct quantitative models that drive our success in global financial markets.\n\nYour talents for research, analysis and aptitude for innovation will define your contributions and enable you to find solutions to a broad range of problems, in a dynamic, fast-paced environment. Whatever your background, you will bring a fresh perspective and unique skillset to our business.\n\nIn return, you will be trained by our experts across the firm to navigate the complexities of the financial markets and state-of-the-art methods in quantitative finance.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-09-17T11:06:26.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-19T07:43:21+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 6.1,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (markets)"
+    ],
+    "verdict": "shortlist",
+    "flag_reason": "",
+    "starts_now": false
+  }
+}

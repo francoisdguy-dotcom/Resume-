@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "entries": [
     {
       "id": "workable_search:0f80a0f2-c476-44bb-bd9c-631bd2321189",
@@ -274,8 +274,7 @@
       "events": [],
       "page": {
         "at": "2026-12-18T19:50:55+00:00",
-        "status": "tailored",
-        "note": "Not confirmed open from the cloud; the fill on his Mac checks the live page."
+        "status": "tailored"
       }
     },
     {
@@ -362,8 +361,7 @@
       "page": {
         "at": "2026-12-18T19:55:00+00:00",
         "status": "acknowledged",
-        "applied_on": "2026-12-17",
-        "note": "mail: they confirmed receipt (17 Dec)"
+        "applied_on": "2026-12-17"
       }
     },
     {
@@ -402,8 +400,9 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-18T19:59:20Z",
-        "status": "preparing"
+        "at": "2026-12-18T21:43:26+00:00",
+        "status": "acknowledged",
+        "applied_on": "2026-12-18"
       }
     },
     {
@@ -444,8 +443,7 @@
       "page": {
         "at": "2026-12-18T19:55:00+00:00",
         "status": "acknowledged",
-        "applied_on": "2026-12-17",
-        "note": "mail: they confirmed receipt (17 Dec)"
+        "applied_on": "2026-12-17"
       }
     },
     {
@@ -616,8 +614,9 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-18T19:59:20Z",
-        "status": "preparing"
+        "at": "2026-12-18T21:43:26+00:00",
+        "status": "acknowledged",
+        "applied_on": "2026-12-18"
       }
     },
     {
@@ -726,6 +725,33 @@
           }
         ]
       }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/property-graduate-programme-244777",
+      "company": "ASDA",
+      "role": "Property Graduate Programme",
+      "url": "https://targetjobs.co.uk/jobs/property-graduate-programme-244777",
+      "location": "Leeds, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-19",
+      "updated": "2026-12-19",
+      "applied_on": "",
+      "folder": "",
+      "note": "Leeds, store design and building for a retailer; not London or finance",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-19",
+          "status": "skipped",
+          "note": "Leeds, store design and building for a retailer; not London or finance"
+        }
+      ],
+      "events": [],
+      "page": {}
     },
     {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-client-and-product-graduate-rotational-program-231956",
@@ -941,6 +967,249 @@
         "at": "2026-12-15T21:30:00Z",
         "status": "skipped"
       }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2026-emea-london-ficc-equities-sales-trading-seasonaloff-cycle-internship-243103",
+      "company": "Goldman Sachs",
+      "role": "2026 | EMEA | London | FICC & Equities (Sales & Trading) | Seasonal/Off Cycle Internship",
+      "url": "https://targetjobs.co.uk/jobs/2026-emea-london-ficc-equities-sales-trading-seasonaloff-cycle-internship-243103",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-19",
+      "updated": "2026-12-19",
+      "applied_on": "",
+      "folder": "",
+      "note": "Old cycle: a 2026 programme, not the 2027 intake",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-19",
+          "status": "skipped",
+          "note": "Old cycle: a 2026 programme, not the 2027 intake"
+        }
+      ],
+      "events": [],
+      "page": {}
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2026-emea-london-ficc-equities-structuring-seasonaloff-cycle-internship-243099",
+      "company": "Goldman Sachs",
+      "role": "2026 | EMEA | London | FICC & Equities (Structuring) | Seasonal/Off Cycle Internship",
+      "url": "https://targetjobs.co.uk/jobs/2026-emea-london-ficc-equities-structuring-seasonaloff-cycle-internship-243099",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-19",
+      "updated": "2026-12-19",
+      "applied_on": "",
+      "folder": "",
+      "note": "Old cycle: a 2026 programme, not the 2027 intake",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-19",
+          "status": "skipped",
+          "note": "Old cycle: a 2026 programme, not the 2027 intake"
+        }
+      ],
+      "events": [],
+      "page": {}
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-asset-management-private-investing-private-equity-seasonaloff-cycle-243049",
+      "company": "Goldman Sachs",
+      "role": "2027 | EMEA | Asset Management, Private Investing, Private Equity| Seasonal/Off-Cycle",
+      "url": "https://targetjobs.co.uk/jobs/2027-emea-asset-management-private-investing-private-equity-seasonaloff-cycle-243049",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-19",
+      "updated": "2026-12-19",
+      "applied_on": "",
+      "folder": "",
+      "note": "Goldman's page says this off-cycle programme is for undergraduate students",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-19",
+          "status": "skipped",
+          "note": "Goldman's page says this off-cycle programme is for undergraduate students"
+        }
+      ],
+      "events": [],
+      "page": {}
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-ficc-and-equities-sales-and-trading-quantitative-strats-internship-243041",
+      "company": "Goldman Sachs",
+      "role": "2027 | EMEA | London | FICC and Equities (Sales and Trading) Quantitative Strats | Internship",
+      "url": "https://targetjobs.co.uk/jobs/2027-emea-london-ficc-and-equities-sales-and-trading-quantitative-strats-internship-243041",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-19",
+      "updated": "2026-12-19",
+      "applied_on": "",
+      "folder": "",
+      "note": "Goldman's page says this off-cycle programme is for undergraduate students",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-19",
+          "status": "skipped",
+          "note": "Goldman's page says this off-cycle programme is for undergraduate students"
+        }
+      ],
+      "events": [],
+      "page": {}
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-ficc-equities-sales-trading-seasonaloffcycle-243095",
+      "company": "Goldman Sachs",
+      "role": "2027 | EMEA | London | FICC & Equities (Sales & Trading) | Seasonal/OffCycle",
+      "url": "https://targetjobs.co.uk/jobs/2027-emea-london-ficc-equities-sales-trading-seasonaloffcycle-243095",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-19",
+      "updated": "2026-12-19",
+      "applied_on": "",
+      "folder": "",
+      "note": "Goldman's page says this off-cycle programme is for undergraduate students",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-19",
+          "status": "skipped",
+          "note": "Goldman's page says this off-cycle programme is for undergraduate students"
+        }
+      ],
+      "events": [],
+      "page": {}
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-global-investment-research-equity-research-seasonaloff-cycle-internship-243123",
+      "company": "Goldman Sachs",
+      "role": "2027 | EMEA | London | Global Investment Research, Equity Research | Seasonal/Off-cycle Internship",
+      "url": "https://targetjobs.co.uk/jobs/2027-emea-london-global-investment-research-equity-research-seasonaloff-cycle-internship-243123",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-19",
+      "updated": "2026-12-19",
+      "applied_on": "",
+      "folder": "",
+      "note": "Goldman's page says this off-cycle programme is for undergraduate students",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-19",
+          "status": "skipped",
+          "note": "Goldman's page says this off-cycle programme is for undergraduate students"
+        }
+      ],
+      "events": [],
+      "page": {}
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-global-investment-research-macro-research-portfolio-strategy-seasonaloff-cycle-internship-243115",
+      "company": "Goldman Sachs",
+      "role": "2027 | EMEA | London | Global Investment Research | Macro Research, Portfolio Strategy | Seasonal/Off-cycle Internship",
+      "url": "https://targetjobs.co.uk/jobs/2027-emea-london-global-investment-research-macro-research-portfolio-strategy-seasonaloff-cycle-internship-243115",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-19",
+      "updated": "2026-12-19",
+      "applied_on": "",
+      "folder": "",
+      "note": "Goldman's page says this off-cycle programme is for undergraduate students",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-19",
+          "status": "skipped",
+          "note": "Goldman's page says this off-cycle programme is for undergraduate students"
+        }
+      ],
+      "events": [],
+      "page": {}
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-asset-management-change-management-summer-analyst-243029",
+      "company": "Goldman Sachs",
+      "role": "2027 | EMEA | London | Asset Management, Change Management  | Summer Analyst",
+      "url": "https://targetjobs.co.uk/jobs/2027-emea-london-asset-management-change-management-summer-analyst-243029",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-19",
+      "updated": "2026-12-19",
+      "applied_on": "",
+      "folder": "",
+      "note": "Support role (change management), not an investing or deal role",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-19",
+          "status": "skipped",
+          "note": "Support role (change management), not an investing or deal role"
+        }
+      ],
+      "events": [],
+      "page": {}
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-corporate-and-workplace-solutions-summer-analyst-243061",
+      "company": "Goldman Sachs",
+      "role": "2027 | EMEA | London | Corporate and Workplace Solutions | Summer Analyst",
+      "url": "https://targetjobs.co.uk/jobs/2027-emea-london-corporate-and-workplace-solutions-summer-analyst-243061",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-19",
+      "updated": "2026-12-19",
+      "applied_on": "",
+      "folder": "",
+      "note": "Support role (workplace and facilities), not finance",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-19",
+          "status": "skipped",
+          "note": "Support role (workplace and facilities), not finance"
+        }
+      ],
+      "events": [],
+      "page": {}
     },
     {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/finance-graduate-260509",
@@ -1828,8 +2097,7 @@
       "events": [],
       "page": {
         "at": "2026-12-17T19:50:24.348Z",
-        "status": "skipped",
-        "note": "Not confirmed open from the cloud; the fill on his Mac checks the live page."
+        "status": "skipped"
       }
     }
   ]
