@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "tudor-group:summer-internship-2027-london",
+ "title": "Summer Internship 2027 (London)",
+ "company": "Tudor Group",
+ "url": "https://job-boards.greenhouse.io/tudorgroup/jobs/8103095",
+ "description": "Tudor Group - Summer Internship 2027 (London). Found by the daily web search on 2026-12-20. Summer 2027 internship at a global macro investment manager; offices listed are New York, Stamford, London and Singapore. Minimum 10 weeks. Revenue (investment) and infrastructure roles. Open to bachelor's, master's and PhD students; technical and quantitative majors are required for revenue roles; minimum cumulative GPA of 3.5 (US scale); Excel. First published 27 Oct 2026; no closing date shown.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-20T07:33:29+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-20"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Summer 2027 internship at a global macro investment manager; offices listed are New York, Stamford, London and Singapore. Minimum 10 weeks. Revenue (investment) and infrastructure roles. Open to bachelor's, master's and PhD students; technical and quantitative majors are required for revenue roles; minimum cumulative GPA of 3.5 (US scale); Excel. First published 27 Oct 2026; no closing date shown."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Macro hedge fund internship; revenue roles want a quantitative major."
+}

@@ -1,0 +1,40 @@
+{
+  "source": "workable_search",
+  "source_id": "3f9dd458-abb8-49fe-9e83-b612048248c0",
+  "title": "Sales Development Representative (UK)",
+  "company": "Kody",
+  "url": "https://jobs.workable.com/view/8RCnuqve9jsknmk6dXbzwh/hybrid-sales-development-representative-(uk)-in-london-at-kody",
+  "description": "At Kody, we are redefining automation and technology solutions for the hospitality and commercial sectors. We empower businesses to elevate efficiency, lower operational costs, and deliver superior customer experiences. As we continue our rapid expansion, we are looking for a high-energy, ambitious, and results-driven Sales Development Representative (SDR) to join our dynamic growth team.\n\nKey Responsibilities\n- Outbound Lead Generation: Identify and target potential enterprise clients (hotels, restaurants, commercial properties, etc.) through structured cold outreach, including cold calling, LinkedIn networking, and tailored email campaigns.\n- Qualification & Discovery: Engage with key decision-makers, understand their operational pain points, and qualify prospective leads to build a healthy pipeline.\n- Opportunity Handoff: Schedule qualified discovery calls and demo meetings for Account Managers(AMs) / Business Development (BDs)/ Sales Managers, ensuring smooth handoff and complete context.\n- Pipeline & CRM Management: Accurately track all sales activities, prospect details, and interactions in the CRM system to ensure transparent data and reporting.\n- Market Insights: Gather feedback from initial conversations to help refine value propositions, scripts, and target account lists in collaboration with Marketing and Product teams.\n\n- Experience: 1–3 years of experience in Sales Development (SDR/BDR), Outbound Lead Generation, or Telesales, ideally in B2B SaaS, Hospitality Tech, Robotics, or Commercial Automation. (Energetic fresh graduates with strong sales drive are also welcome!)\n- Mindset & Drive: High \"Hunter\" mentality, resilient against rejections, goal-oriented, and comfortable with cold outreach targets (e.g., volume of cold calls/emails).\n- Communication Skills: Outstanding verbal and written communication skills with the ability to articulate value propositions clearly and concisely.\n- Language Proficiency: Fluent in English. A third language would be a bonus for this position.\n- Sales Tech Stack: Familiarity with CRM systems (HubSpot / Salesforce) and outreach tools is a plus.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-09-20T04:54:40.460Z",
+  "closes": null,
+  "employment_type": "",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-20T07:20:21+00:00",
+  "query": "development manager real estate",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "real_estate",
+      "-commission_sales"
+    ],
+    "evidence": [],
+    "blockers": [
+      "States ~3+ years' experience - he has placement-level experience"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~3+ years' experience - he has placement-level experience",
+    "starts_now": true
+  }
+}

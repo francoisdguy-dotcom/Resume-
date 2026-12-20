@@ -155,6 +155,18 @@ FINDS = {
          "https://job-boards.greenhouse.io/dvtrading/jobs/4719135005",
          "Commodities trading internship; asks for strong Python (yours is working level).", "Internship"),
     ],
+    # Found 20 Dec 2026 (07:12 London run). Read through Tudor's own Greenhouse board API on
+    # 20 Dec 2026: live listing (updated 10 Dec 2026), no closing date shown.
+    "2026-12-20": [
+        ("Tudor Group", "Summer Internship 2027 (London)", "investing", "",
+         "Summer 2027 internship at a global macro investment manager; offices listed are New York, "
+         "Stamford, London and Singapore. Minimum 10 weeks. Revenue (investment) and infrastructure "
+         "roles. Open to bachelor's, master's and PhD students; technical and quantitative majors are "
+         "required for revenue roles; minimum cumulative GPA of 3.5 (US scale); Excel. "
+         "First published 27 Oct 2026; no closing date shown.",
+         "https://job-boards.greenhouse.io/tudorgroup/jobs/8103095",
+         "Macro hedge fund internship; revenue roles want a quantitative major.", "Internship"),
+    ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
               "advisory": 5.2, "corporate_finance": 5.0}
