@@ -1,0 +1,36 @@
+{
+  "source": "workable_search",
+  "source_id": "b9de0905-74b7-44be-b084-d41633d34e3b",
+  "title": "Founder's Associate",
+  "company": "Caudal Energy",
+  "url": "https://jobs.workable.com/view/oXcu5JUJg188SkHyGCjehX/founder's-associate-in-oxford-at-caudal-energy",
+  "description": "Help build the future of renewable energy\nWe need predictable, reliable energy to balance wind and solar. Caudal Energy is a fast-moving Oxford-based start-up developing a new approach to tidal energy generation.\nInspired by nature, our innovative technology uses oscillating fins to harness the predictable power of tidal currents. We believe it has the potential to make tidal a key part of many energy systems.\nFounded in 2024, we’re already at TRL6, having tested at sea this year. We’re looking to keep that pace, so hiring a Founder's Associate to work directly with our CEO and CCO supporting fundraising and commercial development.\nThis is a rare opportunity to get involved at the heart of an early-stage business, working alongside an experienced entrepreneurial team and gaining hands-on exposure to investors, commercial partners and international markets.\nThe role\nYou'll work closely with the CEO across a wide range of activities, helping turn opportunities into results.\nFundraising and investor relations\n- Research and identify potential investors\n- Support investor outreach, relationship management and follow-up.\n- Help prepare pitch materials, investor presentations and financial information.\n- Coordinate fundraising processes, including due diligence and data-room management.\n- Research and work on grants.\nCommercial development\n- Research potential customers, partners and sites in the UK and internationally.\n- Prepare market analysis, competitor research and commercial presentations.\n- Support outreach to prospective partners and customers.\nProgression\n- Take commercial ownership of projects as your experience increases.\n\nWho we're looking for\nYou’re likely to have worked or done internships in consulting or start-ups, though you could be a recent graduate with a bachelor's degree. Knowledge of renewables or climate tech and an understanding of the oceans would be valuable.\nYou'll need to be:\n- Handy with numbers, research, Excel, PowerPoint and the use of AI.\n- At ease talking to founders or executives, and comfortable joining investor conversations and outreach with partners and customers.\n- Eligible to work in the UK.\n- Experience in fundraising is a plus.\n- Experience in grant research or grant development is a plus.\n- Experience in commercial research is a plus.\n- A bachelor's degree in economics or geography is a plus.",
+  "city": "Oxford",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-20T12:49:30.322Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-20T19:27:36+00:00",
+  "query": "real estate analyst graduate",
+  "extra": {
+    "geo_weight": 0.82
+  },
+  "assessment": {
+    "score": 3.99,
+    "signals": [
+      "real_estate"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Scored 3.99, below the 4.5 threshold",
+    "starts_now": true
+  }
+}
