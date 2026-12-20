@@ -1,0 +1,41 @@
+{
+  "source": "web_search",
+  "source_id": "partners-group:intern-liquid-credit-research-6-12-months-london",
+  "title": "Intern - Liquid Credit Research (6-12 months) (London)",
+  "company": "Partners Group",
+  "url": "https://jobs.smartrecruiters.com/PartnersGroupAG/744000166413869-intern-liquid-credit-research-6-12-months-",
+  "description": "Partners Group - Intern - Liquid Credit Research (6-12 months) (London). Found by the daily web search on 2026-12-20. 6 to 12 month internship in the London Liquid Credit team (European leveraged loans, high-yield bonds, CLOs): company and sector research, financial modelling and downside analysis, investment committee papers, portfolio monitoring. For someone completing or recently finished a bachelor's or master's; internship experience in banking, leveraged finance, restructuring or credit preferred. Posted 10 Dec 2026; start date and closing date not stated.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": null,
+  "closes": null,
+  "employment_type": "Internship",
+  "workplace": null,
+  "fetched_at": "2026-12-20T13:19:41+00:00",
+  "query": null,
+  "extra": {
+    "from": "daily web search, 2026-12-20"
+  },
+  "assessment": {
+    "score": 7.8,
+    "signals": [
+      "lending",
+      "finance",
+      "asset_management"
+    ],
+    "evidence": [
+      "M6 - live construction loan intervention and phased completion advice"
+    ],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (research)"
+    ],
+    "verdict": "shortlist",
+    "flag_reason": "",
+    "starts_now": false
+  },
+  "why": "Credit research internship, London; 6-12 months, start date not stated."
+}

@@ -29,6 +29,11 @@
     "on": "2026-12-19T07:48:04+00:00",
     "state": "unknown"
   },
+  "board:targetjobs:https://targetjobs.co.uk/jobs/2027-january-internship-private-capital-markets-financial-sponsor-coverage-258083": {
+    "how": "Not on FT Partners' own Greenhouse board (checked 20 Dec)",
+    "on": "2026-12-20T13:33:45+00:00",
+    "state": "closed"
+  },
   "board:targetjobs:https://targetjobs.co.uk/jobs/rates-trading-intern-europe-247713": {
     "how": "TargetJobs shows the listing as expired (checked 19 Dec)",
     "on": "2026-12-19T07:48:04+00:00",
@@ -133,6 +138,11 @@
     "how": "Search listing shows closes 11 Jan 2027; page could not be opened to confirm",
     "on": "2026-12-15T20:11:25+00:00",
     "state": "unknown"
+  },
+  "web_search:partners-group:intern-liquid-credit-research-6-12-months-london": {
+    "how": "Live on Partners Group's own SmartRecruiters board 20 Dec (posted 10 Dec); no closing date",
+    "on": "2026-12-20T13:19:44+00:00",
+    "state": "open"
   },
   "web_search:point72:macro-data-analyst-internship-london": {
     "how": "Still live on Point72's own Greenhouse board, checked 18 Dec 13:30; no closing date",

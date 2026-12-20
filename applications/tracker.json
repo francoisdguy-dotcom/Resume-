@@ -891,10 +891,10 @@
       "location": "London, United Kingdom",
       "status": "skipped",
       "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-20",
       "applied_on": "",
       "folder": "",
-      "note": "Timing check: full-time from Jan 2027 to year end (during your MSc); also wants prior deal origination experience.",
+      "note": "Closed: not on FT Partners' own site (checked 20 Dec 2026)",
       "history": [
         {
           "date": "2026-12-15",
@@ -905,6 +905,11 @@
           "date": "2026-12-15",
           "status": "skipped",
           "note": "Timing check: full-time from Jan 2027 to year end (during your MSc); also wants prior deal origination experience."
+        },
+        {
+          "date": "2026-12-20",
+          "status": "skipped",
+          "note": "Closed: not on FT Partners' own site (checked 20 Dec 2026)"
         }
       ],
       "events": [],

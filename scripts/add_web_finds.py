@@ -166,6 +166,18 @@ FINDS = {
          "First published 27 Oct 2026; no closing date shown.",
          "https://job-boards.greenhouse.io/tudorgroup/jobs/8103095",
          "Macro hedge fund internship; revenue roles want a quantitative major.", "Internship"),
+        # 13:12 London run. Read on Partners Group's own SmartRecruiters board today: active,
+        # posted 10 Dec 2026. Held back on 15 Dec as outside his areas; credit research is in
+        # them since 17 Dec ("more finance roles").
+        ("Partners Group", "Intern - Liquid Credit Research (6-12 months) (London)", "credit", "",
+         "6 to 12 month internship in the London Liquid Credit team (European leveraged loans, "
+         "high-yield bonds, CLOs): company and sector research, financial modelling and downside "
+         "analysis, investment committee papers, portfolio monitoring. For someone completing or "
+         "recently finished a bachelor's or master's; internship experience in banking, leveraged "
+         "finance, restructuring or credit preferred. Posted 10 Dec 2026; start date and closing "
+         "date not stated.",
+         "https://jobs.smartrecruiters.com/PartnersGroupAG/744000166413869-intern-liquid-credit-research-6-12-months-",
+         "Credit research internship, London; 6-12 months, start date not stated.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
