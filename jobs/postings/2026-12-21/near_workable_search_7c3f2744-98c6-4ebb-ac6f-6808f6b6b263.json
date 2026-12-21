@@ -1,0 +1,38 @@
+{
+  "source": "workable_search",
+  "source_id": "7c3f2744-98c6-4ebb-ac6f-6808f6b6b263",
+  "title": "Senior Legal Counsel (6-12 month FTC)",
+  "company": "Starling",
+  "url": "https://jobs.workable.com/view/gkSd5a1URnjx1MQCiDwRFa/hybrid-senior-legal-counsel-(6-12-month-ftc)-in-london-at-starling",
+  "description": "Hello, we’re Starling.\nBanking was broken – so we decided to fix it. The vision? Fast technology, fair service and honest values. All at the tap of a phone, all the time. We built Britain’s first digital bank. One hard-won banking licence later, we set about giving people a new way to spend, save and manage their money (and take better care of the planet, too). We’re changing banking for good. Back then, we were obsessed with unravelling the knotty world of finance and solving people’s problems rather than selling them stuff. We still are.\nSince then, we’ve grown. A lot. Over four million accounts (and four account types!). A team of thousands. Headquartered in London with offices in Cardiff, Dublin, Manchester and Southampton. Seven years voted Which? Recommended Provider and Britain's Best Banking Brand. Still zero branches. Our culture is open, inclusive and focused on solving real customer problems, with an emphasis on doing the right thing, even when it’s not always the easy thing. From our approach to working together and sustainability to how we build our products, our decisions need to make the world – and Starling – a better place to be. Everyone at Starling is essential to our mission, which is really quite simple: to solve our customer’s problems – and build the best bank in the world!\nAnd now we're providing Starling to other banks, via a Software-as-a-Service (SaaS) proposition through our subsidiary Engine, using the proprietary technology platform that it uses to power our own bank.\n\nWe are looking for a Senior Legal Counsel to join us on a 6 - 12 month interim basis. You will be part of the Group Commercial Legal team within Starling’s Group General Counsel function.  This team provides legal advice and support in respect of all commercial matters across the Starling Group, including third party supplier and outsourcing contracts for Technology, Operations, Marketing and other teams, commercial partnerships, intellectual property and property matters.  As part of this role, you will have significant exposure to senior stakeholders across the bank.\n\nResponsibilities:\nYour work will include:\n- Drafting and negotiating a range of complex commercial agreements to support the Starling Group.  This includes third party supplier and outsourcing agreements, commercial partnership agreements and marketing agreements in a financial services context, so knowledge and experience of the financial services industry and regulatory environment will be key.\n- Supporting group-wide projects where commercial legal support is required, including in respect of intragroup arrangements.\n- Supporting with all other group commercial matters, including in respect of the Starling Group’s intellectual property portfolio.\n- Managing multiple projects (often to tight deadlines) and supporting colleagues to ensure business and enterprise-wide initiatives are executed in a timely and accurate manner.\n- Instructing and working with outside counsel where necessary on specialist matters.\n\n- You will be a UK qualified lawyer with significant experience of commercial legal matters in a financial services setting, ideally with a mix of private practice and in house experience.\n- Intellectual property and property/real estate experience is desirable, but not essential.\n- You will be capable of working in a fast-paced environment and be keen to grow and develop within the organisation.\n- You will also have excellent stakeholder management and influencing skills.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-21T09:24:12.167Z",
+  "closes": null,
+  "employment_type": "",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-21T13:20:16+00:00",
+  "query": "graduate analyst real estate",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "real_estate"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title names no role in his field, so the body's matches read as coincidence (it would otherwise have scored 0.0)",
+    "starts_now": true
+  }
+}

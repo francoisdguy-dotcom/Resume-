@@ -1,0 +1,37 @@
+{
+  "source": "workable_search",
+  "source_id": "6861aa7b-a981-43a0-a50c-f33a4bd16da1",
+  "title": "Regulatory Reporting Analyst - Insurance",
+  "company": "G MASS",
+  "url": "https://jobs.workable.com/view/dTAbY1JMEv9aH8uhtfYg9V/hybrid-regulatory-reporting-analyst---insurance-in-london-at-g-mass",
+  "description": "Embedded within the client's regulatory reporting function, this role supports the accurate and timely production of Lloyd's and Solvency II regulatory submissions. The Regulatory Reporting Analyst works as part of a specialist third-party managing agent team, contributing to reporting workflows and process improvement across the submission lifecycle.\n\nKey Responsibilities:\n- Support the preparation and submission of Lloyd's returns, including QMAs, DAAs, and annual syndicate reporting\n- Assist with Solvency II reporting obligations including QRTs, RSR, and SFCR contributions\n- Perform data validation and reconciliation checks prior to submission\n- Maintain submission logs, timetables, and supporting workpapers in line with audit requirements\n- Liaise with actuarial, finance, and underwriting teams to source and validate required data\n- Assist in identifying and resolving data quality issues ahead of regulatory deadlines\n- Contribute to process documentation and the improvement of reporting controls\n- Monitor Lloyd's Market Bulletin and regulatory guidance for changes affecting submission requirements\n\nThis role is placed and managed by a specialist third-party managing agent. Candidates will be embedded directly into the client's team.\n\n- Experience in regulatory reporting within the Lloyd's or London insurance market\n- Familiarity with Lloyd's returns requirements and Solvency II reporting frameworks\n- Strong data handling skills; proficient in Excel with exposure to Power BI or reporting tools an advantage\n- Experience working to fixed regulatory deadlines in a controlled environment\n- Detail-oriented with a structured approach to data validation and reconciliation\n- Knowledge of actuarial or financial reporting concepts beneficial but not essential",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-06-23T13:49:28.898Z",
+  "closes": null,
+  "employment_type": "Contract",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-21T13:25:32+00:00",
+  "query": "infrastructure investment analyst",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "credit_analysis",
+      "-compliance_role"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Not real estate or a finance area you picked - it matched only on credit_analysis",
+    "starts_now": true
+  }
+}

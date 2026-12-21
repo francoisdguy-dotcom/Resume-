@@ -1,0 +1,36 @@
+{
+  "source": "workable_search",
+  "source_id": "4e9f678d-bf15-4de5-bc19-3baa321ec75e",
+  "title": "Actuarial Data Analyst",
+  "company": "Ki",
+  "url": "https://jobs.workable.com/view/aH6WDu44qDAUamEK1FaBF5/hybrid-actuarial-data-analyst-in-london-at-ki",
+  "description": "Who are we?👋\nLook at the latest headlines and you will see something Ki insures. Think space shuttles, world tours, wind farms, and even footballers’ legs.\nKi’s mission is simple. Digitally disrupt and revolutionise a 335-year-old market. Working with Google and UCL, Ki has created a platform that uses algorithms, machine learning and large language models to give insurance brokers quotes in seconds, rather than days.\nKi is proudly the biggest global algorithmic insurance carrier. It is the fastest growing syndicate in the Lloyd's of London market, and the first ever to make $100m in profit in 3 years.\nKi’s teams have varied backgrounds and work together in an agile, cross-functional way to build the very best experience for its customers. Ki has big ambitions but needs more excellent minds to challenge the status-quo and help it reach new horizons.\nWhere you come in?\nAs our Actuarial Data Analyst, you will play a key role in supporting the development and continuous improvement of our digital underwriting capability. You'll enhance the quality, credibility, and usability of data across our entire actuarial function. Sitting within our Pricing division, you'll partner closely with our Commercial Data, Reserving, and Portfolio Management teams to investigate data issues, improve analytical processes, and deliver valuable business insights. Acting as a vital connection between technical data specialists and actuarial stakeholders, you'll develop a holistic understanding of our data landscape and help empower informed decision-making. By combining your technical analytical skills with strong commercial understanding, you'll identify opportunities to enhance our data and make sure it is fit for purpose across all actuarial workflows. Your collaboration and commitment to continuous improvement will directly contribute to the effectiveness and scalability of the Ki platform.\nWhat you will be doing: 🖋️\n- Lead and contribute to cross-divisional data analytics initiatives that improve the credibility and reliability of pricing metrics and actuarial outputs\n- Support PLR and RARC deep-dive analysis and PMDR reviews, including investigation of data issues and bugs — scoping the problem, assessing severity and business impact, and proposing solutions\n- Partner closely with the Commercial Data squad to identify key data gaps and areas for improvement, providing the actuarial business context needed to prioritise and shape their roadmap\n- Develop and maintain a strong understanding of how Ki's data sets interrelate across Pricing, Reserving, and Portfolio Management, and act as a knowledge resource for the broader organisation\n- Produce clear, accurate and insightful analysis that supports business understanding and commercial decision-making.\n- Translate complex data findings into clear, actionable insights for both technical and non-technical stakeholders.\n- Support the continuous improvement of data governance, analytical processes and reporting across the actuarial function.\n- Build effective working relationships across the business to facilitate collaboration, knowledge sharing and delivery of strategic objectives.\n\n- Proven experience as a data analyst, ideally within insurance, financial services, or a similarly data-intensive environment\n- Familiarity with actuarial concepts and insurance data — exposure to pricing, reserving, or portfolio management workflows is highly desirable\n- Strong SQL skills and comfort working with large, complex datasets; Python or R a plus\n- Ability to investigate ambiguous data problems independently, form hypotheses, and communicate findings clearly\n- Strong written and verbal communication skills. You will be working with a broad range of different stakeholders across different levels, so you’ll need to be able to effectively communicate complex technical concepts to different audiences.\n- Unwavering curiosity and enthusiasm - to challenge how we do things and bring fresh ideas to the table. We’re always looking to improve!\n- The ability to build effective working relationships within the team and across the wider business.\n- A self-starting drive to succeed, ensuring delivery of your work to achieve our goals and meet deadlines.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-21T10:02:47.861Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-21T13:24:17+00:00",
+  "query": "infrastructure investment analyst",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 2.2,
+    "signals": [
+      "credit_analysis"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Not real estate or a finance area you picked - it matched only on credit_analysis",
+    "starts_now": true
+  }
+}

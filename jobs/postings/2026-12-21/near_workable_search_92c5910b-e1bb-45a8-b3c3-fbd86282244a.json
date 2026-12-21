@@ -1,0 +1,37 @@
+{
+  "source": "workable_search",
+  "source_id": "92c5910b-e1bb-45a8-b3c3-fbd86282244a",
+  "title": "Sanctions Screening Analyst - Insurance",
+  "company": "G MASS",
+  "url": "https://jobs.workable.com/view/j8c92Lx4Y7eyVhhBNW6fEf/hybrid-sanctions-screening-analyst---insurance-in-london-at-g-mass",
+  "description": "This role supports the sanctions compliance function of a Lloyd's managing agent client, working as part of an embedded third-party team. The Sanctions Screening Analyst is responsible for the day-to-day operation of sanctions screening processes, alert management, and escalation procedures, with a focus on accuracy, efficiency, and regulatory alignment.\n\nKey Responsibilities:\n- Conduct sanctions screening across counterparties, coverholders, and transactions in line with client procedures\n- Manage and resolve screening alerts, documenting decisions and escalation rationale\n- Maintain sanctions watchlists and screening configurations, ensuring alignment with OFAC, HMT, UN, and EU designations\n- Support the periodic review of sanctions policies, procedures, and risk appetite\n- Assist in preparing sanctions-related reporting for compliance and risk committees\n- Liaise with underwriting, claims, and delegated authority teams on sanctions queries\n- Contribute to process improvement initiatives including automation and workflow enhancements\n- Monitor sanctions regime updates and assess implications for screening coverage and procedures\n\nThis role is placed and managed by a specialist third-party managing agent. Candidates will be embedded directly into the client's team.\n\n- Sanctions screening experience within insurance, financial services, or a related regulated environment\n- Familiarity with major sanctions regimes including OFAC, HMT, UN, and EU frameworks\n- Experience operating screening platforms and managing alert queues\n- Understanding of insurance market counterparty structures, including coverholders and TPAs, beneficial\n- Strong analytical skills with a methodical approach to alert investigation and documentation\n- Comfortable identifying process gaps and contributing to control improvements",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-06-23T14:00:26.511Z",
+  "closes": null,
+  "employment_type": "Contract",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-21T13:25:32+00:00",
+  "query": "infrastructure investment analyst",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "credit_analysis",
+      "-compliance_role"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Not real estate or a finance area you picked - it matched only on credit_analysis",
+    "starts_now": true
+  }
+}

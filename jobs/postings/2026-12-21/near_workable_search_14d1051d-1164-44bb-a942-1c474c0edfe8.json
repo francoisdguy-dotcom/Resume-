@@ -1,0 +1,38 @@
+{
+  "source": "workable_search",
+  "source_id": "14d1051d-1164-44bb-a942-1c474c0edfe8",
+  "title": "Systems and IT Infrastructure Manager",
+  "company": "Outward",
+  "url": "https://jobs.workable.com/view/3z6c12XxTjRP534HjBZPxN/systems-and-it-infrastructure-manager-in-london-at-outward",
+  "description": "Job Title: Systems and IT Infrastructure Manager\nSalary: £ 50,000.00\nContract: Fixed Term – 18 months with potential to be made permanent\nLocation: Tottenham Hale, London, N17. This is a role based at our Head Office and services as required. Hybrid working may be considered upon successful completion of probation, subject to business needs and Outward's Hybrid Working Policy.\n\nAbout Outward\nOutward has been providing high-quality support and care services to vulnerable people in London for over 50 years. We are proud to empower the people we support to live fulfilling lives, make positive choices, and embrace opportunities that matter to them.\nAs we continue our digital transformation journey, we are seeking an experienced, commercially savvy, and people-focused Systems and IT Infrastructure Manager to ensure our technology, infrastructure, and core systems actively support exceptional frontline care and housing delivery.\nAbout the Role\nWith social care and supported housing delivery at the heart of everything we do, this pivotal role will own, coordinate, and drive forward all strands of Outward’s digital roadmap. Supporting a dispersed workforce across North-East London, many of whom are not yet digitally mature, you will focus on making technology reliable, intuitive, and practical for frontline teams.\nYou will act as the senior operational liaison with our external IT provider to maintain strong site connectivity and infrastructure, line manage our Business Support, Technology, and Workplace Officer, and oversee our hardware and mobile asset lifecycle. Alongside taking ownership of core platforms ( Nourish, Sona, iTrent, and Workable ) and leading the completion and embedding of our SharePoint Online rollout, you will manage IT budgets and supplier contracts, build automated Microsoft 365 workflows, and collaborate with colleagues to streamline organisational KPI reporting.\nIf you are a hands-on systems leader who understands the realities of social care and enjoys turning complex technology into simple, user-friendly solutions, this role offers an exciting opportunity to make a lasting impact in a values-driven environment.\nKey Responsibilities\n- Infrastructure, Assets & IT Liaison: Act as the primary operational link with our outsourced IT provider, overseeing site connectivity/Wi-Fi upgrades across North East London services, managing the Business Support, Technology, and Workplace Officer, and overseeing the IT asset register and device issuance workflows.\n- System Ownership & SharePoint Embedding: Act as senior system owner for core platforms (Nourish, Sona, iTrent, Workable) and lead the handover, completion, and organisation-wide embedding of our SharePoint Online library and intranet.\n- User Experience & Digital Adoption: Adjust system interfaces, workflows, and guidance to suit a dispersed, non-desk-based workforce with varying levels of digital literacy, building digital confidence across frontline teams.\n- Microsoft 365 & Automation: Optimise SharePoint, Teams, Power BI, Power Automate, Forms, and Loop—designing automated cross-functional workflows and inter-app data flows to reduce manual administration.\n- Commercial, Budget & Contract Management: Manage IT and digital budgets, control spend, oversee supplier SLAs, and lead software contract renewals and new vendor procurement.\n- Collaborative Data & KPI Reporting: Partner with our Quality and operational teams to review existing KPIs/PIs and propose streamlined, user-friendly Power BI dashboards and reporting pipelines.\n\nEssential:\n- Degree or higher-level qualification in Information Technology, Business Systems, or a related field, or equivalent demonstrable senior experience in systems and IT management.\n- Proven experience managing business-critical systems, IT infrastructure oversight, and multi-strand digital projects from implementation through to business-as-usual embedding.\n- Strong commercial experience managing IT budgets, controlling spend, overseeing supplier SLAs, and handling software contract renewals and procurement.\n- Demonstrable hands-on experience administering and developing solutions within Microsoft 365, specifically SharePoint Online, Power BI, Power Automate (workflows), Teams, and Loop.\n- Experience line managing staff and overseeing IT/mobile asset management and operational support workflows.\n- Deep understanding of system integration, data flows, data security, and GDPR compliance.\n- Exceptional communication and stakeholder management skills, with the ability to translate technical concepts for non-technical care staff and bridge external vendors with internal teams.\n- Willingness and ability to travel across Outward services and sites in North East London as required.\nDesirable:\n- Direct experience implementing, administering, or integrating Nourish (Digital Care Records) and Sona (Time & Attendance/Rostering). Experience working with iTrent (HR).\n- Experience leading a SharePoint Online file migration and information governance rollout.\n- Project management or IT service management certifications (e.g., PRINCE2, Agile, ITIL).\n- Proven track record working within Social Care, Health, or Supported Housing, with a strong practical understanding of a dispersed frontline workforce and CQC/regulatory expectations.\n\nFull JD is available on request.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-21T09:05:18.178Z",
+  "closes": null,
+  "employment_type": "Contract",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-21T13:22:16+00:00",
+  "query": "asset management graduate",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "real_estate"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title names no role in his field, so the body's matches read as coincidence (it would otherwise have scored 0.0)",
+    "starts_now": true
+  }
+}
