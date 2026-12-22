@@ -1,0 +1,40 @@
+{
+  "source": "workable_search",
+  "source_id": "7b66b5de-35e2-45c0-91d5-a425117393d7",
+  "title": "CRM Systems Administrator (Hubspot)",
+  "company": "Treatwell",
+  "url": "https://jobs.workable.com/view/geNZGaDwa3TnCD6TwJukjp/hybrid-crm-systems-administrator-(hubspot)-in-london-at-treatwell",
+  "description": "We’re looking for a technically minded, detail-oriented CRM Systems Administrator to take ownership of our CRM platform and help build the foundations for how Treatwell manages and communicates with its salon and spa partners across Europe.\nAs our first dedicated CRM Systems Administrator, you’ll be the technical owner of HubSpot, ensuring our platform, data and integrations are reliable, scalable and fit for purpose. You’ll sit within the global CRM team and work closely with our Data team, translating business needs into technical requirements and making sure the right data gets to the right place, at the right time.\nThis is a hands-on role at the intersection of CRM, data and technology. From managing properties and workflows to overseeing integrations, data quality and GDPR compliance, you’ll take ownership of the systems that power our CRM activity.\nYour initial focus will be on our B2B CRM setup in HubSpot, with the opportunity to gradually expand your responsibilities across our wider customer engagement stack, including Braze and our B2C platforms.\n\n🧐 You will be responsible for:\n- HubSpot administration & architecture: Own the day-to-day technical setup of HubSpot, creating and maintaining properties, property groups. You are going to design and maintain calculated properties and rollup fields to support the CRM needs not just properties syncs. Define clear specifications for new data requirements, including field types, definitions and refresh frequencies. Ensure warehouse-fed fields are clearly identified and protected from manual changes. Sandbox QA/testing.\n- Data quality & integrity: Work closely with our Data team to monitor data syncs between our data warehouse and HubSpot, identify missing or outdated information and resolve issues. Maintain accurate associations between contacts, companies, deals and account groups, ensuring partner lifecycle stages remain consistent across HubSpot, Salesforce and our data warehouse. You will need to keep the database clean: remove spam, closed accounts and outdated contacts, and work with Data on deletions.\n- Product events & integrations: Own product event flows end to end, ensuring events are correctly captured and available in HubSpot. Manage outbound integrations from HubSpot to other tools, including our in-app guidance platform, and make sure integrations continue to work reliably after launch.\n- Compliance & data governance: Manage subscription types, consent settings, opt-ins and unsubscribes, ensuring that data syncs never overwrite partner consent. Support GDPR data access and erasure requests in collaboration with our Legal and Data Protection Officer (DPO) teams.\n- Platform administration & enablement: Manage HubSpot users, permissions, sending domains, DNS configuration, licences, billing and contract renewals. Maintain clear documentation of platform configurations and integrations, and support colleagues across Sales, Marketing and CRM in getting the most out of HubSpot.\n- Testing & continuous improvement: Test new properties, workflows, integrations and data changes in sandbox environments before release. Identify opportunities to improve our CRM architecture, processes and platform capabilities as our business and technology stack evolve.\n\n💡 About Treatwell\nHi, we’re Treatwell. Nice to meet you.\nWe’re a team of 900 passionate and brilliantly talented people across Europe. We’re the industry’s smartest salon management software, all connected to Europe’s leading bookings platform, working with over 95,000 salon partners across 14 countries, processing over 14 million bookings every year. And….breathe.\nBut we’re not done yet. We’re on an exciting journey to digitally revolutionise the hair and beauty community.\nIf this excites you, we might just have the role for you.\n\nRequirements\n🔝 About you:\n- HubSpot expertise: You have 3+ years of hands-on experience administering HubSpot, ideally with Operations Hub or Marketing Hub. You have strong knowledge of subscription management, properties, workflows, lists and contact/company associations.\n- Data fluency: You’re comfortable translating business requirements into clear technical specifications and working directly with data engineers. You understand how data flows from a data warehouse into a CRM and can identify potential sync issues from the HubSpot side. You don't need to build in every tool.\n- CRM data modeling: You have a good understanding of multi-object CRM data models, including contacts, companies, deals and parent/child account structures. You understand how partner churn, account migrations and changes in ownership can affect CRM associations and data integrity.\n- Compliance & platform administration: You have practical experience managing consent, opt-outs and GDPR requests, as well as CRM users, permissions, sending domains and licence management.\n- End-to-end ownership: You enjoy taking responsibility for integrations and data flows from initial requirements and testing through to launch and ongoing monitoring. You don't just build things – you make sure they keep working.\n- Structured & detail-oriented: You document what you build, work confidently with tickets and written requirements, and have a methodical approach to testing, troubleshooting and resolving issues.\n- Communication: You’re fluent in English and comfortable collaborating with technical and non-technical stakeholders across different markets and time zones.\n✨ Nice to have:\n- Basic SQL knowledge, with the ability to check synced fields against data warehouse tables.\n- Familiarity with Braze or other customer engagement platforms.\n- Familiarity with in-app guidance tools such as Product Fruits.\n- Reporting experience using Looker or HubSpot.\n- HubSpot certifications.\n🛠️ Our tech stack\nHubSpot, Salesforce, Amazon Redshift, dbt, Airbyte, Segment, Looker and Product Fruits.\n\nBenefits\n💼 We’ll treat you with:\n- ⚖️ 28 days’ holiday, plus public holidays\n- 💆‍♀️ A €40 voucher every month via our benefits platform Alleo – so you can treat yourself too\n- 🚲 The option to join the Lease a Bike scheme from your second contract onwards\n- 🔒 Enrolment in the Bright Pensioen pension scheme from your second contract onwards\n- 🍀 An extra day off each year - the Treat Yourself Well Day - to recharge and take time for yourself, in your own way\n\n⚖️ Equal Opportunities\nTreatwell is an ‘Open to All’ employer and warmly welcomes everybody to the team. We are committed to making reasonable adjustments to the recruitment process as required. Please add any adjustment requests to your application.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-21T14:58:34.175Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-22T13:28:12+00:00",
+  "query": "deals graduate",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "real_estate",
+      "-unrelated_trade"
+    ],
+    "evidence": [],
+    "blockers": [
+      "States ~3+ years' experience - he has placement-level experience"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~3+ years' experience - he has placement-level experience",
+    "starts_now": true
+  }
+}

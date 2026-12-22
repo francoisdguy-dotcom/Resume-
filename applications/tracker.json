@@ -308,7 +308,7 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-22T10:35:33.029Z",
+        "at": "2026-12-22T10:50:48Z",
         "status": "preparing"
       }
     },
@@ -343,7 +343,7 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-22T10:35:52.629Z",
+        "at": "2026-12-22T10:51:50Z",
         "status": "preparing"
       }
     },
@@ -797,6 +797,33 @@
       }
     },
     {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/investment-internship-233955",
+      "company": "Antin Infrastructure Partners",
+      "role": "Investment | Internship",
+      "url": "https://targetjobs.co.uk/jobs/investment-internship-233955",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-22",
+      "updated": "2026-12-22",
+      "applied_on": "",
+      "folder": "",
+      "note": "Old cycle: it started in September 2026",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-22",
+          "status": "skipped",
+          "note": "Old cycle: it started in September 2026"
+        }
+      ],
+      "events": [],
+      "page": {}
+    },
+    {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/property-graduate-programme-244777",
       "company": "ASDA",
       "role": "Property Graduate Programme",
@@ -1049,6 +1076,60 @@
         "at": "2026-12-15T21:30:00Z",
         "status": "skipped"
       }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/graduate-landscape-architect-232440",
+      "company": "Ghd",
+      "role": "Graduate Landscape Architect",
+      "url": "https://targetjobs.co.uk/jobs/graduate-landscape-architect-232440",
+      "location": "Leeds, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-22",
+      "updated": "2026-12-22",
+      "applied_on": "",
+      "folder": "",
+      "note": "Landscape architecture in Leeds; not finance or property",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-22",
+          "status": "skipped",
+          "note": "Landscape architecture in Leeds; not finance or property"
+        }
+      ],
+      "events": [],
+      "page": {}
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/career-business-immersion-program-china-accountancy-banking-finance-investment-real-235591",
+      "company": "Go Abroad China",
+      "role": "Career & Business Immersion Program in China: Accountancy, Banking & Finance | Investment, Real",
+      "url": "https://targetjobs.co.uk/jobs/career-business-immersion-program-china-accountancy-banking-finance-investment-real-235591",
+      "location": "Guangzhou, Guangdong Province,Shenzhen, Guangdong Province,Shanghai,Beijing,Qingdao,Nanjing,Dalian,Chengdu,Hangzhou, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-22",
+      "updated": "2026-12-22",
+      "applied_on": "",
+      "folder": "",
+      "note": "A paid-for programme in China, not a London job",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-22",
+          "status": "skipped",
+          "note": "A paid-for programme in China, not a London job"
+        }
+      ],
+      "events": [],
+      "page": {}
     },
     {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-investment-banking-quantitative-strats-summer-analyst-243001",

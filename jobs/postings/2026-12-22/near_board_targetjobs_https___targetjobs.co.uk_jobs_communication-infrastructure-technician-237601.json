@@ -1,0 +1,39 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/communication-infrastructure-technician-237601",
+  "title": "Communication Infrastructure Technician",
+  "company": "Royal Air Force",
+  "url": "https://targetjobs.co.uk/jobs/communication-infrastructure-technician-237601",
+  "description": "Communication Infrastructure Technician Verified\n9 days to apply\nApply by: 31/12/2026\n\nGraduate job £27,200\nIn Person\n\nAs a Communications Infrastructure Technician you will provide communication for the RAF’s digital infrastructure ecosystem by installing and maintaining essential fibre optic and data communication cables, radome structures and antenna masts working at height or in secure operation rooms.\n\n-\nBe aged 16 – 47 years old (Must attest before 48th birthday)\n\n-\nYou will need a minimum of GCSE Grade 4, or SCE Standard at Grade 2/ Scottish National 5 at C or Functional Skills (FS) Level 2 in English Language and Mathematics. Scottish Application of Mathematics (Grade A to C) is also accepted. If you lack either GCSE English Language or Mathematics, but not both, you can still join the RAF but you must achieve FS Level 2 in the deficient subject during Phase 1 training at RAF Halton\n\n-\nMust complete a specialist interview which includes a climbing aptitude test at RAF Digby, Lincolnshire\n\n-\nCommunication Infrastructure Technicians can only weigh a maximum of 100kg due to safety limitations. This weight must be achieved by the time of the medical review and then maintained to carry out this role.\n\n-\nYou will need to meet specific Nationality and Residency criteria and commit to minimum 3 years post Phase Two Training\n\n-\nPass the Defence Aptitude Assessment and a fitness test\n\nWhat will you do?\n\n-\nEnsure that the RAF remains at the forefront of a progressive cyber engineering industry\n\n-\nRepair, maintain and recover communication equipment\n\n-\nInvestigate and fix faults with antenna systems, fibre optic and data communication cables\n\n-\nAssemble and install communication infrastructure such as antenna masts, fibre optic cables and radome installation structures\n\nApply Add to 'My Jobs'\n\nSectors\nTechnology Network engineering",
+  "city": null,
+  "region": null,
+  "country": "United Kingdom",
+  "posted": null,
+  "closes": "2026-12-31",
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-22T13:42:10+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 4.27,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Finance, not real estate (infrastructure)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title names no role in his field, so the body's matches read as coincidence (it would otherwise have scored 4.27)",
+    "starts_now": true
+  }
+}

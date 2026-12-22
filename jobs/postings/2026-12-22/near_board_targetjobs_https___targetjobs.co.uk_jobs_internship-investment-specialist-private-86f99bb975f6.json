@@ -1,0 +1,40 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/internship-investment-specialist-private-equity-236251",
+  "title": "Internship - Investment Specialist (Private Equity)",
+  "company": "Tikehau Capital",
+  "url": "https://targetjobs.co.uk/jobs/internship-investment-specialist-private-equity-236251",
+  "description": "As a member of the Investment Specialist Group (ISG), you will contribute to Tikehau Capital's fundraising efforts across its award-winning investment platforms, including Capital Markets Strategies, Private Debt, Real Assets, Tactical Strategies, and Private Equity. This position is primarily focused on supporting the Private Equity platform.\n\nAs an Intern, you will work closely with an Investment Specialist on fund-related projects within a specific asset class, providing an excellent opportunity to accelerate your professional development while gaining exposure to fundraising, investor relations, and product strategy. You will also have the opportunity to contribute to cross-functional initiatives spanning multiple business areas.\n\nKey Responsibilities\n\n- Coordinate, draft, and manage responses to investor requests, including Due Diligence Questionnaires (DDQs) and Requests for Proposals (RFPs), relating to the firm and its investment products for both existing and prospective clients.\n\n- Support the preparation and production of marketing and fundraising materials for new and existing funds, including teasers, pitch decks, private placement memoranda (PPMs), and standard due diligence documentation.\n\n- Maintain, update, and enhance marketing materials throughout the fundraising lifecycle to ensure accuracy, consistency, and relevance.\n\n- Assist in the analysis of fund and portfolio data used for marketing purposes and quantitative DDQ responses.\n\n- Contribute to cross-functional projects requiring a firm-wide perspective, including ESG-related initiatives and other strategic topics.\n\nThese responsibilities will involve extensive collaboration with teams across the firm, including Investment, Distribution, Fund Operations, Risk, ESG, Legal, and Compliance. The role offers a unique opportunity to gain broad exposure to the asset management industry and develop a deep understanding of the fundraising and investment processes within a leading alternative asset manager.\n\nProfile\n\n- Bachelor's or Master's degree in Finance, Economics, Business, or a related discipline from a leading university or business school.\n\n- Previous experience within a financial institution, asset manager, investment firm, or consulting environment.\n\n- Prior exposure to investor servicing, DDQs, RFPs, fundraising, or a similar function is highly desirable.\n\n- Strong project management and stakeholder management skills, with the ability to manage multiple priorities effectively.\n\n- Highly motivated, proactive, intellectually curious, and eager to learn, with a strong interest in financial markets and alternative investments.\n\n- Analytical and structured thinker with excellent written and verbal communication skills.\n\n- Exceptional attention to detail, accuracy, and quality of work.\n\n- Advanced proficiency in PowerPoint and Excel is required.\n\nPlease note: We do not offer sponsorships for any internship positions. Applicants must have the valid right to work for the entire duration of the internship.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-08-19T19:00:35.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-22T13:42:37+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 4.0,
+    "signals": [
+      "lending",
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Body reads as off-cycle-internship but the title does not - early-career bonus withheld",
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Finance, not real estate (private equity)"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Scored 4.0, below the 4.5 threshold",
+    "starts_now": false
+  }
+}

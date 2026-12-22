@@ -1,0 +1,44 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/graduate-land-development-surveyor-237125",
+  "title": "Graduate Land & Development Surveyor",
+  "company": "Bidwells",
+  "url": "https://targetjobs.co.uk/jobs/graduate-land-development-surveyor-237125",
+  "description": "Job Advert\n\nDo you have what it takes to join our Land & Development team?\n\nBidwells Land & Development team are searching for a motivated and ambitious Graduate Land & Development Surveyor to join our growing team at our Head Office in Cambridge.\n\nAs part of our highly regarded Land & Development team, you'll work alongside experienced professionals advising landowners, developers, institutional investors, and corporate clients across the Eastern Region and beyond. From identifying development opportunities to helping maximise land and property values, you'll gain exposure to a diverse range of projects and property sectors from day one.\n\nThis is an exciting opportunity to develop your expertise in residential development consultancy, supporting the delivery of appraisals, reports, and strategic advice for a wide variety of clients. You'll build a strong understanding of development valuation, the planning system, and the factors that drive successful land and property transactions.\n\nWorking collaboratively with colleagues across our Residential, Planning, Commercial, and Operational Living teams, you'll benefit from a broad and well-rounded learning experience while developing the skills needed for a successful career in surveying and development consultancy.\n\nIf you're eager to learn, passionate about property, and looking to make an impact within a supportive and forward-thinking team, we'd love to hear from you!\n\nWhat you’ll be doing\n\n- Carrying out research and valuations to develop lines of enquiry and identifying residential development land opportunities.\n\n- Co-ordinating the collation and distribution of documentation for tenders and sales particulars.\n\n- Undertaking marketing of single-build plots and small development sites whilst assisting the marketing and sale of larger sites.\n\n- Drafting reports to advise clients on cooperation agreements, option agreements, conditional contracts, and general planning advice.\n\n- Carrying out viewings at development sites.\n\n- Creating and maintaining a database of residential development opportunities, together with a database of comparable sales transactions.\n\n- Preparing presentations to both landowners and developers, promoting Bidwells’ services with the aim of winning planning and development work for the firm.\n\n- Utilising and maintaining contacts on our centralised system – HubSpot.\n\n- Identifying and promoting opportunities for other Bidwells services associated with land development and in particular, securing New Homes instructions and work for other divisions.\n\n- Maintaining APC diary and undertaking all necessary work in connection with the APC timetable and requirements.\n\n- Providing administrative support to the team to ensure relevant paperwork and client files are kept up to date.\n\nWhat You'll Achieve\n\nYou'll have the opportunity to grow alongside us, and we're committed to supporting your progress every step of the way. We'll provide extensive assistance with the RICS APC, where our strong first-time pass rate speaks for itself.\n\nYou'll also join our two-year graduate development program, designed to enhance your personal effectiveness, commercial and financial acumen, and client delivery skills. This program will help you build a robust foundation for a successful career in the property sector, taking you beyond your current technical expertise.\n\nAbout You\n\n- 2:1 in a relevant, RICS accredited degree within Estate Management, Planning and Development or similar/equivalent.\n\n- Passionate about Real Estate and Development.\n\n- Awareness and understanding of issues affecting the economy.\n\n- Strong IT skills, specifically with Microsoft packages including Word, Excel, PowerPoint, OneNote & Outlook.\n\n- Good interpersonal communication, both verbal and written.\n\n- Excellent attention to detail, along with being a flexible and adaptable team player.\n\n- Enthusiasm and energy, as well as a ‘can-do’ attitude!\n\nPlease be aware that this position is not eligible for visa sponsorship, and applicants must have the ongoing right to work in the UK without sponsorship.\n\nWhy Bidwells?\n\nWe’re a different kind of business. Whilst we’re a major player in the property sector, Bidwells remains a privately-owned, independent Partnership, with an inclusive, entrepreneurial culture. We give our people autonomy and take the time to listen. As a certified B Corporation (B-Corp), we are dedicated to using our business as a force for good, driving innovation and creating long-term value for our clients, communities and the environment.\n\nAt Bidwells, we are driven by our mission to provide the UK’s most sustainable and innovative property advice. For over 185 years, we have been at the forefront of real estate and have expanded our influence from our Cambridge head office across the Golden Triangle and beyond.\n\nIn 2024, Bidwells became among the pioneering UK property consultancies to receive BCorp accreditation, reflecting our commitment to being a responsible, purpose-driven business.\n\nWhat’s in it for you\n\nCompetitive Salary: We recognise and reward talent with a generous salary and group bonus scheme. As a Real Living Wage employer, we’re committed to fair pay that reflects the true cost of living.\n\nComprehensive Benefits: Including up to 8% matched pension, 28 days holiday (+ bank holidays) as a minimum, along with your birthday off work, a wellness day, paid sabbaticals, private medical cover, medicash plan, lifestyle discounts and perks, and more.\n\nProfessional Development: Continuous learning, study support, and promotion opportunities.\n\nInnovative Culture: Be part of a forward-thinking team at the forefront of industry trends.\n\nFamily Friendly: We offer enhanced family leave policies to support individuals close to you.\n\nWork-Life Balance: We value your well-being and offer agile working to support it.\n\nBidwells is dedicated to fostering a truly inclusive culture of belonging, where everyone can thrive and succeed as their true and authentic selves at every level. We are committed to equal employment opportunity and positively encourage applications from all suitably qualified and eligible candidates regardless of race, sex, gender, gender identity or expression, disability, age, sexual orientation, transgender status, religion or belief. Flexible working requests are considered from day one.\n\nNote for Recruitment Agencies: Bidwells only pays agency fees where we have a signed agreement in place and that agency has been contacted and directed by a member of our Talent Acquisition Team to work on a specific vacancy. We do not pay agency fees when speculative and unsolicited CVs are submitted to Bidwells or any of our employees other than via our Applicant Tracking System and through our recruitment process. If this is not adhered to, agency fees will not be paid. Submission of any unsolicited CVs or proposals to Bidwells will be deemed evidence of full and unlimited acceptance of this approach.",
+  "city": "Cambridge",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-08-26T19:01:12.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-22T13:42:23+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 8.64,
+    "signals": [
+      "real_estate",
+      "investment_transactions",
+      "asset_and_development",
+      "valuation_agency",
+      "construction_development"
+    ],
+    "evidence": [
+      "M2/M4/M5 - construction and development lending, stress testing, site monitoring"
+    ],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Rules out sponsorship - a positive signal given British and US citizenship (S1)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Starts now - your MSc runs to August 2027",
+    "starts_now": true
+  }
+}

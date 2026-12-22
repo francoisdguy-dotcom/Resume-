@@ -1,0 +1,39 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/hotel-finance-graduate-234617",
+  "title": "Hotel Finance Graduate",
+  "company": "The Qhotels Collection",
+  "url": "https://targetjobs.co.uk/jobs/hotel-finance-graduate-234617",
+  "description": "Do You Have a Head for Numbers?\n\nAre you looking for your first finance-related role following graduation?\n\nThe Important Stuff:\n\n- Study support for an appropriate finance qualification (AAT, ACCA, CIMA)\n\n- Free health club membership (T&Cs apply)\n\n- Discounts across The QHotels Collection\n\n- Family & Friends discounts in hotels across The QHotels Collection\n\n- Support with training & professional qualifications, including course fees!\n\n- Various learning & development available\n\n- Access to an Employee Assistance Program – Hospitality Action\n\n- Refer a friend scheme\n\n- FREE parking\n\n- AND…much, much more!\n\nWhat Will I Do?\n\nWorking within a fast-paced finance department, you will gain hands-on experience and exposure to various financial functions including checking the cash and banking, actively chasing debts, working alongside the hotel team to deal with any account queries. You will work alongside the Finance Manager to build up your experience and knowledge around payroll, budgeting, and forecasting.\n\nIs This the Role for Me?\n\n- Bachelor’s degree in accounting, finance, or a related field\n\n- Focused attitude and approach\n\n- Proven ability to diagnose problems with critical thinking skills\n\n- Proficient in MS Word, Excel, PowerPoint\n\n- Strong organisational skills developed in a fast-paced environment\n\nCurious to Find Out More?\n\nNorton Park Hotel, Spa & Manor House is a 4*, 165-bedroom property, located in Sutton Scotney, just outside Winchester. Our hotel features the Scene restaurant and bar & lounge, a terrace, and offers afternoon tea, private dining, and meetings & event spaces as well as a separate Manor House. The leisure facilities include a pool, a gym, steam room, sauna, and a relaxing Elemis spa.\n\nThe QHotels Collection are proud to be a Disability Confident employer and we are committed to diversity, inclusion, and equal opportunities for all. We believe everyone should be treated equal, so should you require any reasonable adjustments at any stage of the recruitment process, please let us know so we can make the necessary changes accordingly.\n\nWe are thrilled to share that all of our hotels have now been accredited with either a Bronze or Silver Award from Green Tourism!\n\nThe QHotels Collection proudly supports the UK Armed Forces and has signed the Armed Forces Covenant , achieving the Silver Award.",
+  "city": "Winchester",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-08-05T19:04:02.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-22T13:43:26+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 4.37,
+    "signals": [
+      "real_estate"
+    ],
+    "evidence": [],
+    "blockers": [
+      "Requires a qualified accountant (ACA/ACCA/CIMA) - not held"
+    ],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Requires a qualified accountant (ACA/ACCA/CIMA) - not held",
+    "starts_now": true
+  }
+}

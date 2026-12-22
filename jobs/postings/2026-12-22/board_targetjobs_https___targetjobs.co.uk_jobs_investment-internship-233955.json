@@ -1,0 +1,37 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/investment-internship-233955",
+  "title": "Investment | Internship",
+  "company": "Antin Infrastructure Partners",
+  "url": "https://targetjobs.co.uk/jobs/investment-internship-233955",
+  "description": "Antin Infrastructure Partners (”Antin”)\n\nAntin is a leading private equity firm focused on infrastructure investments with €34bn+ capital raised. Based in Paris, London and New York, the firm targets majority stakes in infrastructure businesses in the energy and environment, telecom, transport, and social infrastructure sectors. Majority owned by its partners, Antin is listed on Euronext Paris since September 2021.\n\nJob Role and Opportunities\n\nAntin expects interns to assist in the acquisition of infrastructure companies in Europe, as well as support the investment team in the ongoing asset management activities of selected companies in the portfolio. The investment process requires both the financial skills of investment banking and the strategic thinking of management consulting. As a result, this internship program is a unique experience to develop a well-rounded business mind.\n\nInterns will work on both acquisition opportunities and management of current portfolio companies. The streamlined organisation of the investment team offers interns the opportunity to be fully part of the team, assume responsibilities, and work closely with senior managers of the firm and external advisors.\n\nResponsibilities for the Role\n\n- Conduct research, analysis, financial modelling and evaluation of a variety of private equity investment opportunities as well as contribute to the overall evaluation process.\n\n- Conduct benchmarking analysis including methodologies such as trading comparables and precedent transactions.\n\n- Contribute to the development of investment recommendations based on the results of the team’s due diligence and analysis.\n\n- Participate in drafting various presentation materials and memos for both internal and external purposes.\n\n- Assist in due diligence on investment opportunities.\n\nKnowledge and Skills Required\n\nExperience required: previous internships in M&A, Corporate Finance or Management Consulting required.\n\nSkills:\n\n- Strong analytical, quantitative and financial skills.\n\n- Strong work ethic and excellent attention to detail.\n\n- Proficiency across Excel / PowerPoint / Word.\n\n- Knowledge of Bloomberg would be evaluated positively, although not a must.\n\n- Ability to prioritize and manage time efficiently.\n\n- Strong interpersonal skills and team spirit and able to work independently.\n\n- Fluency in English, fluency in French is not required.\n\nAvailability\n\nThe candidate must be available for a six-month internship starting at the beginning of September 2026.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-07-29T19:11:55.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-22T13:43:50+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 5.1,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (asset management, infrastructure)"
+    ],
+    "verdict": "shortlist",
+    "flag_reason": "",
+    "starts_now": false
+  }
+}

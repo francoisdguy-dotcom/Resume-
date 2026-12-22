@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "vitol:early-careers-2027-commercial-analyst-london",
+ "title": "Early Careers 2027 - Commercial Analyst (London)",
+ "company": "Vitol",
+ "url": "https://www.vitol.com/vitol-early-careers/",
+ "description": "Vitol - Early Careers 2027 - Commercial Analyst (London). Found by the daily web search on 2026-12-22. Analyst on an energy trading desk: daily positions, profit reports, month-end valuation. For final year students or recent graduates, bachelor's or master's. Closes 23:59 on 3 January 2027. Read in search results of Vitol's own page, which could not be opened from here; start date not stated.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": "2027-01-03",
+ "employment_type": "Graduate programme",
+ "workplace": null,
+ "fetched_at": "2026-12-22T13:45:28+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-22"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "graduate-2027",
+  "cv_track": "lending",
+  "notes": [
+   "Analyst on an energy trading desk: daily positions, profit reports, month-end valuation. For final year students or recent graduates, bachelor's or master's. Closes 23:59 on 3 January 2027. Read in search results of Vitol's own page, which could not be opened from here; start date not stated."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Commodity trading desk analyst. Closes 3 Jan. Start date not stated."
+}

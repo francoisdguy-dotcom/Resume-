@@ -1,0 +1,39 @@
+{
+  "source": "workable_search",
+  "source_id": "3857eb2e-2823-4022-9759-f35e103a5205",
+  "title": "Corporate Finance & Financial Modeling Expert",
+  "company": "Prointegrate",
+  "url": "https://jobs.workable.com/view/7Xx843fk5yK2tLFbjFLwCn/remote-corporate-finance-%26-financial-modeling-expert-in-united-kingdom-at-prointegrate",
+  "description": "Role Title: Corporate Finance & Financial Modeling Expert\nRole Type: Contractor\nLocation: Remote - US/Canada preferred; UK and Latin America also considered\nPay: $60-120/hr. Paid per task\nTime commitment: 10+ hours/week required; 20+ preferred.\nTime per task: Approximately 3 hours, following approximately 15 hours of initial environment development. Estimates include agent execution time.\nYour tasks: Build realistic finance work environments and use AI agents to create professional deliverables, task instructions, and objective evaluation criteria.\n\nmicro1 is engaging experienced finance professionals to help build tasks that measure how effectively AI systems can perform complex professional work.\n\nYou’ll turn real finance workflows into realistic scenarios, supporting files, and deliverables. Hands-on experience with agentic AI tools is required: you’ll work with agents to develop the materials and independently verify their quality.\n\nScope of Work\n- Build realistic finance environments containing business context, financial data, reference documents, and working files.\n- Design multi-step tasks involving FP&A, corporate finance, valuation, forecasting, and financial modeling.\n- Use agentic AI tools to develop models, analyses, and supporting deliverables.\n\nRequired Qualifications\n- 5+ years of professional experience in FP&A, corporate finance, valuation, or financial modeling.\n- Direct ownership of substantive financial models, analyses, and business deliverables.\n- Hands-on experience using agentic AI tools such as Claude Code, Cursor, Codex, or Claude Cowork for substantive work. General chatbot use alone is insufficient.\n\nPreferred Qualifications\n- Experience at a leading bank, private equity firm, or Fortune 500 corporate development or finance team.\n- Transaction-related financial analysis experience.\n- Experience developing review standards, training junior professionals, or writing internal playbooks.\n- Prior benchmark development or AI evaluation experience.\n- Availability for 20+ hours per week.\nHow the selection process works\n- Apply and complete the screening questions.\n- Complete the AI interview — this is how we showcase your expertise to the client.\n- Profile review.\n- Onboarding — our Talent Ops team will get you set up.",
+  "city": "",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-12-22T07:32:46.993Z",
+  "closes": null,
+  "employment_type": "Contract",
+  "workplace": "remote",
+  "fetched_at": "2026-12-22T13:32:44+00:00",
+  "query": "development finance",
+  "extra": {
+    "geo_weight": 0.82
+  },
+  "assessment": {
+    "score": 3.89,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [
+      "States ~5+ years' experience - he has placement-level experience"
+    ],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (banking)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~5+ years' experience - he has placement-level experience",
+    "starts_now": true
+  }
+}

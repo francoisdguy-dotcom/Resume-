@@ -216,6 +216,47 @@ FINDS = {
          "with a Python coding challenge. Rolling; no closing date shown.",
          "https://apply.workable.com/capula-investment-management-ltd/j/A15A62A8BE/",
          "Fixed income hedge fund internship; first step is a Python test, a stretch.", "Internship"),
+        # 13:12 London run. William Blair (Greenhouse), FRP (SmartRecruiters) and Onyx (Workable) read
+        # through each employer's own job board today: live. The William Blair link is the board's own
+        # application page, because williamblair.com cannot be opened from this session. Schroders and
+        # Vitol come from search results of the employers' own pages, which cannot be opened from here.
+        ("William Blair", "2027 Investment Banking Summer Analyst - Debt Advisory (London)", "credit", "2027-01-15",
+         "Nine weeks, 21 June to 20 August 2027, in the European Debt Advisory team: financing acquisitions, "
+         "refinancing, covenant headroom models, lender presentations, comparing lender proposals. For "
+         "bachelor's or master's students in any subject graduating between November 2027 and June 2028. "
+         "LSE holds the graduation ceremony for 12-month master's degrees in December, which would fall in "
+         "that window; confirm the award date before applying. No visa sponsorship. Assessed for full-time "
+         "analyst places. Posted 21 Dec 2026; apply by Friday 15 January 2027.",
+         "https://job-boards.greenhouse.io/embed/job_app?for=williamblair&token=5331089007",
+         "Debt advisory at an investment bank, close to your lending work. By 15 Jan.", "Internship"),
+        ("FRP Advisory", "Graduate / Trainee Insolvency Administrator - Restructuring Advisory (London)", "advisory", "",
+         "Target start September 2027, Cannon Street, London, in the Formal Restructuring Advisory team: "
+         "insolvency cases, reports to creditors, statutory work, moving on to running cases. Expected or "
+         "obtained 1st or 2:1; GCSE English and Maths grade 5. Case administration more than deal work. "
+         "Posted 7 Dec 2026; no closing date shown.",
+         "https://jobs.smartrecruiters.com/FRPAdvisory/744000165734182-graduate-trainee-insolvency-administrator",
+         "Restructuring graduate job, London, Sept 2027 start."),
+        ("Onyx Capital Group", "Graduate Trader (London)", "investing", "",
+         "Oil derivatives market making. Paid training in London (50,000 pounds base in the four-week "
+         "bootcamp), then a place in London, New York, Houston, Zug, Singapore or Dubai, so London is not "
+         "guaranteed. No trading experience needed; selection is on timed number tests and trading games, "
+         "and about 8 people a year have made it through. Several intakes a year: ask for one after August "
+         "2027. Needs the right to work in the UK for training. No closing date on the job page.",
+         "https://apply.workable.com/onyx-capital-group/j/0AD579CC5A/",
+         "Oil trading, several intakes a year; pick one after August 2027. A long shot."),
+        ("Schroders", "2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme (London)", "credit", "",
+         "Starts Thursday 16 September 2027, City of London, salary 45,000 pounds. For people finishing their "
+         "studies in 2027 or recently finished, any degree, finance and economics welcome. Posted 15 Dec 2026. "
+         "All read in search results of Schroders' own careers page, which could not be opened from here; no "
+         "closing date seen, and one tracker says it closed on 15 Dec, so open the page to check.",
+         "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Schroders-Careers/job/2669",
+         "Lending and banking graduate scheme, Sept 2027. Check it is still open."),
+        ("Vitol", "Early Careers 2027 - Commercial Analyst (London)", "investing", "2027-01-03",
+         "Analyst on an energy trading desk: daily positions, profit reports, month-end valuation. For final "
+         "year students or recent graduates, bachelor's or master's. Closes 23:59 on 3 January 2027. Read in "
+         "search results of Vitol's own page, which could not be opened from here; start date not stated.",
+         "https://www.vitol.com/vitol-early-careers/",
+         "Commodity trading desk analyst. Closes 3 Jan. Start date not stated."),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
