@@ -118,6 +118,15 @@
    "match": "/\\b(previously|ever|before)\\b.{0,25}\\b(employed|worked)\\b.{0,10}\\b(by|for|at)\\b/",
    "answer": "No",
    "override": true
+  },
+  {
+   "_why": "GCSE and A-level questions: N/A (Francois, 22 Dec 2026: \"put NA for GCSE and A levels\")",
+   "match": "/\\b(gcses?|igcses?|a[- ]?levels?|as[- ]levels?)\\b/",
+   "answer": [
+    "N/A",
+    "/^n\\/?a$|not applicable/"
+   ],
+   "override": true
   }
  ]
 }

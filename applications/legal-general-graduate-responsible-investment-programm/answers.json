@@ -111,6 +111,14 @@
   {
    "q": "Ethnicity",
    "a": "Black Caribbean - pick the first the form offers: Black Caribbean; else Mixed - White and Black Caribbean"
+  },
+  {
+   "q": "GCSEs",
+   "a": "N/A"
+  },
+  {
+   "q": "A-levels",
+   "a": "N/A"
   }
  ],
  "flags": [

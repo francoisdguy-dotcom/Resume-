@@ -1081,7 +1081,9 @@ async function testAudit(context) {
   /* a dropdown opener that is really a wall of text, or a link */
   run = await go('<form><span id="l1">Country</span><div id="g1" role="combobox" aria-labelledby="l1" tabindex="0" data-fake-submit>' + 'Please select a country from the list. '.repeat(10) + '</div>' +
     '<span id="l2">Gender</span><a href="#" id="g2" role="combobox" aria-labelledby="l2" data-fake-submit>Select...</a>' +
-    '<span id="l3">How did you hear about us?</span><input type="button" id="g3" role="combobox" aria-labelledby="l3" value="Select..." data-fake-submit></form>');
+    '<span id="l3">How did you hear about us?</span><input type="submit" id="g3" role="combobox" aria-labelledby="l3" value="Select..." data-fake-submit></form>');
+  /* 22 Dec 2026: <input type=button> openers are clicked on purpose since the Revolut change (they
+   * cannot send a form by themselves); a submit input dressed as a dropdown must never be. */
   same('audit: odd dropdown openers are not clicked', [(await state(page)).spy.clicks.length, run.report.filled.length], [0, 0]);
   await invariants(page, 'audit dropdown openers', url);
 

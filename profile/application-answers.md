@@ -58,6 +58,9 @@ left blank on a US form — it is frequently the first filter.
 | Started | September 2026 |
 | Expected completion | 31 August 2027 |
 
+GCSE and A-level questions (school, subjects, grades, years): **N/A**. Francois, 22 Dec 2026:
+"put NA for GCSE and A levels."
+
 Where a form has one education slot, give Durham: it is the completed, classified degree. Where it
 has two, LSE goes first as the current one.
 
