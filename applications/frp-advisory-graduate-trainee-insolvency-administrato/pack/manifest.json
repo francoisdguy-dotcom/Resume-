@@ -1,0 +1,32 @@
+[
+ {
+  "op": "set",
+  "path": "files/23926463116fcf73-cv-0",
+  "file_path": "/home/user/Resume-/applications/frp-advisory-graduate-trainee-insolvency-administrato/pack/cv-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/23926463116fcf73-cv-1",
+  "file_path": "/home/user/Resume-/applications/frp-advisory-graduate-trainee-insolvency-administrato/pack/cv-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/23926463116fcf73-cvimg-0",
+  "file_path": "/home/user/Resume-/applications/frp-advisory-graduate-trainee-insolvency-administrato/pack/cvimg-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/23926463116fcf73-cvimg-1",
+  "file_path": "/home/user/Resume-/applications/frp-advisory-graduate-trainee-insolvency-administrato/pack/cvimg-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/23926463116fcf73-letter-0",
+  "file_path": "/home/user/Resume-/applications/frp-advisory-graduate-trainee-insolvency-administrato/pack/letter-0.json"
+ },
+ {
+  "op": "set",
+  "path": "packs/23926463116fcf73",
+  "file_path": "/home/user/Resume-/applications/frp-advisory-graduate-trainee-insolvency-administrato/pack/pack.json"
+ }
+]
