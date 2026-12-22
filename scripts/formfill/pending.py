@@ -13,6 +13,9 @@ jobs/filled.txt stays on his Mac (not in git). To have a job filled again, the c
 `"<id>": "<UTC time>"` to jobs/refill.json (in git): a request newer than the job's line in
 filled.txt makes it pending again. Lines in filled.txt are "<id>" or "<id><TAB><UTC time>";
 a line with no time counts as older than any request.
+
+jobs/fill_first.json (in git) is an optional list of job ids to fill before the rest, in that
+order (e.g. one that closes tomorrow). The others keep the tracker's order.
 Run `git fetch origin claude/eager-lamport-c7cc24 && git merge --no-edit FETCH_HEAD` first.
 """
 import json
@@ -23,6 +26,7 @@ ROOT = Path(__file__).resolve().parents[2]
 TRACKER = ROOT / "applications" / "tracker.json"
 DONE = ROOT / "jobs" / "filled.txt"
 REFILL = ROOT / "jobs" / "refill.json"
+FIRST = ROOT / "jobs" / "fill_first.json"
 
 
 def done_times():
@@ -48,6 +52,14 @@ def refill_requests():
         return {}
     return {k: v for k, v in data.items() if isinstance(k, str) and isinstance(v, str) and v} \
         if isinstance(data, dict) else {}
+
+
+def fill_first():
+    try:
+        data = json.loads(FIRST.read_text())
+    except (OSError, ValueError):
+        return []
+    return [i for i in data if isinstance(i, str)] if isinstance(data, list) else []
 
 
 def _is_done(job_id, done, refill):
@@ -80,7 +92,9 @@ def pending(page_ready=()):
         out.append({"id": e["id"], "company": e.get("company", ""), "role": e.get("role", ""),
                     "folder": str(folder.relative_to(ROOT)), "link": link,
                     "country": "us" if "united states" in (e.get("location") or "").lower() else "uk"})
-    return out
+    first = fill_first()
+    rank = lambda j: first.index(j["id"]) if j["id"] in first else len(first)
+    return sorted(out, key=rank)  # stable: the rest keep the tracker's order
 
 
 def main():

@@ -435,6 +435,7 @@ from `jobs/page.json`, and `jobs/digests/page.html` as `index.html`. Omit the ti
   `"<job id>": "<UTC time, YYYY-MM-DDTHH:MM:SSZ>"` to `jobs/refill.json` and push. His Mac keeps its
   own `jobs/filled.txt` (not in git); `scripts/formfill/pending.py` treats a request newer than the
   job's filled line as pending again, so the Mac fills it once more. Never for a job already sent.
+  To have one filled before the rest (it closes soon), list its id in `jobs/fill_first.json`.
 
 - "apply <company>" - find the job in the tracker or today's records; if it is not already
   `preparing`, set it so (`track.py set <id> preparing`), then run the Apply queue.

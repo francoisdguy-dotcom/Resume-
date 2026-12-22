@@ -64,6 +64,14 @@ check("a request never makes an unready or unknown job pending", ids() == ["test
 P.REFILL.write_text(json.dumps(["test:a"]))
 check("a request file that is not an object is ignored", ids() == ["test:b"])
 
+P.FIRST = tmp / "jobs" / "fill_first.json"
+P.REFILL.write_text("{}")
+P.DONE.write_text("")
+P.FIRST.write_text(json.dumps(["test:b", "test:zz"]))
+check("fill_first.json puts its jobs first", [j["id"] for j in P.pending()] == ["test:b", "test:a"])
+P.FIRST.write_text("{broken")
+check("a broken fill_first.json keeps the tracker's order", [j["id"] for j in P.pending()] == ["test:a", "test:b"])
+
 # --done writes a time, so a later request can reopen the job
 script = Path(__file__).resolve().parent / "formfill" / "pending.py"
 work = tmp / "copy"
