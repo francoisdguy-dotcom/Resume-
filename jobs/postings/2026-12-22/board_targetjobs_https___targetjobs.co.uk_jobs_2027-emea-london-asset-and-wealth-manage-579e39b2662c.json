@@ -1,0 +1,38 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/2027-emea-london-asset-and-wealth-management-quantitative-strats-summer-analyst-242985",
+  "title": "2027 | EMEA | London | Asset and Wealth Management Quantitative Strats | Summer Analyst",
+  "company": "Goldman Sachs",
+  "url": "https://targetjobs.co.uk/jobs/2027-emea-london-asset-and-wealth-management-quantitative-strats-summer-analyst-242985",
+  "description": "Corporate Title\n\nSummer Analyst\n\nDivision\n\nEngineering Division\n\nLocation(s)\n\nLondon, Greater London, England, United Kingdom\n\nAbout the Program\n\nOur Summer Analyst Program is a nine to ten week summer internship for students pursuing a bachelor's or graduate degree. You will be fully immersed in our day-to-day activities. As a participant, you will:\n\n- Attend orientation where youâ€™ll learn about our culture, as well as the benefits and responsibilities of being a member of the firm\n\n- Receive training designed to help you succeed\n\n- Have the opportunity to work on real responsibilities alongside fellow interns and our people\n\nSubmitting Your Application\n\nEach applicant has the opportunity to apply to up to 4 separate business/location combinations in any given recruiting year. Any additional application will be auto withdrawn. In order to apply to an additional opportunity, you must withdraw a current application that has not been turned down. A single applicant should not create multiple email addresses to apply to additional opportunities.\n\nAbout the Division\n\nAsset Management provides investment management solutions across all major asset classes to a diverse set of institutional and individual clients. Bringing together traditional and alternative investments, we provide clients around the world with a dedicated partnership and focus on long-term performance.\n\nAs the firmâ€™s primary investment area, we provide investment and advisory services for some of the worldâ€™s leading pension plans, sovereign wealth funds, insurance companies, endowments, foundations, financial advisors and individuals, for which we oversee more than $2 trillion in assets under supervision.\n\nWorking in a culture that values integrity and transparency, you will be part of a diverse team that is passionate about our craft, our clients, and building sustainable success. We are:\n\n- Investors, spanning traditional and alternative markets offering products and services\n\n- Advisors, understanding our clientsâ€™ priorities and poised to help provide investment advice and strategies that make sense for their portfolios\n\n- Thought Leaders, providing timely insights across macro and secular themes to help inform our clientsâ€™ investment decisions\n\n- Innovators, using our suite of digital solutions to help our clients address complex challenges and meet their financial goals\n\nWealth Management includes Private Wealth Management, Goldman Sachs Ayco and Private Banking, Lending & Deposits. Across Wealth Management, Goldman Sachs helps empower clients and customers around the world to reach their financial goals.\n\nOur advisor-led wealth management businesses provide financial planning, investment management, banking and comprehensive advice to a wide range of clients, including ultra-high net worth and high net worth individuals, as well as family offices, foundations and endowments, and corporations and their employees.\n\nAcross Wealth Management, our growth is driven by a relentless focus on our people, our clients and customers, and leading-edge technology, data and design.\n\nRole of Quantitative Strategists\n\nOur quantitative strategists are at the cutting edge of our business, solving real-world problems through a variety of analytical methods. As a member of our team, you will use your advanced training in mathematics, programming and logical thinking to construct quantitative models that drive our success in global financial markets.\n\nYour talents for research, analysis and aptitude for innovation will define your contributions and enable you to find solutions to a broad range of problems, in a dynamic, fast-paced environment.\n\nWhatever your background, you will bring a fresh perspective and unique skillset to our business. In return, you will be trained by our experts across the firm to navigate the complexities of the financial markets and state-of-the-art methods in quantitative finance.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-09-17T11:06:05.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-22T07:34:16+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 6.6,
+    "signals": [
+      "lending",
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (asset management)"
+    ],
+    "verdict": "shortlist",
+    "flag_reason": "",
+    "starts_now": false
+  }
+}

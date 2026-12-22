@@ -1,0 +1,40 @@
+{
+  "source": "board:cushman",
+  "source_id": "https://careers.cushmanwakefield.com/en/jobs/r334988/data-research-analyst/",
+  "title": "Data Research Analyst",
+  "company": "Cushman & Wakefield",
+  "url": "https://careers.cushmanwakefield.com/en/jobs/r334988/data-research-analyst/",
+  "description": "Job Title\nData Research Analyst\nJob Description Summary\nJob Description\nWe are looking for a highly analytical and detail-oriented Data Research Analyst to join our European Research team. This role sits at the heart of our real estate business, ensuring the accuracy, integrity, and accessibility of market data used to inform investment, leasing, and strategic decision-making. Working closely with researchers, brokers, senior stakeholders, and global colleagues, you will take ownership of property market datasets, transform complex information into meaningful insights, and help deliver high-quality reporting, dashboards, and client-ready outputs. This is an excellent opportunity for someone who enjoys working with data, has a passion for continuous improvement and technology, and wants learn and contribute to projects on both a local and global scale.\nKey Responsibilities:\n\n- Maintain, validate, and enhance property market and other financial data across multiple datasets, ensuring accuracy and consistency.\n- Collect, cleanse, and manage both aggregate and transaction-level market data from internal and external sources.\n- Work closely with Research teams across Europe to support the development and maintenance of existing and new datasets.\n- Prepare and distribute data for internal stakeholders, brokers, clients, and senior leadership teams.\n- Support the analysis of market trends and sharing data and outputs with colleagues and clients.\n- Support the creation and maintenance of dashboards, reports, presentations, and data visualisations to support decision-making.\n- Support the tracking and reporting of key market fundamentals, including rents, leasing activity, vacancy rates, yields, sales volumes, and market trends.\n- Respond to data requests from Research, business stakeholders and external clients, delivering accurate information within agreed timescales.\n- Partner with colleagues across global teams to drive consistency in data standards, reporting methodologies, and best practices.\n- Identify opportunities to improve data processes, automation, reporting efficiency, and data quality and support the implementation of agreed changes.\n- Ensure data governance, ownership, and integrity are maintained across all reporting outputs.\nSkills & Experience:\n\n- Experience working in a data analysis, research analyst, market intelligence, or similar data-focused role.\n- Advanced Excel skills, including data manipulation, analysis, lookup functions, pivot tables, and reporting.\n- Experience working with databases and SQL for extracting and managing data.\n- Experience creating dashboards and visualisations; Power BI experience is advantageous but not essential.\n- Comfortable working with cloud-based data platforms and large datasets.\n- Strong attention to detail with a proactive approach to checking, validating, and improving data quality.\n- Excellent communication skills with the ability to explain data and insights to both technical and non-technical audiences, including senior stakeholders.\n- Strong organisational skills with the ability to manage multiple priorities and take ownership of deliverables.\n- Interest in emerging technologies, data innovation, automation, and AI tools.\n- Collaborative mindset and experience working across different teams and geographical locations.\n- Experience within real estate, property, financial services, research, or a similar commercial environment would be beneficial but is not essential.\n\nPlease note: this is a direct search led by Cushman & Wakefield. We only work with recruitment agencies on our preferred supplier list, and only where a signed and in date agreement is in place and the agency has been directly instructed on the role by a member of our Talent Acquisition team. We do not accept speculative or unsolicited CVs submitted to any of our employees or outside of our agreed process. No agency fees will be payable in these circumstances.\n\nCushman & Wakefield is an equal opportunity / affirmative action employer. All qualified candidates will receive consideration for employment without regard to ethnicity, gender, gender identity or expression, sexual orientation, age, disability, religion, marital status, or any other legally protected characteristic. Cushman & Wakefield is committed to equity in employment, and our goal is to have a diverse, inclusive and barrier-free workplace. If you are a person with a disability and need any other accessible accommodations during the hiring process, you are invited to bring this to the Talent Acquisition Advisor’s attention once they have made contact.\n\nINCO: “Cushman & Wakefield”",
+  "city": "London",
+  "region": "London",
+  "country": "United Kingdom",
+  "posted": "2026-12-21",
+  "closes": null,
+  "employment_type": "FULL_TIME",
+  "workplace": null,
+  "fetched_at": "2026-12-22T07:38:04+00:00",
+  "query": null,
+  "extra": {
+    "board": "cushman",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 3.16,
+    "signals": [
+      "real_estate",
+      "technical_build"
+    ],
+    "evidence": [
+      "T1 - built and shipped a production Next.js/Supabase rental platform"
+    ],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Scored 3.16, below the 4.5 threshold",
+    "starts_now": true
+  }
+}

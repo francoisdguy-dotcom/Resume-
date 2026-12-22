@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "capula-investment-management:2027-trading-and-research-summer-internship-london",
+ "title": "2027 Trading and Research Summer Internship (London)",
+ "company": "Capula Investment Management",
+ "url": "https://apply.workable.com/capula-investment-management-ltd/j/A15A62A8BE/",
+ "description": "Capula Investment Management - 2027 Trading and Research Summer Internship (London). Found by the daily web search on 2026-12-22. 10 weeks, June to August 2027, at a fixed income and macro hedge fund. For students graduating in 2027 or 2028 with a bachelor's, master's or PhD in economics, finance or a quantitative subject. Asks for outstanding quantitative skills and experience with Python and Excel; the process starts with a Python coding challenge. Rolling; no closing date shown.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-22T07:38:21+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-22"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "10 weeks, June to August 2027, at a fixed income and macro hedge fund. For students graduating in 2027 or 2028 with a bachelor's, master's or PhD in economics, finance or a quantitative subject. Asks for outstanding quantitative skills and experience with Python and Excel; the process starts with a Python coding challenge. Rolling; no closing date shown."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Fixed income hedge fund internship; first step is a Python test, a stretch."
+}

@@ -1,0 +1,39 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/2027-commercial-investment-bank-global-payments-analyst-program-summer-internship-240813",
+  "title": "2027 Commercial & Investment Bank - Global Payments Analyst Program - Summer Internship",
+  "company": "Jpmorganchase",
+  "url": "https://targetjobs.co.uk/jobs/2027-commercial-investment-bank-global-payments-analyst-program-summer-internship-240813",
+  "description": "Job Description\n\nAs a Global Payments Analyst in the Global Payments Program, you will gain hands-on experience in the innovative landscape of global payments, learning what it takes to \"make money move\" and promote innovation across financial technology.\n\nThe Global Payments Program at JPMorganChase offers the opportunity to build a career in the world of payments and financial technology—helping clients manage and move money locally, regionally and globally. Our Global Payments business brings together Payments, Merchant Services and Commercial Card, delivering end-to-end capabilities across the full Pay In and Pay Out lifecycle.\n\nBased in London, you'll join a collaborative team that supports clients operating in London and beyond, with exposure to global platforms, product innovation, and the partners who help deliver industry-leading cash management and payment solutions. You'll receive structured training, mentorship, and the chance to contribute to meaningful projects, while building a strong peer network and engaging with senior leaders.\n\nJob Responsibilities\n\nYou will:\n\n- Begin learning how we support clients' cash management needs and technology-based payment solutions, from London into wider regional and global corridors.\n\n- Identify opportunities to leverage emerging technologies to meet evolving client needs.\n\n- Gain exposure to product, implementation and client coverage teams across Global Payments (including Payments, Merchant Services and Commercial Card).\n\n- Contribute to developing ideas that improve the client experience and transform the payments landscape.\n\n- Work under the guidance of mentors and a supportive team.\n\n- Build your network through best-in-class training and access to business leaders, and learn how our businesses work together to deliver excellent customer service.\n\nRequired Qualifications, Capabilities, and Skills\n\nWe're looking for individuals with:\n\n- A keen interest in global payments / financial technology, with strong investigative, quantitative and analytical skills and attention to detail.\n\n- Strong research, project management and communication skills.\n\n- Ability to multi-task, solve problems and work under pressure.\n\n- An energetic, confident approach and the ability to thrive in a fast-paced, collaborative environment.\n\n- Excellent written and oral communication skills in English, including the ability to prepare and deliver clear and concise written outputs.\n\n- Working knowledge of Microsoft Office (Excel, Word, PowerPoint).\n\nGraduation Date\n\nJanuary 2028 – September 2028\n\nOther Attributes/Characteristics\n\nDemonstrable personal qualities, outside interests and achievements beyond academia that showcase the kind of person you are and the difference you could bring to the team. We accept applications from all degree disciplines; numerical confidence and familiarity with business fundamentals is helpful.\n\nAbout Us\n\nJ.P. Morgan is a global leader in financial services, providing strategic advice and products to the world's most prominent corporations, governments, wealthy individuals and institutional investors. Our first-class business in a first-class way approach to serving clients drives everything we do. We strive to build trusted, long-term partnerships to help our clients achieve their business objectives.\n\nWe recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-09-16T08:23:21.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-22T07:35:49+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 6.5,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [
+      "Only for students who graduate in 2028 - he finishes in 2027"
+    ],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (banking)"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Only for students who graduate in 2028 - he finishes in 2027",
+    "starts_now": false
+  }
+}

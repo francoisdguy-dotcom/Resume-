@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "entries": [
     {
       "id": "workable_search:0f80a0f2-c476-44bb-bd9c-631bd2321189",
@@ -919,6 +919,33 @@
       }
     },
     {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/graduate-rural-surveyor-238941",
+      "company": "Fisher German",
+      "role": "Graduate Rural Surveyor",
+      "url": "https://targetjobs.co.uk/jobs/graduate-rural-surveyor-238941",
+      "location": "Worcester, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-22",
+      "updated": "2026-12-22",
+      "applied_on": "",
+      "folder": "",
+      "note": "Rural surveying in Worcester; not London or finance",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-22",
+          "status": "skipped",
+          "note": "Rural surveying in Worcester; not London or finance"
+        }
+      ],
+      "events": [],
+      "page": {}
+    },
+    {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/graduate-property-administrator-234623",
       "company": "Fuller's",
       "role": "Graduate Property Administrator",
@@ -947,6 +974,60 @@
         "at": "2026-12-15T21:30:00Z",
         "status": "skipped"
       }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-investment-banking-quantitative-strats-summer-analyst-243001",
+      "company": "Goldman Sachs",
+      "role": "2027 | EMEA | London | Investment Banking Quantitative Strats | Summer Analyst",
+      "url": "https://targetjobs.co.uk/jobs/2027-emea-london-investment-banking-quantitative-strats-summer-analyst-243001",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-22",
+      "updated": "2026-12-22",
+      "applied_on": "",
+      "folder": "",
+      "note": "Quantitative strats role, not in your areas",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-22",
+          "status": "skipped",
+          "note": "Quantitative strats role, not in your areas"
+        }
+      ],
+      "events": [],
+      "page": {}
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-asset-and-wealth-management-quantitative-strats-summer-analyst-242985",
+      "company": "Goldman Sachs",
+      "role": "2027 | EMEA | London | Asset and Wealth Management Quantitative Strats | Summer Analyst",
+      "url": "https://targetjobs.co.uk/jobs/2027-emea-london-asset-and-wealth-management-quantitative-strats-summer-analyst-242985",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-22",
+      "updated": "2026-12-22",
+      "applied_on": "",
+      "folder": "",
+      "note": "Quantitative strats role, not in your areas",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-22",
+          "status": "skipped",
+          "note": "Quantitative strats role, not in your areas"
+        }
+      ],
+      "events": [],
+      "page": {}
     },
     {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-asset-management-real-estate-alternatives-investing-seasonaloff-cycle-243015",
@@ -1435,6 +1516,33 @@
         "at": "2026-12-18T00:11:08.394Z",
         "status": "skipped"
       }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-commercial-investment-bank-securities-services-leadership-programme-summer-internship-240823",
+      "company": "Jpmorganchase",
+      "role": "2027 Commercial & Investment Bank - Securities Services Leadership Programme - Summer Internship",
+      "url": "https://targetjobs.co.uk/jobs/2027-commercial-investment-bank-securities-services-leadership-programme-summer-internship-240823",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-22",
+      "updated": "2026-12-22",
+      "applied_on": "",
+      "folder": "",
+      "note": "Securities services (custody), not a deal or markets role",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-22",
+          "status": "skipped",
+          "note": "Securities services (custody), not a deal or markets role"
+        }
+      ],
+      "events": [],
+      "page": {}
     },
     {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/restructuring-advisory-graduate-252023",

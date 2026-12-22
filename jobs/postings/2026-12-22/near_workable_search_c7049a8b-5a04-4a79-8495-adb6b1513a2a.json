@@ -1,0 +1,40 @@
+{
+  "source": "workable_search",
+  "source_id": "c7049a8b-5a04-4a79-8495-adb6b1513a2a",
+  "title": "AI Engineer",
+  "company": "Solirius Reply",
+  "url": "https://jobs.workable.com/view/qzohjQGjNiSzdKXSNYGb6y/hybrid-ai-engineer-in-london-at-solirius-reply",
+  "description": "About Us:\nSolirius Reply , part of the Reply Group , is a technology consultancy and digital transformation partner that helps organisations solve complex challenges through strategy, design, engineering, and delivery.\nWe work closely with our clients to deliver secure, accessible, user-focused services that evolve with their needs. By combining deep technical expertise with people-centred design, we create solutions that deliver meaningful, lasting impact.\nOur consultants partner directly with client teams, embedding into organisations to understand their goals, challenges, and users. This collaborative approach enables us to deliver tailored solutions that drive measurable outcomes across public and private sectors.\nPast and present clients include the Ministry of Justice, Department for Education, Ministry of Housing, Communities and Local Government, UEFA, International Olympic Committee, and Mercedes-Benz. Our services span the full digital delivery lifecycle, including architecture, engineering, delivery management, user-centred design, business analysis, data, DevOps, and AI.\nWe operate as a collaborative and inclusive organisation that empowers our people to take ownership, innovate, and develop their expertise. As an equal opportunities employer, we are committed to encouraging equality, diversity, and social mobility, while creating opportunities for our teams to work on meaningful projects that deliver lasting impact.\n\nAbout you:\nYou are a motivated and adaptable professional with a strong analytical mindset and a passion for using technology to solve real-world problems. You enjoy working in collaborative, agile teams and take pride in delivering high-quality solutions that make a tangible impact. With strong communication skills and a consultative approach, you’re comfortable engaging with clients, understanding their needs, and translating them into effective outcomes. You understand and align with Solirius Reply Values.\n\nThe Role:\nWe are looking for an experienced AI Engineer to join our team here at Solirius. You will join a multidisciplinary practice comprising Data Scientists, Data Engineers, and Software Engineers, developing and delivering exciting projects with a fantastic team of technology experts.\nYour primary focus will be designing, architecting, and deploying robust AI solutions and pipelines that enable advanced analysis and Generative AI capabilities, often in highly regulated environments. Either drawing on existing expertise, or with some development, you will be capable of advancing further to design complex, multi-agentic systems that solve real-world problems.\nAdditionally, you will act as a technical champion for modern development practices, utilising and coaching others on AI-assisted and agentic coding techniques to elevate our, and our clients’, engineering velocity.\n\nKey Responsibilities:\n- Core AI Solution Design: Design, build, and maintain scalable AI architectures and pipelines that support business requirements, ranging from predictive modelling to Generative AI applications.\n- LLM Integration: Operationalise Large Language Models (e.g., GPT, Llama, Mistral) and NLP workflows (BERT, topic modelling) for production environments.\n- Agentic & Multi-Agent Systems: Design and orchestrate autonomous agentic workflows (using frameworks like LangChain, AutoGen, or CrewAI) that can reason, plan, and execute tasks across multiple tools.\n- Production Engineering: Work collaboratively with Data Engineers to ensure model deployments are supported by robust data storage, vector databases, and cloud infrastructure.\n- AI-Assisted Development (AICA): Act as a practitioner and mentor for AI-assisted coding. You will champion the use of tools (e.g., Claude Code, Cursor, Copilot) and help upskill internal teams and clients on agentic coding workflows.\n- Advisory & Strategy: Provide technical consulting on AI product development, helping clients understand the distinction between standard ML and agentic AI.\n- Continuous Learning: Stay updated with the latest trends in the AI engineering field, such as the modern AI stack, synthetic data generation, and Explainable AI.\n\nKey Skills/Experience:\n- Engineering Foundations: Strong proficiency in Python and robust software engineering principles, with experience operating as part of engineering teams.\n- Generative AI & RAG: Proven experience working with LLMs and designing Retrieval-Augmented Generation (RAG) architectures, including knowledge of semantic search and vector retrieval.\n- AICA Proficiency: Experience using AI-assisted and agentic coding tools to accelerate development, with the ability to articulate and teach these methods to others.\n- Consulting Aptitude: Passionate, motivated, and enthusiastic about developing technology solutions with the ability to explain complex AI concepts to non-technical stakeholders.\n\nBonus Skills/Experience:\n- Agentic Systems: Experience designing and orchestrating autonomous agentic workflows (e.g., LangGraph) and managing agent state/memory.\n- Cloud: Experience working with cloud infrastructure (Azure, AWS, or GCP).\n- Agile Delivery: Experience working in an Agile development environment.\n- Data Engineering: Proficiency in SQL and relational databases (e.g., PostgreSQL, DuckDB). Experience with the modern data stack, building data ingestion pipelines and working with ETL and orchestration tools (e.g., Airflow, Luigi, Argo, dbt), big data technologies (Spark, Kafka, Parquet), and web frameworks for model serving (e.g. Flask or FastAPI).\n- Data Science: Familiarity or experience with classical NLP techniques (BERT, topic modelling, summarisation), statistical analysis, and knowledge graphs.\n- Deep Learning: Familiarity or experience with Deep Learning (TensorFlow, PyTorch).",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-09-21T16:27:16.730Z",
+  "closes": null,
+  "employment_type": "",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-22T07:21:09+00:00",
+  "query": "development manager real estate",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 1.96,
+    "signals": [
+      "real_estate",
+      "technical_build"
+    ],
+    "evidence": [
+      "T1 - built and shipped a production Next.js/Supabase rental platform"
+    ],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title names no role in his field, so the body's matches read as coincidence (it would otherwise have scored 1.96)",
+    "starts_now": true
+  }
+}

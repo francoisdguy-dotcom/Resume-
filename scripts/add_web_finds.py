@@ -179,6 +179,44 @@ FINDS = {
          "https://jobs.smartrecruiters.com/PartnersGroupAG/744000166413869-intern-liquid-credit-research-6-12-months-",
          "Credit research internship, London; 6-12 months, start date not stated.", "Internship"),
     ],
+    # Found 22 Dec 2026 (07:12 London run). L&G read through its own SmartRecruiters board and
+    # Capula through its own Workable board today: both live. LaSalle's own application page
+    # (apptrkr.io, Kernel ATS) cannot be opened from this session; its text and closing date
+    # come from search results of that page.
+    "2026-12-22": [
+        ("Legal & General", "Graduate - Responsible Investment Programme - London - 2027", "investing", "2026-12-23",
+         "Closes Wednesday 23 December 2026, and L&G says it may close earlier. Starts September 2027, "
+         "permanent, London (One Coleman Street), in L&G's asset management business. Rotations across "
+         "Responsible Investment and Stewardship and ESG Research: company research, due diligence, "
+         "engagement and voting. Achieved or on track for a 2:1 in any subject; GCSE Maths and English "
+         "grade 5; Excel and Python or SQL desirable. Funded professional qualification. Posted 16 Dec 2026.",
+         "https://jobs.smartrecruiters.com/LegalAndGeneral/744000167462219-graduate-responsible-investment-programme-london-2027",
+         "Asset management graduate scheme, Sept 2027. Closes 23 Dec: apply first."),
+        # Read on the Bank's own page today: "Applications have reopened", closes midday 8 Jan 2027.
+        ("Bank of England", "2027 Graduate Development Programme - Postgraduate stream (London)", "banking", "2027-01-08",
+         "Two-year programme starting September 2027, London or Leeds; London salary 37,250 pounds. The Postgraduate "
+         "stream (International, Prudential Policy) needs a 2:1 in any subject and a master's in economics "
+         "or finance, predicted or recent. Other streams include Economics (Markets, Prudential Policy) and "
+         "Risk. Central bank policy and analysis rather than deals. Applications close at midday on Friday "
+         "8 January 2027.",
+         "https://www.bankofengland.co.uk/careers/future-talent/graduate-programme",
+         "Postgraduate stream takes economics or finance master's. Closes midday 8 Jan."),
+        ("LaSalle Investment Management", "Debt Investments Summer Internship Programme 2027 (London)", "real_estate", "2027-01-17",
+         "Two interns for the Debt Investments team, summer 2027: screening, modelling and underwriting "
+         "European real estate debt (mezzanine, whole loans, development and senior debt), investment "
+         "memoranda and due diligence. Suitable for final or penultimate year students. Applications close "
+         "11:59pm GMT, 17 January 2027. Both read in search results of LaSalle's application page; the "
+         "page could not be opened from here, so the link still needs checking.",
+         "https://apptrkr.io/lasalle-investment-management/2027-summer-internship-programme/debt-investments-summer-internship-programme-2027",
+         "Real estate debt internship, London. Closes 17 Jan. Close to your record.", "Internship"),
+        ("Capula Investment Management", "2027 Trading and Research Summer Internship (London)", "investing", "",
+         "10 weeks, June to August 2027, at a fixed income and macro hedge fund. For students graduating in "
+         "2027 or 2028 with a bachelor's, master's or PhD in economics, finance or a quantitative subject. "
+         "Asks for outstanding quantitative skills and experience with Python and Excel; the process starts "
+         "with a Python coding challenge. Rolling; no closing date shown.",
+         "https://apply.workable.com/capula-investment-management-ltd/j/A15A62A8BE/",
+         "Fixed income hedge fund internship; first step is a Python test, a stretch.", "Internship"),
+    ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
               "advisory": 5.2, "corporate_finance": 5.0}

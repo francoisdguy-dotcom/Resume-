@@ -1,0 +1,38 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/2027-emea-london-wealth-management-private-wealth-management-summer-analyst-242993",
+  "title": "2027 | EMEA | London | Wealth Management, Private Wealth Management | Summer Analyst",
+  "company": "Goldman Sachs",
+  "url": "https://targetjobs.co.uk/jobs/2027-emea-london-wealth-management-private-wealth-management-summer-analyst-242993",
+  "description": "Corporate Title\n\nSummer Analyst\n\nDivision\n\nAsset & Wealth Management\n\nLocation(s)\n\nLondon, Greater London, England, United Kingdom\n\nAbout the Program\n\nOur Summer Analyst Program is a nine to ten week summer internship for students pursuing a bachelor's or graduate degree. You will be fully immersed in our day-to-day activities. As a participant, you will:\n\n- Attend orientation where youâ€™ll learn about our culture, as well as the benefits and responsibilities of being a member of the firm\n\n- Receive training designed to help you succeed\n\n- Have the opportunity to work on real responsibilities alongside fellow interns and our people\n\nSubmitting Your Application\n\nEach applicant has the opportunity to apply to up to 4 separate business/location combinations in any given recruiting year. Any additional application will be auto withdrawn. In order to apply to an additional opportunity, you must withdraw a current application that has not been turned down. A single applicant should not create multiple email addresses to apply to additional opportunities.\n\nAbout the Division\n\nAsset & Wealth Management (AWM) offers students an unparalleled opportunity to launch their careers at one of the world's leading financial institutions. We are committed to helping a diverse global client baseâ€”including mutual funds, hedge funds, pension plans, sovereign wealth funds, insurance companies, endowments, foundations, third-party wealth firms, and ultra-high-net-worth individualsâ€”achieve their financial goals through strategic investment and advisory services.\n\nWith over $3 trillion in assets under supervision, AWM delivers innovative solutions across traditional public investing and alternative investments, with a focus on long-term performance and client success.\n\nA career within AWM at Goldman Sachs means joining a dynamic environment that fosters growth, diversity, and professional development. Our culture values integrity, transparency, and collaboration, encouraging individuals to work as part of a diverse team passionate about their craft and clients. AWM professionals participate in exciting investment opportunities, collaborate with talented colleagues across asset classes and regions, and build meaningful client relationships. We emphasize an apprenticeship culture, enabling junior team members to learn directly from seasoned professionals.\n\nWealth Management\n\nWealth Management includes Private Wealth Management, Goldman Sachs Ayco, Wealth Solutions, and Private Banking, Lending & Deposits. Across Wealth Management, Goldman Sachs empowers clients and customers globally to reach their financial goals.\n\nOur advisor-led businesses provide financial planning, investment management, banking, and comprehensive advice to a wide range of clients, including ultra-high-net-worth and high-net-worth individuals, family offices, foundations, endowments, and corporations and their employees.\n\nOur growth is driven by a relentless focus on clients and customers, our people, and leading-edge technology, data, and design.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-09-17T11:06:08.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-22T07:34:13+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 6.6,
+    "signals": [
+      "lending",
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (asset management)"
+    ],
+    "verdict": "shortlist",
+    "flag_reason": "",
+    "starts_now": false
+  }
+}

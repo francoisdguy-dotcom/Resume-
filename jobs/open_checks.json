@@ -1,4 +1,24 @@
 {
+  "board:targetjobs:https://targetjobs.co.uk/jobs/2027-commercial-investment-bank-securities-services-leadership-programme-summer-internship-240823": {
+    "how": "Listed since Sept, no closing date; JPMorgan's own site can't be opened from here; its Markets internship closed 1 Nov",
+    "on": "2026-12-22T07:38:40+00:00",
+    "state": "unknown"
+  },
+  "board:targetjobs:https://targetjobs.co.uk/jobs/2027-commercial-investment-banking-global-markets-summer-internship-240799": {
+    "how": "Bright Network and others show it closed 1 Nov 2026",
+    "on": "2026-12-22T07:38:40+00:00",
+    "state": "closed"
+  },
+  "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-asset-and-wealth-management-quantitative-strats-summer-analyst-242985": {
+    "how": "Listed since Sept with no closing date; Goldman's own page shows no status; sister Goldman listings held the same way",
+    "on": "2026-12-22T07:38:41+00:00",
+    "state": "unknown"
+  },
+  "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-asset-management-client-solutions-group-summer-analyst-243003": {
+    "how": "Listed since Sept with no closing date; Goldman's own page shows no status; sister Goldman listings held the same way",
+    "on": "2026-12-22T07:38:41+00:00",
+    "state": "unknown"
+  },
   "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-asset-management-private-investing-summer-analyst-243027": {
     "how": "Listed since Sept with no closing date; Goldman's own page shows no status; a sister Goldman 2027 listing closed 1 Dec",
     "on": "2026-12-19T07:48:04+00:00",
@@ -24,9 +44,19 @@
     "on": "2026-12-19T07:48:04+00:00",
     "state": "unknown"
   },
+  "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-investment-banking-quantitative-strats-summer-analyst-243001": {
+    "how": "Listed since Sept with no closing date; Goldman's own page shows no status; sister Goldman listings held the same way",
+    "on": "2026-12-22T07:38:41+00:00",
+    "state": "unknown"
+  },
   "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-wealth-management-capital-markets-summer-analyst-243037": {
     "how": "Listed since Sept with no closing date; Goldman's own page shows no status; a sister Goldman 2027 listing closed 1 Dec",
     "on": "2026-12-19T07:48:04+00:00",
+    "state": "unknown"
+  },
+  "board:targetjobs:https://targetjobs.co.uk/jobs/2027-emea-london-wealth-management-private-wealth-management-summer-analyst-242993": {
+    "how": "Listed since Sept with no closing date; Goldman's own page shows no status; sister Goldman listings held the same way",
+    "on": "2026-12-22T07:38:41+00:00",
     "state": "unknown"
   },
   "board:targetjobs:https://targetjobs.co.uk/jobs/2027-january-internship-private-capital-markets-financial-sponsor-coverage-258083": {
@@ -38,6 +68,11 @@
     "how": "TargetJobs shows the listing as expired (checked 19 Dec)",
     "on": "2026-12-19T07:48:04+00:00",
     "state": "closed"
+  },
+  "board:targetjobs:https://targetjobs.co.uk/jobs/transaction-analyst-graduate-corporate-real-estate-239165": {
+    "how": "Listed since Sept, no closing date; TikTok's own careers site can't be opened from here",
+    "on": "2026-12-22T07:38:41+00:00",
+    "state": "unknown"
   },
   "trackr_paste:alvarez-marsal:2027-graduate-restructuring": {
     "how": "Closed 6 Nov 2026 (four searches)",
@@ -60,9 +95,14 @@
     "state": "closed"
   },
   "trackr_paste:tristan-capital-partners:2027-analyst-programme": {
-    "how": "Rechecked 20 Dec: no live application page found; their site cannot be opened from here",
-    "on": "2026-12-20T19:33:27+00:00",
+    "how": "Application page now exists: apptrkr.io/tristan-capital-partners/tristan-capital-partners-campaign-2027/2027-analyst-programme (not openable from here)",
+    "on": "2026-12-22T07:27:22+00:00",
     "state": "unknown"
+  },
+  "web_search:bank-of-england:2027-graduate-development-programme-postgraduate-stream-lond": {
+    "how": "Bank's own page says applications are open, close midday 8 Jan 2027",
+    "on": "2026-12-22T07:27:22+00:00",
+    "state": "open"
   },
   "web_search:battery-ventures:2027-private-equity-internship-london": {
     "how": "Live on Battery's own Greenhouse board (API), posted 15 Dec 2026; no closing date shown",
@@ -77,6 +117,11 @@
   "web_search:burford-capital:2027-summer-analyst-london": {
     "how": "Live on Burford's own Workable page, published 16 Dec 2026; no closing date shown",
     "on": "2026-12-18T19:34:15+00:00",
+    "state": "open"
+  },
+  "web_search:capula-investment-management:2027-trading-and-research-summer-internship-london": {
+    "how": "Live on Capula's own Workable board today; rolling, no closing date",
+    "on": "2026-12-22T07:27:22+00:00",
     "state": "open"
   },
   "web_search:citi:banking-financing-summer-analyst-london-2027": {
@@ -132,6 +177,16 @@
   "web_search:kkr:2027-off-cycle-intern-private-equity-london": {
     "how": "Live on KKR's own Greenhouse board (API), updated 10 Dec 2026; no closing date shown",
     "on": "2026-12-18T19:34:15+00:00",
+    "state": "open"
+  },
+  "web_search:lasalle-investment-management:debt-investments-summer-internship-programme-2027-london": {
+    "how": "Page text in search says it closes 17 Jan 2027; page could not be opened from here. Open the link to check",
+    "on": "2026-12-22T07:27:22+00:00",
+    "state": "unknown"
+  },
+  "web_search:legal-general:graduate-responsible-investment-programme-london-2027": {
+    "how": "Live on L&G's own SmartRecruiters board today; closes 23 Dec, maybe sooner",
+    "on": "2026-12-22T07:27:22+00:00",
     "state": "open"
   },
   "web_search:mha:corporate-finance-analyst-aca-graduate-scheme-september-2027": {

@@ -1,0 +1,41 @@
+{
+  "source": "workable_search",
+  "source_id": "4406652b-97f6-4d11-ba62-a6ebc893f4db",
+  "title": "Product Engineer - Back-End Leaning, Full-Stack",
+  "company": "Eventogy",
+  "url": "https://jobs.workable.com/view/9pcDECua8DFKXM96YLUaNc/hybrid-product-engineer---back-end-leaning%2C-full-stack-in-london-at-eventogy",
+  "description": "STRICTLY NO AGENCIES. We are only accepting direct applications for this role. Any unsolicited CVs sent will be treated as a gift and will not be subject to any terms or fees. RECRUITERS: please do not call or email us regarding this role.\nHYBRID: THREE DAYS A WEEK IN OUR FARRINGDON, LONDON OFFICE.\nStack: Laravel, PHP and MySQL on the back end. Next.js, React and TypeScript on the front end. Claude Code throughout.\nAbout Eventogy\nEventogy is the event management platform used by investment banks, corporate banks and law firms to run their events, from partner dinners to 3,000-person conferences. Our clients care about the details: who is invited, who approved it, what they have registered for, and what happens to their data afterwards. Governance is what sets us apart.\nWe are a small team rebuilding our platform, and we have changed how we build. Features start as working prototypes, become clear specs, and are increasingly built with AI coding agents, led by humans. We are looking for someone who can do this well.\nThe role\nYou will be a product builder: someone who takes a feature from spec to production and owns all of it. The work is full stack, and your centre of gravity is the back end.\nThat means the Laravel API that everything else depends on: the data model, the permissions, the approval rules, the integrations and the queues. You will design it, build it, test it and be able to explain it. When the feature needs a screen, you will build that too, in Next.js and React.\nYou will usually start from a ticket with a working prototype, acceptance criteria and a suggested approach. You will question the spec, fill in the gaps, brief and direct Claude Code, review its output critically, test it and ship it.\nNow and then you will also make a small change to our established platform, which is written in PHP and CodeIgniter. These are small jobs, mostly on the front end. They are a minor part of the role, not the point of it.\nWhat you will do\n- Build features end to end, leading with the Laravel API and following through to our Next.js admin hub and attendee websites\n- Design data models and APIs that hold up when a client has thousands of guests and strict rules about who can see them\n- Get permissions, approvals and tenant boundaries right first time\n- Turn prototypes and specs into production-quality code, raising gaps and edge cases before you build\n- Use AI coding agents as a core part of your workflow, and review what they write sceptically\n- Write and maintain tests, and use our automated test suite and seeded test events to check your work\n- Ship safely to a live product: non-destructive migrations, feature branches, no surprises for existing clients\n- Work closely with product on the why, not just the what\n\nBack end is your home\n- Strong commercial Laravel and modern PHP: Eloquent, migrations, queues, API resources and policies\n- Solid MySQL. You model data well, and you spot when a change will break existing records or slow a query down\n- You design APIs other people can build against\n- You write feature tests with PHPUnit or Pest because you want them, not because someone asked\nFront end does not put you off\n- Comfortable building in an existing React and TypeScript codebase, ideally Next.js\n- You can take a feature all the way to a screen an enterprise user trusts: predictable, clear and calm\n- You do not need to be a front-end specialist, but you do need to understand what you have shipped\nYou are genuinely good with AI tooling\n- You use Claude Code, or something similar, daily, and you know how to brief it well\n- You know where it goes wrong, such as shared state, validation, security boundaries and confident-but-wrong fixes, and you check those areas yourself\nYou think like a product person\n- You ask \"what happens when...?\" before writing code\n- You would rather own a whole feature than one slice of it\n- You write clearly in pull requests, tickets and questions to product\nBonus points\n- CodeIgniter, jQuery, or hand-written HTML, CSS and JavaScript in an older PHP application, for those small jobs on our established platform\nNice to have\n- B2B or multi-tenant SaaS experience\n- Integrations: CRM, single sign-on, webhooks\n- Experience in regulated sectors such as finance or legal\n- Playwright or other end-to-end testing\nThis probably is not for you if\n- You want fully specified tickets with no ambiguity\n- You see AI tools as a gimmick, or as a replacement for understanding the code\n- You only want to work on one side of the stack\n- You want a fully remote role. Three days a week in Farringdon is not negotiable\n- You need visa sponsorship, now or in the future. We do not sponsor",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-21T22:07:02.519Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-22T07:26:11+00:00",
+  "query": "graduate analyst finance",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 2.46,
+    "signals": [
+      "real_estate",
+      "technical_build"
+    ],
+    "evidence": [
+      "T1 - built and shipped a production Next.js/Supabase rental platform"
+    ],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Rules out sponsorship - a positive signal given British and US citizenship (S1)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title names no role in his field, so the body's matches read as coincidence (it would otherwise have scored 2.46)",
+    "starts_now": true
+  }
+}

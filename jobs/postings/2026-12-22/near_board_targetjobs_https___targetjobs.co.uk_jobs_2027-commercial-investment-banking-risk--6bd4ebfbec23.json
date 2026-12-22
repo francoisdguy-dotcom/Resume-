@@ -1,0 +1,41 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/2027-commercial-investment-banking-risk-management-program-summer-internship-240787",
+  "title": "2027 Commercial & Investment Banking - Risk Management Program - Summer Internship",
+  "company": "Jpmorganchase",
+  "url": "https://targetjobs.co.uk/jobs/2027-commercial-investment-banking-risk-management-program-summer-internship-240787",
+  "description": "Job Description\n\nAs an intern in the Commercial & Investment Banking Risk Management Program in London, you will work with industry experts to identify, assess and manage risk for our global businesses. You'll collaborate with colleagues at all levels, gain broad product knowledge, build your network, and develop expertise in a diverse, supportive environment. We value your unique perspective to help us innovate for our clients and we will provide the tools to succeed with training and mentorship, and the chance to work on engaging projects.\n\nRisk Management plays a critical role in helping the firm grow responsibly by identifying, assessing and managing risks across global markets and businesses. Join a collaborative environment where you'll gain valuable industry exposure, build meaningful relationships, and contribute to work that has real impact.\n\nWhat You Can Expect\n\nUnderstanding, mitigating and managing risk is central to the current and future success of our business. Our Risk managers shape decisions, influence models and interface with regulators to protect our financial reputation.\n\nProgram Overview\n\nNine-weeks, with a five-day induction and training led by expert instructors and JPMorganChase professionals. You'll build your technical and practical knowledge on-the-job with opportunities in one of the chosen risk teams listed below:\n\n- The Credit Risk Team is responsible for reviewing client credit strength and approving and managing retained credit risk (risk of default) within the Commercial and Investment Bank (CIB). Credit risk arises through underwriting, lending and trading activities, including investment and non-investment grade syndicated loans, acquisition finance, derivatives, foreign exchange and other products.\n\n- The Market Risk Team partners closely with the CIB trading businesses to independently identify, measure, monitor, and report market risk across multiple asset classes (FX, Rates, Equities, Credit, Securitized Products, and Commodities). The team tracks market events, performs portfolio risk analytics, runs scenario analysis, sets risk limits and provides timely risk escalation as exposures evolve. Market Risk's insights regularly inform senior management's decisions on the firm's risk appetite—particularly ahead of and during periods of elevated market volatility.\n\n- The Chief Investment Office, Treasury and Corporate (CTC) Risk Team is an independent risk function that manages the risk of the retained portfolio generated from the CTC businesses and includes Market Risk, Credit Risk, Reputational Risk, Country Risk, Principal Risk, and Model Risk. CTC Risk is also responsible for the independent risk management of Firmwide Liquidity Risk, Interest Rate Risk, and Capital Risk.\n\nThis internship offers hands-on experience, targeted training, and valuable networking opportunities to advance your career. The program is based at JPMorganChase's EMEA headquarters in London. Successful interns may receive full-time graduate program offers for the following year at their chosen location.\n\nJob Responsibilities\n\n- Learn risk management at a leading global bank\n\n- Collaborate to solve complex problems\n\n- Develop innovative solutions\n\n- Manage relationships with clients, regulators, and stakeholders\n\n- Understand the importance of integrity and transparency\n\nRequired Qualifications, Skills, and Capabilities\n\n- Analytical, quantitative, and project management skills\n\n- Excellent written and verbal English communication\n\n- Interest in global financial markets\n\n- Energetic, confident, and adaptable in a fast-paced environment\n\n- Ability to multitask and work under pressure\n\n- Proficient in Microsoft Excel, Word, and PowerPoint\n\n- Open to all degree disciplines\n\n- Experience with Python or similar coding languages\n\n- Demonstrable interest and achievements beyond academia showcasing the unique contribution you could bring to our team.\n\n- Some teams may require language skills; please list your fluency on your application.\n\nExpected graduation of January 2028 and September 2028\n\nWhat's Next?\n\n- Applications are reviewed on a rolling basis—apply early.\n\n- Submit a complete application with resume – this helps us get to know you, so please populate all questions thoroughly.\n\n- Use a long-term email address (not .edu or .ac.uk).\n\n- If selected, you'll complete a video interview (HireVue) with questions about your interest and motivation in the role. This brings your application and resume to life, showcasing your experience to recruiting team and hiring managers.\n\n- If successful you'll progress to a Superday, further information will be provided\n\nJPMorganChase is committed to creating an inclusive work environment that respects all people for their unique skills, backgrounds and experiences. We strive to hire qualified, diverse candidates, and we will provide accommodations for known disabilities.\n\nAbout Us\n\nJ.P. Morgan is a global leader in financial services, providing strategic advice and products to the world's most prominent corporations, governments, wealthy individuals and institutional investors. Our first-class business in a first-class way approach to serving clients drives everything we do. We strive to build trusted, long-term partnerships to help our clients achieve their business objectives.\n\nWe recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-09-16T08:23:19.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-22T07:36:01+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 7.0,
+    "signals": [
+      "lending",
+      "credit_analysis",
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [
+      "Only for students who graduate in 2028 - he finishes in 2027"
+    ],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (banking)"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Only for students who graduate in 2028 - he finishes in 2027",
+    "starts_now": false
+  }
+}

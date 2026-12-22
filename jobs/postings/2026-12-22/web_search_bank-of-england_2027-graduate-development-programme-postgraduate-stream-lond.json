@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "bank-of-england:2027-graduate-development-programme-postgraduate-stream-lond",
+ "title": "2027 Graduate Development Programme - Postgraduate stream (London)",
+ "company": "Bank of England",
+ "url": "https://www.bankofengland.co.uk/careers/future-talent/graduate-programme",
+ "description": "Bank of England - 2027 Graduate Development Programme - Postgraduate stream (London). Found by the daily web search on 2026-12-22. Two-year programme starting September 2027, London or Leeds; London salary 37,250 pounds. The Postgraduate stream (International, Prudential Policy) needs a 2:1 in any subject and a master's in economics or finance, predicted or recent. Other streams include Economics (Markets, Prudential Policy) and Risk. Central bank policy and analysis rather than deals. Applications close at midday on Friday 8 January 2027.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": "2027-01-08",
+ "employment_type": "Graduate programme",
+ "workplace": null,
+ "fetched_at": "2026-12-22T07:38:21+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-22"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "banking"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "graduate-2027",
+  "cv_track": "lending",
+  "notes": [
+   "Two-year programme starting September 2027, London or Leeds; London salary 37,250 pounds. The Postgraduate stream (International, Prudential Policy) needs a 2:1 in any subject and a master's in economics or finance, predicted or recent. Other streams include Economics (Markets, Prudential Policy) and Risk. Central bank policy and analysis rather than deals. Applications close at midday on Friday 8 January 2027."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Postgraduate stream takes economics or finance master's. Closes midday 8 Jan."
+}
