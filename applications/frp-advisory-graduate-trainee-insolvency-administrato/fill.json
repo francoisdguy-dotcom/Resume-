@@ -72,6 +72,11 @@
  ],
  "custom": [
   {
+   "match": "/\\b(post ?code|postal ?code)\\b/",
+   "answer": "EC4R 0DR",
+   "override": true
+  },
+  {
    "match": "Current studies",
    "answer": "MSc Real Estate Economics and Finance, London School of Economics and Political Science, September 2026 to 31 August 2027"
   },
@@ -151,6 +156,14 @@
   {
    "match": "/\\b(previously|ever|before)\\b.{0,25}\\b(employed|worked)\\b.{0,10}\\b(by|for|at)\\b/",
    "answer": "No",
+   "override": true
+  },
+  {
+   "match": "/\\b(gcses?|igcses?|a[- ]?levels?|as[- ]levels?)\\b/",
+   "answer": [
+    "N/A",
+    "/^n\\/?a$|not applicable/"
+   ],
    "override": true
   }
  ],

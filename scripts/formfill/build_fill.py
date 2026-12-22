@@ -78,6 +78,10 @@ def main():
             custom.append({"match": pattern, "answer": a})
         elif len(str(a)) >= 80:
             custom.append({"match": q, "answer": a})
+    # Rules for this job only (answers.json "custom", e.g. his own instruction for one form) go first.
+    job_rules = [{k: v for k, v in c.items() if not k.startswith("_")} for c in pack.get("custom", [])
+                 if isinstance(c, dict) and c.get("match") and c.get("answer") not in (None, "")]
+    custom = job_rules + custom
     # The pack's own answers come first; standing dropdown answers (profile) after.
     standing_custom = [{k: v for k, v in c.items() if not k.startswith("_")} for c in fill.get("custom", [])]
     if custom or standing_custom:

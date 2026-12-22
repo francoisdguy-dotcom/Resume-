@@ -115,5 +115,13 @@
   "The form questions could not be seen from the cloud. Some answers here may not be needed.",
   "Salary: if the form forces a number, it is yours to enter.",
   "Referees, declarations and any other diversity questions: yours to fill."
+ ],
+ "custom": [
+  {
+   "_why": "His instruction for this form, 22 Dec 2026: put my postcode on it, EC4R 0DR",
+   "match": "/\\b(post ?code|postal ?code)\\b/",
+   "answer": "EC4R 0DR",
+   "override": true
+  }
  ]
 }
