@@ -64,14 +64,19 @@
     "on": "2026-12-20T13:33:45+00:00",
     "state": "closed"
   },
+  "board:targetjobs:https://targetjobs.co.uk/jobs/investment-banking-internship-257989": {
+    "how": "Trackers disagree: one says closed 10 Nov, one says rolling",
+    "on": "2026-12-22T17:37:06+00:00",
+    "state": "unknown"
+  },
   "board:targetjobs:https://targetjobs.co.uk/jobs/rates-trading-intern-europe-247713": {
     "how": "TargetJobs shows the listing as expired (checked 19 Dec)",
     "on": "2026-12-19T07:48:04+00:00",
     "state": "closed"
   },
   "board:targetjobs:https://targetjobs.co.uk/jobs/transaction-analyst-graduate-corporate-real-estate-239165": {
-    "how": "Listed since Sept, no closing date; TikTok's own careers site can't be opened from here",
-    "on": "2026-12-22T07:38:41+00:00",
+    "how": "Still on job sites 22 Dec (code A208502); TikTok's page not reachable from the cloud",
+    "on": "2026-12-22T17:37:06+00:00",
     "state": "unknown"
   },
   "trackr_paste:alvarez-marsal:2027-graduate-restructuring": {
@@ -190,8 +195,8 @@
     "state": "unknown"
   },
   "web_search:legal-general:graduate-responsible-investment-programme-london-2027": {
-    "how": "Live on L&G's own SmartRecruiters board today; closes 23 Dec, maybe sooner",
-    "on": "2026-12-22T07:27:22+00:00",
+    "how": "L&G's own listing, 22 Dec; closes 23 Dec",
+    "on": "2026-12-22T17:37:06+00:00",
     "state": "open"
   },
   "web_search:mha:corporate-finance-analyst-aca-graduate-scheme-september-2027": {

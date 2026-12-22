@@ -431,6 +431,11 @@ from `jobs/page.json`, and `jobs/digests/page.html` as `index.html`. Omit the ti
   above in his Chrome for that job's apply link. Stop before Submit and tell him in one line it
   is ready for him to check.
 
+- "redo <company>" or "fill it again" - for a job not yet sent: re-check it is open, then add
+  `"<job id>": "<UTC time, YYYY-MM-DDTHH:MM:SSZ>"` to `jobs/refill.json` and push. His Mac keeps its
+  own `jobs/filled.txt` (not in git); `scripts/formfill/pending.py` treats a request newer than the
+  job's filled line as pending again, so the Mac fills it once more. Never for a job already sent.
+
 - "apply <company>" - find the job in the tracker or today's records; if it is not already
   `preparing`, set it so (`track.py set <id> preparing`), then run the Apply queue.
 - "check my mail" - the Mail section.

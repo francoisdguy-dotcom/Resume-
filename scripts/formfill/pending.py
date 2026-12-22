@@ -8,6 +8,11 @@
 
 A job is pending when the tracker says it is `tailored` (pack built), its folder has
 answers.json and a pack with an https link, and it is not in jobs/filled.txt.
+
+jobs/filled.txt stays on his Mac (not in git). To have a job filled again, the cloud adds
+`"<id>": "<UTC time>"` to jobs/refill.json (in git): a request newer than the job's line in
+filled.txt makes it pending again. Lines in filled.txt are "<id>" or "<id><TAB><UTC time>";
+a line with no time counts as older than any request.
 Run `git fetch origin claude/eager-lamport-c7cc24 && git merge --no-edit FETCH_HEAD` first.
 """
 import json
@@ -17,18 +22,45 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 TRACKER = ROOT / "applications" / "tracker.json"
 DONE = ROOT / "jobs" / "filled.txt"
+REFILL = ROOT / "jobs" / "refill.json"
+
+
+def done_times():
+    """{job id: time it was filled ("" when the line has none)}; the latest line wins."""
+    out = {}
+    if not DONE.exists():
+        return out
+    for line in DONE.read_text().splitlines():
+        parts = line.strip().split("\t")
+        if parts[0]:
+            out[parts[0]] = parts[1].strip() if len(parts) > 1 else ""
+    return out
 
 
 def done_ids():
-    if not DONE.exists():
-        return set()
-    return {line.strip() for line in DONE.read_text().splitlines() if line.strip()}
+    return set(done_times())
+
+
+def refill_requests():
+    try:
+        data = json.loads(REFILL.read_text())
+    except (OSError, ValueError):
+        return {}
+    return {k: v for k, v in data.items() if isinstance(k, str) and isinstance(v, str) and v} \
+        if isinstance(data, dict) else {}
+
+
+def _is_done(job_id, done, refill):
+    if job_id not in done:
+        return False
+    asked = refill.get(job_id)
+    return not (asked and asked > done[job_id])
 
 
 def pending(page_ready=()):
     out = []
     entries = json.loads(TRACKER.read_text()).get("entries", [])
-    seen = done_ids()
+    done, refill = done_times(), refill_requests()
     packs = {}
     for pj in (ROOT / "applications").glob("*/pack/pack.json"):
         try:
@@ -38,7 +70,7 @@ def pending(page_ready=()):
         packs[data.get("id")] = (pj.parent.parent, data.get("link", ""))
     for e in entries:
         ready = e.get("status") == "tailored" or e.get("id") in page_ready
-        if not ready or e.get("id") in seen or e.get("id") not in packs:
+        if not ready or _is_done(e.get("id"), done, refill) or e.get("id") not in packs:
             continue
         folder, link = packs[e["id"]]
         if not (folder / "answers.json").exists():
@@ -53,8 +85,10 @@ def pending(page_ready=()):
 
 def main():
     if len(sys.argv) == 3 and sys.argv[1] == "--done":
+        from datetime import datetime, timezone
+        stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         with DONE.open("a") as f:
-            f.write(sys.argv[2].strip() + "\n")
+            f.write(sys.argv[2].strip() + "\t" + stamp + "\n")
         print("Recorded.")
         return 0
     page_ready = set(sys.argv[2:]) if len(sys.argv) > 1 and sys.argv[1] == "--page-ready" else set()
