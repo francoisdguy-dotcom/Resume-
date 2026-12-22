@@ -1,0 +1,166 @@
+{
+ "first_name": "Francois",
+ "last_name": "Guy",
+ "full_name": "Francois Guy",
+ "email": "francoisdguy@gmail.com",
+ "phone": "+44 7886 191376",
+ "address_line1": "28 Martin Lane",
+ "city": "London",
+ "postcode": "EC4R 0DR",
+ "country": "United Kingdom",
+ "linkedin": "linkedin.com/in/francoisdguy",
+ "right_to_work_uk": "yes",
+ "needs_sponsorship_uk": "no",
+ "right_to_work_us": "yes",
+ "needs_sponsorship_us": "no",
+ "university": "Durham University",
+ "degree": "BSc Finance",
+ "degree_class": "First",
+ "graduation_date": "2026-07-02",
+ "current_course": "MSc Real Estate Economics and Finance, London School of Economics and Political Science",
+ "current_course_end": "2027-08-31",
+ "availability": "September 2027, on completion of the MSc",
+ "notice_period": "None",
+ "salary_expectation": "",
+ "how_heard": [
+  "LinkedIn",
+  "/linkedin/",
+  "/job board|jobs board|job site|online job/",
+  "/website|online|internet|web search/",
+  "/indeed|glassdoor|bright network|targetjobs|gradcracker|prospects|milkround/"
+ ],
+ "gender": "Male",
+ "ethnicity": [
+  "Black Caribbean",
+  "Black or Black British - Caribbean",
+  "Black / African / Caribbean / Black British - Caribbean",
+  "/black.*caribbean|caribbean.*black/i",
+  "Mixed - White and Black Caribbean",
+  "/mixed.*black caribbean/i",
+  "Black or African American"
+ ],
+ "disability": "No",
+ "employment": [
+  {
+   "employer": "Meridian Financial Group",
+   "title": "Credit & Underwriting Analyst",
+   "start": "2026-06-01",
+   "end": "2026-09-01",
+   "description": "Private real estate mortgage fund, Providenciales, TCI."
+  },
+  {
+   "employer": "Meridian Financial Group",
+   "title": "Credit & Underwriting Analyst",
+   "start": "2025-06-01",
+   "end": "2025-09-01",
+   "description": "Private real estate mortgage fund, Providenciales, TCI."
+  },
+  {
+   "employer": "Coriats HSMA",
+   "title": "Compliance Assistant",
+   "start": "2024-07-01",
+   "end": "2024-09-01",
+   "description": "Providenciales, TCI."
+  },
+  {
+   "employer": "Baker Tilly",
+   "title": "Accounting Intern",
+   "start": "2022-06-01",
+   "end": "2022-07-01",
+   "description": "Providenciales, TCI."
+  }
+ ],
+ "custom": [
+  {
+   "match": "Current studies",
+   "answer": "MSc Real Estate Economics and Finance, London School of Economics and Political Science, September 2026 to 31 August 2027"
+  },
+  {
+   "match": "Degree",
+   "answer": "BSc Finance, Durham University (St Chad's College), First Class Honours, awarded 2 July 2026"
+  },
+  {
+   "match": "Dissertation",
+   "answer": "Demand-Pull vs. Cost-Push Inflation and the Dynamic Inflation Beta of UK REITs, 2005-2024 (78%)"
+  },
+  {
+   "match": "Employment 1",
+   "answer": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2026"
+  },
+  {
+   "match": "Employment 2",
+   "answer": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2025"
+  },
+  {
+   "match": "Employment 4",
+   "answer": "Coriats HSMA, Providenciales, TCI - Compliance Assistant - July to September 2024"
+  },
+  {
+   "match": "Please list and certifications or licenses you have earned.",
+   "answer": "A.CRE Real Estate Financial Modeling Accelerator; Viewpoint software certification (trust administration)"
+  },
+  {
+   "match": "What is the earliest date you would be able to start this internship?",
+   "answer": "Immediately, alongside my MSc at LSE, which finishes on 31 August 2027. No study commitments from September 2027."
+  },
+  {
+   "match": "Please indicate if you currently have the right to work in the UK or if you would need Battery to sponsor a UK work visa to start this internship.",
+   "answer": "I currently have the right to work in the UK and would not need Battery to sponsor a UK work visa."
+  },
+  {
+   "match": "Why Battery?",
+   "answer": "Battery formed VertiGIS in 2019 by combining four mapping software companies, and in April 2026 VertiGIS announced the take-private of 1Spatial, valued at £87 million. I want to learn how a control investor finds a niche like that, builds a platform in it and keeps adding to it."
+  },
+  {
+   "match": "Why private equity?",
+   "answer": "At Meridian Financial Group I owned the credit process on 2 live loan applications totalling $400k and presented my recommendations to the Managing Director ahead of the board. At TCI Rent I built a software product and its fee model from the founder's side. Private equity puts the two together: judging a business, then helping it grow."
+  },
+  {
+   "match": "Ethnicity",
+   "answer": "Black Caribbean - pick the first the form offers: Black Caribbean; else Mixed - White and Black Caribbean"
+  },
+  {
+   "match": "/\\b(select|which|choose)\\b.{0,30}\\b(university|institution)\\b|\\buniversity you.{0,20}graduat/",
+   "answer": [
+    "London School of Economics",
+    "/london school of economics|\\bLSE\\b/",
+    "Durham University",
+    "/\\bdurham\\b/",
+    "Other – not listed",
+    "/other.{0,5}not listed|not listed|not in (the )?list/"
+   ],
+   "override": true
+  },
+  {
+   "match": "/\\b(faculty|field of study|area of study|subject area|degree subject|discipline|major)\\b/",
+   "answer": [
+    "Finance",
+    "/^finance\\b/",
+    "Economics",
+    "/^business\\b/"
+   ],
+   "override": true
+  },
+  {
+   "match": "/\\bavailable\\b.{0,30}\\b(full|whole|entire) (duration|length|programme|program)\\b/",
+   "answer": "Yes",
+   "override": true
+  },
+  {
+   "match": "/\\b(preferred|earliest|desired|intended)\\b.{0,15}\\bstart\\b|\\bwhen (can|could|would) you (start|join)\\b/",
+   "answer": [
+    "/sep\\w* 2027/",
+    "/(autumn|fall) 2027/",
+    "/late 2027|2027.{0,5}\\(?jul/",
+    "/^2027$/"
+   ],
+   "override": true
+  },
+  {
+   "match": "/\\b(previously|ever|before)\\b.{0,25}\\b(employed|worked)\\b.{0,10}\\b(by|for|at)\\b/",
+   "answer": "No",
+   "override": true
+  }
+ ],
+ "cover_letter": "Dear Hiring Team,\n\nPlease consider me for the 2027 Private Equity Internship in Battery's London office, ideally with the European Software Buyout Team. I hold a First in Finance from Durham, am studying for an MSc in Real Estate Economics and Finance at LSE, and have worked both as a credit analyst and as a founder who built his own software product.\n\nThe founder side is why software interests me. I co-founded TCI Rent, a residential lettings platform in the Turks and Caicos Islands, and built the product myself in Next.js and Supabase. I also structured its fees, agent commissions and landlord agreements, and it reached 14 properties under management before a local team took over operations. Landlords paid nothing upfront, because the harder problem was winning them, not charging them. I would bring that view of pricing and customer acquisition to a first conversation with a founder.\n\nThe investment side comes from Meridian Financial Group, a private real estate mortgage fund. Over two summers I owned the credit process on 2 live loan applications totalling $400k, produced the market research and comparables behind lending decisions, and presented my recommendations to the Managing Director ahead of the board. On live construction loans I identified budget shortfalls and advised borrowers on phased completion. I have not worked on a buyout, and learning how a control investor sources and tests one is what I want from this internship.\n\nVertiGIS shows me why Battery is the place to do it. Battery formed the business in 2019 by combining four mapping software companies, and in April 2026 VertiGIS announced the take-private of 1Spatial, valued at £87 million. Building a platform that can then buy a listed company takes patience and a clear view of a niche market. I would like to help find the next one.\n\nI complete my MSc on 31 August 2027. I can start alongside my studies, and have no study commitments from September 2027. I am a British citizen with full right to work in the UK. Thank you for considering my application.\n\nYours sincerely,\n\nFrancois Guy"
+}
