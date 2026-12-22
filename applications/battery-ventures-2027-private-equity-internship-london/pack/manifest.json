@@ -2,36 +2,43 @@
  {
   "op": "set",
   "path": "files/8f635c4fd2906209-cv-0",
-  "file_path": "/home/user/Resume-/applications/battery-ventures-2027-private-equity-internship-london/pack/cv-0.json"
+  "file_path": "/home/user/Resume-/applications/battery-ventures-2027-private-equity-internship-london/pack/cv-0.json",
+  "ifVersion": 1
  },
  {
   "op": "set",
   "path": "files/8f635c4fd2906209-cv-1",
-  "file_path": "/home/user/Resume-/applications/battery-ventures-2027-private-equity-internship-london/pack/cv-1.json"
+  "file_path": "/home/user/Resume-/applications/battery-ventures-2027-private-equity-internship-london/pack/cv-1.json",
+  "ifVersion": 1
  },
  {
   "op": "set",
   "path": "files/8f635c4fd2906209-cvimg-0",
-  "file_path": "/home/user/Resume-/applications/battery-ventures-2027-private-equity-internship-london/pack/cvimg-0.json"
+  "file_path": "/home/user/Resume-/applications/battery-ventures-2027-private-equity-internship-london/pack/cvimg-0.json",
+  "ifVersion": 1
  },
  {
   "op": "set",
   "path": "files/8f635c4fd2906209-cvimg-1",
-  "file_path": "/home/user/Resume-/applications/battery-ventures-2027-private-equity-internship-london/pack/cvimg-1.json"
+  "file_path": "/home/user/Resume-/applications/battery-ventures-2027-private-equity-internship-london/pack/cvimg-1.json",
+  "ifVersion": 1
  },
  {
   "op": "set",
   "path": "files/8f635c4fd2906209-cvimg-2",
-  "file_path": "/home/user/Resume-/applications/battery-ventures-2027-private-equity-internship-london/pack/cvimg-2.json"
+  "file_path": "/home/user/Resume-/applications/battery-ventures-2027-private-equity-internship-london/pack/cvimg-2.json",
+  "ifVersion": 1
  },
  {
   "op": "set",
   "path": "files/8f635c4fd2906209-letter-0",
-  "file_path": "/home/user/Resume-/applications/battery-ventures-2027-private-equity-internship-london/pack/letter-0.json"
+  "file_path": "/home/user/Resume-/applications/battery-ventures-2027-private-equity-internship-london/pack/letter-0.json",
+  "ifVersion": 1
  },
  {
   "op": "set",
   "path": "packs/8f635c4fd2906209",
-  "file_path": "/home/user/Resume-/applications/battery-ventures-2027-private-equity-internship-london/pack/pack.json"
+  "file_path": "/home/user/Resume-/applications/battery-ventures-2027-private-equity-internship-london/pack/pack.json",
+  "ifVersion": 1
  }
 ]

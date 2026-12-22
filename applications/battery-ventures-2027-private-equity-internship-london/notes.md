@@ -12,6 +12,11 @@ Apply link: https://job-boards.greenhouse.io/batteryventures/jobs/5505717008
 ## Change log (from the KKR CV)
 - Meridian: market research and presenting bullet moved up to second.
 - Skills: AI tools added from AI1; Probability & Statistics cut to pay for it.
+- 22 Dec, his review: Meridian now leads with market research and presenting to the MD (M1, M9),
+  matching the posting's market analysis and investment-committee asks. TCI Rent's second bullet
+  now gives the commercial model and two-sided acquisition (T3, T5, OQ-21: 14 properties) for the
+  sales-oriented, founder-facing ask; incorporation and licensing (T6, not re-confirmed) cut for it.
+  Gates: build_pdf "One page. Compiled clean."; fact_guard cv "Clean."; fit_check within margin.
 
 ## Honest read on fit
 A stretch on deal experience, which is preferred and not required. Building a software product is the real edge for the software team.
