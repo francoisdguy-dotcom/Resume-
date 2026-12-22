@@ -1,0 +1,37 @@
+[
+ {
+  "op": "set",
+  "path": "files/dd598a692d32ed42-cv-0",
+  "file_path": "/home/user/Resume-/applications/legal-general-graduate-responsible-investment-programm/pack/cv-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/dd598a692d32ed42-cv-1",
+  "file_path": "/home/user/Resume-/applications/legal-general-graduate-responsible-investment-programm/pack/cv-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/dd598a692d32ed42-cvimg-0",
+  "file_path": "/home/user/Resume-/applications/legal-general-graduate-responsible-investment-programm/pack/cvimg-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/dd598a692d32ed42-cvimg-1",
+  "file_path": "/home/user/Resume-/applications/legal-general-graduate-responsible-investment-programm/pack/cvimg-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/dd598a692d32ed42-cvimg-2",
+  "file_path": "/home/user/Resume-/applications/legal-general-graduate-responsible-investment-programm/pack/cvimg-2.json"
+ },
+ {
+  "op": "set",
+  "path": "files/dd598a692d32ed42-letter-0",
+  "file_path": "/home/user/Resume-/applications/legal-general-graduate-responsible-investment-programm/pack/letter-0.json"
+ },
+ {
+  "op": "set",
+  "path": "packs/dd598a692d32ed42",
+  "file_path": "/home/user/Resume-/applications/legal-general-graduate-responsible-investment-programm/pack/pack.json"
+ }
+]

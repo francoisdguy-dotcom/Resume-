@@ -1,0 +1,15 @@
+Dear Hiring Team,
+
+Please consider me for the Transaction Analyst Graduate (Corporate Real Estate) role in London, job code A208502. I have a First in Finance from Durham, am studying an MSc in Real Estate Economics and Finance at LSE, and have worked on real estate from the lending, development and lettings sides.
+
+At Meridian Financial Group, a private real estate mortgage fund, I built and stress-tested cash flow models in Excel and produced the market research, comparables and feasibility analysis feeding lending decisions. I presented my recommendations directly to the Managing Director ahead of the board's decision, which taught me to put the answer first and keep the model ready for questions. I also worked alongside the principal on a 34-unit, c.$50m residential development, owning the pricing strategy, absorption assumptions and strata budget.
+
+I like building the tools as well as using them. I co-founded TCI Rent, a lettings platform, built the product myself, and structured its landlord agreements and fees; it reached 14 properties under management before operations passed to a local team. This year I built a job-search agent on Anthropic's Claude that screens postings against fixed rules and drafts documents from a single verified record of facts. Lease abstraction seems to me the same kind of problem: much of the reading can be automated, provided every date and figure is checked against the source.
+
+TikTok's Farringdon head office opened in 2022 with 88,500 sq ft, and in June 2025 the company announced a further 135,000 sq ft in Barbican. Keeping space in step with a business growing at that rate is the problem I would like to work on, across EMEA and from the occupier's side of the table. I have not yet worked on commercial leases, and learning that from senior transaction leaders on live deals is much of the appeal.
+
+I complete my MSc on 31 August 2027 and can start in September 2027. Thank you for considering my application.
+
+Yours sincerely,
+
+Francois Guy
