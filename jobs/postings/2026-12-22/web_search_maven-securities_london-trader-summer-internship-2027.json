@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "maven-securities:london-trader-summer-internship-2027",
+ "title": "London Trader Summer Internship 2027",
+ "company": "Maven Securities",
+ "url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/7806970",
+ "description": "Maven Securities - London Trader Summer Internship 2027. Found by the daily web search on 2026-12-22. Options market making, 21 June to 20 August 2027, London, so it overlaps the dissertation. For penultimate-year undergraduates or master's students; no prior options knowledge expected, strong numeracy and probability needed. Can lead to the graduate trader programme the year after. One Maven application per cycle. Still live on Maven's own board with no closing date there, but Bright Network gave a 21 October 2026 deadline.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-22T19:33:32+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-22"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Options market making, 21 June to 20 August 2027, London, so it overlaps the dissertation. For penultimate-year undergraduates or master's students; no prior options knowledge expected, strong numeracy and probability needed. Can lead to the graduate trader programme the year after. One Maven application per cycle. Still live on Maven's own board with no closing date there, but Bright Network gave a 21 October 2026 deadline."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Trading internship, June to August; takes master's students. A long shot."
+}

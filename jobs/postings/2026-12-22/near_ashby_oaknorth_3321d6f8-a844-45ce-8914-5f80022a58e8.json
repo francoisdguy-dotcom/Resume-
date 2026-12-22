@@ -1,0 +1,42 @@
+{
+  "source": "ashby",
+  "source_id": "oaknorth:3321d6f8-a844-45ce-8914-5f80022a58e8",
+  "title": "Associate - Debt Finance",
+  "company": "OakNorth Bank",
+  "url": "https://jobs.ashbyhq.com/oaknorth/3321d6f8-a844-45ce-8914-5f80022a58e8",
+  "description": "THE ROLE\n\nWe’re looking for an Associate to join OakNorth’s Midlands deal team, supporting the assessment and delivery of debt financing opportunities. You’ll work closely with senior colleagues across the Midlands team, taking ownership of analysis and helping manage transactions from initial review through to completion.\n\nThe portfolio is expected to include predominantly trading businesses, alongside operational real estate such as care homes and hotels, including opportunities with cash-flow elements. You’ll have exposure to a varied pipeline and the opportunity to build experience across sectors and transaction types.\n\n\n\n\nWHAT YOU’LL DO\n\n - Analyse and review new financing opportunities, assess key risks and merits, and provide clear, balanced feedback.\n\n - Support the structuring and execution of transactions, helping progress deals from initial assessment through to completion.\n\n - Coordinate due diligence, including financial, commercial and other relevant workstreams; review and distil findings for decision-makers.\n\n - Prepare and contribute to transaction materials, including term sheets.\n\n - Coordinate management calls and work with borrowers, professional advisers and internal stakeholders to keep transactions moving.\n\n - Manage deal processes, actions and timelines, escalating issues and communicating clearly with colleagues.\n\n - Contribute to a collaborative Midlands team and continue developing your sector, credit and transaction expertise.\n\n - Use technology and AI thoughtfully to improve research, analysis and the synthesis of information, while applying appropriate judgement and controls.\n   \n   \n\n\nWHAT YOU’LL BRING\n\n - Around 5–7 years’ banking experience, ideally with relevant credit, lending or transaction exposure.\n\n - Strong analytical skills and sound commercial judgement, with the ability to communicate conclusions clearly.\n\n - Experience working across a range of businesses or sectors; trading-business experience is particularly relevant. Exposure to operational real estate or property is useful.\n\n - The organisation and ownership needed to manage multiple workstreams, deadlines and stakeholder relationships.\n\n - A collaborative, proactive approach and curiosity to keep learning.\n\n - Confidence using technology and an appetite to explore practical, responsible applications of AI in financial analysis and research.\n   \n   \n\n\nGROWTH AND WORKING ENVIRONMENT\n\nYou’ll join a growing deal team, with opportunities to develop your transaction experience and contribute to wider team initiatives.",
+  "city": "Birmingham",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-12-22T15:22:11.072+00:00",
+  "closes": null,
+  "employment_type": "FullTime",
+  "workplace": null,
+  "fetched_at": "2026-12-22T19:13:17+00:00",
+  "query": null,
+  "extra": {
+    "tenant": "oaknorth",
+    "location": "Birmingham",
+    "team": "Debt Finance Support"
+  },
+  "assessment": {
+    "score": 2.85,
+    "signals": [
+      "real_estate",
+      "lending",
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [
+      "States ~7+ years' experience - he has placement-level experience"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~7+ years' experience - he has placement-level experience",
+    "starts_now": true
+  }
+}

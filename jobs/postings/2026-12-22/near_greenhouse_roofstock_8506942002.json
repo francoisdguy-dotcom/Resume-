@@ -1,0 +1,43 @@
+{
+  "source": "greenhouse",
+  "source_id": "roofstock:8506942002",
+  "title": "Licensed Plumber",
+  "company": "Roofstock",
+  "url": "https://job-boards.greenhouse.io/roofstock/jobs/8506942002",
+  "description": "Plumber license needed: Master\n\nCompensation : $30.00 - $45.00 per hour (Base pay may be adjusted based on experience, licensure level, and location.)\n\nSchedule : Full-time, no on-call\n\nBenefits :\n\n- Company vehicle provided, along with gas card\n\n- Generous PTO Policy and 12 Paid Holidays.\n\n- Volunteer Time Off and Paid Parental Leave.\n\n- 401k Program.\n\n- Wellness and home office/cell phone subsidies.\n\n- Robust health, dental, vision insurance, and more.\n\nAbout the Role\n\nWe are seeking a licensed Master Plumber to handle plumbing work across our residential rental properties in the Charlotte market. This role focuses on repairs, maintenance, and inspections while ensuring all systems remain safe, reliable, and compliant.\n\nYou’ll work independently in the field while also supporting our internal maintenance team as the go-to plumbing expert.\n\nWhat You’ll Do\n\n- Complete plumbing repairs, replacements, and troubleshooting\n\n- Perform routine and preventive maintenance\n\n- Inspect plumbing systems during move-outs, turnovers, and onboarding\n\n- Support and guide in-house technicians on complex plumbing issues\n\n- Ensure all work meets local codes and company standards\n\n- Conduct quality checks on vendor work when needed\n\n- Maintain clear communication and a professional, customer-first approach\n\nWhat We’re Looking For\n\nRequired: Master Plumbing License (in-state)\n\n- 5+ years of plumbing experience\n\n- Valid driver’s license\n\n- Strong troubleshooting and problem-solving skills\n\n- Ability to work independently in the field\n\n- Comfortable using mobile apps for work orders and communication\n\n- Own standard plumbing tools\n\n- Perform other duties as assigned\n\nWork Environment\n\n- Daily travel to local properties\n\n- Mix of indoor and outdoor work\n\n- Physical role (lifting up to 50 lbs, bending, climbing, etc.)\n\nAdditional Requirements\n\n- Must be authorized to work in the U.S. (no visa sponsorship)\n\n- Employment contingent on background check\n\n- High school diploma or GED",
+  "city": "Charlotte",
+  "region": null,
+  "country": "United States",
+  "posted": "2026-12-22T13:24:21-05:00",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-22T19:13:12+00:00",
+  "query": null,
+  "extra": {
+    "tenant": "roofstock",
+    "location": "Charlotte, North Carolina, United States"
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "real_estate",
+      "-unrelated_trade"
+    ],
+    "evidence": [],
+    "blockers": [
+      "States ~5+ years' experience - he has placement-level experience"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Rules out sponsorship - a positive signal given British and US citizenship (S1)",
+      "US role - US citizenship is a genuine differentiator here (S1)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~5+ years' experience - he has placement-level experience",
+    "starts_now": true
+  }
+}

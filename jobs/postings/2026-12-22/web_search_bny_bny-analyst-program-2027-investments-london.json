@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "bny:bny-analyst-program-2027-investments-london",
+ "title": "BNY Analyst Program 2027 - Investments (London)",
+ "company": "BNY",
+ "url": "https://targetjobs.co.uk/jobs/2027-bny-analyst-program-investments-london-265933",
+ "description": "BNY - BNY Analyst Program 2027 - Investments (London). Found by the daily web search on 2026-12-22. 24-month rotational analyst programme in BNY Investments: research, analysis and client work across asset classes. On TargetJobs since 18 December, apply by 31 January 2027. Start date not stated. BNY's own site could not be opened from here.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": "2027-01-31",
+ "employment_type": "Graduate programme",
+ "workplace": null,
+ "fetched_at": "2026-12-22T19:33:32+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-22"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "graduate-2027",
+  "cv_track": "lending",
+  "notes": [
+   "24-month rotational analyst programme in BNY Investments: research, analysis and client work across asset classes. On TargetJobs since 18 December, apply by 31 January 2027. Start date not stated. BNY's own site could not be opened from here."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Asset management analyst scheme, London. Closes 31 Jan."
+}

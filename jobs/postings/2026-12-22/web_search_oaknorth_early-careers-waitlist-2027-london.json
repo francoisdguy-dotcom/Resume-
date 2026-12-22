@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "oaknorth:early-careers-waitlist-2027-london",
+ "title": "Early Careers Waitlist 2027 (London)",
+ "company": "OakNorth",
+ "url": "https://jobs.ashbyhq.com/oaknorth/d95162d7-2977-4918-9b31-59f292bcc7c7",
+ "description": "OakNorth - Early Careers Waitlist 2027 (London). Found by the daily web search on 2026-12-22. A waitlist, not a job yet: a short form and a CV, and OakNorth tells people on it when its early careers roles open, with an update by the end of January. For students graduating in 2026 or 2027. OakNorth is a business lending bank. The roles, teams and start dates are not stated, and joining does not guarantee an interview.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Graduate programme",
+ "workplace": null,
+ "fetched_at": "2026-12-22T19:33:32+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-22"
+ },
+ "assessment": {
+  "score": 6.2,
+  "signals": [
+   "credit"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "graduate-2027",
+  "cv_track": "lending",
+  "notes": [
+   "A waitlist, not a job yet: a short form and a CV, and OakNorth tells people on it when its early careers roles open, with an update by the end of January. For students graduating in 2026 or 2027. OakNorth is a business lending bank. The roles, teams and start dates are not stated, and joining does not guarantee an interview."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Waitlist at a business lending bank. Short form; update by end of January."
+}

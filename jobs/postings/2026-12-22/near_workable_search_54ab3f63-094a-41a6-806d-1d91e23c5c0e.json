@@ -1,0 +1,42 @@
+{
+  "source": "workable_search",
+  "source_id": "54ab3f63-094a-41a6-806d-1d91e23c5c0e",
+  "title": "Sales Director, Strategic Global Law Firms",
+  "company": "Anaqua",
+  "url": "https://jobs.workable.com/view/bspyPAxECZd89oE7t418No/hybrid-sales-director%2C-strategic-global-law-firms-in-london-at-anaqua",
+  "description": "Anaqua is seeking an experienced and driven Sales Director to help accelerate our expansion across Global Law Firms. This quota-carrying, full-cycle sales role is focused on driving new business within Strategic Law Firm accounts and reports to the SVP of Sales. We’re looking for someone with a proven track record of closing high-value law firm deals, managing strategic accounts, and developing long-term client relationships—particularly within the legal sector/ intellectual property (IP) space.\nCandidates should be comfortable managing complex sales cycles, nurturing large prospects, and working closely with internal stakeholders to craft compelling solutions.\n\nYou'll love this job if you like to:\n- Strategically Manage Territory: Own a set of named accounts, prioritize growth opportunities, and collaborate with Sales Development on targeted outreach and pipeline expansion.\n- Engage & Close Enterprise Deals:\nLeverage your enterprise sales experience to engage IP and legal leaders through tailored outreach, solution-based demos, and guided evaluations. Lead the deal through to close.\n- Demonstrate Thought Leadership: Present a strong business case for Anaqua’s offerings while becoming a trusted advisor to client stakeholders.\n- Lead Strategic Opportunities:\nManage and nurture long-term relationships with key prospects and accounts, helping them unlock value through Anaqua’s software and services.\n- Partner Across Teams: Work cross-functionally with Sales Engineering, Professional Services, Legal, and IP Services to craft customized solutions and navigate the full sales process.\n- Track & Forecast: Maintain accurate records in Salesforce, providing reliable forecasts and consistent activity reporting.\n\nWhat you’ll need to be successful:\n- Bachelor’s Degree and 8+ years of enterprise-level, full-cycle sales experience with a consistent record of exceeding quota.\n- Background in IP management solutions or legal tech preferred\n- Experience leading or mentoring others, or a desire to grow into a leadership role.\n- Strong consultative selling and relationship-building skills, particularly with legal departments and C-level stakeholders.\n- Ability to independently manage large, complex sales cycles from initial outreach to close\n- Proficiency with CRM systems (Salesforce a plus) and familiarity with formal sales methodologies.\n- Willingness to travel to client sites and industry events as needed.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-22T15:48:33.586Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-22T19:16:16+00:00",
+  "query": "property economist",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "real_estate",
+      "-commission_sales",
+      "-legal_practice"
+    ],
+    "evidence": [],
+    "blockers": [
+      "Title implies seniority above analyst level - inferred from wording, verify",
+      "States ~8+ years' experience - he has placement-level experience"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title implies seniority above analyst level - inferred from wording, verify; States ~8+ years' experience - he has placement-level experience",
+    "starts_now": true
+  }
+}

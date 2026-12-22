@@ -257,6 +257,51 @@ FINDS = {
          "search results of Vitol's own page, which could not be opened from here; start date not stated.",
          "https://www.vitol.com/vitol-early-careers/",
          "Commodity trading desk analyst. Closes 3 Jan. Start date not stated."),
+        # 22 Dec, 19:12 London run. The first three were read live on the employer's own board; the last
+        # three only on TargetJobs, because the employers' own sites cannot be opened from the cloud.
+        ("Vortexa", "Graduate Energy Market Analyst - September 2027 Start (London)", "investing", "2027-01-15",
+         "September 2027 start, London, hybrid. 12-month graduate analyst scheme in oil, gas and freight market "
+         "analysis: research, data sets, client support, SQL training. Any degree subject. An energy data firm, "
+         "so market research rather than investing or deals. Applicants must have the right to work in the UK. "
+         "Deadline 15 January 2027.",
+         "https://apply.workable.com/vortexa/j/DD82EA2D3B/",
+         "Energy market research graduate, London, Sept 2027. Closes 15 Jan."),
+        ("Maven Securities", "London Trader Summer Internship 2027", "investing", "",
+         "Options market making, 21 June to 20 August 2027, London, so it overlaps the dissertation. For "
+         "penultimate-year undergraduates or master's students; no prior options knowledge expected, strong "
+         "numeracy and probability needed. Can lead to the graduate trader programme the year after. One Maven "
+         "application per cycle. Still live on Maven's own board with no closing date there, but Bright Network "
+         "gave a 21 October 2026 deadline.",
+         "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/7806970",
+         "Trading internship, June to August; takes master's students. A long shot.", "Internship"),
+        ("OakNorth", "Early Careers Waitlist 2027 (London)", "credit", "",
+         "A waitlist, not a job yet: a short form and a CV, and OakNorth tells people on it when its early "
+         "careers roles open, with an update by the end of January. For students graduating in 2026 or 2027. "
+         "OakNorth is a business lending bank. The roles, teams and start dates are not stated, and joining "
+         "does not guarantee an interview.",
+         "https://jobs.ashbyhq.com/oaknorth/d95162d7-2977-4918-9b31-59f292bcc7c7",
+         "Waitlist at a business lending bank. Short form; update by end of January."),
+        ("BNY", "BNY Analyst Program 2027 - Credit & Lending (London), relisted 18 Dec", "credit", "2027-01-31",
+         "24-month rotational analyst programme: company financials, credit materials, portfolio reviews, deal "
+         "structures. BNY put it back on TargetJobs on 18 December, apply by 31 January 2027, after an earlier "
+         "listing was taken down. Asks for a 2:1, graduation in summer 2027 and enrolment in an undergraduate "
+         "degree, so check it takes master's students. Start date not stated. BNY's own site could not be "
+         "opened from here.",
+         "https://targetjobs.co.uk/jobs/2027-bny-analyst-program-credit-lending-london-265931",
+         "Credit analyst scheme close to your lending work. By 31 Jan; check MSc is OK."),
+        ("BNY", "BNY Analyst Program 2027 - Investments (London)", "investing", "2027-01-31",
+         "24-month rotational analyst programme in BNY Investments: research, analysis and client work across "
+         "asset classes. On TargetJobs since 18 December, apply by 31 January 2027. Start date not stated. "
+         "BNY's own site could not be opened from here.",
+         "https://targetjobs.co.uk/jobs/2027-bny-analyst-program-investments-london-265933",
+         "Asset management analyst scheme, London. Closes 31 Jan."),
+        ("Vanguard", "Investment Management Internship 2027 (London)", "investing", "2027-01-10",
+         "10 weeks from 29 June 2027 in the investment management team, London, so it overlaps the dissertation. "
+         "Can lead to permanent roles in 2028. Asks for 'penultimate year undergraduate or graduate students', "
+         "which seems to include an MSc but is worth checking. Closes 10 January 2027. Read on TargetJobs; "
+         "Vanguard's own site was not checked.",
+         "https://targetjobs.co.uk/jobs/investment-management-internship-265117",
+         "Investment internship from 29 June. Closes 10 Jan; check MSc is OK.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,

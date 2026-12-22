@@ -273,42 +273,7 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-22T17:34:27.401Z",
-        "status": "preparing"
-      }
-    },
-    {
-      "id": "web_search:frp-advisory:graduate-trainee-insolvency-administrator-restructuring-advi",
-      "company": "FRP Advisory",
-      "role": "Graduate / Trainee Insolvency Administrator - Restructuring Advisory (London)",
-      "url": "https://jobs.smartrecruiters.com/FRPAdvisory/744000165734182-graduate-trainee-insolvency-administrator",
-      "location": "London, United Kingdom",
-      "status": "tailored",
-      "first_seen": "2026-12-22",
-      "updated": "2026-12-22",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-22",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-22",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-22",
-          "status": "tailored",
-          "note": ""
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-22T17:34:36.214Z",
+        "at": "2026-12-22T17:53:00Z",
         "status": "preparing"
       }
     },
@@ -343,7 +308,7 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-18T19:50:55+00:00",
+        "at": "2026-12-22T17:37:05Z",
         "status": "tailored"
       }
     },
@@ -378,7 +343,7 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-22T10:51:50Z",
+        "at": "2026-12-22T17:53:00Z",
         "status": "preparing"
       }
     },
@@ -589,6 +554,46 @@
       "page": {
         "at": "2026-12-17T01:29:09+00:00",
         "status": "acknowledged"
+      }
+    },
+    {
+      "id": "web_search:frp-advisory:graduate-trainee-insolvency-administrator-restructuring-advi",
+      "company": "FRP Advisory",
+      "role": "Graduate / Trainee Insolvency Administrator - Restructuring Advisory (London)",
+      "url": "https://jobs.smartrecruiters.com/FRPAdvisory/744000165734182-graduate-trainee-insolvency-administrator",
+      "location": "London, United Kingdom",
+      "status": "acknowledged",
+      "first_seen": "2026-12-22",
+      "updated": "2026-12-22",
+      "applied_on": "2026-12-22",
+      "folder": "",
+      "note": "mail: they confirmed receipt",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-22",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-22",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-22",
+          "status": "acknowledged",
+          "note": "mail: they confirmed receipt"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-22T17:53:00Z",
+        "status": "preparing"
       }
     },
     {
@@ -1896,8 +1901,8 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-22T10:50:48Z",
-        "status": "preparing"
+        "at": "2026-12-22T17:52:00Z",
+        "status": "skipped"
       }
     },
     {
@@ -2213,6 +2218,33 @@
         "at": "2026-12-15T21:30:00Z",
         "status": "skipped"
       }
+    },
+    {
+      "id": "greenhouse:rothesaylife:8729460002",
+      "company": "Rothesay",
+      "role": "Quantitative Risk Junior Trader",
+      "url": "https://job-boards.greenhouse.io/rothesaylife/jobs/8729460002",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-22",
+      "updated": "2026-12-22",
+      "applied_on": "",
+      "folder": "",
+      "note": "Permanent job to start now, wants work experience; no 2027 start",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-22",
+          "status": "skipped",
+          "note": "Permanent job to start now, wants work experience; no 2027 start"
+        }
+      ],
+      "events": [],
+      "page": {}
     },
     {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-graduate-programme-quantitative-credit-risk-trader-265703",
