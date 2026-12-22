@@ -348,41 +348,6 @@
       }
     },
     {
-      "id": "web_search:legal-general:graduate-responsible-investment-programme-london-2027",
-      "company": "Legal & General",
-      "role": "Graduate - Responsible Investment Programme - London - 2027",
-      "url": "https://jobs.smartrecruiters.com/LegalAndGeneral/744000167462219-graduate-responsible-investment-programme-london-2027",
-      "location": "London, United Kingdom",
-      "status": "tailored",
-      "first_seen": "2026-12-22",
-      "updated": "2026-12-22",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-22",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-22",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-22",
-          "status": "tailored",
-          "note": ""
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-22T10:50:48Z",
-        "status": "preparing"
-      }
-    },
-    {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/transaction-analyst-graduate-corporate-real-estate-239165",
       "company": "Tiktok",
       "role": "Transaction Analyst Graduate (Corporate Real Estate)",
@@ -1893,6 +1858,46 @@
       "page": {
         "at": "2026-12-17T02:39:10+00:00",
         "status": "skipped"
+      }
+    },
+    {
+      "id": "web_search:legal-general:graduate-responsible-investment-programme-london-2027",
+      "company": "Legal & General",
+      "role": "Graduate - Responsible Investment Programme - London - 2027",
+      "url": "https://jobs.smartrecruiters.com/LegalAndGeneral/744000167462219-graduate-responsible-investment-programme-london-2027",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-22",
+      "updated": "2026-12-22",
+      "applied_on": "",
+      "folder": "",
+      "note": "Removed by Francois, 22 Dec 2026",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-22",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-22",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-22",
+          "status": "skipped",
+          "note": "Removed by Francois, 22 Dec 2026"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-22T10:50:48Z",
+        "status": "preparing"
       }
     },
     {
