@@ -1,0 +1,166 @@
+{
+ "first_name": "Francois",
+ "last_name": "Guy",
+ "full_name": "Francois Guy",
+ "email": "francoisdguy@gmail.com",
+ "phone": "+44 7886 191376",
+ "address_line1": "28 Martin Lane",
+ "city": "London",
+ "postcode": "EC4R 0DR",
+ "country": "United Kingdom",
+ "linkedin": "linkedin.com/in/francoisdguy",
+ "right_to_work_uk": "yes",
+ "needs_sponsorship_uk": "no",
+ "right_to_work_us": "yes",
+ "needs_sponsorship_us": "no",
+ "university": "Durham University",
+ "degree": "BSc Finance",
+ "degree_class": "First",
+ "graduation_date": "2026-07-02",
+ "current_course": "MSc Real Estate Economics and Finance, London School of Economics and Political Science",
+ "current_course_end": "2027-08-31",
+ "availability": "September 2027, on completion of the MSc",
+ "notice_period": "None",
+ "salary_expectation": "",
+ "how_heard": [
+  "LinkedIn",
+  "/linkedin/",
+  "/job board|jobs board|job site|online job/",
+  "/website|online|internet|web search/",
+  "/indeed|glassdoor|bright network|targetjobs|gradcracker|prospects|milkround/"
+ ],
+ "gender": "Male",
+ "ethnicity": [
+  "Black Caribbean",
+  "Black or Black British - Caribbean",
+  "Black / African / Caribbean / Black British - Caribbean",
+  "/black.*caribbean|caribbean.*black/i",
+  "Mixed - White and Black Caribbean",
+  "/mixed.*black caribbean/i",
+  "Black or African American"
+ ],
+ "disability": "No",
+ "employment": [
+  {
+   "employer": "Meridian Financial Group",
+   "title": "Credit & Underwriting Analyst",
+   "start": "2026-06-01",
+   "end": "2026-09-01",
+   "description": "Private real estate mortgage fund, Providenciales, TCI."
+  },
+  {
+   "employer": "Meridian Financial Group",
+   "title": "Credit & Underwriting Analyst",
+   "start": "2025-06-01",
+   "end": "2025-09-01",
+   "description": "Private real estate mortgage fund, Providenciales, TCI."
+  },
+  {
+   "employer": "Coriats HSMA",
+   "title": "Compliance Assistant",
+   "start": "2024-07-01",
+   "end": "2024-09-01",
+   "description": "Providenciales, TCI."
+  },
+  {
+   "employer": "Baker Tilly",
+   "title": "Accounting Intern",
+   "start": "2022-06-01",
+   "end": "2022-07-01",
+   "description": "Providenciales, TCI."
+  }
+ ],
+ "custom": [
+  {
+   "match": "Current studies",
+   "answer": "MSc Real Estate Economics and Finance, London School of Economics and Political Science, September 2026 to 31 August 2027"
+  },
+  {
+   "match": "Degree",
+   "answer": "BSc Finance, Durham University (St Chad's College), First Class Honours, awarded 2 July 2026"
+  },
+  {
+   "match": "Dissertation",
+   "answer": "Demand-Pull vs. Cost-Push Inflation and the Dynamic Inflation Beta of UK REITs, 2005-2024 (78%)"
+  },
+  {
+   "match": "Employment 1",
+   "answer": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2026"
+  },
+  {
+   "match": "Employment 2",
+   "answer": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2025"
+  },
+  {
+   "match": "Employment 4",
+   "answer": "Coriats HSMA, Providenciales, TCI - Compliance Assistant - July to September 2024"
+  },
+  {
+   "match": "Why responsible investment?",
+   "answer": "My dissertation, marked 78%, asked what inflation does to UK REITs, and the answer depended on what was causing it. That is how I would approach ESG research: test whether a factor is financially material, and under what conditions, rather than assume it is. My work at Meridian Financial Group, a private real estate mortgage fund, showed me the lender's side of the same point. I conducted site visits, monitored construction loans after closing and helped identify budget shortfalls early, when advising the borrower could still change the outcome. Stewardship applies that thinking to companies: an investor stays involved after the money has gone in."
+  },
+  {
+   "match": "/why (do you want to |would you like to |are you )?(join|work (for|at|with)|apply (to|for)|choose|interested in) (us|our|the (firm|company|bank|fund|team|group))|why us\\b|why (this|our) (firm|company|organisation|organization)|why .*legal\\ \\&\\ general/i",
+   "answer": "L&G's Climate Impact Pledge covers more than 5,000 companies across 20 climate-critical sectors and backs engagement with voting consequences, so the research has to stand up to challenge from the companies it concerns. L&G also owns UK property directly and has set a net zero target of 2050 or sooner for those assets. With a real estate background, I would value learning stewardship where it covers both listed companies and private markets."
+  },
+  {
+   "match": "/why (this|the|our) (role|position|programme|program|scheme|internship)|why (are you|do you want to) appl(y|ying) for (this|the) (role|position|programme|scheme)/i",
+   "answer": "The rotations cover both halves of the work: Responsible Investment, where sustainability is built into investment decisions and portfolio monitoring, and Stewardship and ESG Research, where companies are researched, engaged and voted on. I have done property research and credit due diligence, but I have not worked in ESG research or voting, and a programme with a funded professional qualification is the right way to learn them properly."
+  },
+  {
+   "match": "Tell us about a time you used data or analysis to solve a problem",
+   "answer": "For my dissertation I wanted to know whether UK listed real estate protects investors from inflation. I built a three-stage econometric framework in Stata and Python: a structural VAR to separate demand-pull from cost-push inflation, DCC-MGARCH to estimate how the relationship changed over time, and threshold regression to find where it broke. The result was a tipping point at 4% annualised inflation: below it, UK REITs preserved real value; above it, the monetary policy response neutralised the hedge. The dissertation was marked 78%."
+  },
+  {
+   "match": "Tell us about working with others and managing priorities",
+   "answer": "As President of Durham's African-Caribbean Society I led a 12-member committee and a 200-student society while studying for my degree. We ran the Multicultural Ball for 600 attendees, which raised £30k in ticket revenue, and I worked across financial planning, vendor negotiations and sponsorship. I graduated with a First in Finance."
+  },
+  {
+   "match": "Ethnicity",
+   "answer": "Black Caribbean - pick the first the form offers: Black Caribbean; else Mixed - White and Black Caribbean"
+  },
+  {
+   "match": "/\\b(select|which|choose)\\b.{0,30}\\b(university|institution)\\b|\\buniversity you.{0,20}graduat/",
+   "answer": [
+    "London School of Economics",
+    "/london school of economics|\\bLSE\\b/",
+    "Durham University",
+    "/\\bdurham\\b/",
+    "Other – not listed",
+    "/other.{0,5}not listed|not listed|not in (the )?list/"
+   ],
+   "override": true
+  },
+  {
+   "match": "/\\b(faculty|field of study|area of study|subject area|degree subject|discipline|major)\\b/",
+   "answer": [
+    "Finance",
+    "/^finance\\b/",
+    "Economics",
+    "/^business\\b/"
+   ],
+   "override": true
+  },
+  {
+   "match": "/\\bavailable\\b.{0,30}\\b(full|whole|entire) (duration|length|programme|program)\\b/",
+   "answer": "Yes",
+   "override": true
+  },
+  {
+   "match": "/\\b(preferred|earliest|desired|intended)\\b.{0,15}\\bstart\\b|\\bwhen (can|could|would) you (start|join)\\b/",
+   "answer": [
+    "/sep\\w* 2027/",
+    "/(autumn|fall) 2027/",
+    "/late 2027|2027.{0,5}\\(?jul/",
+    "/^2027$/"
+   ],
+   "override": true
+  },
+  {
+   "match": "/\\b(previously|ever|before)\\b.{0,25}\\b(employed|worked)\\b.{0,10}\\b(by|for|at)\\b/",
+   "answer": "No",
+   "override": true
+  }
+ ],
+ "cover_letter": "Dear Hiring Team,\n\nPlease consider me for the Graduate - Responsible Investment Programme in London, starting in September 2027. I bring real estate research experience, an econometrics dissertation on listed real estate, and working experience of monitoring an investment after the money has gone in.\n\nMy dissertation, marked 78%, asked whether UK REITs protect investors from inflation. I built a three-stage framework in Stata and Python and found a tipping point at 4% annualised inflation: below it REITs preserved real value, and above it the monetary policy response neutralised the hedge. The lesson I took from it is that a relationship investors treat as fixed often holds only under certain conditions. I would bring the same question to ESG research: when is this factor financially material, and what is the evidence?\n\nAt Meridian Financial Group, a private real estate mortgage fund, I produced the market research, comparables and feasibility analysis feeding lending decisions, and presented my recommendations directly to the Managing Director. I also conducted site visits as part of ongoing construction monitoring, where a budget shortfall found early could still be put right by advising the borrower. At Coriats HSMA I verified client identity and source-of-funds documentation, and validated portfolio data for more than 30 HNW clients. Both roles taught me to check the evidence before relying on it.\n\nL&G's Climate Impact Pledge covers more than 5,000 companies across 20 climate-critical sectors and backs engagement with voting sanctions, which means the research behind it has to stand up to challenge. L&G also owns UK property directly, with a target of net zero by 2050 or sooner. I have not yet worked in stewardship or voting, and rotating through Responsible Investment and Stewardship and ESG Research, across public and private markets, is how I would like to learn it.\n\nI am studying an MSc in Real Estate Economics and Finance at LSE, which finishes on 31 August 2027, and I can start in September 2027. Thank you for considering my application.\n\nYours sincerely,\n\nFrancois Guy"
+}
