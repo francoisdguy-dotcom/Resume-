@@ -64,6 +64,18 @@ check("a request never makes an unready or unknown job pending", ids() == ["test
 P.REFILL.write_text(json.dumps(["test:a"]))
 check("a request file that is not an object is ignored", ids() == ["test:b"])
 
+# a "pack:" request: only a fill of that pack (or newer) settles it
+(apps / "made-up-a" / "pack" / "pack.json").write_text(json.dumps({"id": "test:a", "link": "https://example.test/a", "built_at": "2026-12-22T17:43:08+00:00"}))
+P.REFILL.write_text(json.dumps({"test:a": "pack:2026-12-22T17:43:08+00:00"}))
+P.DONE.write_text("test:a\t2026-12-22T18:30:00Z\n")
+check("a fill with no pack recorded does not settle a pack request", ids() == ["test:a", "test:b"])
+P.DONE.write_text("test:a\t2026-12-22T18:30:00Z\tpack=2026-12-22T17:37:06+00:00\n")
+check("a fill of the older pack does not settle it", ids() == ["test:a", "test:b"])
+P.DONE.write_text("test:a\t2026-12-22T18:30:00Z\tpack=2026-12-22T17:43:08+00:00\n")
+check("a fill of the new pack settles it", ids() == ["test:b"])
+P.DONE.write_text("test:a\t2026-12-22T18:30:00Z\tpack=2026-12-22T17:43:08+00:00\ntest:a\t2026-12-22T18:40:00Z\n")
+check("the latest line wins for pack requests too", ids() == ["test:a", "test:b"])
+
 P.FIRST = tmp / "jobs" / "fill_first.json"
 P.REFILL.write_text("{}")
 P.DONE.write_text("")
@@ -82,12 +94,17 @@ out = subprocess.run([sys.executable, "-I", str(work / "scripts" / "formfill" / 
                      capture_output=True, text=True)
 line = (work / "jobs" / "filled.txt").read_text().strip()
 check("--done records the id with a UTC time", out.returncode == 0 and line.startswith("test:x\t2") and line.endswith("Z"))
+(work / "applications" / "made-up-x" / "pack").mkdir(parents=True)
+(work / "applications" / "made-up-x" / "pack" / "pack.json").write_text(json.dumps({"id": "test:y", "built_at": "2026-12-22T17:43:08+00:00"}))
+subprocess.run([sys.executable, "-I", str(work / "scripts" / "formfill" / "pending.py"), "--done", "test:y"], capture_output=True, text=True)
+last = (work / "jobs" / "filled.txt").read_text().strip().splitlines()[-1]
+check("--done records the pack it filled from", last.startswith("test:y\t") and last.endswith("\tpack=2026-12-22T17:43:08+00:00"))
 
 real = Path(__file__).resolve().parents[1] / "jobs" / "refill.json"
 if real.exists():
     data = json.loads(real.read_text())
-    check("jobs/refill.json is an object of id to UTC time",
-          isinstance(data, dict) and all(isinstance(v, str) and len(v) == 20 and v.endswith("Z") for v in data.values()))
+    check("jobs/refill.json is an object of id to UTC time or pack:<built_at>",
+          isinstance(data, dict) and all(isinstance(v, str) and ((len(v) == 20 and v.endswith("Z")) or v.startswith("pack:20")) for v in data.values()))
 
 print(f"\n{'All' if not FAILS else len(FAILS)} {'checks pass' if not FAILS else 'failed'}")
 sys.exit(1 if FAILS else 0)

@@ -436,6 +436,9 @@ from `jobs/page.json`, and `jobs/digests/page.html` as `index.html`. Omit the ti
   own `jobs/filled.txt` (not in git); `scripts/formfill/pending.py` treats a request newer than the
   job's filled line as pending again, so the Mac fills it once more. Never for a job already sent.
   To have one filled before the rest (it closes soon), list its id in `jobs/fill_first.json`.
+  After a pack is rebuilt (a better CV), request `"pack:<built_at from its pack.json>"` instead of a
+  time: only a fill made from that pack or a newer one settles it, so a fill already under way on
+  the old copy does not count.
 
 - "apply <company>" - find the job in the tracker or today's records; if it is not already
   `preparing`, set it so (`track.py set <id> preparing`), then run the Apply queue.

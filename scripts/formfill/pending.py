@@ -13,6 +13,9 @@ jobs/filled.txt stays on his Mac (not in git). To have a job filled again, the c
 `"<id>": "<UTC time>"` to jobs/refill.json (in git): a request newer than the job's line in
 filled.txt makes it pending again. Lines in filled.txt are "<id>" or "<id><TAB><UTC time>";
 a line with no time counts as older than any request.
+A request can instead be "pack:<built_at>" (the pack's built_at from pack.json): then only a fill
+of that pack or a newer one settles it. --done writes "<id><TAB><time><TAB>pack=<built_at>" from
+the pack on this Mac's disk, so a fill that ran on an older copy of the pack does not count.
 
 jobs/fill_first.json (in git) is an optional list of job ids to fill before the rest, in that
 order (e.g. one that closes tomorrow). The others keep the tracker's order.
@@ -29,16 +32,24 @@ REFILL = ROOT / "jobs" / "refill.json"
 FIRST = ROOT / "jobs" / "fill_first.json"
 
 
-def done_times():
-    """{job id: time it was filled ("" when the line has none)}; the latest line wins."""
+def done_records():
+    """{job id: (time it was filled, pack built_at it was filled from)}; "" when a line lacks one.
+    The latest line for a job wins."""
     out = {}
     if not DONE.exists():
         return out
     for line in DONE.read_text().splitlines():
-        parts = line.strip().split("\t")
-        if parts[0]:
-            out[parts[0]] = parts[1].strip() if len(parts) > 1 else ""
+        parts = [x.strip() for x in line.strip().split("\t")]
+        if not parts[0]:
+            continue
+        when = parts[1] if len(parts) > 1 else ""
+        built = next((x[5:] for x in parts[2:] if x.startswith("pack=")), "")
+        out[parts[0]] = (when, built)
     return out
+
+
+def done_times():
+    return {k: v[0] for k, v in done_records().items()}
 
 
 def done_ids():
@@ -65,14 +76,30 @@ def fill_first():
 def _is_done(job_id, done, refill):
     if job_id not in done:
         return False
+    when, built = done[job_id] if isinstance(done[job_id], tuple) else (done[job_id], "")
     asked = refill.get(job_id)
-    return not (asked and asked > done[job_id])
+    if not asked:
+        return True
+    if asked.startswith("pack:"):
+        return bool(built) and built >= asked[5:]
+    return when > asked
+
+
+def _local_built_at(job_id):
+    for pj in (ROOT / "applications").glob("*/pack/pack.json"):
+        try:
+            data = json.loads(pj.read_text())
+        except ValueError:
+            continue
+        if data.get("id") == job_id:
+            return str(data.get("built_at") or "")
+    return ""
 
 
 def pending(page_ready=()):
     out = []
     entries = json.loads(TRACKER.read_text()).get("entries", [])
-    done, refill = done_times(), refill_requests()
+    done, refill = done_records(), refill_requests()
     packs = {}
     for pj in (ROOT / "applications").glob("*/pack/pack.json"):
         try:
@@ -102,7 +129,9 @@ def main():
         from datetime import datetime, timezone
         stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         with DONE.open("a") as f:
-            f.write(sys.argv[2].strip() + "\t" + stamp + "\n")
+            job_id = sys.argv[2].strip()
+            built = _local_built_at(job_id)
+            f.write(job_id + "\t" + stamp + ("\tpack=" + built if built else "") + "\n")
         print("Recorded.")
         return 0
     page_ready = set(sys.argv[2:]) if len(sys.argv) > 1 and sys.argv[1] == "--page-ready" else set()
