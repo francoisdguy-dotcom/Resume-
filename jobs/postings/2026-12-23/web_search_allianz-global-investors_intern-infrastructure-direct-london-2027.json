@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "allianz-global-investors:intern-infrastructure-direct-london-2027",
+ "title": "Intern - Infrastructure Direct (London), 2027",
+ "company": "Allianz Global Investors",
+ "url": "https://careers.allianz.com/global/en/job/111348/Intern-Infrastructure-Direct",
+ "description": "Allianz Global Investors - Intern - Infrastructure Direct (London), 2027. Found by the daily web search on 2026-12-23. 5-month internship in the infrastructure investing team, London, ideally from January 2027, so it falls in LSE term time and starts very soon. For recent graduates, 2:1 or equivalent, strong Excel; finance experience helps. Read in search results of Allianz's own careers page, about a month old, which could not be opened from here; no closing date seen.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-23T13:33:06+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-23"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "5-month internship in the infrastructure investing team, London, ideally from January 2027, so it falls in LSE term time and starts very soon. For recent graduates, 2:1 or equivalent, strong Excel; finance experience helps. Read in search results of Allianz's own careers page, about a month old, which could not be opened from here; no closing date seen."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Infrastructure investing internship, ideally from January. In term time."
+}

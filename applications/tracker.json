@@ -177,41 +177,6 @@
       }
     },
     {
-      "id": "web_search:battery-ventures:2027-private-equity-internship-london",
-      "company": "Battery Ventures",
-      "role": "2027 Private Equity Internship - London",
-      "url": "https://job-boards.greenhouse.io/batteryventures/jobs/5505717008",
-      "location": "London, United Kingdom",
-      "status": "tailored",
-      "first_seen": "2026-12-22",
-      "updated": "2026-12-22",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-22",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        },
-        {
-          "date": "2026-12-22",
-          "status": "preparing",
-          "note": "from the page"
-        },
-        {
-          "date": "2026-12-22",
-          "status": "tailored",
-          "note": ""
-        }
-      ],
-      "events": [],
-      "page": {
-        "at": "2026-12-22T17:53:00Z",
-        "status": "preparing"
-      }
-    },
-    {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/investment-banking-internship-257989",
       "company": "GP Bullhound",
       "role": "Investment Banking Internship",
@@ -325,6 +290,46 @@
         "at": "2026-12-17T01:29:09+00:00",
         "status": "submitted",
         "applied_on": "2026-12-15"
+      }
+    },
+    {
+      "id": "web_search:battery-ventures:2027-private-equity-internship-london",
+      "company": "Battery Ventures",
+      "role": "2027 Private Equity Internship - London",
+      "url": "https://job-boards.greenhouse.io/batteryventures/jobs/5505717008",
+      "location": "London, United Kingdom",
+      "status": "acknowledged",
+      "first_seen": "2026-12-22",
+      "updated": "2026-12-22",
+      "applied_on": "2026-12-22",
+      "folder": "",
+      "note": "mail: they confirmed receipt",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-22",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-22",
+          "status": "tailored",
+          "note": ""
+        },
+        {
+          "date": "2026-12-22",
+          "status": "acknowledged",
+          "note": "mail: they confirmed receipt"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-22T17:53:00Z",
+        "status": "preparing"
       }
     },
     {

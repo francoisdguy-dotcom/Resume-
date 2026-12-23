@@ -335,6 +335,30 @@ FINDS = {
          "could not be opened from here. Start month not stated.",
          "https://careers.petroineos.com/postings/03419193-1f0f-4070-b649-e80ce5e9eae5",
          "Oil trading graduate programme. Closes 4 Jan. Start month not stated."),
+        # 23 Dec, 13:12 London run. Ardian is on Ardian's own openings page, read today. The other two sites
+        # cannot be opened from the cloud.
+        ("Ardian", "Secondaries & Primaries Intern - March 2027 (London)", "investing", "",
+         "5.5-month internship from March 2027 in Ardian's London office, so it overlaps the LSE spring and "
+         "summer terms. Helps the deal team monitor the portfolio and price new secondary deals (buying stakes "
+         "in private equity funds). A job site's copy asks for a degree finished or about to finish, 2:1 or "
+         "better; a past internship helps but is not a must. Listed on Ardian's own openings page on 23 Dec "
+         "2026; no closing date seen there.",
+         "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/London/Secondaries---Primaries-Intern---March-2027---London_JR1002365",
+         "Private equity internship from March 2027. Overlaps LSE terms.", "Internship"),
+        ("RSM UK", "Private Equity Coverage Graduate - New Business (London), September 2027", "corporate_finance", "",
+         "September 2027 start, London. One job tracker shows it opened 9 Dec 2026 and still open when checked "
+         "on 23 Dec. RSM's own site cannot be opened from here, so the duties, entry rules and closing date "
+         "were not seen. The title suggests winning work from private equity firms rather than investing. The "
+         "link is RSM's graduate page, not the job itself: look for this title there.",
+         "https://careers.rsmuk.com/uk/en/graduates",
+         "Private equity client role, Sept 2027. Seen on one tracker only; check it."),
+        ("Allianz Global Investors", "Intern - Infrastructure Direct (London), 2027", "investing", "",
+         "5-month internship in the infrastructure investing team, London, ideally from January 2027, so it "
+         "falls in LSE term time and starts very soon. For recent graduates, 2:1 or equivalent, strong Excel; "
+         "finance experience helps. Read in search results of Allianz's own careers page, about a month old, "
+         "which could not be opened from here; no closing date seen.",
+         "https://careers.allianz.com/global/en/job/111348/Intern-Infrastructure-Direct",
+         "Infrastructure investing internship, ideally from January. In term time.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
