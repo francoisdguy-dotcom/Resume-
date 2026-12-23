@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "petroineos:commercial-graduate-programme-2027-london",
+ "title": "Commercial Graduate Programme 2027 (London)",
+ "company": "Petroineos",
+ "url": "https://careers.petroineos.com/postings/03419193-1f0f-4070-b649-e80ce5e9eae5",
+ "description": "Petroineos - Commercial Graduate Programme 2027 (London). Found by the daily web search on 2026-12-23. 24-month fixed-term programme at an oil trading firm, with possible rotations in trading operations, trading analysis and strategy. Closes 4 January 2027 and may close early. Asks for a CV of up to two pages and a one-page cover letter. Read in search results of Petroineos's own careers page, which could not be opened from here. Start month not stated.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": "2027-01-04",
+ "employment_type": "Graduate programme",
+ "workplace": null,
+ "fetched_at": "2026-12-23T07:34:39+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-23"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "graduate-2027",
+  "cv_track": "lending",
+  "notes": [
+   "24-month fixed-term programme at an oil trading firm, with possible rotations in trading operations, trading analysis and strategy. Closes 4 January 2027 and may close early. Asks for a CV of up to two pages and a one-page cover letter. Read in search results of Petroineos's own careers page, which could not be opened from here. Start month not stated."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Oil trading graduate programme. Closes 4 Jan. Start month not stated."
+}

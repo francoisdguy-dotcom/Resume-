@@ -174,6 +174,11 @@
     "on": "2026-12-19T19:17:46+00:00",
     "state": "open"
   },
+  "web_search:frp-advisory:graduate-trainee-forensic-services-london": {
+    "how": "Live on FRP's own SmartRecruiters board 23 Dec; no closing date shown",
+    "on": "2026-12-23T07:34:50+00:00",
+    "state": "open"
+  },
   "web_search:frp-advisory:graduate-trainee-insolvency-administrator-restructuring-advi": {
     "how": "Live on FRP's own SmartRecruiters board, posted 7 Dec; no closing date shown",
     "on": "2026-12-22T13:20:23+00:00",
@@ -187,6 +192,11 @@
   "web_search:grant-thornton:debt-capital-advisory-graduate-programme-autumn-2027-london": {
     "how": "Official listing shows Apply now in search results but no closing date; a guide says GT advisory listings closed; page not readable here",
     "on": "2026-12-16T07:37:20+00:00",
+    "state": "unknown"
+  },
+  "web_search:houlihan-lokey:financial-analyst-portfolio-valuation-structured-products-20": {
+    "how": "On Houlihan Lokey's own campus list per search, about 19 Dec; page can't be opened from here",
+    "on": "2026-12-23T07:34:50+00:00",
     "state": "unknown"
   },
   "web_search:kbra-kroll-bond-rating-agency:2027-intern-cmbs-london": {
@@ -234,6 +244,11 @@
     "on": "2026-12-20T13:19:44+00:00",
     "state": "open"
   },
+  "web_search:petroineos:commercial-graduate-programme-2027-london": {
+    "how": "Petroineos's own page says closes 4 Jan 2027 per search; page can't be opened from here",
+    "on": "2026-12-23T07:34:50+00:00",
+    "state": "unknown"
+  },
   "web_search:point72:macro-data-analyst-internship-london": {
     "how": "Still live on Point72's own Greenhouse board, checked 22 Dec",
     "on": "2026-12-22T13:20:22+00:00",
@@ -247,6 +262,11 @@
   "web_search:schroders:2027-banking-lending-trading-within-wealth-management-gradua": {
     "how": "Posted 15 Dec on Schroders' own site per search; page can't be opened from here",
     "on": "2026-12-22T13:20:23+00:00",
+    "state": "unknown"
+  },
+  "web_search:smartestenergy:graduate-trading-scheme-september-2027-london": {
+    "how": "Own careers page says closes 31 Jan 2027 per search; page can't be opened from here",
+    "on": "2026-12-23T07:34:50+00:00",
     "state": "unknown"
   },
   "web_search:tudor-group:summer-internship-2027-london": {

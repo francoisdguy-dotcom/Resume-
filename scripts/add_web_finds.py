@@ -303,6 +303,39 @@ FINDS = {
          "https://targetjobs.co.uk/jobs/investment-management-internship-265117",
          "Investment internship from 29 June. Closes 10 Jan; check MSc is OK.", "Internship"),
     ],
+    # Found 23 Dec 2026 (07:12 London run). FRP read through its own SmartRecruiters board: live. The
+    # other three come from search results of the employers' own careers pages, which cannot be opened
+    # from the cloud.
+    "2026-12-23": [
+        ("FRP Advisory", "Graduate Trainee - Forensic Services (London)", "advisory", "",
+         "Target start September 2027, Cannon Street, London. Forensic accounting on disputes and "
+         "investigations, training for the ACA. Working towards or recently finished a degree, 1st or 2:1; "
+         "strong A-levels, including Maths if it is not shown at degree level; Excel. Accountancy training "
+         "rather than deal work. A separate job from the FRP insolvency role he has already applied to. "
+         "Posted 25 Nov 2026; no closing date shown.",
+         "https://jobs.smartrecruiters.com/FRPAdvisory/744000163747979-graduate-trainee-forensic-services",
+         "Forensic accounting graduate, Sept 2027. You already applied to FRP once."),
+        ("Houlihan Lokey", "Financial Analyst, Portfolio Valuation - Structured Products, 2027 Graduate (London)", "credit", "",
+         "Values structured credit: mortgage portfolios, CLOs, ABS and capital relief trades. Curzon Street, "
+         "London. A job site's copy asks for people graduating October 2026 to October 2027. Listed on Houlihan "
+         "Lokey's own campus careers page in search results, posted about 19 Dec 2026. Start date and closing "
+         "date not seen. The link is their campus jobs page, not the job itself: look for this title there.",
+         "https://hl.wd1.myworkdayjobs.com/Campus",
+         "Valuing mortgage and credit portfolios. New 19 Dec; start date not seen."),
+        ("SmartestEnergy", "Graduate Trading Scheme - September 2027 (London)", "investing", "2027-01-31",
+         "Two-year rotational scheme in energy trading from September 2027, Canary Wharf, hybrid, 35,000 pounds. "
+         "Closes 31 January 2027. Read in search results of SmartestEnergy's own careers page, which could "
+         "not be opened from here. Degree requirement not seen.",
+         "https://smartestenergy.teamtailor.com/jobs/8793442-graduate-trading-scheme",
+         "Energy trading graduate scheme, London, Sept 2027. Closes 31 Jan."),
+        ("Petroineos", "Commercial Graduate Programme 2027 (London)", "investing", "2027-01-04",
+         "24-month fixed-term programme at an oil trading firm, with possible rotations in trading operations, "
+         "trading analysis and strategy. Closes 4 January 2027 and may close early. Asks for a CV of up to two "
+         "pages and a one-page cover letter. Read in search results of Petroineos's own careers page, which "
+         "could not be opened from here. Start month not stated.",
+         "https://careers.petroineos.com/postings/03419193-1f0f-4070-b649-e80ce5e9eae5",
+         "Oil trading graduate programme. Closes 4 Jan. Start month not stated."),
+    ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
               "advisory": 5.2, "corporate_finance": 5.0}

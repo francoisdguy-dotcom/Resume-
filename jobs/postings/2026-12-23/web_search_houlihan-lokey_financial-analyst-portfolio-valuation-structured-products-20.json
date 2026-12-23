@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "houlihan-lokey:financial-analyst-portfolio-valuation-structured-products-20",
+ "title": "Financial Analyst, Portfolio Valuation - Structured Products, 2027 Graduate (London)",
+ "company": "Houlihan Lokey",
+ "url": "https://hl.wd1.myworkdayjobs.com/Campus",
+ "description": "Houlihan Lokey - Financial Analyst, Portfolio Valuation - Structured Products, 2027 Graduate (London). Found by the daily web search on 2026-12-23. Values structured credit: mortgage portfolios, CLOs, ABS and capital relief trades. Curzon Street, London. A job site's copy asks for people graduating October 2026 to October 2027. Listed on Houlihan Lokey's own campus careers page in search results, posted about 19 Dec 2026. Start date and closing date not seen. The link is their campus jobs page, not the job itself: look for this title there.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Graduate programme",
+ "workplace": null,
+ "fetched_at": "2026-12-23T07:34:39+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-23"
+ },
+ "assessment": {
+  "score": 6.2,
+  "signals": [
+   "credit"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "graduate-2027",
+  "cv_track": "lending",
+  "notes": [
+   "Values structured credit: mortgage portfolios, CLOs, ABS and capital relief trades. Curzon Street, London. A job site's copy asks for people graduating October 2026 to October 2027. Listed on Houlihan Lokey's own campus careers page in search results, posted about 19 Dec 2026. Start date and closing date not seen. The link is their campus jobs page, not the job itself: look for this title there."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Valuing mortgage and credit portfolios. New 19 Dec; start date not seen."
+}

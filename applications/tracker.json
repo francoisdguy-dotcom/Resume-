@@ -1,29 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "entries": [
-    {
-      "id": "workable_search:0f80a0f2-c476-44bb-bd9c-631bd2321189",
-      "company": "900 Stewart Avenue Careers",
-      "role": "Real Estate Lending Underwriter",
-      "url": "https://jobs.workable.com/view/2V2JJ1KrY82GUQ7Z3kYxPp/real-estate-lending-underwriter-in-garden-city-south-at-900-stewart-avenue-careers",
-      "location": "Garden City South, New York, United States",
-      "status": "shortlisted",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        }
-      ],
-      "events": [],
-      "page": {}
-    },
     {
       "id": "trackr_paste:alvarez-marsal:2027-graduate-restructuring",
       "company": "Alvarez & Marsal",
@@ -65,50 +43,6 @@
         "applied_on": "",
         "events": []
       }
-    },
-    {
-      "id": "workable_search:af89ad74-9c83-4ce7-963e-9f16ce949b16",
-      "company": "Castle Trust Bank",
-      "role": "Bridging Underwriter",
-      "url": "https://jobs.workable.com/view/nFdAcHbCLcthbPTUwfibid/hybrid-bridging-underwriter-in-london-at-castle-trust-bank",
-      "location": "London, England, United Kingdom",
-      "status": "shortlisted",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        }
-      ],
-      "events": [],
-      "page": {}
-    },
-    {
-      "id": "workable_search:2c8b88b5-34ef-4d26-854f-45a88520cb5b",
-      "company": "G MASS",
-      "role": "Graduate Underwriting Assistant Consultant",
-      "url": "https://jobs.workable.com/view/6v34E2auqVdfkcVaQiuSVz/hybrid-graduate-underwriting-assistant-consultant-in-london-at-g-mass",
-      "location": "London, England, United Kingdom",
-      "status": "shortlisted",
-      "first_seen": "2026-12-15",
-      "updated": "2026-12-15",
-      "applied_on": "",
-      "folder": "",
-      "note": "",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "status": "shortlisted",
-          "note": "found by the job finder"
-        }
-      ],
-      "events": [],
-      "page": {}
     },
     {
       "id": "trackr_paste:pwc:deals-graduate-2027",
@@ -592,8 +526,9 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-22T17:53:00Z",
-        "status": "preparing"
+        "at": "2026-12-22T19:33:47+00:00",
+        "status": "acknowledged",
+        "applied_on": "2026-12-22"
       }
     },
     {
@@ -2244,7 +2179,12 @@
         }
       ],
       "events": [],
-      "page": {}
+      "page": {
+        "at": "2026-12-22T19:36:00+00:00",
+        "status": "skipped",
+        "applied_on": "",
+        "events": []
+      }
     },
     {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/2027-graduate-programme-quantitative-credit-risk-trader-265703",

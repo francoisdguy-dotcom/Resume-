@@ -1,0 +1,38 @@
+{
+  "source": "workable_search",
+  "source_id": "77a8cd14-70e9-41a9-95eb-2258b5c72bd5",
+  "title": "Salesforce Recruiter / Business Development Manager (POD Solutions)",
+  "company": "MaxAccelerate",
+  "url": "https://jobs.workable.com/view/fM1CHYz6CuB8KNAMhHznFk/remote-salesforce-recruiter-%2F-business-development-manager-(pod-solutions)-in-london-at-maxaccelerate",
+  "description": "📍 Location: Remote (Work from anywhere) or HQ in Dubai\n📅 Career Growth: Opportunity to move into a Director position within 24-36 months\n💰 Competitive base salary + high commission structure\nAbout Us\nMaxaccelerate Technology Group is a global leader in technology solutions and consulting, specializing in Salesforce, DevOps, and enterprise cloud technologies . We provide Salesforce POD solutions —dedicated teams of certified consultants, developers, and architects —to help businesses scale their Salesforce capabilities efficiently.\nAs part of our growth, we’re seeking an experienced Business Development Manager with a background in technical contract recruitment who can strategically position and sell our Salesforce POD solutions to consultancies, partners, and enterprise clients.\n\nKey Responsibilities\n🔹 Sales Strategy & Business Development\n- Develop and execute a go-to-market strategy for selling Salesforce PODs (pre-assembled teams of Salesforce specialists).\n- Identify and target Salesforce consultancies, end-users, and system integrators that need contract teams for projects.\n- Position the POD model as a cost-effective, flexible, and scalable alternative to traditional hiring.\n- Drive outbound prospecting , lead generation, and strategic partnerships to win new business.\n- Work closely with leadership to refine pricing models, service offerings, and value propositions .\n🔹 Client Engagement & Relationship Management\n- Act as a trusted advisor , educating clients on the benefits of on-demand Salesforce teams vs. traditional hiring.\n- Lead high-level conversations with CTOs, CIOs, Heads of CRM, and IT Directors .\n- Manage contract negotiations , service agreements, and deal closures.\n- Continuously refine the sales process based on market trends, client feedback, and competitor analysis .\n🔹 Market Expansion & Growth\n- Develop a scalable, repeatable strategy to expand Salesforce POD sales globally.\n- Identify new industries and regions where the POD model can be a game-changer.\n- Collaborate with marketing to generate leads, build case studies, and create compelling sales collateral .\n- Track and report key KPIs, revenue growth, and client satisfaction metrics .\n\nWho We’re Looking For\n✅ Experience & Skills\n- 3+ years in technical contract recruitment, staffing, or workforce solutions within Salesforce, DevOps, or enterprise tech .\n- Proven track record in selling technology contract teams, recruitment solutions, or managed services .\n- Strong understanding of the Salesforce ecosystem , including demand for Admins, Developers, Architects, and Consultants.\n- Ability to develop a structured sales process and execute a high-impact business development strategy .\n- Skilled in B2B sales, account management, and consultative selling .\n✅ Mindset & Personality\n- Entrepreneurial mindset with a passion for scaling a high-growth sales solution .\n- Self-driven and capable of owning a business unit from strategy to execution .\n- Strong negotiation, networking, and presentation skills .\n- Ability to work independently or relocate to Dubai HQ if desired.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2025-09-26T11:48:42.600Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "remote",
+  "fetched_at": "2026-12-23T07:20:24+00:00",
+  "query": "development manager real estate",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "asset_and_development"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title names no role in his field, so the body's matches read as coincidence (it would otherwise have scored 0.0)",
+    "starts_now": true
+  }
+}
