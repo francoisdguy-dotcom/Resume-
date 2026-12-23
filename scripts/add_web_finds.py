@@ -359,6 +359,24 @@ FINDS = {
          "which could not be opened from here; no closing date seen.",
          "https://careers.allianz.com/global/en/job/111348/Intern-Infrastructure-Direct",
          "Infrastructure investing internship, ideally from January. In term time.", "Internship"),
+        # 23 Dec, 19:12 London run. Neither employer's site can be opened from the cloud; both were read in
+        # search results only.
+        ("United Trust Bank", "Graduate Programme 2027 - Corporate Functions (London)", "credit", "2027-01-01",
+         "24-month programme from September 2027 at a London specialist bank, rotating through finance, treasury, "
+         "credit, risk, and compliance and financial crime. For people graduating 2024 to 2027, any degree; "
+         "assessment centre 23 February 2027. Closes 1 January 2027 per Bright Network, and may close early. "
+         "UTB's own vacancy page lists it (reference GR-01-27) in search results but could not be opened from here. "
+         "The link is that vacancy page: look for the reference there.",
+         "https://www.utbank.co.uk/?p=1087",
+         "Bank graduate scheme with a credit rotation, Sept 2027. Closes 1 Jan."),
+        ("LGT Capital Partners", "Private Equity Off-Cycle Internship - Capital Solutions (London), March 2027", "investing", "",
+         "3 to 4 month internship, ideally from March 2027, in London or near Zurich, so it overlaps the LSE spring "
+         "and summer terms. Secondary deals, valuation and due diligence. For bachelor's or master's students "
+         "graduating in summer 2027 or 2028, ideally penultimate year; past finance experience preferred. "
+         "Bright Network says rolling review, may close early. Read in search results of LGT's own job page, which "
+         "could not be opened from here; no closing date seen.",
+         "https://lgtcp.wd502.myworkdayjobs.com/en-US/lgtcpcurrentvacancies/job/Private-Equity-Off-Cycle-Internship---Investment-Team--Capital-Solutions-_JR2004",
+         "Private equity internship from March 2027. Overlaps LSE terms.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,

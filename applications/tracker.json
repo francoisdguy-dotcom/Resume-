@@ -328,8 +328,9 @@
       ],
       "events": [],
       "page": {
-        "at": "2026-12-22T17:53:00Z",
-        "status": "preparing"
+        "at": "2026-12-23T13:33:14+00:00",
+        "status": "acknowledged",
+        "applied_on": "2026-12-22"
       }
     },
     {

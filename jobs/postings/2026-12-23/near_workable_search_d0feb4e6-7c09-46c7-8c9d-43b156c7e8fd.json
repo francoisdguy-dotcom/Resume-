@@ -1,0 +1,40 @@
+{
+  "source": "workable_search",
+  "source_id": "d0feb4e6-7c09-46c7-8c9d-43b156c7e8fd",
+  "title": "Senior Business Transformation Consultant",
+  "company": "Anaqua",
+  "url": "https://jobs.workable.com/view/rNQHWKHEHfmgCavZgARFmi/hybrid-senior-business-transformation-consultant-in-london-at-anaqua",
+  "description": "Anaqua is seeking an experienced Senior Consultant to join our Catalyst Consulting team. This is a specialized team within Anaqua's Client Experience organization, dedicated to helping clients maximize their investment in Anaqua solutions. Through strategic advisory, operational assessments, and transformation initiatives, our Catalyst consultants’ partner with clients to improve efficiency, strengthen processes, and achieve long-term success.\nIn this client-facing role, you will develop strategic recommendations, and lead transformation initiatives for the clients you are partnered with. You'll serve as a trusted advisor to clients, combining consulting expertise, project leadership, and technology knowledge to deliver measurable business outcomes.\n\nYou’ll Love This Job If You Like To:\n- Lead client consulting engagements focused on IP operations, process optimization, technology adoption, and organizational transformation.\n- Conduct operational assessments, stakeholder interviews, and workshops to identify opportunities for improvement.\n- Develop actionable recommendations and strategic roadmaps aligned with client business objectives.\n- Lead complex, cross-functional projects, managing scope, timelines, risks, deliverables, and stakeholder communications.\n- Partner with clients and Anaqua technical teams to translate business requirements into effective system configurations and workflows.\n- Support software implementations, process redesign, change management, and user adoption initiatives.\n- Serve as a trusted advisor to senior client stakeholders, providing strategic guidance and communicating recommendations.\n- Contribute to engagement scoping, proposals, and commercial discussions.\n- Build lasting client relationships and identify opportunities for continued engagement.\n- Collaborate with internal teams to strengthen consulting methodologies, tools, and best practices.\n\nWhat You’ll Need To Be Successful:\n- Bachelor’s Degree & 8+ years of experience in management consulting, business transformation, enterprise software consulting, or IP operations.\n- Demonstrated success leading complex, client-facing consulting engagements and cross-functional projects.\n- Strong experience in business process assessment, workflow optimization, and operational improvement.\n- Knowledge of enterprise software implementation lifecycles, including requirements gathering, configuration, testing, and deployment.\n- Experience with project management methodologies, including Agile or sprint-based delivery.\n- Excellent communication, presentation, and stakeholder management skills, with the ability to influence senior leadership.\n- Strong analytical, problem-solving, and organizational skills.\n- Experience leveraging AI tools to improve consulting efficiency, analysis, and deliverables.\n\nPreferred:\n- Experience within intellectual property, legal operations, or other process-intensive industries.\n- Familiarity with enterprise platforms such as Anaqua AQX, ServiceNow, Salesforce, or similar solutions.\n- Experience with organizational change management and technology adoption.\n- Background in a consulting firm or professional services environment.\n- Relevant project management or change management certifications.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-23T15:06:07.356Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-23T19:16:22+00:00",
+  "query": "property economist",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "real_estate"
+    ],
+    "evidence": [],
+    "blockers": [
+      "States ~8+ years' experience - he has placement-level experience"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~8+ years' experience - he has placement-level experience",
+    "starts_now": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "source": "workable_search",
+  "source_id": "a8bdc71a-563e-4d0a-b7bb-af2cc9466c54",
+  "title": "Portfolio Analyst",
+  "company": "Ki",
+  "url": "https://jobs.workable.com/view/mQxjK8e3nQTmCmuhxBvqns/hybrid-portfolio-analyst-in-london-at-ki",
+  "description": "Who are we?👋\nLook at the latest headlines and you will see something Ki insures. Think space shuttles, world tours, wind farms, and even footballers’ legs.\nKi’s mission is simple. Digitally disrupt and revolutionise a 335-year-old market. Working with Google and UCL, Ki has created a platform that uses algorithms, machine learning and large language models to give insurance brokers quotes in seconds, rather than days.\nKi is proudly the biggest global algorithmic insurance carrier. It is the fastest growing syndicate in the Lloyd's of London market, and the first ever to make $100m in profit in 3 years.\nKi’s teams have varied backgrounds and work together in an agile, cross-functional way to build the very best experience for its customers. Ki has big ambitions but needs more excellent minds to challenge the status-quo and help it reach new horizons.\n\nWhere you come in?\nAs a Portfolio Analyst, you’ll work closely with our portfolio managers and senior portfolio analysts to proactively drive underwriting performance using cutting-edge analytics. In this role, you’ll help us make key decisions on our portfolios and enhance the balance, quality, and mix of Ki's business. You'll partner closely with our actuarial team, support business planning and performance reviews, and build powerful management information, dashboards, and metrics to guide our future success.\n\nWhat you will be doing: 🖋️\n- To assist the Portfolio Manager and Senior Portfolio Analysts across the pillars of the portfolio management team, working across all areas.\n- Monitor portfolio performance, mix and balance including analysing pricing trends and loss ratio performance and begin to assist with the development of proposals for consideration.\n- Help with the Portfolio Management's contributions to activities such as Business Planning, Outwards Reinsurance, Lloyd's reviews, Reserving and Exposure Management.\n- Assess the syndicates Ki follows and whether the current panel of syndicates is optimal.\n- Running simulation analysis on as-if portfolios to assess impact of proposed underwriting actions.\n- Assist with renewals optimisation.\n- To begin to understand the algorithmic and pricing capabilities at Ki and how to leverage these to optimise the portfolio. As well as an understanding of the distribution strategy and how this fits in with Ki’s underwriting appetite.\n- To provide analytical support to the Underwriting functions and support the analysis of business partner performance, coordinating activities with the wider Portfolio Management and Underwriting teams.\n- To assist in the preparation of materials for Ki governance committees such as the Portfolio Underwriting Committee, including regulatory and statutory reporting and returns to Lloyd's, as required.\n- Actively seek out additional data sources to improve analytics, aggregation monitoring and risk selection. Taking an interest in market trends to ensure portfolio actions are aligned to the future state of the market.\n- Ad-hoc analytics depending on current requirements.\n- Use AI tools and data to build management insight, metrics and dashboards that monitor and manage the business, and communicate those insights to Ki's wider stakeholders.\n- Support the Portfolio Managers and Underwriting team by researching forward-looking indicators and new data sources, building portfolio, cycle and underwriting appetite analysis tools, and delivering project-based analysis that improves Ki's underwriting and risk performance.\n- To support input into the business plan development, liaising with Portfolio Underwriting and broader Portfolio Management team as needed.\n- Ensuring that appropriate techniques, processes and assumptions are used. Meeting all the governance, controls and timeframes requirements.\n\n- A degree in a mathematical or analytical field or equivalent commercial experience\n- Experience deriving insights by analysis of datasets\n- Some insurance knowledge, or at least an interest in the industry\n- Ideally comfortable writing SQL; minimum strong Excel skills\n- Clear and concise communication of analytical results to the Portfolio Manager and the wider business\n- This role sits within the Portfolio Management function so will particularly suit individuals who have an interest in risk selection, underwriting or analytics\n- Demonstrate ability to be organised, structured and prioritise workloads\n- Desire to bring creative and innovative solutions",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-23T16:30:48.034Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-23T19:30:36+00:00",
+  "query": "investment analyst graduate",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 4.1,
+    "signals": [
+      "credit_analysis",
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (asset management)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Scored 4.1, below the 4.5 threshold",
+    "starts_now": true
+  }
+}

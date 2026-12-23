@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "united-trust-bank:graduate-programme-2027-corporate-functions-london",
+ "title": "Graduate Programme 2027 - Corporate Functions (London)",
+ "company": "United Trust Bank",
+ "url": "https://www.utbank.co.uk/?p=1087",
+ "description": "United Trust Bank - Graduate Programme 2027 - Corporate Functions (London). Found by the daily web search on 2026-12-23. 24-month programme from September 2027 at a London specialist bank, rotating through finance, treasury, credit, risk, and compliance and financial crime. For people graduating 2024 to 2027, any degree; assessment centre 23 February 2027. Closes 1 January 2027 per Bright Network, and may close early. UTB's own vacancy page lists it (reference GR-01-27) in search results but could not be opened from here. The link is that vacancy page: look for the reference there.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": "2027-01-01",
+ "employment_type": "Graduate programme",
+ "workplace": null,
+ "fetched_at": "2026-12-23T19:32:56+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-23"
+ },
+ "assessment": {
+  "score": 6.2,
+  "signals": [
+   "credit"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "graduate-2027",
+  "cv_track": "lending",
+  "notes": [
+   "24-month programme from September 2027 at a London specialist bank, rotating through finance, treasury, credit, risk, and compliance and financial crime. For people graduating 2024 to 2027, any degree; assessment centre 23 February 2027. Closes 1 January 2027 per Bright Network, and may close early. UTB's own vacancy page lists it (reference GR-01-27) in search results but could not be opened from here. The link is that vacancy page: look for the reference there."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Bank graduate scheme with a credit rotation, Sept 2027. Closes 1 Jan."
+}

@@ -1,0 +1,39 @@
+{
+  "source": "workable_search",
+  "source_id": "296b715b-9a3b-4730-afb8-70bfb9b342ad",
+  "title": "Operations Manager (Valuation)",
+  "company": "Cluttons",
+  "url": "https://jobs.workable.com/view/67DMCtumhTPVkkd1zViPgk/hybrid-operations-manager-(valuation)-in-london-at-cluttons",
+  "description": "The role\nWe're looking for a forward-thinking, commercially minded Valuation Operations Manager to help transform how our Valuation business operates. AI, automation and emerging technology will be at the heart of this role. We're looking for someone who is curious about what's possible, excited by innovation and passionate about finding smarter ways of working.\nWorking with our Valuations teams across London, Manchester and Newcastle, you'll identify opportunities to improve efficiency, strengthen commercial performance and make better use of technology. You'll also keep an eye on industry developments and competitor activity, helping us challenge traditional approaches and stay ahead.\n\nThe best things about the role\n- Shape our approach to AI: Explore, test and implement practical applications of AI and automation across Valuations.\n- Make the role your own: Identify opportunities, challenge existing practices and lead meaningful change. This is an entirely new role for you to shape.\n- Influence business performance: Work closely with senior leaders to improve efficiency, profitability and ways of working.\n- Drive innovation: Explore emerging technology and industry developments to help Cluttons stay competitive.\n- See the impact: Deliver projects that create measurable improvements and release valuable fee-earner capacity.\n\nResponsibilities\nOperational improvement and transformation\n\n- Review and improve the end-to-end valuation instruction process.\n- Identify inefficiencies and lead projects to improve processes, consistency and performance.\n- Develop scalable ways of working across our Valuations teams.\n- Work closely with Valuations leadership and Business Support to embed sustainable improvements.\n\nAI, innovation and technology\n\n- Identify opportunities to use AI and automation to streamline processes, reduce manual work and improve efficiency.\n- Research emerging technologies, competitor activity and industry trends to identify opportunities for innovation.\n- Develop, test and implement practical AI solutions, measuring their effectiveness and commercial benefits.\n- Encourage technology adoption and ensure solutions align with company governance and professional standards.\n\nCommercial performance and systems\n\n- Analyse utilisation, timesheets and financial data to identify opportunities to improve profitability.\n- Identify ways to reduce non-fee-earning activities and release surveyor capacity.\n- Oversee the operational effectiveness of key systems, including Valos, Argus and KEL.\n- Review technology investments and identify opportunities to improve value for money.\n- Strengthen operational controls, compliance processes and audit readiness.\n\n- Experience in operational management, business transformation or process improvement.\n- A genuine enthusiasm for AI, automation and emerging technology, with the curiosity to explore practical business applications.\n- Experience delivering improvements with demonstrable commercial benefits.\n- Strong analytical and commercial skills, with confidence interpreting operational and financial data.\n- Experience implementing or improving business systems and processes.\n- Excellent project management, communication and stakeholder engagement skills.\n- A proactive, solutions-focused approach, with the confidence to challenge existing ways of working.\n- Familiarity with platforms such as Monday.com and Microsoft 365 would be advantageous.\n- Experience within property or professional services would be beneficial but is not essential.\n\nAbove all, we're looking for someone who is curious, commercially minded and excited about doing things differently. Someone who doesn't just identify opportunities for improvement but has the drive and ability to make them happen.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-23T14:58:22.900Z",
+  "closes": null,
+  "employment_type": "",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-23T19:16:43+00:00",
+  "query": "property economist",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 1.6,
+    "signals": [
+      "real_estate"
+    ],
+    "evidence": [],
+    "blockers": [
+      "Requires Argus/CoStar - hard bucket-C gap (M12: no exposure, hard boundary)"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Requires Argus/CoStar - hard bucket-C gap (M12: no exposure, hard boundary)",
+    "starts_now": true
+  }
+}
