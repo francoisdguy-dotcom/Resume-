@@ -378,6 +378,26 @@ FINDS = {
          "https://lgtcp.wd502.myworkdayjobs.com/en-US/lgtcpcurrentvacancies/job/Private-Equity-Off-Cycle-Internship---Investment-Team--Capital-Solutions-_JR2004",
          "Private equity internship from March 2027. Overlaps LSE terms.", "Internship"),
     ],
+    # Found 24 Dec 2026 (07:12 London run). Neither site can be opened from the cloud; both were read in
+    # search results only.
+    "2026-12-24": [
+        ("PAI Partners", "Investment Group Internship - London, H1 2027 (6 months)", "investing", "",
+         "6-month private equity internship in London, first half of 2027, so it overlaps the LSE terms; exact "
+         "start date not seen. Analysing deals, supporting live transactions and following portfolio companies "
+         "with the London team. The ideal candidate has already done an internship in M&A, strategy consulting or "
+         "private equity. Listed on PAI's own careers page in search results, which could not be opened from "
+         "here; Bright Network shows a rolling deadline.",
+         "https://careers.paipartners.com/o/london-investment-group-internship-6-months-h1-27",
+         "Private equity internship, early 2027. Overlaps LSE terms.", "Internship"),
+        ("CityGrad", "Graduate Private Equity Analyst - London, September 2027", "investing", "",
+         "September 2027 start in London, for 2027 graduates. CityGrad is a recruiter hiring for an unnamed "
+         "private equity placement and advisory group: fundraising documents, research on fund managers and "
+         "investors, and analysis for deal teams. Closing date not seen for this version; a separate "
+         "German-speaking version closes 27 December 2026, so it is worth checking soon. Read in search results "
+         "of a job site's copy, which is what the link goes to; CityGrad's own page was not found.",
+         "https://ergongrid.com/experiences/43278",
+         "Private equity fundraising analyst, Sept 2027. Via a recruiter; check soon."),
+    ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
               "advisory": 5.2, "corporate_finance": 5.0}
