@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "ing:banking-graduate-programme-2027-london",
+ "title": "Banking Graduate Programme 2027 (London)",
+ "company": "ING",
+ "url": "https://www.manpower.co.uk/en-gb/search",
+ "description": "ING - Banking Graduate Programme 2027 (London). Found by the daily web search on 2026-12-24. New: trackers show it opened 22 to 24 December 2026, with rolling closing. ING is hiring through Manpower. Manpower's advert for a sister ING programme gives a 6 September 2027 start, 12 months, at ING's Moorgate office, 40,000 pounds; the same is likely here but was not seen on this one. Which banking teams, and the degree needed, were not seen. The link is Manpower's job search, not the job itself: search for ING there.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Graduate programme",
+ "workplace": null,
+ "fetched_at": "2026-12-24T19:23:18+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-24"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "banking"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "graduate-2027",
+  "cv_track": "lending",
+  "notes": [
+   "New: trackers show it opened 22 to 24 December 2026, with rolling closing. ING is hiring through Manpower. Manpower's advert for a sister ING programme gives a 6 September 2027 start, 12 months, at ING's Moorgate office, 40,000 pounds; the same is likely here but was not seen on this one. Which banking teams, and the degree needed, were not seen. The link is Manpower's job search, not the job itself: search for ING there."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Bank graduate scheme, just opened. Via Manpower; rolling close."
+}

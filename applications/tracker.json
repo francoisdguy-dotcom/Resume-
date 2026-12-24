@@ -2352,7 +2352,12 @@
         }
       ],
       "events": [],
-      "page": {}
+      "page": {
+        "at": "2026-12-24T13:34:29+00:00",
+        "status": "skipped",
+        "applied_on": "",
+        "events": []
+      }
     },
     {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/finance-shell-graduate-programme-2027-247719",

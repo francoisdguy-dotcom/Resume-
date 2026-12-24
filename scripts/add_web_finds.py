@@ -437,6 +437,29 @@ FINDS = {
          "review, due diligence, structuring and financing. Eurazeo's own page was not found.",
          "https://www.the-inroad.com/companies/eurazeo",
          "Private equity internship at Eurazeo, opened 22 Dec.", "Internship"),
+        # 19:12 London run. Manpower, ING and CVC sites are blocked from the cloud: read in search results and
+        # on the-inroad.com, a jobs tracker.
+        ("ING", "Banking Graduate Programme 2027 (London)", "banking", "",
+         "New: trackers show it opened 22 to 24 December 2026, with rolling closing. ING is hiring through Manpower. "
+         "Manpower's advert for a sister ING programme gives a 6 September 2027 start, 12 months, at ING's Moorgate "
+         "office, 40,000 pounds; the same is likely here but was not seen on this one. Which banking teams, and the "
+         "degree needed, were not seen. The link is Manpower's job search, not the job itself: search for ING there.",
+         "https://www.manpower.co.uk/en-gb/search",
+         "Bank graduate scheme, just opened. Via Manpower; rolling close."),
+        ("ING", "Research Graduate Programme 2027 (London)", "investing", "",
+         "New: trackers show it opened 22 to 24 December 2026, with rolling closing. Economic, financial markets and "
+         "sector research at ING, hired through Manpower: 12 months, 40,000 pounds. Manpower's advert for a sister "
+         "ING programme gives a 6 September 2027 start in Moorgate; the date was not seen on this one. Degree "
+         "needed not seen. The link is Manpower's job search, not the job itself: search for ING there.",
+         "https://www.manpower.co.uk/en-gb/search",
+         "Economic and markets research, just opened. Via Manpower; rolling close."),
+        ("CVC", "Liquid Credit Off-Cycle Internship - H2 2027 (London)", "credit", "2027-03-26",
+         "Off-cycle internship in CVC's liquid credit team in London, second half of 2027. One tracker lists it with "
+         "a closing date of 26 March 2027; no other source seen confirms this round, so check it. The 2026 "
+         "second-half round ran from the end of June to mid December, which would overlap the end of the LSE year. "
+         "CVC's own posting was not found.",
+         "https://www.the-inroad.com/companies/cvc",
+         "Credit internship, second half of 2027. Seen on one tracker only.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,

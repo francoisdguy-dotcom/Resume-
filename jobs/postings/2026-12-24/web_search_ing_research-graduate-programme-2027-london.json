@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "ing:research-graduate-programme-2027-london",
+ "title": "Research Graduate Programme 2027 (London)",
+ "company": "ING",
+ "url": "https://www.manpower.co.uk/en-gb/search",
+ "description": "ING - Research Graduate Programme 2027 (London). Found by the daily web search on 2026-12-24. New: trackers show it opened 22 to 24 December 2026, with rolling closing. Economic, financial markets and sector research at ING, hired through Manpower: 12 months, 40,000 pounds. Manpower's advert for a sister ING programme gives a 6 September 2027 start in Moorgate; the date was not seen on this one. Degree needed not seen. The link is Manpower's job search, not the job itself: search for ING there.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Graduate programme",
+ "workplace": null,
+ "fetched_at": "2026-12-24T19:23:18+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-24"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "graduate-2027",
+  "cv_track": "lending",
+  "notes": [
+   "New: trackers show it opened 22 to 24 December 2026, with rolling closing. Economic, financial markets and sector research at ING, hired through Manpower: 12 months, 40,000 pounds. Manpower's advert for a sister ING programme gives a 6 September 2027 start in Moorgate; the date was not seen on this one. Degree needed not seen. The link is Manpower's job search, not the job itself: search for ING there."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Economic and markets research, just opened. Via Manpower; rolling close."
+}
