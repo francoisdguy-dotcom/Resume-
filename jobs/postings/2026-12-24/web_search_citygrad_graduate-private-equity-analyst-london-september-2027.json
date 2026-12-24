@@ -1,37 +1,37 @@
 {
- "source": "web_search",
- "source_id": "citygrad:graduate-private-equity-analyst-london-september-2027",
- "title": "Graduate Private Equity Analyst - London, September 2027",
- "company": "CityGrad",
- "url": "https://ergongrid.com/experiences/43278",
- "description": "CityGrad - Graduate Private Equity Analyst - London, September 2027. Found by the daily web search on 2026-12-24. September 2027 start in London, for 2027 graduates. CityGrad is a recruiter hiring for an unnamed private equity placement and advisory group: fundraising documents, research on fund managers and investors, and analysis for deal teams. Closing date not seen for this version; a separate German-speaking version closes 27 December 2026, so it is worth checking soon. Read in search results of a job site's copy, which is what the link goes to; CityGrad's own page was not found.",
- "city": "London",
- "region": null,
- "country": "United Kingdom",
- "posted": null,
- "closes": null,
- "employment_type": "Graduate programme",
- "workplace": null,
- "fetched_at": "2026-12-24T07:21:20+00:00",
- "query": null,
- "extra": {
-  "from": "daily web search, 2026-12-24"
- },
- "assessment": {
-  "score": 5.8,
-  "signals": [
-   "investing"
-  ],
-  "evidence": [],
-  "blockers": [],
-  "target": "graduate-2027",
-  "cv_track": "lending",
-  "notes": [
-   "September 2027 start in London, for 2027 graduates. CityGrad is a recruiter hiring for an unnamed private equity placement and advisory group: fundraising documents, research on fund managers and investors, and analysis for deal teams. Closing date not seen for this version; a separate German-speaking version closes 27 December 2026, so it is worth checking soon. Read in search results of a job site's copy, which is what the link goes to; CityGrad's own page was not found."
-  ],
-  "verdict": "shortlist",
-  "flag_reason": "",
-  "starts_now": false
- },
- "why": "Private equity fundraising analyst, Sept 2027. Via a recruiter; check soon."
+  "source": "web_search",
+  "source_id": "citygrad:graduate-private-equity-analyst-london-september-2027",
+  "title": "Graduate Private Equity Analyst - London, September 2027",
+  "company": "CityGrad",
+  "url": "https://ergongrid.com/experiences/43278",
+  "description": "CityGrad - Graduate Private Equity Analyst - London, September 2027. Found by the daily web search on 2026-12-24. September 2027 start in London, for 2027 graduates. CityGrad is a recruiter hiring for an unnamed private equity placement and advisory group: fundraising documents, research on fund managers and investors, and analysis for deal teams. Closing date not seen for this version; a separate German-speaking version closes 27 December 2026, so it is worth checking soon. Read in search results of a job site's copy, which is what the link goes to; CityGrad's own page was not found.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": null,
+  "closes": null,
+  "employment_type": "Graduate programme",
+  "workplace": null,
+  "fetched_at": "2026-12-24T07:21:20+00:00",
+  "query": null,
+  "extra": {
+    "from": "daily web search, 2026-12-24"
+  },
+  "assessment": {
+    "score": 6.5,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (private equity)"
+    ],
+    "verdict": "shortlist",
+    "flag_reason": "",
+    "starts_now": false
+  },
+  "why": "Private equity fundraising analyst, Sept 2027. Via a recruiter; check soon."
 }
