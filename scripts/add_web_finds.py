@@ -403,7 +403,8 @@ FINDS = {
          "4 to 6 months in London with the MidCap Healthcare team, starting between January and March 2027, so it "
          "overlaps the LSE terms. Deal sourcing, execution and portfolio monitoring. Previous internship experience in "
          "M&A, consulting or private equity is highly preferred. Astorg's own posting appears in search results "
-         "but could not be opened from here; a tracker shows it opened 7 December 2026. No closing date seen.",
+         "but could not be opened from here; a tracker lists it as open since 7 December 2026, but this morning's run saw a listing "
+         "of an Astorg internship closing 15 December, so check it is still open.",
          "https://astorg.pinpointhq.com/postings/e23bcbfa-f5a8-463a-b414-9cc9d5f729be",
          "Private equity internship, early 2027. Overlaps LSE terms.", "Internship"),
         ("Allianz Global Investors", "Intern - Infrastructure Debt, Investment Team (London), 2027", "credit", "",
@@ -419,7 +420,7 @@ FINDS = {
          "https://www.the-inroad.com/companies/ubs",
          "Investment banking off-cycle at UBS, opened 23 Dec.", "Internship"),
         ("Evercore", "Off-Cycle Internship - Private Capital Advisory, Capital Formation (London)", "advisory", "",
-         "Off-cycle internship in Evercore's Private Capital Advisory group. A tracker shows it opened 21 December 2026 "
+         "Off-cycle internship in the Private Capital Advisory group at Evercore, an investment bank. A tracker shows it opened 21 December 2026 "
          "and was still open when it checked on 24 December. Start month, length and closing date not seen. "
          "Evercore's own page was not found.",
          "https://www.the-inroad.com/companies/evercore",

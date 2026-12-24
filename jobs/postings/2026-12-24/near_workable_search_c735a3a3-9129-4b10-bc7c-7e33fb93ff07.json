@@ -1,0 +1,36 @@
+{
+  "source": "workable_search",
+  "source_id": "c735a3a3-9129-4b10-bc7c-7e33fb93ff07",
+  "title": "Trade & Transaction Reporting Analyst",
+  "company": "G MASS",
+  "url": "https://jobs.workable.com/view/qAKRgBq1PFM36UpbrNsq1p/trade-%26-transaction-reporting-analyst-in-london-at-g-mass",
+  "description": "We're partnering with a regulatory reporting platform as it builds out the SFTR capability behind its client-facing teams.\nThis is a client-facing role rather than an in-house one. Instead of supporting a single firm's reporting, you will be deployed onto client engagements, working alongside senior subject-matter experts to help institutional clients resolve SFTR reporting issues and map their source data to the platform's SFTR specification.\nThe work is primarily remediation. You will help clients scope reporting issues, investigate affected trades and fields, and support the correction and resubmission of historic reporting. The role suits someone with solid hands-on SFTR or wider regulatory reporting experience who wants to build towards a business analysis or subject-matter expert role in a consulting environment.\nThis is an initial 12-month contract, based in London or elsewhere in Europe. Most clients are European and predominantly sell-side.\n\nKey Responsibilities\n- Support senior subject-matter experts on client engagements, providing hands-on analysis for institutions resolving SFTR reporting issues.\n- Help scope issues identified through internal or external audit, including identifying affected trades and fields.\n- Support back-reporting exercises, preparing and checking corrected and resubmitted historic transactions.\n- Analyse client source system datasets, including BRS Aladdin, to identify the attributes needed for SFTR reporting.\n- Map client data to the platform's SFTR specification and flag gaps, ambiguities and fields requiring attention.\n- Investigate rejections, reconciliation breaks, and pairing and matching issues with trade repositories.\n- Check reporting scope and field requirements against ESMA guidance, with direction from senior team members.\n- Contribute to Business Requirements Documents and write test scripts based on client business scenarios.\n- Run testing and UAT, record results and track issues through to resolution.\n- Take part in client working sessions, document outcomes and follow up on open data questions.\n- Prepare clear summaries of analysis, findings and engagement progress for review and client distribution.\n- Keep up to date with SFTR and wider regulatory updates and flag potential impacts to the team.\n\n- Hands-on SFTR reporting experience. EMIR or MiFID II/MiFIR exposure is a plus.\n- A background in regulatory reporting, regulatory operations or business analysis within capital markets. Sell-side experience is preferred.\n- A good working knowledge of SFTR reporting fields, lifecycle events, reconciliations and exception management.\n- An understanding of securities lending, repo or collateral management.\n- Experience with trade repositories such as DTCC, Unavista or REGIS-TR.\n- Exposure to remediation, back-reporting, requirements writing or UAT is highly desirable.\n- Strong Excel skills. SQL and familiarity with BRS Aladdin, CRIMS or Thinkfolio are a plus.\n- Strong attention to detail and the confidence to work directly with clients.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-09-24T12:17:40.839Z",
+  "closes": null,
+  "employment_type": "Contract",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-24T13:23:48+00:00",
+  "query": "infrastructure investment analyst",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 2.2,
+    "signals": [
+      "lending"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Not real estate or a finance area you picked - it matched only on lending",
+    "starts_now": true
+  }
+}

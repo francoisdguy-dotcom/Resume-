@@ -1,0 +1,41 @@
+{
+  "source": "workable_search",
+  "source_id": "03be8ca2-cef6-4026-8811-8f9dd79d4a42",
+  "title": "Business Development Manager, Broker Sales",
+  "company": "Arkle Finance",
+  "url": "https://jobs.workable.com/view/1sPpcT4ExX1hqBQWtUFh2h/hybrid-business-development-manager%2C-broker-sales-in-wellingborough-at-arkle-finance",
+  "description": "Business Development Manager, Broker Sales\nArkle Finance | Midlands (with some national accounts)  | Field Based\nBuild relationships. Create opportunities. Make a difference.\nAt Arkle Finance, we know that great business is built on strong relationships. We pride ourselves on understanding our brokers, being responsive to their needs and finding the right finance solutions for their customers.\nWe're looking for an experienced Business Development Manager to help us grow our broker relationships across the Midlands.\nThis is a role for someone who enjoys being out meeting people, building trust and turning opportunities into successful business. You'll be the face of Arkle across your region, developing existing partnerships, creating new connections and making sure we're a lender brokers want to work with.\nYou'll have the freedom to manage your territory, take ownership of your relationships and make a real contribution to our continued growth.\nWhat you'll be doing\nYou'll manage and develop a portfolio of brokers and introducers across the Midlands, working closely with them to understand their businesses and identify opportunities.\nYour responsibilities will include:\n- Building lasting relationships: Being the main point of contact for your brokers, developing trusted partnerships through regular face-to-face meetings and excellent service.\n- Growing our business: Identifying new opportunities, increasing our share of business with existing brokers and delivering against commercial targets.\n- Developing new connections: Finding and onboarding new brokers who are a good fit for Arkle.\n- Understanding opportunities: Working with brokers to understand their pipelines, identify potential deals and help bring the right opportunities forward.\n- Finding the right solutions: Helping brokers structure and present finance proposals that meet our lending criteria and deliver good outcomes for customers.\n- Working together: Collaborating with our Underwriting, Payouts and Sales Support teams to provide a smooth and responsive service.\n- Sharing your knowledge: Helping brokers understand our products, lending criteria and processes so they can confidently work with Arkle.\n- Representing Arkle: Attending networking events, building your professional network and developing our presence across the region.\nThis is a genuinely field-based role, with at least three days a week spent visiting brokers and introducers across your territory.\nWhat we're looking for\nWe're looking for someone who understands the asset finance market and knows how to build successful commercial relationships.\nYou'll be confident, commercially minded and comfortable taking ownership of your region. You'll enjoy meeting people, understanding their businesses and finding opportunities to work together.\nIdeally, you'll bring:\n- Proven experience in asset finance sales or business development, with a track record of delivering against targets.\n- A good understanding of asset finance products, lending criteria and the broker market.\n- Strong relationship management skills, with the ability to build trust and develop long-term partnerships.\n- The commercial awareness to identify opportunities, assess proposals and understand what makes a good deal.\n- Confidence reading company accounts and discussing financial information.\n- Strong communication, influencing and negotiation skills.\n- A proactive, organised approach, with the motivation to manage your own territory and deliver results.\n- Experience using CRM systems such as Salesforce and reporting tools such as Power BI, or similar.\n- Existing broker relationships across the Midlands would be an advantage.\nYou'll need to be based in or around the Midlands, hold a full driving licence and be comfortable travelling regularly, including occasional overnight stays.\nMost importantly, you'll be someone who follows through on commitments, takes pride in the relationships you build and genuinely cares about delivering a great experience.",
+  "city": "Wellingborough",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-22T15:31:37.210Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-24T13:32:34+00:00",
+  "query": "development finance",
+  "extra": {
+    "geo_weight": 0.82
+  },
+  "assessment": {
+    "score": 1.9,
+    "signals": [
+      "lending",
+      "credit_analysis",
+      "asset_and_development"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027",
+      "Agent or broker role at a firm that is not on the top-firms list"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title names no role in his field, so the body's matches read as coincidence (it would otherwise have scored 1.9)",
+    "starts_now": true
+  }
+}

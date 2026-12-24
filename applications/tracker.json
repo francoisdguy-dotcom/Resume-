@@ -2328,6 +2328,33 @@
       }
     },
     {
+      "id": "smartrecruiters:shawbrook:744000168874614",
+      "company": "Shawbrook",
+      "role": "SME Policy and Credit Risk Analyst",
+      "url": "https://jobs.smartrecruiters.com/Shawbrook/744000168874614-sme-policy-and-credit-risk-analyst",
+      "location": "London, United Kingdom",
+      "status": "skipped",
+      "first_seen": "2026-12-24",
+      "updated": "2026-12-24",
+      "applied_on": "",
+      "folder": "",
+      "note": "Permanent job to start now, wants bank lending experience; no 2027 start",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-24",
+          "status": "skipped",
+          "note": "Permanent job to start now, wants bank lending experience; no 2027 start"
+        }
+      ],
+      "events": [],
+      "page": {}
+    },
+    {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/finance-shell-graduate-programme-2027-247719",
       "company": "Shell",
       "role": "Finance - Shell Graduate Programme 2027",

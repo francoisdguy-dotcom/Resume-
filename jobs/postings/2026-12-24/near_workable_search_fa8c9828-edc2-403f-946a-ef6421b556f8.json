@@ -1,0 +1,39 @@
+{
+  "source": "workable_search",
+  "source_id": "fa8c9828-edc2-403f-946a-ef6421b556f8",
+  "title": "Talent Pool - Join us",
+  "company": "Elect Capital",
+  "url": "https://jobs.workable.com/view/wWspkkmCFC8DCo7HfqgEKb/hybrid-talent-pool---join-us-in-london-at-elect-capital",
+  "description": "Talent Pool\n📍 London\nAbout Elect Capital\nElect Capital is an SME lending platform connecting ambitious businesses with the working capital, business loans, and merchant cash advances they need; no red tape, no slow decisions. We bring together brokers and specialist funding partners across the UK, Canada and Australia. Since 2025, we’ve helped thousands of businesses access hundreds of millions in funding.\nWe’re hiring the people backing the world's SMEs with the capital they need to grow.\nOur Vision\n1,000,000 SMEs funded across the globe.\nOur Mission\nBacking the world's SMEs by providing working capital at speed.\n🎯 Our Values\n- Passionate: We bring our best self to work. Warmth on every call, celebrating wins, lifting the room.\n- Accountable: We own it, end to end. Clear ownership, flagging problems early, fixing our mistakes.\n- Driven: We’re hungry, for the business and for ourselves. Raising the bar, learning constantly, taking initiative.\n- Solution-Focused: No faff. No drama. No problem. Fast, clear decisions, finding a way to yes, keeping it simple.\nThe Talent Pool\nWe’re growing fast, and the best people don't always show up when we have a role open. This is your way onto our radar. Tell us what you do, and we’ll get in touch when something fits. No role is live right now, but we’re always keen to meet great people.\nRoles We Hire For\n- Underwriting and credit: assessing SME deals and deciding what we fund\n- Collections and recoveries: working with customers to keep repayments on track\n- Partnerships: being the day-to-day voice of Elect for our brokers and funding partners\n- Sales and sales operations: growing volume and keeping deal flow running smoothly\n- Funding and lending operations: getting deals from approval to money in the bank\n- Finance: FP&A, management accounting and financial control\n- Marketing and product: shaping how businesses find us and how our platform works\n- Data, technology and information security: keeping our systems, numbers and customers safe\n🔍 Who We'd Like to Hear From\n- People with experience in SME lending, fintech, banking or financial services, or the drive to learn it fast\n- Brokers, underwriters, collectors, relationship managers and finance professionals ready for their next move\n- Strong communicators, comfortable with brokers, customers and senior stakeholders\n- Organised, detail-focused people who stay calm in a busy pipeline\n- Early-career talent with big potential, as well as seasoned specialists\n- High ownership, low ego, fast execution\nOur Offer\n- 25 days annual leave (plus bank holidays)\n- Flexi bank holidays: swap a bank holiday for a day that matters more to you\n- Work from anywhere in the world (up to 4 weeks per year)\n- Carry over up to 5 unused days of leave each year\n- Up to 5 days of paid study leave for role-related qualifications\n- Private health insurance with AXA Health (partner and children can be added)\n- Income protection\n- Life assurance (4x your salary)\n- Statutory pension\n- 5 days of paid sick leave and 5 days of paid bereavement leave\n- Fully stocked snacks, drinks, and coffee machine\n- Monday lunch on us!\n- Team socials and events\n👋 Think you’re a fit? Send us your CV and let's talk.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-24T11:53:04.611Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-24T13:29:03+00:00",
+  "query": "deals graduate",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "lending",
+      "credit_analysis",
+      "-infosec_it"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Not real estate or a finance area you picked - it matched only on lending, credit_analysis",
+    "starts_now": true
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "source": "ashby",
+  "source_id": "oaknorth:b973f05d-941d-4591-80ab-34ca1d40fb26",
+  "title": "Senior Manager - Treasury",
+  "company": "OakNorth Bank",
+  "url": "https://jobs.ashbyhq.com/oaknorth/b973f05d-941d-4591-80ab-34ca1d40fb26",
+  "description": "ABOUT OAKNORTH\n\nOakNorth is a digital bank for entrepreneurs, by entrepreneurs. Since launch, we’ve supported businesses across the UK and US with over £21bn in funding, helping create tens of thousands of jobs and new homes. We combine deep credit expertise, technology and a customer-first mindset to deliver faster, smarter banking for ambitious businesses and savers. ⁠\n\n\n\nOur Senior Manager of Capital and Liquidity will coordinate and drive delivery of Treasury’s key governance and regulatory cycles – ICAAP, ILAAP, ALCO and Board capital and liquidity reporting – and look after Treasury’s new product approvals. The role combines good planning and delivery skills with a careful approach to controls and governance, and brings subject-matter knowledge in at least one Treasury area (such as regulatory capital, liquidity, IRRBB, funding or capital markets). The role will also support the broader Treasury team across capital markets and treasury activities.\n\n\n\n\nWHAT YOU’LL BE DOING\n\n - Drive the annual ICAAP and ILAAP end to end: build the plan and timetable, engage contributors across Treasury, Finance and Risk, coordinate drafting and challenge, and steer the documents through Board approval and regulatory submission.\n\n - Run the ALCO cycle: agenda and forward plan, paper commissioning and deadlines, quality review of the pack, minutes, and tracking of actions and decisions to closure.\n\n - Coordinate Treasury’s input to regulatory and supervisory engagement (e.g. L-SREP, stress testing, regulatory change), tracking deliverables and dependencies across teams.\n\n - Own Treasury’s control environment: maintain the control library and risk and control self-assessments, collate evidence for internal audit, second line and external reviews, and track remediation of findings to closure.\n\n - Coordinate new product approvals (NPAs) for Treasury: assess scope and risk, take proposals through the approval process, and maintain the register of approved products and conditions.\n\n - Maintain Treasury’s policy suite, limit and delegated authority documentation and governance calendar, ensuring reviews and approvals are completed on time.\n\n - Act as subject-matter expert in at least one Treasury topic (e.g. regulatory capital, liquidity, IRRBB, FTP, funding and capital markets): provide analysis and challenge to the team and contribute to methodology and regulatory change projects (e.g. Basel 3.1).\n\n - Use AI and automation across governance and reporting – drafting and reviewing papers, tracking actions and controls, and producing ALCO and Board packs – working with the team to reduce manual effort and control risk, and extend the processes to group entities as the group evolves.\n   \n   \n\n\nWHAT WE’RE LOOKING FOR\n\n - Experience of delivering recurring, deadline-driven work across several teams, such as ICAAP, ILAAP or similar regulatory submissions; a project management qualification is an advantage.\n\n - Strong controls and governance mindset: experience of control frameworks, policy management, committee processes and working with internal audit and second line functions.\n\n - Subject-matter expertise in at least one Treasury area (regulatory capital, liquidity risk, IRRBB, FTP, funding or capital markets), with working knowledge of PRA and Basel prudential requirements.\n\n - Sufficient breadth across Treasury and prudential topics to connect contributions, spot gaps and challenge constructively.\n\n - Typically 4–7 years’ experience in bank Treasury, Finance, prudential Risk or a related advisory or regulatory role.\n\n - Excellent written communication: able to draft clear, concise papers for ALCO, Board committees and regulators.\n\n - Ability to work cooperatively with all levels of staff in a rapidly changing, demanding, but ultimately rewarding environment.\n\n - Clear thinker with research and analytical abilities; capacity to learn quickly.\n\n - Comfortable with data and numbers, and an enthusiastic, practical user of AI tools in day-to-day work, with sound judgement on validating AI output and keeping appropriate controls; exposure to Python or process automation is an advantage.\n\n - Resourceful problem solver with a focus on delivery (ability to multitask is also crucial).\n\n\n\n\nBENEFITS & PERKS\n\n - Personalised benefits – opt-in to what matters to you.\n\n - Enhanced family leave.\n\n - Wellbeing and social events.\n\n - Barista bar.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-12-24T12:23:03.200+00:00",
+  "closes": null,
+  "employment_type": "FullTime",
+  "workplace": null,
+  "fetched_at": "2026-12-24T13:13:08+00:00",
+  "query": null,
+  "extra": {
+    "tenant": "oaknorth",
+    "location": "London",
+    "team": "Treasury"
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "finance",
+      "-unrelated_trade"
+    ],
+    "evidence": [],
+    "blockers": [
+      "Title implies seniority above analyst level - inferred from wording, verify",
+      "States ~7+ years' experience - he has placement-level experience"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (banking)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title implies seniority above analyst level - inferred from wording, verify; States ~7+ years' experience - he has placement-level experience",
+    "starts_now": true
+  }
+}
