@@ -1,37 +1,37 @@
 {
-  "source": "web_search",
-  "source_id": "pai-partners:investment-group-internship-london-h1-2027-6-months",
-  "title": "Investment Group Internship - London, H1 2027 (6 months)",
-  "company": "PAI Partners",
-  "url": "https://careers.paipartners.com/o/london-investment-group-internship-6-months-h1-27",
-  "description": "PAI Partners - Investment Group Internship - London, H1 2027 (6 months). Found by the daily web search on 2026-12-24. 6-month private equity internship in London, first half of 2027, so it overlaps the LSE terms; exact start date not seen. Analysing deals, supporting live transactions and following portfolio companies with the London team. The ideal candidate has already done an internship in M&A, strategy consulting or private equity. Listed on PAI's own careers page in search results, which could not be opened from here; Bright Network shows a rolling deadline.",
-  "city": "London",
-  "region": null,
-  "country": "United Kingdom",
-  "posted": null,
-  "closes": null,
-  "employment_type": "Internship",
-  "workplace": null,
-  "fetched_at": "2026-12-24T07:21:20+00:00",
-  "query": null,
-  "extra": {
-    "from": "daily web search, 2026-12-24"
-  },
-  "assessment": {
-    "score": 5.1,
-    "signals": [
-      "finance"
-    ],
-    "evidence": [],
-    "blockers": [],
-    "target": "off-cycle-internship",
-    "cv_track": "lending",
-    "notes": [
-      "Finance, not real estate (private equity)"
-    ],
-    "verdict": "shortlist",
-    "flag_reason": "",
-    "starts_now": false
-  },
-  "why": "Private equity internship, early 2027. Overlaps LSE terms."
+ "source": "web_search",
+ "source_id": "pai-partners:investment-group-internship-london-h1-2027-6-months",
+ "title": "Investment Group Internship - London, H1 2027 (6 months)",
+ "company": "PAI Partners",
+ "url": "https://careers.paipartners.com/o/london-investment-group-internship-6-months-h1-27",
+ "description": "PAI Partners - Investment Group Internship - London, H1 2027 (6 months). Found by the daily web search on 2026-12-24. 6-month private equity internship in London, first half of 2027, so it overlaps the LSE terms; exact start date not seen. Analysing deals, supporting live transactions and following portfolio companies with the London team. The ideal candidate has already done an internship in M&A, strategy consulting or private equity. Listed on PAI's own careers page in search results, which could not be opened from here; Bright Network shows a rolling deadline.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-24T13:19:05+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-24"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "6-month private equity internship in London, first half of 2027, so it overlaps the LSE terms; exact start date not seen. Analysing deals, supporting live transactions and following portfolio companies with the London team. The ideal candidate has already done an internship in M&A, strategy consulting or private equity. Listed on PAI's own careers page in search results, which could not be opened from here; Bright Network shows a rolling deadline."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Private equity internship, early 2027. Overlaps LSE terms."
 }

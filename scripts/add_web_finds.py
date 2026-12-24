@@ -397,6 +397,45 @@ FINDS = {
          "of a job site's copy, which is what the link goes to; CityGrad's own page was not found.",
          "https://ergongrid.com/experiences/43278",
          "Private equity fundraising analyst, Sept 2027. Via a recruiter; check soon."),
+        # 13:12 London run. Employers' sites are blocked from the cloud: read in search results and on
+        # the-inroad.com, a jobs tracker, which is where the link goes unless it is the employer's own.
+        ("Astorg", "Private Equity Internship - MidCap Healthcare (London), start January to March 2027", "investing", "",
+         "4 to 6 months in London with the MidCap Healthcare team, starting between January and March 2027, so it "
+         "overlaps the LSE terms. Deal sourcing, execution and portfolio monitoring. Previous internship experience in "
+         "M&A, consulting or private equity is highly preferred. Astorg's own posting appears in search results "
+         "but could not be opened from here; a tracker shows it opened 7 December 2026. No closing date seen.",
+         "https://astorg.pinpointhq.com/postings/e23bcbfa-f5a8-463a-b414-9cc9d5f729be",
+         "Private equity internship, early 2027. Overlaps LSE terms.", "Internship"),
+        ("Allianz Global Investors", "Intern - Infrastructure Debt, Investment Team (London), 2027", "credit", "",
+         "About 5.5 months in London on direct lending to infrastructure and renewable projects: due diligence, "
+         "credit analysis and financial modelling. Listings disagree on a January or February 2027 start; both "
+         "overlap the LSE terms. Opened 4 December 2026 per a tracker. No closing date seen. Allianz's own page was not found.",
+         "https://www.the-inroad.com/companies/allianz",
+         "Infrastructure lending internship, early 2027. Overlaps LSE terms.", "Internship"),
+        ("UBS", "2027 Off-Cycle Internship - Global Banking PFG (London)", "banking", "",
+         "Off-cycle internship in UBS Global Banking's PFG team in London. A tracker shows it opened 23 December 2026. "
+         "Start month, length and closing date not seen. UBS's London off-cycle listings ask for penultimate or final "
+         "year students, or graduates within the past 6 months. UBS's own page was not found.",
+         "https://www.the-inroad.com/companies/ubs",
+         "Investment banking off-cycle at UBS, opened 23 Dec.", "Internship"),
+        ("Evercore", "Off-Cycle Internship - Private Capital Advisory, Capital Formation (London)", "advisory", "",
+         "Off-cycle internship in Evercore's Private Capital Advisory group. A tracker shows it opened 21 December 2026 "
+         "and was still open when it checked on 24 December. Start month, length and closing date not seen. "
+         "Evercore's own page was not found.",
+         "https://www.the-inroad.com/companies/evercore",
+         "Private capital advisory off-cycle at Evercore, opened 21 Dec.", "Internship"),
+        ("Raymond James", "M&A Off-Cycle Internship, March 2027 - June 2027 (London)", "banking", "",
+         "M&A internship in London, March to June 2027, so it overlaps the LSE terms. A tracker shows it opened "
+         "7 December 2026; another listing calls it a register-your-interest form. No closing date seen. "
+         "Raymond James's own page was not found.",
+         "https://www.the-inroad.com/companies/raymond-james",
+         "M&A internship, March to June 2027. Overlaps LSE terms.", "Internship"),
+        ("Eurazeo", "Internship - Planetary Boundaries Fund, Private Equity (London)", "investing", "",
+         "Private equity internship in London. A tracker shows it opened 22 December 2026 and was still open when it "
+         "checked on 24 December. Start date, length and closing date not seen. Last year's listing covered deal "
+         "review, due diligence, structuring and financing. Eurazeo's own page was not found.",
+         "https://www.the-inroad.com/companies/eurazeo",
+         "Private equity internship at Eurazeo, opened 22 Dec.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,

@@ -104,6 +104,11 @@
     "on": "2026-12-22T07:27:22+00:00",
     "state": "unknown"
   },
+  "web_search:allianz-global-investors:intern-infrastructure-debt-investment-team-london-2027": {
+    "how": "Tracker lists it (opened 4 Dec); Allianz's own page not found, no closing date seen",
+    "on": "2026-12-24T13:19:13+00:00",
+    "state": "unknown"
+  },
   "web_search:allianz-global-investors:intern-infrastructure-direct-london-2027": {
     "how": "On Allianz's own careers page per search; page can't be opened from here",
     "on": "2026-12-23T13:33:13+00:00",
@@ -113,6 +118,11 @@
     "how": "Listed on Ardian's own openings page, 23 Dec; no closing date there",
     "on": "2026-12-23T13:33:06+00:00",
     "state": "open"
+  },
+  "web_search:astorg:private-equity-internship-midcap-healthcare-london-start-jan": {
+    "how": "On Astorg's own posting page per search; site blocked here, no closing date seen",
+    "on": "2026-12-24T13:19:14+00:00",
+    "state": "unknown"
   },
   "web_search:bank-of-england:2027-graduate-development-programme-postgraduate-stream-lond": {
     "how": "Bank's own page says applications are open, close midday 8 Jan 2027",
@@ -188,6 +198,16 @@
     "how": "Live on DV Trading's own Greenhouse board today, posted 12 Aug, no closing date",
     "on": "2026-12-19T19:17:46+00:00",
     "state": "open"
+  },
+  "web_search:eurazeo:internship-planetary-boundaries-fund-private-equity-london": {
+    "how": "Tracker saw it open on 24 Dec; Eurazeo's own page not found, no closing date seen",
+    "on": "2026-12-24T13:19:14+00:00",
+    "state": "unknown"
+  },
+  "web_search:evercore:off-cycle-internship-private-capital-advisory-capital-format": {
+    "how": "Tracker saw it open on 24 Dec; Evercore's own page not found, no closing date seen",
+    "on": "2026-12-24T13:19:13+00:00",
+    "state": "unknown"
   },
   "web_search:frp-advisory:graduate-trainee-forensic-services-london": {
     "how": "Live on FRP's own SmartRecruiters board 23 Dec; no closing date shown",
@@ -279,6 +299,11 @@
     "on": "2026-12-22T13:20:22+00:00",
     "state": "open"
   },
+  "web_search:raymond-james:m-a-off-cycle-internship-march-2027-june-2027-london": {
+    "how": "Tracker lists it (opened 7 Dec); Raymond James's own page not found, no closing date",
+    "on": "2026-12-24T13:19:13+00:00",
+    "state": "unknown"
+  },
   "web_search:rothschild-co:2027-uk-global-advisory-off-cycle-internship-london": {
     "how": "Still live on Rothschild's own page, checked 22 Dec",
     "on": "2026-12-22T13:20:22+00:00",
@@ -303,6 +328,11 @@
     "how": "Live on Tudor's own Greenhouse board 20 Dec (updated 10 Dec), no closing date shown",
     "on": "2026-12-20T07:33:29+00:00",
     "state": "open"
+  },
+  "web_search:ubs:2027-off-cycle-internship-global-banking-pfg-london": {
+    "how": "Tracker lists it (opened 23 Dec); UBS's own page not found, no closing date seen",
+    "on": "2026-12-24T13:19:13+00:00",
+    "state": "unknown"
   },
   "web_search:united-trust-bank:graduate-programme-2027-corporate-functions-london": {
     "how": "Listed on UTB's vacancy page per search; closes 1 Jan 2027 per Bright Network. Site blocked here",
