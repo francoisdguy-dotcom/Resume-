@@ -1,0 +1,35 @@
+{
+  "source": "workable_search",
+  "source_id": "858bb6a2-ba71-46b7-ab13-4743916f011b",
+  "title": "Residential Property Legal Assistant",
+  "company": "HCB Solicitors",
+  "url": "https://jobs.workable.com/view/hut3PxckNGvy7WRd1UQoK6/residential-property-legal-assistant-in-westhoughton-at-hcb-solicitors",
+  "description": "An exciting opportunity for an enthusiastic and well organised Legal Assistant in our friendly, well established and approachable Residential Property team.\nHours: 9:00 – 5:15 Mon to Fri\n- General administrative tasks\n- Prepare and submit quotes to clients\n- Dealing with queries raised by clients, solicitors, lenders and estate agents\n- Provide client updates and monitor matter progression\n- Opening/closing files on the case management system, compliant with the firm’s AML and quality standards and SRA and CQS regulations\n- Experience of Leasehold transactions\n- Carry out searches online\n- Use Land Registry portal to submit registrations, replying to requisitions and ordering official copies, leases and title plans\n- Generate Stamp Duty Land Tax calculations and submit applications\n- Preparing and submitting bills, receipts and payments to the finance team for fee earners\n- Occasional reception cover\n\n- Preferably previous work experience as a conveyancing assistant\n- Satisfactory knowledge of day-to-day operations of a legal office\n- Advanced computer literacy (word, excel, outlook)\n- Working knowledge of case management software\n- Proficiency in English\n- Excellent administrative and organisational skills\n- Ability to juggle multiple activities and work under pressure\n- Excellent attention to detail\n- Basic understanding of the conveyancing process",
+  "city": "Westhoughton",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-23T13:07:57.821Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-24T19:28:25+00:00",
+  "query": "property economist",
+  "extra": {
+    "geo_weight": 0.82
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "real_estate",
+      "-compliance_role"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [],
+    "verdict": "flagged",
+    "flag_reason": "Reads as a different job: compliance_role",
+    "starts_now": false
+  }
+}

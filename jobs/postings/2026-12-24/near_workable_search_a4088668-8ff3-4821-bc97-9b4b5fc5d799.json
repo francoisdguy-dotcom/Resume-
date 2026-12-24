@@ -1,0 +1,41 @@
+{
+  "source": "workable_search",
+  "source_id": "a4088668-8ff3-4821-bc97-9b4b5fc5d799",
+  "title": "Healthcare Digital Portfolio Management Lead",
+  "company": "Brainlake Advertising LLC",
+  "url": "https://jobs.workable.com/view/mfPBe2nav7RE6PRsSW6qEV/hybrid-healthcare-digital-portfolio-management-lead-in-london-at-brainlake-advertising-llc",
+  "description": "Experience leading a digital portfolio in healthcare is mandatory.\nAbout The Role\nWe’re looking for a Portfolio Management Lead to oversee a portfolio of digital initiatives across healthcare services. You’ll give senior leaders a clear view of what teams have committed to deliver, what it will cost and which benefits are on track.\nWhen a supplier misses a milestone, you’ll work out which other initiatives are affected, what the delay means for the budget and which recovery options are realistic.\nYou’ll turn that analysis into monthly CEO scorecards and investment cases that make the decision clear, whether it’s a change in funding, a revised delivery sequence or action on supplier performance.\nWhat You’ll Do\n- Establish and maintain the approved portfolio baseline for scope, milestones, budgets and expected benefits. Record approved changes and their impact.\n- Maintain an integrated schedule across initiatives. Identify dependencies, confirm handover dates and flag delays that put other commitments at risk.\n- Keep the portfolio log of risks, assumptions, issues and dependencies up to date. Assign owners and follow through on agreed actions.\n- Review actual spending and commitments against approved budgets. Update forecasts and explain material variances with finance and delivery teams.\n- Maintain the benefits register. Agree on baselines, targets, owners and review dates, then track actual results with service owners.\n- Track suppliers’ milestones, deliverables and service commitments against agreed terms. Challenge missed commitments and monitor recovery plans.\n- Prepare investment cases that compare options, costs, risks, dependencies and expected benefits. Make a clear recommendation.\n- Produce a monthly CEO scorecard showing delivery trends, financial exposure, benefits at risk and decisions needed from senior leaders.\n- Escalate material deviations with an assessment of the consequences, practical options and a recommended course of action.\n\nYou’re Our Match If You\n- Have led a portfolio of digital initiatives in healthcare. You were accountable for delivery across multiple programs or projects.\n- Have at least 16 years of relevant experience in portfolio management, program delivery, digital investment planning or related fields.\n- Have established an approved portfolio baseline and can explain how you distinguished a change in forecast from an approved change in scope or budget.\n- Can show how you identified a dependency between initiatives and helped teams prevent or recover from a delay.\n- Have managed portfolio budgets and forecasts with finance teams and can explain the drivers behind a significant variance.\n- Have worked with service owners to measure benefits after delivery and address shortfalls against agreed targets.\n- Have held delivery partners accountable for missed commitments and tracked the outcome of a recovery plan.\n- Have prepared CEO-level reporting and investment cases that helped senior leaders make a funding, sequencing or delivery decision.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-24T07:04:40.718Z",
+  "closes": null,
+  "employment_type": "Contract",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-24T19:15:58+00:00",
+  "query": "investment agency surveyor",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "finance",
+      "-unrelated_trade"
+    ],
+    "evidence": [],
+    "blockers": [
+      "States ~16+ years' experience - he has placement-level experience"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Finance, not real estate (asset management)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~16+ years' experience - he has placement-level experience",
+    "starts_now": true
+  }
+}
