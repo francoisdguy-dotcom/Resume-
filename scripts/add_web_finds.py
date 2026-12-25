@@ -495,6 +495,34 @@ FINDS = {
          "The link is a tracker's page for the firm.",
          "https://www.the-inroad.com/companies/evercore",
          "M&A defence advisory internship. Start month not seen.", "Internship"),
+        # Added 25 Dec 2026 (13:12 London run).
+        ("Moody's", "Ratings and Research Support Summer Intern - Structured Finance Group (London)", "credit", "",
+         "Ten weeks, 14 June to 20 August 2027, helping the teams that rate structured finance deals. Moody's own page, "
+         "as shown in search: posted 26 October 2026, bachelor's or preferably master's, graduating June 2027 to June "
+         "2028, which fits the LSE year. It overlaps the last months of the LSE year. A tracker still lists it on 25 "
+         "December, but no closing date was seen and one guide says some Moody's roles have closed.",
+         "https://careers.moodys.com/en/job/london/ratings-and-research-support-summer-intern-structured-finance-group/49841/102462939552",
+         "Credit ratings, structured finance. Graduation dates fit his LSE year.", "Internship"),
+        ("S&P Global", "Summer Intern - Equity Research, EMEA Dividend Forecasting (London)", "investing", "",
+         "New: a tracker shows it opened 24 December 2026. Equity research, modelling and a forecasting project with the "
+         "team that forecasts company dividends; no past dividend forecasting needed. One job site's copy runs to 23 "
+         "January 2027, which may not be the real deadline. Dates and who can apply were not seen. The link is S&P's "
+         "job search, not the job itself: search for dividend forecasting there.",
+         "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers",
+         "Equity research internship, just opened. Check who can apply.", "Internship"),
+        ("Societe Generale", "Trainee - Infrastructure, Digital, and Telecoms Finance (London)", "credit", "2026-12-27",
+         "Closes 27 December 2026 per one job site. Lending to infrastructure, digital and telecoms projects. Opened "
+         "27 November and a tracker still lists it on 25 December. The start date was not seen; an analyst job in the "
+         "same team starts 4 January 2027, so it may well run during the LSE terms. The bank's own page for it was not "
+         "found. The link is a job site's copy.",
+         "https://corporatejob.uk/job?id=51787",
+         "Infrastructure lending. Closes 27 Dec per one site. Start date not seen.", "Internship"),
+        ("Societe Generale", "Trainee - Corporate Coverage (London)", "banking", "",
+         "Corporate banking team looking after large company clients. A tracker shows it opened 7 December 2026 and still "
+         "lists it on 25 December. A finance, business or commerce degree is preferred. Start date, length and closing "
+         "date were not seen, so it may run during the LSE terms. The link is a job site's copy.",
+         "https://uk.talent.com/view?id=32c6381f2e89",
+         "Corporate banking traineeship, opened 7 Dec. Start date not seen.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,

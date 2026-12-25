@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "societe-generale:trainee-infrastructure-digital-and-telecoms-finance-london",
+ "title": "Trainee - Infrastructure, Digital, and Telecoms Finance (London)",
+ "company": "Societe Generale",
+ "url": "https://corporatejob.uk/job?id=51787",
+ "description": "Societe Generale - Trainee - Infrastructure, Digital, and Telecoms Finance (London). Found by the daily web search on 2026-12-25. Closes 27 December 2026 per one job site. Lending to infrastructure, digital and telecoms projects. Opened 27 November and a tracker still lists it on 25 December. The start date was not seen; an analyst job in the same team starts 4 January 2027, so it may well run during the LSE terms. The bank's own page for it was not found. The link is a job site's copy.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": "2026-12-27",
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-25T13:26:32+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-25"
+ },
+ "assessment": {
+  "score": 6.2,
+  "signals": [
+   "credit"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Closes 27 December 2026 per one job site. Lending to infrastructure, digital and telecoms projects. Opened 27 November and a tracker still lists it on 25 December. The start date was not seen; an analyst job in the same team starts 4 January 2027, so it may well run during the LSE terms. The bank's own page for it was not found. The link is a job site's copy."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Infrastructure lending. Closes 27 Dec per one site. Start date not seen."
+}

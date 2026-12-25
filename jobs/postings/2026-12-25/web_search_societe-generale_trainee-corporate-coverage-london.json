@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "societe-generale:trainee-corporate-coverage-london",
+ "title": "Trainee - Corporate Coverage (London)",
+ "company": "Societe Generale",
+ "url": "https://uk.talent.com/view?id=32c6381f2e89",
+ "description": "Societe Generale - Trainee - Corporate Coverage (London). Found by the daily web search on 2026-12-25. Corporate banking team looking after large company clients. A tracker shows it opened 7 December 2026 and still lists it on 25 December. A finance, business or commerce degree is preferred. Start date, length and closing date were not seen, so it may run during the LSE terms. The link is a job site's copy.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-25T13:26:32+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-25"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "banking"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Corporate banking team looking after large company clients. A tracker shows it opened 7 December 2026 and still lists it on 25 December. A finance, business or commerce degree is preferred. Start date, length and closing date were not seen, so it may run during the LSE terms. The link is a job site's copy."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Corporate banking traineeship, opened 7 Dec. Start date not seen."
+}
