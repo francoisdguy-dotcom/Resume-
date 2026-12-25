@@ -1,0 +1,36 @@
+{
+  "source": "workable_search",
+  "source_id": "69fca695-f0b7-4ad0-a936-8310a4d10242",
+  "title": "Residential Property Solicitor",
+  "company": "HCB Solicitors",
+  "url": "https://jobs.workable.com/view/e665vEzPA2fWTN745XeqC3/hybrid-residential-property-solicitor-in-bedford-at-hcb-solicitors",
+  "description": "1.    To handle all conveyancing matters from the initial instruction to post completion. This will include:\n2.    To manage residential sales & purchases\n3.    To handle remortgage transactions and equity release transactions.\n4.    To check titles of freehold and leasehold properties\n5.    To deal with the transfer of equity and matrimonial transfer\n6.    To provide suitable support and training to the department’s conveyancing assistants\n7.    To develop client contacts in the local area\n8.    To cross refer clients to other departments where appropriate.\n\n·         To provide cover for other offices in the Firm when requested.\n·         To maintain good working relations with and behave politely and courteously to the partners and all members of staff.\n·         To comply with all performance standards and work practices outlined in this job description, the office policies and procedures, minutes of department meetings and as requested from time to time.\n·         To deal with the work and exercise a high level of competence, skill, care and management as is to be expected of a professional person.",
+  "city": "Bedford",
+  "region": "Bedford",
+  "country": "United Kingdom",
+  "posted": "2026-09-25T10:28:45.872Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-25T19:32:23+00:00",
+  "query": "property economist",
+  "extra": {
+    "geo_weight": 0.82
+  },
+  "assessment": {
+    "score": 2.09,
+    "signals": [
+      "real_estate"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Scored 2.09, below the 4.5 threshold",
+    "starts_now": true
+  }
+}
