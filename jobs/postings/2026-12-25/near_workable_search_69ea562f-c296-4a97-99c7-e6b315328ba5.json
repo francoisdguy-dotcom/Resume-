@@ -1,0 +1,38 @@
+{
+  "source": "workable_search",
+  "source_id": "69ea562f-c296-4a97-99c7-e6b315328ba5",
+  "title": "Bordereaux Analyst",
+  "company": "G MASS",
+  "url": "https://jobs.workable.com/view/e5zmU12cnj4yvgnV3s8Gye/hybrid-bordereaux-analyst-in-london-at-g-mass",
+  "description": "G MASS Consulting is a specialist Lloyd's and London Market consultancy. We are looking for a Bordereaux Analyst to be deployed as a G MASS consultant into one of our London Market insurance clients, working embedded within their delegated authority operations team.\nYou will be employed by G MASS and supported by us throughout the assignment, with ongoing oversight, development and access to insurance training and CII study support. This role suits someone with up to three years' insurance experience who wants to build specialist delegated authority and data skills.\nYou will own the receipt, validation and processing of premium and claims bordereaux from coverholders, MGAs and TPAs, making sure data is accurate, complete and compliant with contract terms.\n\nKey Responsibilities:\n- Tracking receipt of monthly premium and claims bordereaux against reporting schedules, and chasing late or incomplete submissions.\n- Validating bordereaux data against binding authority contract terms, including limits, territories, classes of business and binder periods.\n- Checking submissions against Lloyd's Coverholder Reporting Standards and internal data requirements, and raising data quality issues with coverholders.\n- Loading and processing validated bordereaux into policy administration and bordereaux management systems.\n- Reconciling premium bordereaux to cash received and to written premium, investigating and resolving discrepancies.\n- Flagging potential contract breaches or unusual trends to delegated authority, underwriting and compliance teams.\n- Producing internal reporting on bordereaux timeliness, data quality and outstanding issues.\n- Supporting coverholder audits, renewals and wider delegated authority oversight activity as required.\n\n- 1–3 years' experience within insurance, ideally in the Lloyd's or London Market (e.g. managing agent, syndicate, MGA, broker or TPA).\n- Exposure to bordereaux, delegated authority or binding authority processing is strongly preferred.\n- Advanced Excel skills (VLOOKUPs, pivot tables, reconciliation logic) and confidence working with large data sets.\n- Comfortable learning policy administration and bordereaux management systems quickly.\n- Methodical, detail-oriented and self-sufficient, able to deliver accurate work to fixed monthly and quarterly deadlines.\n- Clear, professional communicator, able to manage queries with coverholders, brokers and underwriters.\n- Degree educated or equivalent experience.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-09-25T16:05:30.328Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-25T13:24:19+00:00",
+  "query": "infrastructure investment analyst",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 0.2,
+    "signals": [
+      "credit_analysis"
+    ],
+    "evidence": [],
+    "blockers": [
+      "States ~3+ years' experience - he has placement-level experience"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~3+ years' experience - he has placement-level experience",
+    "starts_now": true
+  }
+}
