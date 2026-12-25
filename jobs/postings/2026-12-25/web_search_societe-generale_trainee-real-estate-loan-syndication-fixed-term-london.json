@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "societe-generale:trainee-real-estate-loan-syndication-fixed-term-london",
+ "title": "Trainee - Real Estate Loan Syndication, fixed-term (London)",
+ "company": "Societe Generale",
+ "url": "https://careers.societegenerale.com/en/job-offers/trainee-real-estate-loan-syndication-fixed-term-26000NW1-en",
+ "description": "Societe Generale - Trainee - Real Estate Loan Syndication, fixed-term (London). Found by the daily web search on 2026-12-25. Commercial real estate loans across Europe: origination, structuring and syndication. Societe Generale's own page (reference 26000NW1), as shown in search: posted 19 November 2026, degree in finance, economics or real estate. An earlier check here found a 1 February 2027 start, so it runs during the LSE terms. Length not seen. A tracker still lists it on 25 December.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-25T07:33:43+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-25"
+ },
+ "assessment": {
+  "score": 6.4,
+  "signals": [
+   "real_estate"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Commercial real estate loans across Europe: origination, structuring and syndication. Societe Generale's own page (reference 26000NW1), as shown in search: posted 19 November 2026, degree in finance, economics or real estate. An earlier check here found a 1 February 2027 start, so it runs during the LSE terms. Length not seen. A tracker still lists it on 25 December."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Real estate lending, his exact field. Starts Feb 2027, during LSE."
+}

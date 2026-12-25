@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "evercore:off-cycle-internship-strategic-defense-and-shareholder-advis",
+ "title": "Off-Cycle Internship - Strategic, Defense and Shareholder Advisory (London)",
+ "company": "Evercore",
+ "url": "https://www.the-inroad.com/companies/evercore",
+ "description": "Evercore - Off-Cycle Internship - Strategic, Defense and Shareholder Advisory (London). Found by the daily web search on 2026-12-25. Advises companies on takeover defence and shareholders. Trackers show it opened 10 November 2026 and still list it on 25 December; one gives the start as flexible. Start month, length and who can apply were not seen. The link is a tracker's page for the firm.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-25T07:33:43+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-25"
+ },
+ "assessment": {
+  "score": 5.2,
+  "signals": [
+   "advisory"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Advises companies on takeover defence and shareholders. Trackers show it opened 10 November 2026 and still list it on 25 December; one gives the start as flexible. Start month, length and who can apply were not seen. The link is a tracker's page for the firm."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "M&A defence advisory internship. Start month not seen."
+}

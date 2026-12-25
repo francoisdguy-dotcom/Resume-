@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "lasalle-investment-management:value-add-investments-summer-internship-programme-2027-londo",
+ "title": "Value-Add Investments Summer Internship Programme 2027 (London)",
+ "company": "LaSalle Investment Management",
+ "url": "https://www.the-inroad.com/companies/lasalle-investment-management",
+ "description": "LaSalle Investment Management - Value-Add Investments Summer Internship Programme 2027 (London). Found by the daily web search on 2026-12-25. Summer 2027 real estate investment internship. One tracker shows it open, closing 4 January 2027; no other source confirms that date. It would overlap the last months of the LSE year. Who can apply was not seen. Separate from LaSalle's debt internship, already on the page. The link is the tracker's page for the firm.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": "2027-01-04",
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-25T07:33:43+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-25"
+ },
+ "assessment": {
+  "score": 6.4,
+  "signals": [
+   "real_estate"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Summer 2027 real estate investment internship. One tracker shows it open, closing 4 January 2027; no other source confirms that date. It would overlap the last months of the LSE year. Who can apply was not seen. Separate from LaSalle's debt internship, already on the page. The link is the tracker's page for the firm."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Real estate investing, summer 2027. Closes 4 Jan per one tracker."
+}

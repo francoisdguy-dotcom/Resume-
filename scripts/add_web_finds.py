@@ -461,6 +461,41 @@ FINDS = {
          "https://www.the-inroad.com/companies/cvc",
          "Credit internship, second half of 2027. Seen on one tracker only.", "Internship"),
     ],
+    # Found 25 Dec 2026 (07:12 London run). Search results and one tracker only; no employer page opens from here.
+    "2026-12-25": [
+        ("Societe Generale", "Trainee - Real Estate Loan Syndication, fixed-term (London)", "real_estate", "",
+         "Commercial real estate loans across Europe: origination, structuring and syndication. Societe Generale's own "
+         "page (reference 26000NW1), as shown in search: posted 19 November 2026, degree in finance, economics or real "
+         "estate. An earlier check here found a 1 February 2027 start, so it runs during the LSE terms. Length not "
+         "seen. A tracker still lists it on 25 December.",
+         "https://careers.societegenerale.com/en/job-offers/trainee-real-estate-loan-syndication-fixed-term-26000NW1-en",
+         "Real estate lending, his exact field. Starts Feb 2027, during LSE.", "Internship"),
+        ("Houlihan Lokey", "6 Month Off-Cycle Intern, Real Estate Capital Solutions (London)", "real_estate", "",
+         "Six months from February 2027, five days a week in the London office, so it runs during the LSE terms. Real "
+         "estate cash flow models and capital raising. A tracker still lists it on 25 December, but it first opened in "
+         "May 2026 and one job site's copy carried an 8 October 2026 end date, so it may have closed. The link is the "
+         "tracker's page for the firm; Houlihan Lokey's own posting was not found.",
+         "https://www.the-inroad.com/companies/houlihan-lokey",
+         "Real estate capital raising. Feb 2027, full time. May have closed.", "Internship"),
+        ("Mubadala Capital", "Private Equity Off-Cycle Internship - London (July 2027)", "investing", "",
+         "Starts July 2027, before the LSE year ends on 31 August. Some earlier experience in banking, consulting or "
+         "private equity is expected. Search results show it opened 2 December 2026 with no closing date. Length not "
+         "seen. The link is a job site's copy; Mubadala's own posting was not found.",
+         "https://www.jobleads.com/gb/job/private-equity-off-cycle-internship-london-july-2027--greater-london--eb75d425e3d63974e25466ccb34769e66",
+         "Private equity internship from July 2027. No closing date seen.", "Internship"),
+        ("LaSalle Investment Management", "Value-Add Investments Summer Internship Programme 2027 (London)", "real_estate", "2027-01-04",
+         "Summer 2027 real estate investment internship. One tracker shows it open, closing 4 January 2027; no other "
+         "source confirms that date. It would overlap the last months of the LSE year. Who can apply was not seen. "
+         "Separate from LaSalle's debt internship, already on the page. The link is the tracker's page for the firm.",
+         "https://www.the-inroad.com/companies/lasalle-investment-management",
+         "Real estate investing, summer 2027. Closes 4 Jan per one tracker.", "Internship"),
+        ("Evercore", "Off-Cycle Internship - Strategic, Defense and Shareholder Advisory (London)", "advisory", "",
+         "Advises companies on takeover defence and shareholders. Trackers show it opened 10 November 2026 and still "
+         "list it on 25 December; one gives the start as flexible. Start month, length and who can apply were not seen. "
+         "The link is a tracker's page for the firm.",
+         "https://www.the-inroad.com/companies/evercore",
+         "M&A defence advisory internship. Start month not seen.", "Internship"),
+    ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
               "advisory": 5.2, "corporate_finance": 5.0}

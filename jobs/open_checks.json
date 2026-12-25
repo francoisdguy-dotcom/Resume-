@@ -214,6 +214,11 @@
     "on": "2026-12-24T13:19:13+00:00",
     "state": "unknown"
   },
+  "web_search:evercore:off-cycle-internship-strategic-defense-and-shareholder-advis": {
+    "how": "Trackers list it on 25 Dec; employer's own posting not found",
+    "on": "2026-12-25T07:33:43+00:00",
+    "state": "unknown"
+  },
   "web_search:frp-advisory:graduate-trainee-forensic-services-london": {
     "how": "Live on FRP's own SmartRecruiters board 23 Dec; no closing date shown",
     "on": "2026-12-23T07:34:50+00:00",
@@ -232,6 +237,11 @@
   "web_search:grant-thornton:debt-capital-advisory-graduate-programme-autumn-2027-london": {
     "how": "Official listing shows Apply now in search results but no closing date; a guide says GT advisory listings closed; page not readable here",
     "on": "2026-12-16T07:37:20+00:00",
+    "state": "unknown"
+  },
+  "web_search:houlihan-lokey:6-month-off-cycle-intern-real-estate-capital-solutions-londo": {
+    "how": "One tracker lists it on 25 Dec; another copy had an 8 Oct end date. Employer's page not found",
+    "on": "2026-12-25T07:33:43+00:00",
     "state": "unknown"
   },
   "web_search:houlihan-lokey:financial-analyst-portfolio-valuation-structured-products-20": {
@@ -264,6 +274,11 @@
     "on": "2026-12-22T07:27:22+00:00",
     "state": "unknown"
   },
+  "web_search:lasalle-investment-management:value-add-investments-summer-internship-programme-2027-londo": {
+    "how": "One tracker lists it, closing 4 Jan 2027; employer's page cannot be opened from here",
+    "on": "2026-12-25T07:33:43+00:00",
+    "state": "unknown"
+  },
   "web_search:legal-general:graduate-responsible-investment-programme-london-2027": {
     "how": "L&G's own listing, 22 Dec; closes 23 Dec",
     "on": "2026-12-22T17:37:06+00:00",
@@ -282,6 +297,11 @@
   "web_search:mha:corporate-finance-analyst-aca-graduate-scheme-september-2027": {
     "how": "Live on TargetJobs, apply by 11 Jan 2027, starts Sept 2027; MHA's own site can't be opened from here",
     "on": "2026-12-22T19:33:47+00:00",
+    "state": "unknown"
+  },
+  "web_search:mubadala-capital:private-equity-off-cycle-internship-london-july-2027": {
+    "how": "Seen in search results only; employer's own posting not found",
+    "on": "2026-12-25T07:33:43+00:00",
     "state": "unknown"
   },
   "web_search:oaknorth:early-careers-waitlist-2027-london": {
@@ -337,6 +357,11 @@
   "web_search:smartestenergy:graduate-trading-scheme-september-2027-london": {
     "how": "Own careers page says closes 31 Jan 2027 per search; page can't be opened from here",
     "on": "2026-12-23T07:34:50+00:00",
+    "state": "unknown"
+  },
+  "web_search:societe-generale:trainee-real-estate-loan-syndication-fixed-term-london": {
+    "how": "Employer's own page seen in search results (posted 19 Nov 2026), but it cannot be opened from here",
+    "on": "2026-12-25T07:33:43+00:00",
     "state": "unknown"
   },
   "web_search:tudor-group:summer-internship-2027-london": {

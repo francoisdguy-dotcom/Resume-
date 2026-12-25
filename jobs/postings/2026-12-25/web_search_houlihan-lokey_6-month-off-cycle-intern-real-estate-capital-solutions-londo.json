@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "houlihan-lokey:6-month-off-cycle-intern-real-estate-capital-solutions-londo",
+ "title": "6 Month Off-Cycle Intern, Real Estate Capital Solutions (London)",
+ "company": "Houlihan Lokey",
+ "url": "https://www.the-inroad.com/companies/houlihan-lokey",
+ "description": "Houlihan Lokey - 6 Month Off-Cycle Intern, Real Estate Capital Solutions (London). Found by the daily web search on 2026-12-25. Six months from February 2027, five days a week in the London office, so it runs during the LSE terms. Real estate cash flow models and capital raising. A tracker still lists it on 25 December, but it first opened in May 2026 and one job site's copy carried an 8 October 2026 end date, so it may have closed. The link is the tracker's page for the firm; Houlihan Lokey's own posting was not found.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-25T07:33:43+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-25"
+ },
+ "assessment": {
+  "score": 6.4,
+  "signals": [
+   "real_estate"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Six months from February 2027, five days a week in the London office, so it runs during the LSE terms. Real estate cash flow models and capital raising. A tracker still lists it on 25 December, but it first opened in May 2026 and one job site's copy carried an 8 October 2026 end date, so it may have closed. The link is the tracker's page for the firm; Houlihan Lokey's own posting was not found."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Real estate capital raising. Feb 2027, full time. May have closed."
+}
