@@ -149,10 +149,20 @@
     "on": "2026-12-22T19:33:47+00:00",
     "state": "unknown"
   },
+  "web_search:british-international-investment:experienced-summer-internship-climate-and-sustainable-financ": {
+    "how": "A tracker shows it opened 22 Dec 2026; BII's own page is blocked from here",
+    "on": "2026-12-25T19:20:48+00:00",
+    "state": "unknown"
+  },
   "web_search:burford-capital:2027-summer-analyst-london": {
     "how": "Live on Burford's own Workable page, published 16 Dec 2026; no closing date shown",
     "on": "2026-12-18T19:34:15+00:00",
     "state": "open"
+  },
+  "web_search:cambridge-associates:summer-intern-2027-london": {
+    "how": "A tracker lists it open on 25 Dec; the firm's own page was not found",
+    "on": "2026-12-25T19:20:48+00:00",
+    "state": "unknown"
   },
   "web_search:capula-investment-management:2027-trading-and-research-summer-internship-london": {
     "how": "Live on Capula's own Workable board today; rolling, no closing date",
@@ -254,9 +264,19 @@
     "on": "2026-12-24T19:23:18+00:00",
     "state": "unknown"
   },
+  "web_search:ing:global-markets-graduate-programme-2027-london": {
+    "how": "Trackers show it opened 22 Dec 2026, rolling; Manpower's own page is blocked from here",
+    "on": "2026-12-25T19:20:48+00:00",
+    "state": "unknown"
+  },
   "web_search:ing:research-graduate-programme-2027-london": {
     "how": "Trackers show it opened 22-24 Dec 2026, rolling; Manpower's own page is blocked from here",
     "on": "2026-12-24T19:23:18+00:00",
+    "state": "unknown"
+  },
+  "web_search:ing:trading-risk-management-graduate-programme-2027-london": {
+    "how": "A tracker shows it opened 22 Dec 2026; Manpower's own page is blocked from here",
+    "on": "2026-12-25T19:20:48+00:00",
     "state": "unknown"
   },
   "web_search:kbra-kroll-bond-rating-agency:2027-intern-cmbs-london": {
@@ -297,6 +317,11 @@
   "web_search:mha:corporate-finance-analyst-aca-graduate-scheme-september-2027": {
     "how": "Live on TargetJobs, apply by 11 Jan 2027, starts Sept 2027; MHA's own site can't be opened from here",
     "on": "2026-12-22T19:33:47+00:00",
+    "state": "unknown"
+  },
+  "web_search:morgan-stanley:2027-equity-research-off-cycle-internship-london": {
+    "how": "Trackers show it opened 23 Dec 2026; Morgan Stanley's own page is blocked from here",
+    "on": "2026-12-25T19:20:48+00:00",
     "state": "unknown"
   },
   "web_search:mubadala-capital:private-equity-off-cycle-internship-london-july-2027": {

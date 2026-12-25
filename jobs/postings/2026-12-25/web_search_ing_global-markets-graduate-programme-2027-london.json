@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "ing:global-markets-graduate-programme-2027-london",
+ "title": "Global Markets Graduate Programme 2027 (London)",
+ "company": "ING",
+ "url": "https://www.manpower.co.uk/en-gb/search",
+ "description": "ING - Global Markets Graduate Programme 2027 (London). Found by the daily web search on 2026-12-25. Starts 6 September 2027 for 12 months at ING's Moorgate office, hired through Manpower, whose advert shows in search results. Trackers show it opened 22 December 2026, with rolling closing. The degree needed and the pay were not seen for this programme. The link is Manpower's job search, not the job itself: search for ING there.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Graduate programme",
+ "workplace": null,
+ "fetched_at": "2026-12-25T19:20:48+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-25"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "graduate-2027",
+  "cv_track": "lending",
+  "notes": [
+   "Starts 6 September 2027 for 12 months at ING's Moorgate office, hired through Manpower, whose advert shows in search results. Trackers show it opened 22 December 2026, with rolling closing. The degree needed and the pay were not seen for this programme. The link is Manpower's job search, not the job itself: search for ING there."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Markets graduate scheme, starts 6 Sept 2027. Via Manpower; rolling close."
+}

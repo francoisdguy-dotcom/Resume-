@@ -517,6 +517,41 @@ FINDS = {
          "round. The link is the tracker's page for the bank.",
          "https://www.the-inroad.com/companies/societe-generale",
          "Corporate banking traineeship, opened 7 Dec. Start date not seen.", "Internship"),
+        # Added 25 Dec 2026 (19:12 London run). Manpower, Morgan Stanley, BII and Cambridge Associates sites are
+        # blocked from the cloud: read in search results and on the-inroad.com, a jobs tracker.
+        ("ING", "Global Markets Graduate Programme 2027 (London)", "investing", "",
+         "Starts 6 September 2027 for 12 months at ING's Moorgate office, hired through Manpower, whose advert shows "
+         "in search results. Trackers show it opened 22 December 2026, with rolling closing. The degree needed and the "
+         "pay were not seen for this programme. The link is Manpower's job search, not the job itself: search for ING there.",
+         "https://www.manpower.co.uk/en-gb/search",
+         "Markets graduate scheme, starts 6 Sept 2027. Via Manpower; rolling close."),
+        ("ING", "Trading Risk Management Graduate Programme 2027 (London)", "credit", "",
+         "Risk graduate programme on the trading side of the bank, hired through Manpower. A tracker shows it opened 22 "
+         "December 2026, with no closing date. Manpower's other ING adverts give a 6 September 2027 start for 12 months; "
+         "the date was not confirmed on this one. The 2026 round asked for a 2:1 or postgraduate study in finance, "
+         "economics or similar. The link is Manpower's advert, which could not be opened from here.",
+         "https://www.manpower.co.uk/en-gb/job/financial-services-and-banking/trading-risk-management-graduate-programme/451895",
+         "Trading risk graduate scheme at ING, just opened. Via Manpower."),
+        ("Morgan Stanley", "2027 Equity Research Off-Cycle Internship (London)", "investing", "",
+         "Six months in London for recent graduates, per Morgan Stanley's own page as shown in search. Trackers show it "
+         "opened 23 December 2026 with no closing date. The page gives a 2027 start but no month; one tracker files it "
+         "under the first quarter, which would fall during the LSE terms. Check the start month before applying.",
+         "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21517-2027-Equity-Research-Off-Cycle-Internship-London/en-GB",
+         "Equity research, 6 months, for graduates. Check the start month.", "Internship"),
+        ("British International Investment", "Experienced Summer Internship - Climate and Sustainable Finance (London)", "investing", "",
+         "For MBA, MSc or equivalent students. A tracker shows it opened 22 December 2026 with no closing date. BII's "
+         "other summer internships this season run 8 or 10 weeks, allow one application only, need a cover letter, and "
+         "ask for relevant work experience; this one's own terms were not seen. Summer dates would overlap the end of the "
+         "LSE year. The link is BII's job search, not the job itself.",
+         "https://isw.changeworknow.co.uk/bii/vms/i/careers/search/new",
+         "UK development investor; for MSc students. Just opened. One application only.", "Internship"),
+        ("Cambridge Associates", "Summer Intern 2027 (London)", "investing", "",
+         "Investment adviser to institutions. Ten weeks, usually July to September, for final-year undergraduate or "
+         "master's students. A tracker shows it opened 3 December 2026 with no closing date. Copies disagree on the "
+         "graduation year: one says 2027 (he fits), another says 2028 (he does not), so check that first. The link is a "
+         "job site's copy; the firm's own page was not found.",
+         "https://builtinlondon.uk/job/summer-intern-2027/11806374",
+         "Investment internship, summer 2027. Check the graduation year asked for.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,

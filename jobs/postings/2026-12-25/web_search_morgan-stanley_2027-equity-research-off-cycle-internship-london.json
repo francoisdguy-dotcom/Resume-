@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "morgan-stanley:2027-equity-research-off-cycle-internship-london",
+ "title": "2027 Equity Research Off-Cycle Internship (London)",
+ "company": "Morgan Stanley",
+ "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21517-2027-Equity-Research-Off-Cycle-Internship-London/en-GB",
+ "description": "Morgan Stanley - 2027 Equity Research Off-Cycle Internship (London). Found by the daily web search on 2026-12-25. Six months in London for recent graduates, per Morgan Stanley's own page as shown in search. Trackers show it opened 23 December 2026 with no closing date. The page gives a 2027 start but no month; one tracker files it under the first quarter, which would fall during the LSE terms. Check the start month before applying.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-25T19:20:48+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-25"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Six months in London for recent graduates, per Morgan Stanley's own page as shown in search. Trackers show it opened 23 December 2026 with no closing date. The page gives a 2027 start but no month; one tracker files it under the first quarter, which would fall during the LSE terms. Check the start month before applying."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Equity research, 6 months, for graduates. Check the start month."
+}

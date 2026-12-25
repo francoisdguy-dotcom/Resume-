@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "cambridge-associates:summer-intern-2027-london",
+ "title": "Summer Intern 2027 (London)",
+ "company": "Cambridge Associates",
+ "url": "https://builtinlondon.uk/job/summer-intern-2027/11806374",
+ "description": "Cambridge Associates - Summer Intern 2027 (London). Found by the daily web search on 2026-12-25. Investment adviser to institutions. Ten weeks, usually July to September, for final-year undergraduate or master's students. A tracker shows it opened 3 December 2026 with no closing date. Copies disagree on the graduation year: one says 2027 (he fits), another says 2028 (he does not), so check that first. The link is a job site's copy; the firm's own page was not found.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-25T19:20:48+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-25"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Investment adviser to institutions. Ten weeks, usually July to September, for final-year undergraduate or master's students. A tracker shows it opened 3 December 2026 with no closing date. Copies disagree on the graduation year: one says 2027 (he fits), another says 2028 (he does not), so check that first. The link is a job site's copy; the firm's own page was not found."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Investment internship, summer 2027. Check the graduation year asked for."
+}
