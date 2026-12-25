@@ -496,13 +496,6 @@ FINDS = {
          "https://www.the-inroad.com/companies/evercore",
          "M&A defence advisory internship. Start month not seen.", "Internship"),
         # Added 25 Dec 2026 (13:12 London run).
-        ("Moody's", "Ratings and Research Support Summer Intern - Structured Finance Group (London)", "credit", "",
-         "Ten weeks, 14 June to 20 August 2027, helping the teams that rate structured finance deals. Moody's own page, "
-         "as shown in search: posted 26 October 2026, bachelor's or preferably master's, graduating June 2027 to June "
-         "2028, which fits the LSE year. It overlaps the last months of the LSE year. A tracker still lists it on 25 "
-         "December, but no closing date was seen and one guide says some Moody's roles have closed.",
-         "https://careers.moodys.com/en/job/london/ratings-and-research-support-summer-intern-structured-finance-group/49841/102462939552",
-         "Credit ratings, structured finance. Graduation dates fit his LSE year.", "Internship"),
         ("S&P Global", "Summer Intern - Equity Research, EMEA Dividend Forecasting (London)", "investing", "",
          "New: a tracker shows it opened 24 December 2026. Equity research, modelling and a forecasting project with the "
          "team that forecasts company dividends; no past dividend forecasting needed. One job site's copy runs to 23 "
@@ -519,9 +512,10 @@ FINDS = {
          "Infrastructure lending. Closes 27 Dec per one site. Start date not seen.", "Internship"),
         ("Societe Generale", "Trainee - Corporate Coverage (London)", "banking", "",
          "Corporate banking team looking after large company clients. A tracker shows it opened 7 December 2026 and still "
-         "lists it on 25 December. A finance, business or commerce degree is preferred. Start date, length and closing "
-         "date were not seen, so it may run during the LSE terms. The link is a job site's copy.",
-         "https://uk.talent.com/view?id=32c6381f2e89",
+         "lists it on 25 December. Start date, length and closing date were not seen, so it may run during the LSE "
+         "terms. The bank's own page for this round was not found; the only copy seen is from February 2026, an earlier "
+         "round. The link is the tracker's page for the bank.",
+         "https://www.the-inroad.com/companies/societe-generale",
          "Corporate banking traineeship, opened 7 Dec. Start date not seen.", "Internship"),
     ],
 }
