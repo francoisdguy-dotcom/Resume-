@@ -576,6 +576,29 @@ FINDS = {
          "the tracker's page for the firm.",
          "https://www.the-inroad.com/companies/tikehau-capital",
          "Private debt, London. Starts January, during LSE terms.", "Internship"),
+        # Added in the 13:12 London run, 26 Dec. The employers' own sites are blocked from the cloud:
+        # read in search results and on the-inroad.com.
+        ("Fiduciam", "Real Estate Finance Analyst - Internship to Full Time (London)", "real_estate", "",
+         "Property lender in central London: bridging and development loans. The work is handling new loan enquiries "
+         "and helping with underwriting through to completion. Opened 9 December 2026; a tracker still showed it open on "
+         "26 December. Start date, length and who can apply were not seen. It leads to a permanent job, so ask whether they would "
+         "wait until the MSc ends. An earlier round closed within a week. The link is a job site's copy.",
+         "https://huntukvisasponsors.com/job/real-estate-finance-analyst-percente2percent80percent93-internship-to-full-time-at-fiduciam-yxubzwurn9qr",
+         "Bridging and development lending. Ask about the start date.", "Internship"),
+        ("Redevco", "Graduate Traineeship 2027 - Real Estate Investment Management", "real_estate", "",
+         "Two-year rotational programme in real estate investment management, 3 to 4 rotations across European offices. "
+         "Some past trainees started in London, but London is not guaranteed. Trackers show it opened 18 December "
+         "2026, rolling, no closing date. An older copy of Redevco's own page said it was not recruiting. Start month not "
+         "seen; an earlier group started in September. The link is the programme page.",
+         "https://www.redevco.com/redevco-graduate-programme/",
+         "Real estate investment, two years. Check London and the start date."),
+        ("Mediobanca", "Markets Strategy Internship - European Rates (London)", "banking", "",
+         "Research on European government bonds and interest rates, working with rates sales and trading. For people doing or "
+         "holding a master's in finance, economics or similar. Posted mid-November 2026; one listing says it "
+         "starts early 2027, so it would run during the LSE terms. One job site's copy expires 15 January 2027. Length not seen. "
+         "The link is Mediobanca's own posting, which could not be opened from here.",
+         "https://mediobanca.intervieweb.it/jobs/markets-strategy-internship-european-rates-london-office-2347/en/",
+         "Rates research, for master's students. Starts early 2027, in term.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
