@@ -1,0 +1,39 @@
+{
+  "source": "board:cushman",
+  "source_id": "https://careers.cushmanwakefield.com/en/jobs/r343118/research-analyst/",
+  "title": "Research Analyst",
+  "company": "Cushman & Wakefield",
+  "url": "https://careers.cushmanwakefield.com/en/jobs/r343118/research-analyst/",
+  "description": "Job Title\nResearch Analyst\nJob Description Summary\nThe Analyst reports to the local Manager. The Analyst is responsible for supporting the development of local research output and thought leadership. Specifically, this position provides support for gathering and analyzing local market data and interpreting this information to identify trends in the market. Output of the analysis is used to produce research deliverables to be included in pitch and/or proposal materials and reflects various market dynamics. The Analyst is also accountable for accurate and proactive maintenance of proprietary and third-party databases with local market data, as well as pulling data from said systems to support thought leadership and forecast development. This position is not specific to a service line but may specialize by property type.\nJob Description\nResponsibilities:\n- Gather, analyze, interpret, and present real estate trends and information for business development opportunities, client support, and internal analysis for the office and industrial markets\n- Compile and distribute research in the form of narratives, graphics, data summaries, etc. for internal (Brokers, Property Managers, Marketing)\n- Analyze market statistics, generate market reports and/or collateral material based on statistical analysis conducted\n- Interface with national research resources to produce standardized market reports and customized client research\n- Educate internal clients on available research tools and resources\n- Develop and maintain a proprietary commercial real estate database ensuring consistently accurate and current data\n- Create and analyze spreadsheets utilizing data needed to generate graphs, tables, and written analysis and make recommendations to the Director of Research\n- Generate statistics, tables, and graphs used in quarterly market and statistical reports\n- Create quarterly market reports to include written analysis explaining statistics and market activity, which may include drafting quarterly write-up\n- Compile statistical data specific to client or service line by translating and converting data to graphs/tables/charts\n\nQualifications:\n- Bachelor's Degree; Industry related field of study preferred\n- PowerBI Skills are a plus.\n- 1+ years of real estate research or related business experience\n- Or any similar combination of education and experience\n- Experience in data entry/data management\n- Proficient in Microsoft Office Suite\n- Strong data software applications skills\n- Demonstrated ability to work independently to meet goals and objectives\n- Proven record of providing excellent internal and external customer service\n- Excellent verbal and written communication skills\n- Effective listening and critical thinking skills\n\nCushman & Wakefield also provides eligible employees with an opportunity to enroll in a variety of benefit programs, generally including health, vision, and dental insurance, flexible spending accounts, health savings accounts, retirement savings plans, life, and disability insurance programs, and paid and unpaid time away from work. In addition to a comprehensive benefits package, Cushman and Wakefield provide eligible employees with competitive pay, which may vary depending on eligibility factors such as geographic location, date of hire, total hours worked, job type, business line, and applicability of collective bargaining agreements.\n\nThe compensation that will be offered to the successful candidate will depend on factors such as whether the position is covered by a collective bargaining agreement, the geographic area in which the work will be performed, market pay rates in that area, and the candidate’s experience and qualifications.\n\nThe company will not pay less than minimum wage for this role.\n\nThe compensation for the position is: $ 73,100.00 - $86,000.00\nCushman & Wakefield is an Equal Opportunity employer to all protected groups, including protected veterans and individuals with disabilities. Discrimination of any type will not be tolerated.\nIn compliance with the Americans with Disabilities Act Amendments Act (ADAAA), if you have a disability and would like to request an accommodation in order to apply for a position at Cushman & Wakefield, please call the ADA line at 1-888-365-5406 or email Accommodations@cushwake.com . Please refer to the job title and job location when you contact us.\nINCO: “Cushman & Wakefield”",
+  "city": "San Francisco",
+  "region": "California",
+  "country": "United States",
+  "posted": "2026-12-22",
+  "closes": null,
+  "employment_type": "FULL_TIME",
+  "workplace": null,
+  "fetched_at": "2026-12-26T07:37:24+00:00",
+  "query": null,
+  "extra": {
+    "board": "cushman",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 2.19,
+    "signals": [
+      "real_estate",
+      "research_strategy"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "research",
+    "notes": [
+      "US role - US citizenship is a genuine differentiator here (S1)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Scored 2.19, below the 4.5 threshold",
+    "starts_now": true
+  }
+}

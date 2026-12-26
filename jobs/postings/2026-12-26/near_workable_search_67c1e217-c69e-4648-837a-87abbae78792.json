@@ -1,0 +1,40 @@
+{
+  "source": "workable_search",
+  "source_id": "67c1e217-c69e-4648-837a-87abbae78792",
+  "title": "In-House Counsel",
+  "company": "Toyota Financial Services, KINTO and KINTO JOIN",
+  "url": "https://jobs.workable.com/view/dP7V837rbG1WQ4WkJgRRG7/hybrid-in-house-counsel-in-epsom-at-toyota-financial-services%2C-kinto-and-kinto-join",
+  "description": "Toyota Financial Services UK (TFSUK) is currently seeking an experienced legal professional to join our team as In-House Counsel on a 12-month fixed-term contract.\nThis is an opportunity to join a dynamic and highly regulated financial services environment, providing legal advice and support across a broad range of business activities.\nTo be successful in this role, you will ideally have experience in:\n- Working within a regulated industry, preferably financial services\n- Contract Law, including drafting, reviewing and negotiating commercial agreements\n- FCA regulation and Consumer Credit legislation\n- Managing and supporting litigation matters\n- Advising on and supporting dealer and commercial partner relationships\n- Providing pragmatic, commercially focused legal advice to key stakeholders\nThe role in a nutshell: To assist in providing support and legal advice to the business.\nA bit about the ‘Department’: The Legal department is at the forefront of both progress and protection at TFSUK, supporting the business to achieve its strategic goals through advice, project partnering and contract drafting/negotiation. The established team members collaborate enthusiastically between themselves and as trusted counsel to internal clients. The department supports a broad range of business functions and thus delivers a broad legal advisory provision covering, including consumer credit, data protection, company commercial, treasury funding and corporate credit facilities. It also manages company secretarial matters.\nWhat you’ll be doing:\n- Drafting, reviewing and negotiating a broad range of legal documentation from suppliers and third parties to protect the company’s legal and commercial interests.\n- Providing accurate, timely and pragmatic legal advice on day-to-day legal matters and the legal requirements relating to the business, including on new business ventures and product development.\n- Working collaboratively with other members of the Legal and Regulatory Assurance Teams, and with various clients across the organisation, and the OneToyota group as needed.\n- Proactively managing supplier contracts with Department Managers to ensure up to date, consistent legal documentation is in place and correctly filed.\n- Supporting on general litigation matters being handled by the company.\n- Proactively ensuring ongoing compliance with the law on a departmental and company level, including being a part of the team and company’s horizon scanning initiative, monitoring and reporting on legislative and regulatory changes and emerging legal risks which could impact the business, in partnership with the Regulator Assurance Team.\n- Assisting with the production of legal training content and input into the delivery of legal training alongside the People & Culture department.\n- Advising on corporate governance matters.\n- Liaising with external counsel on particular matters, ensuring the pro-active management of costs and negotiation of fees in advance of instruction, as appropriate.\n- Participating in industry roundtables and updates as required.\nWhat you’ll get to own:\n- Providing practical and succinct legal advice and guidance to TFSUK employees and stakeholders.\n- Managing contract reviews for new suppliers or new contracts.\n- Managing litigation as required and instructing external lawyers where necessary.\n\nEssential:\n- Please note this role a Certified Role and the successful candidate will be subject to additional employment checks, which include a DBS check, Fit & Proper checks, and 6 years employment checks.\nKey Experience & Skills:\n- Previous experience working in a legal department in a customer-facing environment, or for a law firm advising clients similar to the company.\n- At least 3-years PQE.\n- Strong verbal and written communication skills.\n- Ability to work autonomously, and manage own workload efficiently\n- Experience in drafting and negotiating a wide range of commercial contracts within a fast-paced environment.\n- Proficiencies in Microsoft Office software, particularly Word and PowerPoint.\n- Knowledge of consumer credit, data protection and company law, and FCA regulation.\nAttributes & Behaviours:\n- Pragmatic and commercial approach to problem solving.\n- Self-motivated within a demanding environment.\n- Keen attention to detail.\n- Strong time-management and organisational skills.\n- Proactive and flexible approach to working.\n- Ability and confidence to hit the ground running without requiring significant direction or detailed supervision.\n- Collaborative team player.",
+  "city": "Epsom",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-24T09:37:48.112Z",
+  "closes": null,
+  "employment_type": "Contract",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-26T07:15:25+00:00",
+  "query": "real estate credit",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "lending",
+      "-legal_practice"
+    ],
+    "evidence": [],
+    "blockers": [
+      "States ~3+ years' experience - he has placement-level experience"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~3+ years' experience - he has placement-level experience",
+    "starts_now": true
+  }
+}

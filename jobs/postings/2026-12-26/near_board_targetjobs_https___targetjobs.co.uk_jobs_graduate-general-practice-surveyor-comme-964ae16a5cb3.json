@@ -1,0 +1,39 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/graduate-general-practice-surveyor-commercial-agency-267045",
+  "title": "Graduate General Practice Surveyor – Commercial Agency",
+  "company": "Eddisons",
+  "url": "https://targetjobs.co.uk/jobs/graduate-general-practice-surveyor-commercial-agency-267045",
+  "description": "Location:\n\nSt Albans & Luton\n\nWorking Hours:\n\nFull time\n\nAbout the Job:\n\nBTG Eddisons is a long-standing and fast-growing real estate advisory firm, proud to be part of BTG. Our team of more than 550 surveyors, consultants, agents, and auctioneers works from 35 offices across the UK, delivering results for clients across the public and private sectors. For almost two centuries, our changemaker mentality has driven us to rethink the way real estate works. As part of BTG, our people gain a breadth of expertise and career opportunities that no one else in our industry can match.\n\nAs a graduate surveyor, we truly believe that you have what it takes to shape the future of the property industry. This means that you’ll be given real challenges and responsibility, right from the get-go. During our two-year programme, you’ll develop much more than just the technical skills needed to thrive in your field. You will develop leadership qualities which will help you to energize those around you and fast-track your career.\n\nWhat You’ll Be Doing:\n\nAs a graduate in our Real Estate team, you’ll join us on a two-year journey to become a Chartered Surveyor with the Royal Institution of Chartered Surveyors (RICS). You will have the opportunity to work on a range of real estate from Industrial, Offices through to land for development. At the same time, we’ll support you in completing your assessment of professional competence (APC).\n\nWho Are We Looking For?\n\n- A team player who has an ability to think innovatively and offer ideas to challenge for the better.\n\n- A passion for building great long-term relationships with external and internal clients.\n\n- A strong drive to achieve client success with integrity and professionalism.\n\n- Attention to detail and good organisation skills with the ability to demonstrate agility, adapting when things don’t go to plan.\n\n- Excellent communication skills to suit different commercial and client environments.\n\n- A talent for inspiring and energizing those around you.\n\nRequirements:\n\nDriving Licence",
+  "city": "St Albans",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-12-23T20:04:19.000Z",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-26T07:36:03+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 5.32,
+    "signals": [
+      "real_estate",
+      "valuation_agency"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Trains towards RICS chartership (APC) - Student Member is the starting point",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Starts now - your MSc runs to August 2027",
+    "starts_now": true
+  }
+}

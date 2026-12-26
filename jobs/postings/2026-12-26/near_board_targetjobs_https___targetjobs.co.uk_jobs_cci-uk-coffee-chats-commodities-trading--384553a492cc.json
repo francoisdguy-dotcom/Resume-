@@ -1,0 +1,42 @@
+{
+  "source": "board:targetjobs",
+  "source_id": "https://targetjobs.co.uk/jobs/cci-uk-coffee-chats-commodities-trading-summer-analyst-internship-programme-summer-2028-266811",
+  "title": "CCI UK Coffee Chats: Commodities Trading Summer Analyst Internship Programme (Summer 2028)",
+  "company": "Castleton Commodities International",
+  "url": "https://targetjobs.co.uk/jobs/cci-uk-coffee-chats-commodities-trading-summer-analyst-internship-programme-summer-2028-266811",
+  "description": "This application is for UK CCI Coffee Chats only and is not an official job opening. The posting will go live in July 2027. Please apply here if you would like to be considered for a coffee chat.\n\nCoffee Chat Application Deadline: 14 February 2027\n\nProgram Overview Video\n\nCastleton Commodities International is an independent global commodities merchant. As a trader, CCI deploys capital on a proprietary basis in the physical and financial commodity markets, providing the Company with market insights and access. As a strategic investor and developer, CCI leverages its market expertise, operations capabilities, and industry knowledge to invest in, and develop, select commodity infrastructure assets. CCI focuses its activities on the markets it understands best, while constantly striving to expand its knowledge base and network of relationships in order to participate in new markets.\n\nHeadquartered in Stamford, Connecticut, CCI conducts business from offices located around the world including Calgary, Canada; Houston, Texas; New York, New York; Geneva, Switzerland; London, United Kingdom; and Singapore. The Company has more than 500 employees across four continents.\n\nProgramme Overview\n\nThis is a summer internship programme for analysts to gain exposure to commodity products, structuring, and trading with an emphasis on risk. From there, participants will participate in either two 5-week rotations or one 10-week rotation through matched trading desks. At the end of the Summer Intern Program, a desk may extend an offer of employment to become a future Analyst.\n\nThis programme is a unique opportunity designed to provide a strong basis for a role within the business, and to identify and develop people who have the desire to become active players in the company. Graduates will be exposed to the fundamental components of the global commodities industry.\n\nRequirements\n\nAt CCI, we are dedicated to attracting and retaining top talent. We value our human capital and seek strong contributors whom we can support and provide with the opportunities to be successful. We are seeking individuals who have strong technical skills along with an understanding of derivative products and an interest in the commodity markets.\n\nResponsibilities (Trading/Analysis)\n\n- Analyse markets to identify trading opportunities, analysing and understanding risks\n\n- Design and develop models to analyse economic data, market fundamentals and forecast prices\n\n- Perform research and statistical studies of identified risk factors\n\n- Identify market pricing trends and discontinuity\n\n- Design and formulate trade ideas and execute with rigorous risk management control. Run back-testing to verify the strategy prior to production execution\n\n- Review research reports and articles that examine recent developments in the energy markets\n\n- Build up close connection with external consultancies and internal research team\n\nQualifications\n\n- Pursuing Bachelors or Master’s in Mathematics, Engineering, Finance, Statistics, Business, Economics, Energy, Computer Science, Physics or a related field of study\n\n- Expected graduation date December 2028 or spring 2029\n\n- Prior internship/exposure to the commodities markets, or experience with other financial institutions and consulting is preferred\n\n- Excellent analytical and technical skills in one or more of the following: R, Python, Matlab, C++, VBA, Excel—as well as SQL or other database exposure. Python is the preferred programming language. Should you be selected for interviews, be prepared to review Python and SQL.\n\n- Superior communication skills both verbal and written\n\n- Ability to work as an effective team player and add value to team",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-12-23T20:02:43.000Z",
+  "closes": "2027-02-14",
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-26T07:36:12+00:00",
+  "query": null,
+  "extra": {
+    "board": "targetjobs",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 7.46,
+    "signals": [
+      "finance",
+      "technical_build"
+    ],
+    "evidence": [
+      "T1 - built and shipped a production Next.js/Supabase rental platform"
+    ],
+    "blockers": [
+      "Only for students who graduate in 2028 - he finishes in 2027"
+    ],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (markets)"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Only for students who graduate in 2028 - he finishes in 2027",
+    "starts_now": false
+  }
+}

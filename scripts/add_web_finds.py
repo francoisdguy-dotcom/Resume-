@@ -557,8 +557,8 @@ FINDS = {
     # read in search results and on the-inroad.com, a jobs tracker.
     "2026-12-26": [
         ("HSBC Innovation Banking", "Graduate - Strategic Fund Solutions (London), September 2027", "credit", "",
-         "18-month graduate programme in London (hybrid), starting Monday 6 September 2027. Three rotations in the team "
-         "that banks and lends to UK venture capital and mid-market private equity funds. For people who graduated in 2026 "
+         "18-month graduate programme in London (hybrid), starting Monday 6 September 2027. Three rotations "
+         "within the private equity and venture capital funds team, which banks and lends to UK funds. For people who graduated in 2026 "
          "or are due to graduate in 2027. Opened 6 November 2026 per a tracker; no closing date seen, but one job site's "
          "copy expires 6 January 2027. HSBC's own page was not found. The link is a job site's copy.",
          "https://huntukvisasponsors.com/job/graduate-strategic-fund-solutions-at-hsbc-innovation-banking-ubwtmvlbz24i",
