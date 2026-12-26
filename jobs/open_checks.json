@@ -194,6 +194,11 @@
     "on": "2026-12-22T13:20:22+00:00",
     "state": "closed"
   },
+  "web_search:citic-clsa:international-internship-programme-2027-london": {
+    "how": "Trackers list it open on 26 Dec, closes 31 Jan; own page not found",
+    "on": "2026-12-26T19:16:05+00:00",
+    "state": "unknown"
+  },
   "web_search:citygrad:graduate-private-equity-analyst-london-september-2027": {
     "how": "Seen on a job site's copy only; recruiter's own page not found, closing date not seen",
     "on": "2026-12-24T07:21:21+00:00",
@@ -272,6 +277,11 @@
   "web_search:hsbc-innovation-banking:graduate-strategic-fund-solutions-london-september-2027": {
     "how": "A tracker lists it on 26 Dec (opened 6 Nov); HSBC's own page not found from here",
     "on": "2026-12-26T07:19:44+00:00",
+    "state": "unknown"
+  },
+  "web_search:hsbc-innovation-banking:graduate-treasury-trade-solutions-london-september-2027": {
+    "how": "A tracker lists it on 26 Dec, but two copies give December closing dates",
+    "on": "2026-12-26T19:16:05+00:00",
     "state": "unknown"
   },
   "web_search:ing:banking-graduate-programme-2027-london": {
@@ -397,6 +407,11 @@
   "web_search:rsm-uk:private-equity-coverage-graduate-new-business-london-septemb": {
     "how": "One tracker shows it open on 23 Dec; RSM's own site can't be opened from here",
     "on": "2026-12-23T13:33:13+00:00",
+    "state": "unknown"
+  },
+  "web_search:s-p-global-ratings:credit-program-analyst-london-september-2027": {
+    "how": "S&P's own posting came up in search 26 Dec; page can't be opened from here",
+    "on": "2026-12-26T19:16:05+00:00",
     "state": "unknown"
   },
   "web_search:s-p-global:summer-intern-equity-research-emea-dividend-forecasting-lond": {

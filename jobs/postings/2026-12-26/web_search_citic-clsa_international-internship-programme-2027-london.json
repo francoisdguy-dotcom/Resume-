@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "citic-clsa:international-internship-programme-2027-london",
+ "title": "International Internship Programme 2027 (London)",
+ "company": "CITIC CLSA",
+ "url": "https://consider.com/boards/co/clsa",
+ "description": "CITIC CLSA - International Internship Programme 2027 (London). Found by the daily web search on 2026-12-26. Internship at the international arm of a large Chinese investment bank. A tracker shows it opened 18 December 2026 and closes 31 January 2027, and may close early once full; a second tracker still showed it open on 26 December. Which teams, the dates and who can apply were not seen. No visa sponsorship. The firm's own page was not found, so the link is a job board's list of its roles.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": "2027-01-31",
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-26T19:16:05+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-26"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "banking"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Internship at the international arm of a large Chinese investment bank. A tracker shows it opened 18 December 2026 and closes 31 January 2027, and may close early once full; a second tracker still showed it open on 26 December. Which teams, the dates and who can apply were not seen. No visa sponsorship. The firm's own page was not found, so the link is a job board's list of its roles."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Investment bank internship, by 31 Jan. Check who can apply."
+}

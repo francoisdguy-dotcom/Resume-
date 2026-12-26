@@ -599,6 +599,28 @@ FINDS = {
          "The link is Mediobanca's own posting, which could not be opened from here.",
          "https://mediobanca.intervieweb.it/jobs/markets-strategy-internship-european-rates-london-office-2347/en/",
          "Rates research, for master's students. Starts early 2027, in term.", "Internship"),
+        # 19:12 London run. Employer pages could not be opened from here; read in search results
+        # and on a tracker page.
+        ("S&P Global Ratings", "CREDit Program Analyst (London), September 2027", "credit", "",
+         "Two-year training programme for credit ratings analysts in London; the next group starts in September 2027. Wants a bachelor's degree "
+         "by August 2027 and says a master's is highly valued. One copy asks for an indefinite right to work in the UK. You study for a "
+         "qualification alongside the job. S&P's own posting came up in search, but it could not be opened from here and no closing "
+         "date was seen. Earlier copies on job sites had expired, so check it is still live first.",
+         "https://careers.spglobal.com/jobs/331837?lang=en-us",
+         "Credit ratings, two years, starts Sept 2027. Check it is still live."),
+        ("HSBC Innovation Banking", "Graduate - Treasury & Trade Solutions (London), September 2027", "banking", "",
+         "18-month graduate programme in London (hybrid), starting Monday 6 September 2027, in the team selling payments, liquidity and trade finance "
+         "to companies. For people who graduated in 2026 or are due to graduate in 2027. Opened 11 November 2026. Closing dates disagree: "
+         "copies say 12 December, 19 December and 10 January 2027, so it may have closed. "
+         "HSBC's own page was not found. The link is a job site's copy.",
+         "https://jobs.accaglobal.com/job/14282689/graduate-treasury-and-trade-solutions/",
+         "Starts 6 Sept 2027. May have closed: check first."),
+        ("CITIC CLSA", "International Internship Programme 2027 (London)", "banking", "2027-01-31",
+         "Internship at the international arm of a large Chinese investment bank. A tracker shows it opened 18 December 2026 and closes 31 January 2027, "
+         "and may close early once full; a second tracker still showed it open on 26 December. Which teams, the dates and who can apply were not seen. "
+         "No visa sponsorship. The firm's own page was not found, so the link is a job board's list of its roles.",
+         "https://consider.com/boards/co/clsa",
+         "Investment bank internship, by 31 Jan. Check who can apply.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
