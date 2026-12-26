@@ -259,6 +259,16 @@
     "on": "2026-12-23T07:34:50+00:00",
     "state": "unknown"
   },
+  "web_search:hsbc-innovation-banking:graduate-relationship-banking-london-september-2027": {
+    "how": "A tracker lists it on 26 Dec (opened 6 Nov); HSBC's own page not found from here",
+    "on": "2026-12-26T07:19:43+00:00",
+    "state": "unknown"
+  },
+  "web_search:hsbc-innovation-banking:graduate-strategic-fund-solutions-london-september-2027": {
+    "how": "A tracker lists it on 26 Dec (opened 6 Nov); HSBC's own page not found from here",
+    "on": "2026-12-26T07:19:44+00:00",
+    "state": "unknown"
+  },
   "web_search:ing:banking-graduate-programme-2027-london": {
     "how": "Trackers show it opened 22-24 Dec 2026, rolling; Manpower's own page is blocked from here",
     "on": "2026-12-24T19:23:18+00:00",
@@ -402,6 +412,11 @@
   "web_search:societe-generale:trainee-real-estate-loan-syndication-fixed-term-london": {
     "how": "Employer's own page seen in search results (posted 19 Nov 2026), but it cannot be opened from here",
     "on": "2026-12-25T07:33:43+00:00",
+    "state": "unknown"
+  },
+  "web_search:tikehau-capital:internship-private-debt-january-2027-london": {
+    "how": "A tracker shows it open on 26 Dec; Tikehau's own page can't be opened from here",
+    "on": "2026-12-26T07:19:44+00:00",
     "state": "unknown"
   },
   "web_search:tudor-group:summer-internship-2027-london": {

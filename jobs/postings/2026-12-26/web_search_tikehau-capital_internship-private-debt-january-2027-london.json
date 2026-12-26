@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "tikehau-capital:internship-private-debt-january-2027-london",
+ "title": "Internship - Private Debt - January 2027 (London)",
+ "company": "Tikehau Capital",
+ "url": "https://www.the-inroad.com/companies/tikehau-capital",
+ "description": "Tikehau Capital - Internship - Private Debt - January 2027 (London). Found by the daily web search on 2026-12-26. Private debt internship in London. The title says January 2027, so it would run during the LSE terms and January exams. Opened 16 November 2026; a tracker still showed it open on 26 December. Length and closing date were not seen (earlier London rounds asked for at least 6 months). Tikehau's own page could not be opened. The link is the tracker's page for the firm.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-26T07:19:43+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-26"
+ },
+ "assessment": {
+  "score": 6.2,
+  "signals": [
+   "credit"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Private debt internship in London. The title says January 2027, so it would run during the LSE terms and January exams. Opened 16 November 2026; a tracker still showed it open on 26 December. Length and closing date were not seen (earlier London rounds asked for at least 6 months). Tikehau's own page could not be opened. The link is the tracker's page for the firm."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Private debt, London. Starts January, during LSE terms."
+}

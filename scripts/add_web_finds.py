@@ -553,6 +553,30 @@ FINDS = {
          "https://builtinlondon.uk/job/summer-intern-2027/11806374",
          "Investment internship, summer 2027. Check the graduation year asked for.", "Internship"),
     ],
+    # Added 26 Dec 2026 (07:12 London run). HSBC's and Tikehau's own career sites are blocked from the cloud:
+    # read in search results and on the-inroad.com, a jobs tracker.
+    "2026-12-26": [
+        ("HSBC Innovation Banking", "Graduate - Strategic Fund Solutions (London), September 2027", "credit", "",
+         "18-month graduate programme in London (hybrid), starting Monday 6 September 2027. Three rotations in the team "
+         "that banks and lends to UK venture capital and mid-market private equity funds. For people who graduated in 2026 "
+         "or are due to graduate in 2027. Opened 6 November 2026 per a tracker; no closing date seen, but one job site's "
+         "copy expires 6 January 2027. HSBC's own page was not found. The link is a job site's copy.",
+         "https://huntukvisasponsors.com/job/graduate-strategic-fund-solutions-at-hsbc-innovation-banking-ubwtmvlbz24i",
+         "Banking and lending to private equity funds. Starts 6 Sept 2027."),
+        ("HSBC Innovation Banking", "Graduate - Relationship Banking (London), September 2027", "banking", "",
+         "18-month graduate programme in London (hybrid), starting Monday 6 September 2027. Rotations with technology "
+         "and life sciences clients. For people who graduated in 2026 or are due to graduate in 2027. Opened 6 November "
+         "2026 per a tracker; no closing date seen. HSBC's own page was not found. The link is a job site's copy.",
+         "https://www.stunited.org/job/graduate-relationship-banking-job-opportunity-in-london/",
+         "Corporate banking graduate scheme. Starts 6 Sept 2027."),
+        ("Tikehau Capital", "Internship - Private Debt - January 2027 (London)", "credit", "",
+         "Private debt internship in London. The title says January 2027, so it would run during the LSE terms and January "
+         "exams. Opened 16 November 2026; a tracker still showed it open on 26 December. Length and closing date were not "
+         "seen (earlier London rounds asked for at least 6 months). Tikehau's own page could not be opened. The link is "
+         "the tracker's page for the firm.",
+         "https://www.the-inroad.com/companies/tikehau-capital",
+         "Private debt, London. Starts January, during LSE terms.", "Internship"),
+    ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
               "advisory": 5.2, "corporate_finance": 5.0}
