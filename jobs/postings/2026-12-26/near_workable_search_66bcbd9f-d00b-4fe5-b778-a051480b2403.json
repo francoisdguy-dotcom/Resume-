@@ -1,0 +1,39 @@
+{
+  "source": "workable_search",
+  "source_id": "66bcbd9f-d00b-4fe5-b778-a051480b2403",
+  "title": "Delta 1 Sales - VP/ED",
+  "company": "Nomura",
+  "url": "https://jobs.workable.com/view/dFPaT79981zDoDrbSDLbeZ/delta-1-sales---vp%2Fed-in-london-at-nomura",
+  "description": "Job Title: Delta 1 Sales\nCorporate Title : VP/ED\nDepartment: Global Markets\nLocation: London\nCompany overview\nNomura is a financial services group with an integrated global network. By connecting markets East & West, we service the needs of individuals, institutions, corporates and governments through our four business divisions: Wealth Management, Investment Management, Wholesale (Global Markets and Investment Banking) and Banking.\nDriven by the insights of some 28,000 people worldwide, we put our clients at the center of everything we do, delivering unparalleled access to, from and within Asia. For further information about Nomura, visit www.nomura.com\n\nDepartment Overview:\nNomura's Global Markets Division handles client transactions for financial institutions, corporates, governments and investment funds around the world. We act as market makers, trading in fixed income and equity securities, including currencies, interest rates and credit in cash, derivatives and structured products. We have taken market-leading positions across the globe by leveraging the strength of our talent, client relationships and technology.\nGlobal Markets Equities offer global cash equity execution with a dominant presence on multiple stock exchanges coupled with highly-regarded market insights, corporate access and equity financing services. We also provide competitive pricing in single stock and index options, ETFs and swaps, offering you a full suite of synthetic financing solutions including OTC and listed products.\nRole Description:\n- The role sits within the broader EMEA Prime Finance & Delta 1 Sales team taking responsibility for driving the growth of the Delta 1 franchise with EMEA based clients\n- Working with the Head of Sales to build relationships across institutional clients including asset managers and asset owners the role involves origination of new client relationships and driving incremental flow from existing clients\n- Also acting as Delta 1 product champion helping to educate and inform the broader trading floor on product capabilities, market opportunities, and Delta 1 instruments\n- Actively generate new business partnering with the broader Prime Finance business and coordinating across other regional Delta 1 desks to leverage the Global Prime Finance & Delta 1 franchise\n- Work collaboratively with trading, structuring, and operations teams to ensure seamless client execution and service delivery\nSkills, experience, qualifications and knowledge required:\n- Proven track record in Delta 1 or equity derivatives sales with demonstrated expertise in product knowledge and client relationship management\n- Strong technical capability to lead product discussions with sophisticated institutional clients and articulate complex Delta 1 strategies\n- Established client relationships or network within asset management and / or asset owner community that can bring new flow to Nomura\n- Self-starter mentality with entrepreneurial drive; motivated by autonomy, ownership, and the opportunity to build and scale a business from the ground up\n- Excellent communication and stakeholder management skills; ability to influence across the organization and champion new initiatives\n- Track record of business origination and revenue generation in a sales environment\nNomura Leadership Behaviours\n- Explore Insights & Vision: Identify the underlying causes of problems faced by you or your team and define a clear vision and direction for the future.\n- Making Strategic Decisions : Evaluate all the options for resolving the problems and effectively prioritize actions or recommendations.\n- Inspire Entrepreneurship in People : Inspire team members through effective communication of ideas and motivate them to actively enhance productivity.\n- Elevate Organizational Capability : Engage proactively in professional development and enhance team productivity through the promotion of knowledge sharing.\n- Inclusion : Respect DEI, foster a culture of inclusion and psychological safety in the workplace and cultivate a \"Risk Culture\" (Challenge, Escalate and Respect).\nDiversity & Inclusion\nNomura is an equal opportunity employer. We value diversity and are committed to ensuring we best reflect the diversity of the communities we serve creating an inclusive environment for all our employees. We welcome all applications and do not discriminate on the basis of age, disability, gender identity and gender expression, pregnancy and maternity, marriage and civil partnership, race, religion or belief, sex or sexual orientation.\nIf you require any assistance or reasonable adjustments due to a disability or long-term health condition, please do not hesitate to contact us.\nRight to Work\nThe UK Government have taken steps to reduce net migration to the UK by limiting the number of overseas workers coming to the UK for employment. Please note that whilst we are able to consider applications from overseas workers from outside the UK (who require a Tier 2 Skilled Worker visa) we can only employ them if we can provide evidence that this is a genuine vacancy for a qualified role.\nNomura is an Equal Opportunity Employer",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-11-04T11:15:35.273Z",
+  "closes": null,
+  "employment_type": "",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-26T13:19:51+00:00",
+  "query": "asset management graduate",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "lending"
+    ],
+    "evidence": [],
+    "blockers": [
+      "Title implies seniority above analyst level - inferred from wording, verify"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title implies seniority above analyst level - inferred from wording, verify",
+    "starts_now": true
+  }
+}
