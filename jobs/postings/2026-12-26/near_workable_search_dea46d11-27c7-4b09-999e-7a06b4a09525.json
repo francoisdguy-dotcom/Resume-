@@ -1,0 +1,43 @@
+{
+  "source": "workable_search",
+  "source_id": "dea46d11-27c7-4b09-999e-7a06b4a09525",
+  "title": "Quant Technology Lead",
+  "company": "Fasanara",
+  "url": "https://jobs.workable.com/view/tuzQUNmtSdZQjjjvaeSPep/quant-technology-lead-in-london-at-fasanara",
+  "description": "About Fasanara\nFounded in 2011, Fasanara is a global asset manager and technology platform.\nWe manage c. USD 6 billion AUM (as of December 31, 2025) in Fintech strategies on behalf of pension funds and insurance companies in Europe and North America.\nWith c.110 employees globally, we are a pioneer investor in Fintech Lending, enabling Real Economy Impact.\nFasanara manages the largest and longest standing Fintech Lending fund in Europe and invests in early-stage Fintech companies via its venture capital vehicles, using its central role in the Fintech ecosystem to identify and back revolutionary new businesses.\n\nOur Culture\nWe are strong believers in meritocracy, and we seek to reward people based on impact and excellence. There is no bureaucracy, typical of large organisations. The environment is collaborative, entrepreneurial, and trust based. We set ambitious goals, work extremely hard, stress the importance of teamwork, and adhere to the highest level of excellence in everything we do. We are only as good as our team. Thus, we are building the firm around exceptional talent.\n\nThe Role\nWe are seeking a Quant Technology Lead to lead the design, architecture, delivery, and continuous evolution of the technology platform powering Fasanara Open Quant.\nReporting directly to the Head of Technology, the successful candidate will be fully dedicated to the Open Quant business, working closely with the Head of Quant Division and the Quant investment team. As the primary technology partner to the business, they will translate investment, portfolio, risk, and operational requirements into scalable production technology.\nThis is a highly hands-on technical leadership role. The successful candidate will design and build core platform capabilities while working directly with portfolio managers, quantitative researchers, traders, risk professionals, operations teams, and engineers.\nThe ideal candidate combines deep software engineering and architecture expertise with a strong understanding of financial markets and investment technology. As Open Quant continues to scale, they will play a central role in defining its technical roadmap and developing the dedicated Quant Technology function.\n\nResponsibilities\n\nPlatform Architecture & Engineering\n- Lead the design, architecture, development, and evolution of the Open Quant technology platform.\n- Build scalable, secure, resilient, cloud-native systems supporting a growing multi-manager quantitative investment business.\n- Define the technical roadmap for core investment, portfolio, risk, data, and operational systems.\n- Design robust APIs, data models, and integration frameworks.\n- Establish strong engineering standards across security, scalability, reliability, and operational excellence.\n- Act as a hands-on technical lead while helping develop the wider Quant Technology function.\n\nInvestment, Portfolio & Risk Technology\n- Design and develop institutional-quality investment and portfolio management technology.\n- Build portfolio aggregation, investment analytics, and cross-manager risk monitoring capabilities.\n- Develop portfolio, risk, and analytics capabilities on top of a centralised Position Ledger.\n- Build APIs and data services providing investment, portfolio, and risk information to Portfolio Management, Risk, and Operations.\n- Ensure investment data and analytics are accurate, reproducible, and auditable.\n\nData & Integrations\n- Lead the development of a central Position Ledger integrating broker positions into a standardised and auditable data model.\n- Build and maintain security master and pricing datasets.\n- Design scalable market, portfolio, reference, and operational data architecture.\n- Build resilient data pipelines supporting quantitative research, portfolio management, analytics, and production monitoring.\n- Integrate market data providers, prime brokers, custodians, fund administrators, and other external systems into the platform.\n\nAI & Automation\n- Drive the practical application of AI across software development and investment workflows.\n- Identify opportunities to automate investment and operational processes while maintaining appropriate controls and auditability.\n- Evaluate emerging technologies that can improve platform performance, scalability, and engineering productivity.\n\nTechnology Leadership & Partnership\n- Act as the primary technology partner to the Open Quant business.\n- Work closely with portfolio managers and quantitative researchers to translate investment requirements into robust technical solutions.\n- Partner with Risk, Operations, and central Technology teams to ensure platform capabilities meet business requirements.\n- Own and drive the Quant Technology roadmap jointly with the Quant and Technology leadership teams.\n\nEssential\n- Significant software engineering and solution architecture experience, with a track record of building scalable production systems.\n- Experience within multi-asset hedge funds, multi-manager hedge funds, large financial institutions, or PMS/RMS technology platforms\n- Experience building multi-asset investment platforms supporting multiple portfolio managers or investment teams\n- Good knowledge of financial instruments, portfolio construction, and risk management. Strong knowledge in hedge fund operations.\n- Experience integrating prime brokers, fund administrators, custodians and market data providers to the portfolio and risk management systems\n- Experience building sophisticated investment and risk reports / dashboards.\n- Strong practical knowledge of cloud-native architectures, distributed systems, APIs, data platforms, databases, and production infrastructure.\n- Strong hands-on software engineering capability alongside architecture and technical leadership experience.\n- Experience designing secure and resilient systems where data accuracy, auditability, and operational reliability are critical.\n- Ability to translate complex investment and business requirements into scalable technical solutions.\n- Strong understanding of data architecture and integration across multiple internal and external data sources.\n- Excellent stakeholder management and communication skills.\n- Entrepreneurial mindset with a high degree of ownership, accountability, and attention to detail.\n- Strong interest in innovation and the practical application of AI to technology and investment workflows.\n\nDesirable\n- Experience helping build or lead technology and engineering teams in a growing environment\n- Excellent stakeholder management and communication skills\n- Entrepreneurial mindset with a high degree of ownership, accountability, and attention to detail\n- Strong interest in innovation and the practical application of AI to technology and investment workflows",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-08-10T16:43:48.586Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-26T19:19:20+00:00",
+  "query": "investment management graduate",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 2.16,
+    "signals": [
+      "lending",
+      "quantitative_research",
+      "technical_build"
+    ],
+    "evidence": [
+      "A3 - dissertation (78%): SVAR, DCC-MGARCH, threshold regression in Stata and Python",
+      "T1 - built and shipped a production Next.js/Supabase rental platform"
+    ],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "research",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Not real estate or a finance area you picked - it matched only on lending, quantitative_research, technical_build",
+    "starts_now": true
+  }
+}

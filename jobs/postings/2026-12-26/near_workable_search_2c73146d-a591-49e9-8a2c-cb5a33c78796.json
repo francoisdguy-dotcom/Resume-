@@ -1,0 +1,40 @@
+{
+  "source": "workable_search",
+  "source_id": "2c73146d-a591-49e9-8a2c-cb5a33c78796",
+  "title": "Facilities Manager (Midlands)",
+  "company": "Reeve",
+  "url": "https://jobs.workable.com/view/6umoavucukUqL9xf97yhB9/facilities-manager-(midlands)-in-northampton-at-reeve",
+  "description": "What is Reeve?\nWe're rebuilding facilities management: an AI platform that handles the volume, and expert FM people who own everything it can't. If you're ambitious, organised, and think the industry is a decade behind what it could be, read on.\n\nThe Role:\nYour role will consist of owning and operating your patch of buildings, with Reeve as your operating system. Most FMs spend their week in inboxes and spreadsheets. You won't. The platform handles the volume; you bring the judgment, and every problem you solve makes it smarter.\nThis role owns operational delivery, statutory compliance and contractor management for our sites based in the Midlands. You’ll be working closely alongside the external managing agents that look after the asset from a commercial perspective, so you should be able to represent Reeve and hold your own with clients.\nIn order to be successful, you will be able to achieve the following:\n- Run day-to-day FM across your buildings: reactive jobs, PPM, compliance, and suppliers\n- Work through Reeve, not spreadsheets. Spot where the platform should do more, and help shape what it does next\n- Support new building onboarding: asset registers, supplier handovers, compliance records\n- Manage suppliers day to day and hold them to the standard the client actually experiences\n- Keep compliance tight and flag M&E risk early, before it becomes a failure\n- Own problems end to end. When something's broken you fix it or find who can\n- Working closely with external managing agents as the link to tenants in each building and with the Property Management team as we deliver for our Landlord clients.\n- Being comfortable working primarily at the sites in your asset portfolio, often working remote/away from our London based HQ\n- Attending regular meetings and training sessions at our London based HQ\n\nAbout You:\n- A suitable FM qualification: Desirable: IWFM Level 3 or above, NEBOSH or IOSH, and experience in flexible workspace or commercial property.\n- Ambitious. You want more scope, faster than the industry usually gives it. You see the AI side of this as your edge, not a threat.\n- Organised. You run a tight ship: nothing dropped, nothing chased twice, a clear picture of every open job across your buildings.\n- Tech-first. You'd rather work with an AI platform every day than manage a shared inbox. You're curious about what it can do and quick to learn it.\n- High ownership. You take the whole problem, not your slice of it. You don't file things under \"not my job\" and move on.\n- Easy to work with. Straight-talking, low-drama, quick to share what you know. Contractors, landlords, and your own team all find you the person who makes things simpler, not harder.\n- Customer first. You measure the job by what the client experiences in the building, not by whether the box got ticked.\n- Bias to action. You'd rather make the call and adjust than wait for permission.\n- Solid FM foundations to build on: reactive and planned maintenance, supplier management, and compliance basics across HVAC, electrical, water, and fire.\n- Proven track record of mobilising or onboarding new buildings into live operation.\n- Experience running supplier tenders end to end, from specification to award and mobilisation.\n- Strong working knowledge of UK statutory compliance and duty holder responsibilities.\n- Confident using FM or CAFM platforms to track work, assets and compliance.\n\nWhat we offer\n- 💸 Competitive starting salary of £40,000 - £50,000\n- 🤝Generous stock option scheme (ask us what this means if you’re not sure)\n- 🏖 28 days holidays a year plus Bank Holidays\n- 🍼 Parental leave: up to 12 weeks paid parental leave for the primary caregiver\n- 💔 Pregnancy loss support leave\n- 🕺 Regular socials. We love a good party.\n- 🤑Octopus MoneyCoach\n- 👶Workplace Nursery Benefit\n- 🚲Cycle to Work scheme\n- 🚉Season Ticket Loans\n- 🧠WellHub and Dr Care Anywhere to support your mental and physical health and wellbeing",
+  "city": "Northampton",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-23T10:37:18.982Z",
+  "closes": null,
+  "employment_type": "",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-26T19:28:35+00:00",
+  "query": "property economist",
+  "extra": {
+    "geo_weight": 0.82
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "real_estate",
+      "lending",
+      "-unrelated_trade"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title names no role in his field, so the body's matches read as coincidence (it would otherwise have scored 0.0)",
+    "starts_now": true
+  }
+}

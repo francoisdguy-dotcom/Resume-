@@ -615,12 +615,6 @@ FINDS = {
          "HSBC's own page was not found. The link is a job site's copy.",
          "https://jobs.accaglobal.com/job/14282689/graduate-treasury-and-trade-solutions/",
          "Starts 6 Sept 2027. May have closed: check first."),
-        ("CITIC CLSA", "International Internship Programme 2027 (London)", "banking", "2027-01-31",
-         "Internship at the international arm of a large Chinese investment bank. A tracker shows it opened 18 December 2026 and closes 31 January 2027, "
-         "and may close early once full; a second tracker still showed it open on 26 December. Which teams, the dates and who can apply were not seen. "
-         "No visa sponsorship. The firm's own page was not found, so the link is a job board's list of its roles.",
-         "https://consider.com/boards/co/clsa",
-         "Investment bank internship, by 31 Jan. Check who can apply.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
