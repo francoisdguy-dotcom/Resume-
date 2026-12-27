@@ -1,37 +1,37 @@
 {
- "source": "web_search",
- "source_id": "houlihan-lokey:off-cycle-intern-financial-and-valuation-advisory-london",
- "title": "Off-Cycle Intern - Financial and Valuation Advisory (London)",
- "company": "Houlihan Lokey",
- "url": "https://hl.wd1.myworkdayjobs.com/Campus",
- "description": "Houlihan Lokey - Off-Cycle Intern - Financial and Valuation Advisory (London). Found by the daily web search on 2026-12-27. Six-month internship in the London team that values companies and advises on deals. Posted 14 December 2026. It asks for at least one completed internship in investment banking, which your CV does not show, so treat it as a stretch. The start month and closing date were not seen. The link is the firm's own student jobs list, which came up in search but could not be opened from here.",
- "city": "London",
- "region": null,
- "country": "United Kingdom",
- "posted": null,
- "closes": null,
- "employment_type": "Internship",
- "workplace": null,
- "fetched_at": "2026-12-27T07:18:39+00:00",
- "query": null,
- "extra": {
-  "from": "daily web search, 2026-12-27"
- },
- "assessment": {
-  "score": 5.2,
-  "signals": [
-   "advisory"
-  ],
-  "evidence": [],
-  "blockers": [],
-  "target": "off-cycle-internship",
-  "cv_track": "lending",
-  "notes": [
-   "Six-month internship in the London team that values companies and advises on deals. Posted 14 December 2026. It asks for at least one completed internship in investment banking, which your CV does not show, so treat it as a stretch. The start month and closing date were not seen. The link is the firm's own student jobs list, which came up in search but could not be opened from here."
-  ],
-  "verdict": "shortlist",
-  "flag_reason": "",
-  "starts_now": false
- },
- "why": "Six months, posted 14 Dec. A stretch: wants a past banking internship."
+  "source": "web_search",
+  "source_id": "houlihan-lokey:off-cycle-intern-financial-and-valuation-advisory-london",
+  "title": "Off-Cycle Intern - Financial and Valuation Advisory (London)",
+  "company": "Houlihan Lokey",
+  "url": "https://hl.wd1.myworkdayjobs.com/Campus",
+  "description": "Houlihan Lokey - Off-Cycle Intern - Financial and Valuation Advisory (London). Found by the daily web search on 2026-12-27. Six-month internship in the London team that values companies and advises on deals. Posted 14 December 2026. It asks for at least one completed internship in investment banking, which your CV does not show, so treat it as a stretch. The start month and closing date were not seen. The link is the firm's own student jobs list, which came up in search but could not be opened from here.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": null,
+  "closes": null,
+  "employment_type": "Internship",
+  "workplace": null,
+  "fetched_at": "2026-12-27T07:18:39+00:00",
+  "query": null,
+  "extra": {
+    "from": "daily web search, 2026-12-27"
+  },
+  "assessment": {
+    "score": 6.5,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (deals and restructuring)"
+    ],
+    "verdict": "shortlist",
+    "flag_reason": "",
+    "starts_now": false
+  },
+  "why": "Six months, posted 14 Dec. A stretch: wants a past banking internship."
 }

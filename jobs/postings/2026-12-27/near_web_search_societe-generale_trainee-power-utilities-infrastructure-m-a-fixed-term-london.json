@@ -1,0 +1,38 @@
+{
+  "source": "web_search",
+  "source_id": "societe-generale:trainee-power-utilities-infrastructure-m-a-fixed-term-london",
+  "title": "Trainee - Power, Utilities & Infrastructure M&A, fixed-term (London)",
+  "company": "Societe Generale",
+  "url": "https://www.the-inroad.com/companies/societe-generale",
+  "description": "Societe Generale - Trainee - Power, Utilities & Infrastructure M&A, fixed-term (London). Found by the daily web search on 2026-12-27. Trainee role in the London team that advises on buying and selling power, energy, waste and transport infrastructure businesses. A tracker shows it opened 16 December 2026, and a second job list had it in December. Last year's version ran 11 months and asked for a master's graduate with strong financial modelling. This year's start date, length and closing date were not seen, so check the start date before applying. The bank's own posting was not found, so the link is the tracker's list of its roles.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": null,
+  "closes": null,
+  "employment_type": "Internship",
+  "workplace": null,
+  "fetched_at": "2026-12-27T07:18:39+00:00",
+  "query": null,
+  "extra": {
+    "from": "daily web search, 2026-12-27"
+  },
+  "assessment": {
+    "score": 6.1,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (infrastructure, banking)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Starts now - your MSc runs to August 2027",
+    "starts_now": true
+  },
+  "why": "Infrastructure M&A trainee, opened 16 Dec. Check the start date."
+}

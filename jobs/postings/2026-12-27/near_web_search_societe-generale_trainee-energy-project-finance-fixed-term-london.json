@@ -1,0 +1,38 @@
+{
+  "source": "web_search",
+  "source_id": "societe-generale:trainee-energy-project-finance-fixed-term-london",
+  "title": "Trainee - Energy Project Finance, fixed-term (London)",
+  "company": "Societe Generale",
+  "url": "https://www.the-inroad.com/companies/societe-generale",
+  "description": "Societe Generale - Trainee - Energy Project Finance, fixed-term (London). Found by the daily web search on 2026-12-27. Trainee role in the London team that lends to energy projects. A tracker page dated 27 December lists it as open since 23 October 2026, but does not say when it was last checked. The start date, length, closing date and entry rules were not seen. The bank's own posting was not found, so the link is the tracker's list of its roles.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": null,
+  "closes": null,
+  "employment_type": "Internship",
+  "workplace": null,
+  "fetched_at": "2026-12-27T07:18:39+00:00",
+  "query": null,
+  "extra": {
+    "from": "daily web search, 2026-12-27"
+  },
+  "assessment": {
+    "score": 6.5,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "graduate-2027",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (infrastructure)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Starts now - your MSc runs to August 2027",
+    "starts_now": true
+  },
+  "why": "Lending to energy projects. Listed since October: check it first."
+}
