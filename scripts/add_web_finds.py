@@ -616,6 +616,29 @@ FINDS = {
          "https://jobs.accaglobal.com/job/14282689/graduate-treasury-and-trade-solutions/",
          "Starts 6 Sept 2027. May have closed: check first."),
     ],
+    # Found 27 Dec 2026 (07:12 London run). Employer pages could not be opened from here; read in
+    # search results and on a tracker page (the-inroad.com).
+    "2026-12-27": [
+        ("Societe Generale", "Trainee - Power, Utilities & Infrastructure M&A, fixed-term (London)", "banking", "",
+         "Trainee role in the London team that advises on buying and selling power, energy, waste and transport infrastructure businesses. A tracker shows it "
+         "opened 16 December 2026, and a second job list had it in December. Last year's version ran 11 months and asked for a master's graduate with "
+         "strong financial modelling. This year's start date, length and closing date were not seen, so check the start date before applying. "
+         "The bank's own posting was not found, so the link is the tracker's list of its roles.",
+         "https://www.the-inroad.com/companies/societe-generale",
+         "Infrastructure M&A trainee, opened 16 Dec. Check the start date.", "Internship"),
+        ("Societe Generale", "Trainee - Energy Project Finance, fixed-term (London)", "credit", "",
+         "Trainee role in the London team that lends to energy projects. A tracker page dated 27 December lists it as open since 23 October 2026, but "
+         "does not say when it was last checked. The start date, length, closing date and entry rules were not seen. "
+         "The bank's own posting was not found, so the link is the tracker's list of its roles.",
+         "https://www.the-inroad.com/companies/societe-generale",
+         "Lending to energy projects. Listed since October: check it first.", "Internship"),
+        ("Houlihan Lokey", "Off-Cycle Intern - Financial and Valuation Advisory (London)", "advisory", "",
+         "Six-month internship in the London team that values companies and advises on deals. Posted 14 December 2026. It asks for at least one completed "
+         "internship in investment banking, which your CV does not show, so treat it as a stretch. The start month and closing date were not seen. "
+         "The link is the firm's own student jobs list, which came up in search but could not be opened from here.",
+         "https://hl.wd1.myworkdayjobs.com/Campus",
+         "Six months, posted 14 Dec. A stretch: wants a past banking internship.", "Internship"),
+    ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
               "advisory": 5.2, "corporate_finance": 5.0}
