@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "kr8-advisory:real-estate-graduate-london",
+ "title": "Real Estate Graduate (London)",
+ "company": "KR8 Advisory",
+ "url": "https://www.the-inroad.com/companies/kr8-advisory",
+ "description": "KR8 Advisory - Real Estate Graduate (London). Found by the daily web search on 2026-12-27. 24-month graduate role in a property advisory team: valuing property held as security for loans, and advising lenders, administrators and receivers on distressed property. Listings ask for a RICS-accredited property degree and give the salary as 28,000 pounds, with support towards MRICS. A tracker shows it opened 12 October 2026 and still lists it on 27 December. Start date and closing date were not seen: check it can start after 31 August 2027. It is part of K3 Advisory Group. The link is the tracker's page for the firm, not the job itself.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Graduate programme",
+ "workplace": null,
+ "fetched_at": "2026-12-27T13:18:07+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-27"
+ },
+ "assessment": {
+  "score": 6.4,
+  "signals": [
+   "real_estate"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "graduate-2027",
+  "cv_track": "lending",
+  "notes": [
+   "24-month graduate role in a property advisory team: valuing property held as security for loans, and advising lenders, administrators and receivers on distressed property. Listings ask for a RICS-accredited property degree and give the salary as 28,000 pounds, with support towards MRICS. A tracker shows it opened 12 October 2026 and still lists it on 27 December. Start date and closing date were not seen: check it can start after 31 August 2027. It is part of K3 Advisory Group. The link is the tracker's page for the firm, not the job itself."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Property valuation for lenders. Opened 12 Oct. Start date not seen."
+}

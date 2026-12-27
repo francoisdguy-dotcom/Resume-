@@ -627,6 +627,29 @@ FINDS = {
          "The link is the firm's own student jobs list, which came up in search but could not be opened from here.",
          "https://hl.wd1.myworkdayjobs.com/Campus",
          "Six months, posted 14 Dec. A stretch: wants a past banking internship.", "Internship"),
+        # Added in the 13:12 London run, 27 Dec. The employers' own sites are blocked from the cloud:
+        # read in search results and on the-inroad.com, a jobs tracker.
+        ("KR8 Advisory", "Real Estate Graduate (London)", "real_estate", "",
+         "24-month graduate role in a property advisory team: valuing property held as security for loans, and advising lenders, administrators and "
+         "receivers on distressed property. Listings ask for a RICS-accredited property degree and give the salary as 28,000 pounds, with support "
+         "towards MRICS. A tracker shows it opened 12 October 2026 and still lists it on 27 December. Start date and closing date were not seen: "
+         "check it can start after 31 August 2027. It is part of K3 Advisory Group. The link is the tracker's page for the firm, not the job itself.",
+         "https://www.the-inroad.com/companies/kr8-advisory",
+         "Property valuation for lenders. Opened 12 Oct. Start date not seen."),
+        ("TP ICAP", "Global Broking Summer Internship 2027 (London)", "investing", "",
+         "Six weeks on the London broking floors, late June into July or August 2027, then considered for a permanent broking desk job. It asks for "
+         "final-year students graduating by August 2027 at the latest; his MSc runs to 31 August 2027, so check that counts. It also falls in the "
+         "MSc dissertation period. TP ICAP's own advert, seen in search, gives no closing date and says hiring is rolling. Trackers disagree: one says "
+         "it closed 18 November, another still lists it as open on 27 December.",
+         "https://tp.wd107.myworkdayjobs.com/en-US/TP-ICAP/job/Global-Broking-Summer-Internship-2027--London_R5893",
+         "Six weeks from late June; can lead to a job. One tracker says closed.", "Internship"),
+        ("Tikehau Capital", "Internship - Private Equity - January 2027 (London)", "investing", "",
+         "Private equity internship in London: deal checks, market and company analysis, financial models and investment papers. The title says January "
+         "2027, so it would run during the LSE terms. Past private equity or consulting experience is preferred, not required. No visa sponsorship; he has "
+         "the right to work. Opened early October 2026; a tracker still lists it on 27 December. Length and closing date were not seen. Tikehau's own "
+         "page could not be opened. The link is the tracker's page for the firm.",
+         "https://www.the-inroad.com/companies/tikehau-capital",
+         "Private equity, London. Starts January, during LSE terms.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
