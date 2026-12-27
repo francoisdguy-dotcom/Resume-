@@ -650,6 +650,21 @@ FINDS = {
          "page could not be opened. The link is the tracker's page for the firm.",
          "https://www.the-inroad.com/companies/tikehau-capital",
          "Private equity, London. Starts January, during LSE terms.", "Internship"),
+        # Added in the 19:12 London run, 27 Dec. Zable was read on its own Ashby board; Canaccord only on a tracker.
+        ("Zable (formerly Lendable)", "Graduate Analyst (London)", "credit", "",
+         "Graduate credit analyst role at a UK consumer lender: predicting loan default rates, deciding who to lend to and how much, and loan pricing. "
+         "50,000 pounds plus share options. It asks for a degree and strong numbers; no subject is named. Live on Zable's own job board on 27 December, "
+         "first posted 28 August 2026. The advert gives no start date or closing date: ask whether you can start after 31 August 2027 before you spend "
+         "time on it. The process has an online test, a take-home task and case studies.",
+         "https://jobs.ashbyhq.com/Zable/a0ed2d2c-1c24-4d53-8ab4-af7e7ac06e20",
+         "Lending decisions at a consumer lender. Ask if a Sept 2027 start works."),
+        ("Canaccord Genuity", "IB Advisory Off-Cycle Internship 2027 - Healthcare (London)", "banking", "",
+         "Investment banking internship in the healthcare advisory team. A tracker shows it opened 23 December 2026 and still lists it on 27 December; it asks for "
+         "a cover letter. The start month, length and closing date were not seen; past rounds were six months in London and open to people who had finished "
+         "their studies. The firm's general 2027 off-cycle advert came down on 25 November. The link is the firm's careers page, which could not be opened "
+         "from here, so find the healthcare advert there first.",
+         "https://www.canaccordgenuity.com/cgcareers/",
+         "Healthcare deals team. Opened 23 Dec. Start month not seen.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,

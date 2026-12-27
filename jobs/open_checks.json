@@ -164,6 +164,11 @@
     "on": "2026-12-25T19:20:48+00:00",
     "state": "unknown"
   },
+  "web_search:canaccord-genuity:ib-advisory-off-cycle-internship-2027-healthcare-london": {
+    "how": "A tracker lists it open on 27 Dec (opened 23 Dec); Canaccord's own page can't be opened from here",
+    "on": "2026-12-27T19:21:38+00:00",
+    "state": "unknown"
+  },
   "web_search:capula-investment-management:2027-trading-and-research-summer-internship-london": {
     "how": "Live on Capula's own Workable board today; rolling, no closing date",
     "on": "2026-12-22T07:27:22+00:00",
@@ -512,6 +517,11 @@
   "web_search:william-blair:2027-investment-banking-summer-analyst-debt-advisory-london": {
     "how": "Live on William Blair's own board 26 Dec; closes 15 Jan; wants graduation Nov 2027 to June 2028",
     "on": "2026-12-26T07:21:51+00:00",
+    "state": "open"
+  },
+  "web_search:zable-formerly-lendable:graduate-analyst-london": {
+    "how": "Live on Zable's own Ashby board 27 Dec; no closing date or start date shown",
+    "on": "2026-12-27T19:21:38+00:00",
     "state": "open"
   }
 }
