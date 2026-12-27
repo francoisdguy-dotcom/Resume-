@@ -637,15 +637,15 @@ FINDS = {
          "https://www.the-inroad.com/companies/kr8-advisory",
          "Property valuation for lenders. Opened 12 Oct. Start date not seen."),
         ("TP ICAP", "Global Broking Summer Internship 2027 (London)", "investing", "",
-         "Six weeks on the London broking floors, late June into July or August 2027, then considered for a permanent broking desk job. It asks for "
-         "final-year students graduating by August 2027 at the latest; his MSc runs to 31 August 2027, so check that counts. It also falls in the "
+         "Global markets and trading internship at an interdealer broker: six weeks on the London trading floors, late June into July or August 2027, then considered for a permanent broking desk job. It asks for "
+         "final-year students graduating by August 2027 at the latest; your MSc runs to 31 August 2027, so check that counts. It also falls in the "
          "MSc dissertation period. TP ICAP's own advert, seen in search, gives no closing date and says hiring is rolling. Trackers disagree: one says "
          "it closed 18 November, another still lists it as open on 27 December.",
          "https://tp.wd107.myworkdayjobs.com/en-US/TP-ICAP/job/Global-Broking-Summer-Internship-2027--London_R5893",
          "Six weeks from late June; can lead to a job. One tracker says closed.", "Internship"),
         ("Tikehau Capital", "Internship - Private Equity - January 2027 (London)", "investing", "",
          "Private equity internship in London: deal checks, market and company analysis, financial models and investment papers. The title says January "
-         "2027, so it would run during the LSE terms. Past private equity or consulting experience is preferred, not required. No visa sponsorship; he has "
+         "2027, so it would run during the LSE terms. Past private equity or consulting experience is preferred, not required. No visa sponsorship; you have "
          "the right to work. Opened early October 2026; a tracker still lists it on 27 December. Length and closing date were not seen. Tikehau's own "
          "page could not be opened. The link is the tracker's page for the firm.",
          "https://www.the-inroad.com/companies/tikehau-capital",

@@ -1,37 +1,37 @@
 {
- "source": "web_search",
- "source_id": "tp-icap:global-broking-summer-internship-2027-london",
- "title": "Global Broking Summer Internship 2027 (London)",
- "company": "TP ICAP",
- "url": "https://tp.wd107.myworkdayjobs.com/en-US/TP-ICAP/job/Global-Broking-Summer-Internship-2027--London_R5893",
- "description": "TP ICAP - Global Broking Summer Internship 2027 (London). Found by the daily web search on 2026-12-27. Six weeks on the London broking floors, late June into July or August 2027, then considered for a permanent broking desk job. It asks for final-year students graduating by August 2027 at the latest; his MSc runs to 31 August 2027, so check that counts. It also falls in the MSc dissertation period. TP ICAP's own advert, seen in search, gives no closing date and says hiring is rolling. Trackers disagree: one says it closed 18 November, another still lists it as open on 27 December.",
- "city": "London",
- "region": null,
- "country": "United Kingdom",
- "posted": null,
- "closes": null,
- "employment_type": "Internship",
- "workplace": null,
- "fetched_at": "2026-12-27T13:18:07+00:00",
- "query": null,
- "extra": {
-  "from": "daily web search, 2026-12-27"
- },
- "assessment": {
-  "score": 5.8,
-  "signals": [
-   "investing"
-  ],
-  "evidence": [],
-  "blockers": [],
-  "target": "off-cycle-internship",
-  "cv_track": "lending",
-  "notes": [
-   "Six weeks on the London broking floors, late June into July or August 2027, then considered for a permanent broking desk job. It asks for final-year students graduating by August 2027 at the latest; his MSc runs to 31 August 2027, so check that counts. It also falls in the MSc dissertation period. TP ICAP's own advert, seen in search, gives no closing date and says hiring is rolling. Trackers disagree: one says it closed 18 November, another still lists it as open on 27 December."
-  ],
-  "verdict": "shortlist",
-  "flag_reason": "",
-  "starts_now": false
- },
- "why": "Six weeks from late June; can lead to a job. One tracker says closed."
+  "source": "web_search",
+  "source_id": "tp-icap:global-broking-summer-internship-2027-london",
+  "title": "Global Broking Summer Internship 2027 (London)",
+  "company": "TP ICAP",
+  "url": "https://tp.wd107.myworkdayjobs.com/en-US/TP-ICAP/job/Global-Broking-Summer-Internship-2027--London_R5893",
+  "description": "TP ICAP - Global Broking Summer Internship 2027 (London). Found by the daily web search on 2026-12-27. Global markets and trading internship at an interdealer broker: six weeks on the London trading floors, late June into July or August 2027, then considered for a permanent broking desk job. It asks for final-year students graduating by August 2027 at the latest; your MSc runs to 31 August 2027, so check that counts. It also falls in the MSc dissertation period. TP ICAP's own advert, seen in search, gives no closing date and says hiring is rolling. Trackers disagree: one says it closed 18 November, another still lists it as open on 27 December.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": null,
+  "closes": null,
+  "employment_type": "Internship",
+  "workplace": null,
+  "fetched_at": "2026-12-27T13:18:07+00:00",
+  "query": null,
+  "extra": {
+    "from": "daily web search, 2026-12-27"
+  },
+  "assessment": {
+    "score": 4.7,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (markets)"
+    ],
+    "verdict": "shortlist",
+    "flag_reason": "",
+    "starts_now": false
+  },
+  "why": "Six weeks from late June; can lead to a job. One tracker says closed."
 }

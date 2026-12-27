@@ -1,37 +1,37 @@
 {
- "source": "web_search",
- "source_id": "tikehau-capital:internship-private-equity-january-2027-london",
- "title": "Internship - Private Equity - January 2027 (London)",
- "company": "Tikehau Capital",
- "url": "https://www.the-inroad.com/companies/tikehau-capital",
- "description": "Tikehau Capital - Internship - Private Equity - January 2027 (London). Found by the daily web search on 2026-12-27. Private equity internship in London: deal checks, market and company analysis, financial models and investment papers. The title says January 2027, so it would run during the LSE terms. Past private equity or consulting experience is preferred, not required. No visa sponsorship; he has the right to work. Opened early October 2026; a tracker still lists it on 27 December. Length and closing date were not seen. Tikehau's own page could not be opened. The link is the tracker's page for the firm.",
- "city": "London",
- "region": null,
- "country": "United Kingdom",
- "posted": null,
- "closes": null,
- "employment_type": "Internship",
- "workplace": null,
- "fetched_at": "2026-12-27T13:18:07+00:00",
- "query": null,
- "extra": {
-  "from": "daily web search, 2026-12-27"
- },
- "assessment": {
-  "score": 5.8,
-  "signals": [
-   "investing"
-  ],
-  "evidence": [],
-  "blockers": [],
-  "target": "off-cycle-internship",
-  "cv_track": "lending",
-  "notes": [
-   "Private equity internship in London: deal checks, market and company analysis, financial models and investment papers. The title says January 2027, so it would run during the LSE terms. Past private equity or consulting experience is preferred, not required. No visa sponsorship; he has the right to work. Opened early October 2026; a tracker still lists it on 27 December. Length and closing date were not seen. Tikehau's own page could not be opened. The link is the tracker's page for the firm."
-  ],
-  "verdict": "shortlist",
-  "flag_reason": "",
-  "starts_now": false
- },
- "why": "Private equity, London. Starts January, during LSE terms."
+  "source": "web_search",
+  "source_id": "tikehau-capital:internship-private-equity-january-2027-london",
+  "title": "Internship - Private Equity - January 2027 (London)",
+  "company": "Tikehau Capital",
+  "url": "https://www.the-inroad.com/companies/tikehau-capital",
+  "description": "Tikehau Capital - Internship - Private Equity - January 2027 (London). Found by the daily web search on 2026-12-27. Private equity internship in London: deal checks, market and company analysis, financial models and investment papers. The title says January 2027, so it would run during the LSE terms. Past private equity or consulting experience is preferred, not required. No visa sponsorship; you have the right to work. Opened early October 2026; a tracker still lists it on 27 December. Length and closing date were not seen. Tikehau's own page could not be opened. The link is the tracker's page for the firm.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": null,
+  "closes": null,
+  "employment_type": "Internship",
+  "workplace": null,
+  "fetched_at": "2026-12-27T13:18:07+00:00",
+  "query": null,
+  "extra": {
+    "from": "daily web search, 2026-12-27"
+  },
+  "assessment": {
+    "score": 6.1,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (private equity)"
+    ],
+    "verdict": "shortlist",
+    "flag_reason": "",
+    "starts_now": false
+  },
+  "why": "Private equity, London. Starts January, during LSE terms."
 }
