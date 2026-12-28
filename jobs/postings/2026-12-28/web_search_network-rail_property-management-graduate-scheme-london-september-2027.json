@@ -1,36 +1,37 @@
 {
-  "source": "web_search",
-  "source_id": "network-rail:property-management-graduate-scheme-london-september-2027",
-  "title": "Property Management Graduate Scheme (London), September 2027",
-  "company": "Network Rail",
-  "url": "https://www.earlycareers.networkrail.co.uk/programme/property-management-graduate/",
-  "description": "Network Rail - Property Management Graduate Scheme (London), September 2027. Found by the daily web search on 2026-12-28. Three-year property graduate scheme starting September 2027, with six-month placements and work towards full RICS membership. 32,000 pounds plus a 2,000 pound welcome bonus. It asks for at least a 2:2 in a commercial real estate or planning and development degree accredited for the RICS commercial property route; your first degree is in finance, so check that the LSE MSc counts. A tracker still lists the London scheme on 28 December (opened 2 November). Closing dates disagree: Gradcracker says ongoing, one site says 30 November, and another says 5 January. Network Rail's own page could not be opened from here.",
-  "city": "London",
-  "region": null,
-  "country": "United Kingdom",
-  "posted": null,
-  "closes": null,
-  "employment_type": "Graduate programme",
-  "workplace": null,
-  "fetched_at": "2026-12-28T07:17:28+00:00",
-  "query": null,
-  "extra": {
-    "from": "daily web search, 2026-12-28"
-  },
-  "assessment": {
-    "score": 5.6,
-    "signals": [
-      "real_estate",
-      "valuation_agency"
-    ],
-    "evidence": [],
-    "blockers": [],
-    "target": "graduate-2027",
-    "cv_track": "lending",
-    "notes": [],
-    "verdict": "shortlist",
-    "flag_reason": "",
-    "starts_now": false
-  },
-  "why": "Property scheme with RICS training. Check your MSc counts and it's open."
+ "source": "web_search",
+ "source_id": "network-rail:property-management-graduate-scheme-london-september-2027",
+ "title": "Property Management Graduate Scheme (London), September 2027",
+ "company": "Network Rail",
+ "url": "https://www.earlycareers.networkrail.co.uk/programme/property-management-graduate/",
+ "description": "Network Rail - Property Management Graduate Scheme (London), September 2027. Found by the daily web search on 2026-12-28. Three-year property graduate scheme starting September 2027, with six-month placements and work towards full RICS membership. 32,000 pounds plus a 2,000 pound welcome bonus. It asks for at least a 2:2 in a commercial real estate or planning and development degree accredited for the RICS commercial property route; your first degree is in finance, so check that the LSE MSc counts. A tracker still lists the London scheme on 28 December (opened 2 November). Closing dates disagree: Gradcracker says ongoing, one site says 30 November, and another says 5 January. Network Rail's own page could not be opened from here.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Graduate programme",
+ "workplace": null,
+ "fetched_at": "2026-12-28T13:22:24+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-28"
+ },
+ "assessment": {
+  "score": 6.4,
+  "signals": [
+   "real_estate"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "graduate-2027",
+  "cv_track": "lending",
+  "notes": [
+   "Three-year property graduate scheme starting September 2027, with six-month placements and work towards full RICS membership. 32,000 pounds plus a 2,000 pound welcome bonus. It asks for at least a 2:2 in a commercial real estate or planning and development degree accredited for the RICS commercial property route; your first degree is in finance, so check that the LSE MSc counts. A tracker still lists the London scheme on 28 December (opened 2 November). Closing dates disagree: Gradcracker says ongoing, one site says 30 November, and another says 5 January. Network Rail's own page could not be opened from here."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Property scheme with RICS training. Check your MSc counts and it's open."
 }

@@ -676,6 +676,28 @@ FINDS = {
          "another says 5 January. Network Rail's own page could not be opened from here.",
          "https://www.earlycareers.networkrail.co.uk/programme/property-management-graduate/",
          "Property scheme with RICS training. Check your MSc counts and it's open."),
+        ("Teneo", "Financial Advisory Internship 2027 (London)", "advisory", "2027-01-04",
+         "Restructuring and financial advisory internship in London. Bright Network and a tracker both show it closing on 4 January 2027 "
+         "(opened 19 December), and the tracker says places are filled as applications arrive. The process is an online application, a "
+         "blended assessment with a video interview, then an assessment centre (from last year's listing). Which graduation year it wants "
+         "for 2027 was not readable from here: check that first. Teneo's own site could not be opened from here, and the role is not on the "
+         "part of its job board that could be read. Find it under Teneo's open positions.",
+         "https://www.teneo.com/careers/open-positions/",
+         "Restructuring internship, closes 4 January. Check the graduation year.", "Internship"),
+        ("EY", "Capital & Debt Advisory Graduate Programme (London), September 2027", "credit", "",
+         "Two-year programme starting September 2027, working with advisers, bankers and lawyers on raising debt for companies. Honours degree in "
+         "any subject. Bright Network shows a rolling deadline with no fixed date, and a guide that checked EY's page on 16 December says 2027 "
+         "applications are open but some roles have filled. EY takes one programme application every six months. EY's own site could not be "
+         "opened from here, so check the role is still there. Search 'Capital & Debt Advisory' on EY's student site.",
+         "https://ukstudents.ey.com/",
+         "Debt advisory graduate scheme, September 2027. Check it hasn't filled."),
+        ("Aluna Partners", "Summer Internship 2027 - Asset-Backed Finance (London)", "credit", "",
+         "Four to eight weeks between June and September 2027 in Mayfair, two places, in asset-backed finance: structured finance, securitisation, "
+         "receivables, portfolio management and origination. Asks for a finance, economics, business or numerate background. One job site says it "
+         "opened on 28 July; no closing date found. A part-time structured finance off-cycle internship at the same firm is also listed on "
+         "Adzuna, with no dates. The firm's own site could not be opened from here.",
+         "https://apgcapitalmarkets.com/",
+         "Small lending-focused firm, asset-backed finance. No closing date found.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,

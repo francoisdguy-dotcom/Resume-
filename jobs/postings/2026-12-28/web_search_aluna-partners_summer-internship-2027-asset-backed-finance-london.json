@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "aluna-partners:summer-internship-2027-asset-backed-finance-london",
+ "title": "Summer Internship 2027 - Asset-Backed Finance (London)",
+ "company": "Aluna Partners",
+ "url": "https://apgcapitalmarkets.com/",
+ "description": "Aluna Partners - Summer Internship 2027 - Asset-Backed Finance (London). Found by the daily web search on 2026-12-28. Four to eight weeks between June and September 2027 in Mayfair, two places, in asset-backed finance: structured finance, securitisation, receivables, portfolio management and origination. Asks for a finance, economics, business or numerate background. One job site says it opened on 28 July; no closing date found. A part-time structured finance off-cycle internship at the same firm is also listed on Adzuna, with no dates. The firm's own site could not be opened from here.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-28T13:22:24+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-28"
+ },
+ "assessment": {
+  "score": 6.2,
+  "signals": [
+   "credit"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Four to eight weeks between June and September 2027 in Mayfair, two places, in asset-backed finance: structured finance, securitisation, receivables, portfolio management and origination. Asks for a finance, economics, business or numerate background. One job site says it opened on 28 July; no closing date found. A part-time structured finance off-cycle internship at the same firm is also listed on Adzuna, with no dates. The firm's own site could not be opened from here."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Small lending-focused firm, asset-backed finance. No closing date found."
+}

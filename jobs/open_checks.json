@@ -114,6 +114,11 @@
     "on": "2026-12-23T13:33:13+00:00",
     "state": "unknown"
   },
+  "web_search:aluna-partners:summer-internship-2027-asset-backed-finance-london": {
+    "how": "Job sites list it with no closing date; the firm's own site can't be opened from here",
+    "on": "2026-12-28T13:22:24+00:00",
+    "state": "unknown"
+  },
   "web_search:ardian:secondaries-primaries-intern-march-2027-london": {
     "how": "Listed on Ardian's own openings page, 23 Dec; no closing date there",
     "on": "2026-12-23T13:33:06+00:00",
@@ -232,6 +237,11 @@
   "web_search:evercore:off-cycle-internship-strategic-defense-and-shareholder-advis": {
     "how": "Trackers list it on 25 Dec; employer's own posting not found",
     "on": "2026-12-25T07:33:43+00:00",
+    "state": "unknown"
+  },
+  "web_search:ey:capital-debt-advisory-graduate-programme-london-september-20": {
+    "how": "Bright Network shows a rolling deadline; EY's own site can't be opened from here",
+    "on": "2026-12-28T13:22:24+00:00",
     "state": "unknown"
   },
   "web_search:fiduciam:real-estate-finance-analyst-internship-to-full-time-london": {
@@ -467,6 +477,11 @@
   "web_search:societe-generale:trainee-real-estate-loan-syndication-fixed-term-london": {
     "how": "Employer's own page seen in search results (posted 19 Nov 2026), but it cannot be opened from here",
     "on": "2026-12-25T07:33:43+00:00",
+    "state": "unknown"
+  },
+  "web_search:teneo:financial-advisory-internship-2027-london": {
+    "how": "Bright Network and a tracker say it closes 4 Jan; Teneo's own site can't be opened from here",
+    "on": "2026-12-28T13:22:24+00:00",
     "state": "unknown"
   },
   "web_search:tikehau-capital:internship-private-debt-january-2027-london": {
