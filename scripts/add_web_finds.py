@@ -666,6 +666,17 @@ FINDS = {
          "https://www.canaccordgenuity.com/cgcareers/",
          "Healthcare deals team. Opened 23 Dec. Start month not seen.", "Internship"),
     ],
+    # Found 28 Dec 2026 (07:12 London run). Search results and a tracker only; Network Rail's site cannot be opened from here.
+    "2026-12-28": [
+        ("Network Rail", "Property Management Graduate Scheme (London), September 2027", "real_estate", "",
+         "Three-year property graduate scheme starting September 2027, with six-month placements and work towards full RICS membership. "
+         "32,000 pounds plus a 2,000 pound welcome bonus. It asks for at least a 2:2 in a commercial real estate or planning and development degree "
+         "accredited for the RICS commercial property route; your first degree is in finance, so check that the LSE MSc counts. A tracker still lists "
+         "the London scheme on 28 December (opened 2 November). Closing dates disagree: Gradcracker says ongoing, one site says 30 November, and "
+         "another says 5 January. Network Rail's own page could not be opened from here.",
+         "https://www.earlycareers.networkrail.co.uk/programme/property-management-graduate/",
+         "Property scheme with RICS training. Check your MSc counts and it's open."),
+    ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
               "advisory": 5.2, "corporate_finance": 5.0}
