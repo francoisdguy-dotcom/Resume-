@@ -1,0 +1,37 @@
+{
+  "source": "workable_search",
+  "source_id": "5e5b82fa-5aa9-4e85-bd91-668d30bbb676",
+  "title": "Private Butler",
+  "company": "ACS Group",
+  "url": "https://jobs.workable.com/view/cDNc9aJUeksT8ExdBfwiaq/hybrid-private-butler-in-london-at-acs-group",
+  "description": "ACS Group is seeking an experienced, service-oriented Butler to support a private residences in London, Dubai, and Cyprus.\nThis is a senior private position for a professional who understands the standards of exceptional personal service, anticipates the needs of the Principals, and ensures that every residence is maintained to the highest standards of comfort, presentation, and operational readiness.\nThe successful candidate will combine traditional butler service with strong organizational and staff coordination skills, a proactive approach to property management, and the flexibility to travel internationally with the family.\n\nKey Responsibilities\nPersonal Service & Lifestyle Management\n- Deliver discreet, personalized service to family members and their guests, anticipating their needs and preferences.\n- Coordinate luggage, packing, unpacking, and inventories of personal belongings.\n- Arrange arrivals, transfers, and travel-related requirements, ensuring a seamless experience.\n- Coordinate with the private chef on menus, dietary preferences, and the sourcing of premium organic and farm-fresh products.\n- Research and recommend wellness services, lifestyle solutions, technology, and premium experiences tailored to the family's preferences.\n\nHousehold Staff Coordination\n- Coordinate the daily activities of housekeepers, gardeners, technicians, and other household personnel in collaboration with the House Manager.\n- Allocate tasks, monitor performance, and ensure that household standards and deadlines are consistently met.\n- Assist with staff scheduling and maintain effective communication across the household team.\n- Inspect the residences to ensure impeccable presentation, cleanliness, and readiness for the Principals' arrival.\n\nProperty Oversight\n- Monitor the condition and operational readiness of household systems, including heating, air conditioning, ventilation, electricity, and water supply.\n- Maintain inventories of household supplies, linens, towels, and other essential items.\n- Identify maintenance issues, coordinate contractors and service providers, and report any concerns promptly to the House Manager.\n- Assist with opening and closing residences, including preparing properties before arrivals and securing them after departures.\n\nInternational Travel & Residence Management\n- Accompany the family on all trips and provide consistent service wherever they are based.\n- Coordinate travel logistics, luggage, meals, personal requirements, and wellness arrangements.\n- Work closely with the Travel Department, the Principals' assistants, and local household teams.\n- Undertake advance visits when required to prepare residences and remain after the family's departure to oversee property closure and security procedures.\n\nCandidate Profile\n- Proven experience as a Butler, Senior Butler, or in a comparable senior private household service position.\n- Experience working in large private residences, ideally 800 m² or more, with high service standards and multiple household staff.\n- Excellent knowledge of professional butler service and private household operations.\n- Strong organizational, coordination, and staff supervision skills.\n- Familiarity with modern home technology, smart-home systems, and residential engineering is desirable.\n- An interest in wellness, premium lifestyle services, and continuous service improvement.\n- Exceptional attention to detail, emotional intelligence, tact, and discretion.\n- Flexibility to travel internationally and work a 2-weeks-on / 2-weeks-off rotation.\n\nWorking Arrangements\n- Rotational schedule: two weeks on duty followed by two weeks off.\n- Live-in accommodation and meals provided during working rotations.\n- International travel is an essential requirement.\n- Occasional advance travel and extended stays may be required to prepare or close residences.\n\nThe Ideal Candidate\nWe are looking for a professional who combines the refinement of traditional butler service with a modern, hands-on approach to household operations. The ideal candidate is observant, resourceful, and composed under pressure, with the ability to anticipate requirements, coordinate people effectively, and maintain exceptional standards across multiple international residences.\nIf you have experience in private household service and are ready to take on an international role built around discretion, excellence, and attention to detail, we invite you to apply.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-28T10:20:25.094Z",
+  "closes": null,
+  "employment_type": "",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-28T19:15:29+00:00",
+  "query": "property economist",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 1.0,
+    "signals": [
+      "real_estate"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title names no role in his field, so the body's matches read as coincidence (it would otherwise have scored 1.0)",
+    "starts_now": true
+  }
+}
