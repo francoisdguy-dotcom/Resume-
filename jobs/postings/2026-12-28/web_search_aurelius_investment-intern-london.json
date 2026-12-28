@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "aurelius:investment-intern-london",
+ "title": "Investment Intern (London)",
+ "company": "AURELIUS",
+ "url": "https://career.aurelius-group.com/department/interns/",
+ "description": "AURELIUS - Investment Intern (London). Found by the daily web search on 2026-12-28. Internship with the investment team at a firm that does private equity, private debt and real estate. A tracker shows the London role opened on 23 September 2026 and still lists it on 28 December, with no closing date. The London advert itself was not found in search, so check it is still there. The firm's careers page says to apply at least six months ahead, recommends at least three months, prefers undergraduates but accepts graduates, and ideally wants two or three relevant internships. Start date not seen. The firm's own site could not be opened from here.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-28T19:17:36+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-28"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Internship with the investment team at a firm that does private equity, private debt and real estate. A tracker shows the London role opened on 23 September 2026 and still lists it on 28 December, with no closing date. The London advert itself was not found in search, so check it is still there. The firm's careers page says to apply at least six months ahead, recommends at least three months, prefers undergraduates but accepts graduates, and ideally wants two or three relevant internships. Start date not seen. The firm's own site could not be opened from here."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Private equity firm that also does property. Wants past internships."
+}

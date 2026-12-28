@@ -698,6 +698,21 @@ FINDS = {
          "Adzuna, with no dates. The firm's own site could not be opened from here.",
          "https://apgcapitalmarkets.com/",
          "Small lending-focused firm, asset-backed finance. No closing date found.", "Internship"),
+        # Added in the 19:12 London run, 28 Dec. Seen on a tracker only; both employers' sites are blocked from here.
+        ("Societe Generale", "Trainee - Cross-Asset Derivative Strategy (London)", "banking", "",
+         "Traineeship in Global Markets in London, working with traders, analysts and sales staff on trading ideas and hedging across asset classes. "
+         "A tracker shows it opened on 3 December 2026 and lists it with no closing date on its page on 28 December. The start date and length for this round were not seen: "
+         "the last round's advert, published in April 2026, started on 27 July 2026. That advert has the reference 26000B0C, so make sure you open the "
+         "newer one. The bank's own site could not be opened from here. The link is the tracker's page for the firm.",
+         "https://www.the-inroad.com/companies/societe-generale",
+         "Markets strategy trainee, opened 3 Dec. Start date not seen, check it.", "Internship"),
+        ("AURELIUS", "Investment Intern (London)", "investing", "",
+         "Internship with the investment team at a firm that does private equity, private debt and real estate. A tracker shows the London role opened on "
+         "23 September 2026 and still lists it on 28 December, with no closing date. The London advert itself was not found in search, so check it is still "
+         "there. The firm's careers page says to apply at least six months ahead, recommends at least three months, prefers undergraduates but "
+         "accepts graduates, and ideally wants two or three relevant internships. Start date not seen. The firm's own site could not be opened from here.",
+         "https://career.aurelius-group.com/department/interns/",
+         "Private equity firm that also does property. Wants past internships.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,

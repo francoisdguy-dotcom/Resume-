@@ -129,6 +129,11 @@
     "on": "2026-12-24T13:33:45+00:00",
     "state": "unknown"
   },
+  "web_search:aurelius:investment-intern-london": {
+    "how": "Tracker lists it on 28 Dec; London advert not found, own site blocked",
+    "on": "2026-12-28T19:17:36+00:00",
+    "state": "unknown"
+  },
   "web_search:bank-of-england:2027-graduate-development-programme-postgraduate-stream-lond": {
     "how": "Bank's own page says applications are open, close midday 8 Jan 2027",
     "on": "2026-12-22T07:27:22+00:00",
@@ -457,6 +462,11 @@
   "web_search:societe-generale:trainee-corporate-coverage-london": {
     "how": "Tracker lists it on 25 Dec; employer's own page not readable from here",
     "on": "2026-12-25T13:26:33+00:00",
+    "state": "unknown"
+  },
+  "web_search:societe-generale:trainee-cross-asset-derivative-strategy-london": {
+    "how": "Tracker lists it, opened 3 Dec; own site blocked, start date not seen",
+    "on": "2026-12-28T19:17:36+00:00",
     "state": "unknown"
   },
   "web_search:societe-generale:trainee-energy-project-finance-fixed-term-london": {

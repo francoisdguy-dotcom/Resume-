@@ -1,37 +1,37 @@
 {
-  "source": "web_search",
-  "source_id": "teneo:financial-advisory-internship-2027-london",
-  "title": "Financial Advisory Internship 2027 (London)",
-  "company": "Teneo",
-  "url": "https://www.teneo.com/careers/open-positions/",
-  "description": "Teneo - Financial Advisory Internship 2027 (London). Found by the daily web search on 2026-12-28. Restructuring and financial advisory internship in London. Bright Network and a tracker both show it closing on 4 January 2027 (opened 19 December), and the tracker says places are filled as applications arrive. The process is an online application, a blended assessment with a video interview, then an assessment centre (from last year's listing). Which graduation year it wants for 2027 was not readable from here: check that first. Teneo's own site could not be opened from here, and the role is not on the part of its job board that could be read. Find it under Teneo's open positions.",
-  "city": "London",
-  "region": null,
-  "country": "United Kingdom",
-  "posted": null,
-  "closes": "2027-01-04",
-  "employment_type": "Internship",
-  "workplace": null,
-  "fetched_at": "2026-12-28T13:22:24+00:00",
-  "query": null,
-  "extra": {
-    "from": "daily web search, 2026-12-28"
-  },
-  "assessment": {
-    "score": 4.7,
-    "signals": [
-      "finance"
-    ],
-    "evidence": [],
-    "blockers": [],
-    "target": "off-cycle-internship",
-    "cv_track": "lending",
-    "notes": [
-      "Finance, not real estate (deals and restructuring)"
-    ],
-    "verdict": "shortlist",
-    "flag_reason": "",
-    "starts_now": false
-  },
-  "why": "Restructuring internship, closes 4 January. Check the graduation year."
+ "source": "web_search",
+ "source_id": "teneo:financial-advisory-internship-2027-london",
+ "title": "Financial Advisory Internship 2027 (London)",
+ "company": "Teneo",
+ "url": "https://www.teneo.com/careers/open-positions/",
+ "description": "Teneo - Financial Advisory Internship 2027 (London). Found by the daily web search on 2026-12-28. Restructuring and financial advisory internship in London. Bright Network and a tracker both show it closing on 4 January 2027 (opened 19 December), and the tracker says places are filled as applications arrive. The process is an online application, a blended assessment with a video interview, then an assessment centre (from last year's listing). Which graduation year it wants for 2027 was not readable from here: check that first. Teneo's own site could not be opened from here, and the role is not on the part of its job board that could be read. Find it under Teneo's open positions.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": "2027-01-04",
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-28T19:17:36+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-28"
+ },
+ "assessment": {
+  "score": 5.2,
+  "signals": [
+   "advisory"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Restructuring and financial advisory internship in London. Bright Network and a tracker both show it closing on 4 January 2027 (opened 19 December), and the tracker says places are filled as applications arrive. The process is an online application, a blended assessment with a video interview, then an assessment centre (from last year's listing). Which graduation year it wants for 2027 was not readable from here: check that first. Teneo's own site could not be opened from here, and the role is not on the part of its job board that could be read. Find it under Teneo's open positions."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Restructuring internship, closes 4 January. Check the graduation year."
 }
