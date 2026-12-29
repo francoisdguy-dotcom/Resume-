@@ -1,0 +1,37 @@
+{
+  "source": "workable_search",
+  "source_id": "6e72d863-e0a3-4097-b7ab-e10da4b407cb",
+  "title": "Business Development Representative - B2B SaaS (Outbound Sales)",
+  "company": "Alto",
+  "url": "https://jobs.workable.com/view/eD3tmBdNZFEV4HQxkv9MYp/remote-business-development-representative---b2b-saas-(outbound-sales)-in-england-at-alto",
+  "description": "Alto Software Group is a B2B SaaS company that powers more than half of all UK housing transactions each year. We create software solutions that connect businesses and consumers, delivering a one-stop shop for estate agents and home builders. Our goal is to drive efficiency, speed up transactions, reduce risk, and improve the end-customer experience. While we're not a start-up, we have a start-up mindset and want our people to operate with this mindset so that we can achieve our ambitions.\nThe Role\nWe're looking for a Business Development Representative to turn conversations with independent estate agents into new revenue across the Houseful portfolio. You'll split your time between two jobs. One is converting the inbound enquiries that come to us. The other is finding new opportunities through outbound calls, with both new and existing clients. You'll become the go-to voice for independent agency owners. You'll understand their business well enough to know which of our property marketing, CRM, website and reach products will make a real difference to them.\nWhat You'll Do\n- Qualify and close inbound enquiries quickly, and convert as many of them as possible.\n- Prospect by phone to open up new business and sell additional products to existing clients.\n- Grow revenue across the Houseful range: property marketing, CRM software, website products and marketing reach products.\n- Run a structured contact plan across your allocated accounts, so no customer or prospect goes too long without hearing from us.\n- Work closely with the territory account managers and the specialist product team, so clients get joined-up advice and access to the right products and partnerships.\n- Own customer queries and complaints until they're resolved. That includes keeping cancellations down and recovering outstanding payments.\n- Keep Salesforce accurate and up to date, so the wider team can trust what's in it.\n- Keep building your knowledge of our products, the market and our competitors, and share useful insight with clients and colleagues. That includes representing Alto at events and conferences when needed.\nWhat You Need to Be Successful\n- Experience in B2B sales, ideally in a consultative role where you've sold on value rather than price.\n- Strong organisation and time management. You can run an inbound queue and an outbound pipeline side by side without either slipping.\n- You're comfortable in a fast-moving, target-driven environment and adapt quickly when priorities change.\n- You're self-motivated, show good judgement and take the initiative. You don't wait to be told what to do next.\n- Experience helping customers see the value of digital tools and adopt new ways of working.\n- You're a confident communicator on the phone and in person, with clients and colleagues alike.\n- Solid working knowledge of Google Sheets/Slides or Excel/PowerPoint. Salesforce experience is a plus.\n- Strong to have: a background in property, software or digital media, and a track record of selling a varied product portfolio across several channels.\nThere's always room to grow and learn with our roles — please don't be put off if you don't have all of these. It's more important that you're passionate about improving the home moving and owning experience for everyone.\nWhy Join Alto?\nThis role puts you in front of the independent agents who make up the heart of the UK property market, with the whole Houseful portfolio to sell. The variety of inbound, outbound, new business and existing clients means you'll build a well-rounded sales skill set fast. What you earn will reflect the results you deliver. You'll join Alto as the market leader, at a time when we're growing our reach across agency businesses. Your impact will be visible and measurable.",
+  "city": "",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-09-29T14:06:50.150Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "remote",
+  "fetched_at": "2026-12-29T19:30:59+00:00",
+  "query": "property economist",
+  "extra": {
+    "geo_weight": 0.82
+  },
+  "assessment": {
+    "score": 0.95,
+    "signals": [
+      "real_estate"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title names no role in his field, so the body's matches read as coincidence (it would otherwise have scored 0.95)",
+    "starts_now": true
+  }
+}

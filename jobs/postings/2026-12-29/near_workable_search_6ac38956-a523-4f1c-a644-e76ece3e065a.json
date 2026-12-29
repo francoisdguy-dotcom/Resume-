@@ -1,0 +1,43 @@
+{
+  "source": "workable_search",
+  "source_id": "6ac38956-a523-4f1c-a644-e76ece3e065a",
+  "title": "Chief of Staff",
+  "company": "AHS",
+  "url": "https://jobs.workable.com/view/ebDNvjrTiVKUMvuU9b2LD1/chief-of-staff-in-london-at-ahs",
+  "description": "Chief of Staff — Office of the CEO\nLocation: Dubai, UAE (with regular travel to London & Courchevel)\nReporting to: Chief Executive Officer\nLevel: C-Suite / Executive Leadership\nAbout the Role\nWe are seeking an exceptional Chief of Staff to serve as the CEO's most trusted right hand — a strategic, discreet, and highly capable executive who will oversee and integrate the full ecosystem of the CEO's personal and operational affairs. This is not a traditional administrative role; it is a C-suite level position requiring the judgment, gravitas, and operational command of someone capable of running a multi-domain enterprise on the principal's behalf.\nThe successful candidate will act as the central point of coordination and accountability across the CEO's private residences, personal staff, yacht operations, personal finance office, and property portfolio — ensuring every function operates seamlessly, securely, and to the highest standard.\nKey Responsibilities\n1. Estate & Household Management\n- Oversee full operations of three private residences: Dubai, London, and Courchevel\n- Manage household budgets, staffing, maintenance schedules, and standards of service across all properties\n- Ensure consistency of service levels and protocols whether the CEO is in residence or traveling\n- Coordinate seasonal transitions, property opening/closing, and travel logistics between homes\n2. Personal Team & Staff Leadership\n- Directly manage the CEO's personal staff across all locations (household managers, personal assistants, drivers, security, and household teams)\n- Recruit, onboard, and performance-manage senior personal staff\n- Establish clear reporting lines, SOPs, and accountability structures across the personal office\n3. Yacht Operations Oversight\n- Provide executive oversight of yacht management, including crew HR matters, vessel readiness, itineraries, and owner's requirements\n- Liaise with captains, management companies, and crew agencies to ensure operational and service excellence\n- Act as the CEO's representative on all yacht-related decisions requiring principal-level authority\n4. Personal Finance Team Management\n- Oversee the CEO's personal finance office, ensuring accurate financial reporting, budgeting, and expense governance across all personal entities and properties\n- Coordinate with family office advisors, private bankers, and accountants\n- Ensure robust controls, confidentiality, and compliance across all personal financial matters\n5. Property Renovation & Capital Projects\n- Manage renovation and capital improvement projects across the property portfolio, from planning through execution\n- Oversee contractors, designers, architects, and project budgets to ensure projects are delivered on time, on budget, and to specification\n- Act as the CEO's representative in all major renovation decisions\n6. Strategic & Executive Support\n- Serve as a trusted advisor to the CEO, translating vision into coordinated execution across all personal domains\n- Prioritize competing demands across households, teams, and geographies, exercising sound judgment on the CEO's behalf\n- Represent the CEO in meetings and decisions where direct principal involvement is not required\n- Maintain absolute discretion and confidentiality regarding all personal, financial, and family matters\n\nExperience\n- 10+ years in a senior Chief of Staff, Estate Director, Family Office, or General Manager role serving UHNW individuals, family offices, or private principals\n- Demonstrated experience managing multi-property households across international locations\n- Prior exposure to yacht operations, personal finance/family office structures, and capital/renovation projects is essential\n- Track record of managing and leading multidisciplinary teams at a senior level\nSkills & Attributes\n- Executive presence and the ability to operate at CEO/principal level with total discretion\n- Exceptional organisational and multi-tasking ability across complex, geographically dispersed operations\n- Strong financial acumen and comfort overseeing budgets, reporting, and cost control\n- Outstanding people leadership — able to manage diverse teams (household, marine, financial, project) with authority and empathy\n- Impeccable judgment, loyalty, and integrity; unquestionable trustworthiness with sensitive/confidential information\n- Fluency in English required; additional languages (French, Arabic) an advantage given the London/Courchevel/Dubai footprint\n- Willingness and flexibility to travel extensively and be on-call for principal needs\nEducation\n- Bachelor's degree required; MBA or equivalent executive education strongly preferred",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-29T10:00:08.898Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-29T19:15:42+00:00",
+  "query": "property economist",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "real_estate",
+      "-unrelated_trade",
+      "private_client"
+    ],
+    "evidence": [
+      "C1/C2/C4 - trust and holding company administration, Viewpoint certified"
+    ],
+    "blockers": [
+      "Title implies seniority above analyst level - inferred from wording, verify"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title implies seniority above analyst level - inferred from wording, verify",
+    "starts_now": true
+  }
+}
