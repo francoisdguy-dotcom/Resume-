@@ -738,6 +738,14 @@ FINDS = {
          "listing pages in search results on 29 December. No closing date, duties or entry requirements seen, and Broadstone's own advert was not found.",
          "https://www.milkround.com/jobs/investment-analyst/in-london",
          "Investment role at a pensions consultancy, Sept 2027. No deadline seen."),
+        # 19:12 London run. Read on TargetJobs' live page on 29 Dec ("Verified", Apply button, "1 day to apply").
+        ("Azets", "Forensic Accounting Graduate, London, September 2027", "advisory", "2026-12-30",
+         "Graduate role starting 1 September 2027 at an accountancy firm: business and asset valuations, financial disputes and "
+         "fraud investigations, studying for the ACA. Minimum 2:2 degree and the right to work in the UK. A full UK driving licence is "
+         "desirable. TargetJobs, read on 29 December, says apply by 30 December 2026 and that it may close early. Azets' own careers "
+         "site could not be opened from here, so the link is the TargetJobs page.",
+         "https://targetjobs.co.uk/jobs/forensic-accounting-graduate-london-september-2027-262055",
+         "Business valuations and disputes with the ACA, Sept 2027. Closes 30 Dec."),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
