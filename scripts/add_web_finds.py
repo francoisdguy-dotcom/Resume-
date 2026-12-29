@@ -714,6 +714,17 @@ FINDS = {
          "https://career.aurelius-group.com/department/interns/",
          "Private equity firm that also does property. Wants past internships.", "Internship"),
     ],
+    # Found 29 Dec 2026 (07:12 London run). Read on Higherin's listing; EY's own student site is blocked from here
+    # (search results show the programme on it).
+    "2026-12-29": [
+        ("EY", "Valuation Graduate Programme (London), September 2027", "advisory", "",
+         "Three-year programme starting September 2027 in London or Manchester, valuing businesses and key assets for investments, transactions "
+         "and reporting, with the ICAEW or ICAS qualification. Higherin's page, read on 29 December, gives the deadline as ongoing and says "
+         "applications may close early. EY's own site could not be opened from here, so check the London role is still there. EY takes one "
+         "programme application every six months, so choose between this and its Capital & Debt Advisory programme.",
+         "https://ukstudents.ey.com/",
+         "Business valuation, Sept 2027. EY allows one application: this or debt."),
+    ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
               "advisory": 5.2, "corporate_finance": 5.0}

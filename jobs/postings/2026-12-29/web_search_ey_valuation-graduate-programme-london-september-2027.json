@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "ey:valuation-graduate-programme-london-september-2027",
+ "title": "Valuation Graduate Programme (London), September 2027",
+ "company": "EY",
+ "url": "https://ukstudents.ey.com/",
+ "description": "EY - Valuation Graduate Programme (London), September 2027. Found by the daily web search on 2026-12-29. Three-year programme starting September 2027 in London or Manchester, valuing businesses and key assets for investments, transactions and reporting, with the ICAEW or ICAS qualification. Higherin's page, read on 29 December, gives the deadline as ongoing and says applications may close early. EY's own site could not be opened from here, so check the London role is still there. EY takes one programme application every six months, so choose between this and its Capital & Debt Advisory programme.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Graduate programme",
+ "workplace": null,
+ "fetched_at": "2026-12-29T07:32:52+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-29"
+ },
+ "assessment": {
+  "score": 5.2,
+  "signals": [
+   "advisory"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "graduate-2027",
+  "cv_track": "lending",
+  "notes": [
+   "Three-year programme starting September 2027 in London or Manchester, valuing businesses and key assets for investments, transactions and reporting, with the ICAEW or ICAS qualification. Higherin's page, read on 29 December, gives the deadline as ongoing and says applications may close early. EY's own site could not be opened from here, so check the London role is still there. EY takes one programme application every six months, so choose between this and its Capital & Debt Advisory programme."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Business valuation, Sept 2027. EY allows one application: this or debt."
+}
