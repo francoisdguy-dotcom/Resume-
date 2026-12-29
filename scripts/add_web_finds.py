@@ -724,6 +724,20 @@ FINDS = {
          "programme application every six months, so choose between this and its Capital & Debt Advisory programme.",
          "https://ukstudents.ey.com/",
          "Business valuation, Sept 2027. EY allows one application: this or debt."),
+        # 13:12 London run. Read in search results only; both firms' own sites are blocked from here.
+        ("TAM Asset Management", "Summer Investment Analyst Programme 2027 (London)", "investing", "2027-01-15",
+         "Paid six-week placement in the City of London, 21 June to 30 July 2027, with one place: a live fund research project, "
+         "meetings with fund managers and a recommendation to the investment team. For university students; no finance experience needed. "
+         "TAM's own page, seen in search results on 29 December, gives a deadline of Friday 15 January 2027 and says it may close early. "
+         "The dates fall before the LSE year ends on 31 August. TAM's site could not be opened from here, so check it is still open.",
+         "https://tamassetmanagement.com/careers/summer-investment-analyst-programme/",
+         "Six-week paid fund research placement. One place, apply by 15 Jan.", "Internship"),
+        ("Broadstone", "Graduate Investment Associate (London), September 2027", "investing", "",
+         "Graduate role starting September 2027 near Moorgate, London, at 34,000 pounds a year. Broadstone is a consultancy in pensions, "
+         "investments and employee benefits, so this is likely to be advice to pension schemes more than deal work. Seen on Milkround's "
+         "listing pages in search results on 29 December. No closing date, duties or entry requirements seen, and Broadstone's own advert was not found.",
+         "https://www.milkround.com/jobs/investment-analyst/in-london",
+         "Investment role at a pensions consultancy, Sept 2027. No deadline seen."),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,

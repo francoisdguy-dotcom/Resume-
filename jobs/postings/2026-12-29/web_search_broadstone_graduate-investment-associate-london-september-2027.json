@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "broadstone:graduate-investment-associate-london-september-2027",
+ "title": "Graduate Investment Associate (London), September 2027",
+ "company": "Broadstone",
+ "url": "https://www.milkround.com/jobs/investment-analyst/in-london",
+ "description": "Broadstone - Graduate Investment Associate (London), September 2027. Found by the daily web search on 2026-12-29. Graduate role starting September 2027 near Moorgate, London, at 34,000 pounds a year. Broadstone is a consultancy in pensions, investments and employee benefits, so this is likely to be advice to pension schemes more than deal work. Seen on Milkround's listing pages in search results on 29 December. No closing date, duties or entry requirements seen, and Broadstone's own advert was not found.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Graduate programme",
+ "workplace": null,
+ "fetched_at": "2026-12-29T13:34:04+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-29"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "graduate-2027",
+  "cv_track": "lending",
+  "notes": [
+   "Graduate role starting September 2027 near Moorgate, London, at 34,000 pounds a year. Broadstone is a consultancy in pensions, investments and employee benefits, so this is likely to be advice to pension schemes more than deal work. Seen on Milkround's listing pages in search results on 29 December. No closing date, duties or entry requirements seen, and Broadstone's own advert was not found."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Investment role at a pensions consultancy, Sept 2027. No deadline seen."
+}

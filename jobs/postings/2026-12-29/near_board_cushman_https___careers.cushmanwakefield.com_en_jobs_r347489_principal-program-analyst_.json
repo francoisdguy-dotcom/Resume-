@@ -1,0 +1,41 @@
+{
+  "source": "board:cushman",
+  "source_id": "https://careers.cushmanwakefield.com/en/jobs/r347489/principal-program-analyst/",
+  "title": "Principal Program Analyst",
+  "company": "Cushman & Wakefield",
+  "url": "https://careers.cushmanwakefield.com/en/jobs/r347489/principal-program-analyst/",
+  "description": "Job Title\nPrincipal Program Analyst\nJob Description Summary\nThe Principal Program Analyst provides the analytical and administrative support that keeps the centralized Principal Project Management function organized, transparent and on track. The Analyst supports the Head of Principal Project Management and the Finance and Commercial Management Leads. Support also extends to OIS and PDS teams, which adopt the function's playbooks and processes during the launch year.\nJob Description\nResponsibilities:\n- Maintain the program and project tracker across OIS and PDS, covering pipeline, intake, approval status, key dates and deliverables.\n- Prepare go/no-go packages, including deal summaries, commercial guardrail checks, payment terms, risk checklists and approval routing.\n- Produce weekly and monthly reporting for the Executive and Operating Committees, covering program performance, pipeline, risk, cash conversion and key performance indicators.\n- Maintain and enhance dashboards and data models using enterprise project management systems, Excel and BI tools.\n- Support client program onboarding and the rollout of governance playbooks, templates and operating rhythms.\n- Coordinate meetings, decisions and action tracking for the delivery team, with follow-up across OIS and PDS counterparts.\n- Provide data and analysis to the Finance and Commercial Management Leads, including bid leveling inputs, supplier scorecards and receivables and payables aging.\n- Gather requirements for automation and data initiatives and support the testing of new tools and workflows.\n- Document processes and maintain current templates, checklists and reference materials.\n\nQualifications :\n- Bachelor's degree is required in business, finance, construction management, engineering or a related field.\n- 3 to 5 years of experience in program or project analytics, PMO, FP&A or construction project controls.\n- Advanced Excel skills and experience with BI or dashboard tools.\n- Strong written and verbal communication, with the ability to summarize complex information clearly.\n- Experience supporting senior leaders and governance committees preferred.\n- Knowledge of construction, real estate or professional services delivery preferred.\n- PMP, CAPM or comparable certification preferred.\n\nSkills (and Experience Level) :\n- Program and Project Tracking: Advanced. Maintains accurate status, approvals and dates.\n- Data Analysis and Reporting: Advanced. Converts data into clear, accurate reports.\n- Dashboard and BI Tools: Advanced. Builds and maintains views that leaders can use.\n- Accuracy and Attention to Detail: Expert. Identifies and corrects errors before they reach a committee.\n- Financial Literacy: Intermediate/Advanced. Understands program performance and cash measures.\n- Continuous Improvement and Automation: Advanced. Identifies opportunities to improve and automate reporting.\n- Communication: Advanced. Writes and presents clearly to senior audiences.\n- Organization and Follow-Through: Expert. Manages multiple priorities and delivers dependably.\n- Tools: Advanced. Excel, Microsoft 365 and enterprise project management systems.\n\nAAP/EEO STATEMENT\nC&W provides equal employment opportunity to all individuals regardless of their race, color, creed, religion, gender, age, sexual orientation, national origin, disability, veteran status, or any other characteristic protected by state, federal, or local law. Further, the company takes affirmative action to ensure that applicants are employed and employees during employment are treated without regard to any of these characteristics. Discrimination of any type will not be tolerated.\n\nOTHER DUTIES\nThis job description is not designed to cover or contain a comprehensive list of activities, duties or responsibilities that are required of the employee. Other duties, responsibilities and activities may change or be assigned at any time with or without notice.\n\nCushman & Wakefield also provides eligible employees with an opportunity to enroll in a variety of benefit programs, generally including health, vision, and dental insurance, flexible spending accounts, health savings accounts, retirement savings plans, life, and disability insurance programs, and paid and unpaid time away from work. In addition to a comprehensive benefits package, Cushman and Wakefield provide eligible employees with competitive pay, which may vary depending on eligibility factors such as geographic location, date of hire, total hours worked, job type, business line, and applicability of collective bargaining agreements.\n\nThe compensation that will be offered to the successful candidate will depend on factors such as whether the position is covered by a collective bargaining agreement, the geographic area in which the work will be performed, market pay rates in that area, and the candidate’s experience and qualifications.\n\nThe company will not pay less than minimum wage for this role.\n\nThe compensation for the position is: $ 80,750.00 - $95,000.00\nCushman & Wakefield is an Equal Opportunity employer to all protected groups, including protected veterans and individuals with disabilities. Discrimination of any type will not be tolerated.\nIn compliance with the Americans with Disabilities Act Amendments Act (ADAAA), if you have a disability and would like to request an accommodation in order to apply for a position at Cushman & Wakefield, please call the ADA line at 1-888-365-5406 or email Accommodations@cushwake.com . Please refer to the job title and job location when you contact us.\nINCO: “Cushman & Wakefield”",
+  "city": "Chicago",
+  "region": "Illinois",
+  "country": "United States",
+  "posted": "2026-12-28",
+  "closes": null,
+  "employment_type": "FULL_TIME",
+  "workplace": null,
+  "fetched_at": "2026-12-29T13:33:48+00:00",
+  "query": null,
+  "extra": {
+    "board": "cushman",
+    "geo_weight": 0.95
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "real_estate"
+    ],
+    "evidence": [],
+    "blockers": [
+      "Title implies seniority above analyst level - inferred from wording, verify",
+      "States ~3+ years' experience - he has placement-level experience"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "US role - US citizenship is a genuine differentiator here (S1)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title implies seniority above analyst level - inferred from wording, verify; States ~3+ years' experience - he has placement-level experience",
+    "starts_now": true
+  }
+}

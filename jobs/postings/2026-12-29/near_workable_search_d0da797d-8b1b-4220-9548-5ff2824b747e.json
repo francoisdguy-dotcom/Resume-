@@ -1,0 +1,38 @@
+{
+  "source": "workable_search",
+  "source_id": "d0da797d-8b1b-4220-9548-5ff2824b747e",
+  "title": "Investor Relations Lead",
+  "company": "Fuse Energy",
+  "url": "https://jobs.workable.com/view/rMPVZiFnYGKSCuEpn3AjTq/investor-relations-lead-in-london-at-fuse-energy",
+  "description": "Fuse Energy is an energy startup on a mission to make energy abundant and affordable, fast. We combine first-principles thinking with cutting-edge technology to build a radically better energy system. We’ve raised over $200M from top-tier investors including Balderton, Lakestar, Accel, Creandum, Lowercarbon, Ribbit, 20VC, Hummingbird and Collaborative Fund, alongside strategic angels including Nico Rosberg and GPs behind Meta, Revolut, Spotify and Uber.\nWe’re building a fully integrated energy company: developing our own solar, batteries and other generation projects, building our own hardware, improving and developing grid infrastructure, trading power in real time, using AI across the business, and installing distributed energy in homes. By selling directly to consumers we cut out the middleman, lower costs and pass the savings on to our customers.\nAs Fuse grows, our capital needs grow with it, and we want to maintain the best possible relationships with our investors, lenders, trading counterparties and partners along the way. We’re looking for an Investor Relations Lead to own those relationships day to day, working directly with our founders and Head of Finance. You’ll know our business and our numbers in depth and be the person our capital providers call. Your job is to make sure everyone who backs Fuse is glad they did, and wants to do more with us.\n\nResponsibilities\n- Own the relationship with every investor, lender and major partner: be their first call,  stay in regular contact, answer their questions on the business and the numbers quickly  and accurately, and coordinate their requests across the relevant teams\n- Organise and run quarterly investor meetings and keep investors current between  quarters on every major milestone, making explicit what can be shared publicly so they  can amplify it\n- Build relationships with prospective investors, lenders and partners across equity, debt  and infrastructure capital well ahead of any process, so our access to capital and credit  keeps pace with our growth\n- Organise a standout in-person event twice a year for existing and prospective investors  and key partners\n- Prepare the founders for investor and partner meetings and trips, and own the follow-up  so nothing drops\n- Work with the founders on building in public: make sure milestones, challenges and  results reach investors, lenders and partners as well as social and podcasts\n- Make Fuse the company every one of our investors names first when asked about the  best in their portfolio\n\n- 5+ years in investor relations, investment banking, venture or growth investing,  corporate development or strategic finance at a high-growth company • Relationship-first: you build trust quickly, you are responsive and you are relentless on  follow-up\n- Strong financial fluency: you can read a model, explain unit economics and hold your  own under questioning\n- Exceptional communicator in person and in writing: you turn a complex business into a  clear, honest story\n- Credibility with venture, growth and infrastructure investors, and comfortable with  banks, lenders and trading counterparties, ideally with an existing network in the US and  Europe\n- Very strong first-principles thinking: you want to understand how the business really  works before you explain it to anyone else\n- Comfortable in a fast, ambiguous, high-intensity environment, working with limited  guidance\n- Happy to travel regularly between Europe and the US",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-29T13:07:09.732Z",
+  "closes": null,
+  "employment_type": "",
+  "workplace": "on_site",
+  "fetched_at": "2026-12-29T13:15:48+00:00",
+  "query": "development finance",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "lending"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Not real estate or a finance area you picked - it matched only on lending",
+    "starts_now": true
+  }
+}

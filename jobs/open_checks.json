@@ -140,8 +140,8 @@
     "state": "open"
   },
   "web_search:battery-ventures:2027-private-equity-internship-london": {
-    "how": "Live on Battery's own Greenhouse board, checked 26 Dec",
-    "on": "2026-12-26T07:21:51+00:00",
+    "how": "Live on Battery's own Greenhouse board 29 Dec",
+    "on": "2026-12-29T13:27:52+00:00",
     "state": "open"
   },
   "web_search:bny:2027-bny-analyst-program-credit-lending-london": {
@@ -162,6 +162,11 @@
   "web_search:british-international-investment:experienced-summer-internship-climate-and-sustainable-financ": {
     "how": "A tracker shows it opened 22 Dec 2026; BII's own page is blocked from here",
     "on": "2026-12-25T19:20:48+00:00",
+    "state": "unknown"
+  },
+  "web_search:broadstone:graduate-investment-associate-london-september-2027": {
+    "how": "On Milkround's listing pages in search 29 Dec; Broadstone's own advert not found",
+    "on": "2026-12-29T13:27:52+00:00",
     "state": "unknown"
   },
   "web_search:burford-capital:2027-summer-analyst-london": {
@@ -225,8 +230,8 @@
     "state": "unknown"
   },
   "web_search:dv-commodities-dv-trading:trading-intern-summer-2027-london": {
-    "how": "Live on DV Trading's own Greenhouse board 26 Dec, no closing date",
-    "on": "2026-12-26T07:21:51+00:00",
+    "how": "Live on DV Trading's own Greenhouse board 29 Dec",
+    "on": "2026-12-29T13:27:53+00:00",
     "state": "open"
   },
   "web_search:eurazeo:internship-planetary-boundaries-fund-private-equity-london": {
@@ -270,8 +275,8 @@
     "state": "open"
   },
   "web_search:graham-capital-management:2027-graham-capital-summer-internship-london": {
-    "how": "Live on Graham Capital's own Greenhouse board on 19 Dec 2026, no closing date shown",
-    "on": "2026-12-19T13:38:09+00:00",
+    "how": "Live on Graham Capital's own Greenhouse board 29 Dec",
+    "on": "2026-12-29T13:27:53+00:00",
     "state": "open"
   },
   "web_search:grant-thornton:debt-capital-advisory-graduate-programme-autumn-2027-london": {
@@ -330,8 +335,8 @@
     "state": "unknown"
   },
   "web_search:kbra-kroll-bond-rating-agency:2027-intern-cmbs-london": {
-    "how": "Live on KBRA's own Greenhouse board, checked 26 Dec",
-    "on": "2026-12-26T07:21:50+00:00",
+    "how": "Live on KBRA's own Greenhouse board 29 Dec",
+    "on": "2026-12-29T13:27:53+00:00",
     "state": "open"
   },
   "web_search:kkr:2027-off-cycle-intern-private-equity-london": {
@@ -365,8 +370,8 @@
     "state": "unknown"
   },
   "web_search:maven-securities:london-trader-summer-internship-2027": {
-    "how": "Live on Maven's own Greenhouse board 26 Dec, no closing date there; Bright Network gave 21 Oct",
-    "on": "2026-12-26T07:21:51+00:00",
+    "how": "Live on Maven's own Greenhouse board 29 Dec",
+    "on": "2026-12-29T13:27:53+00:00",
     "state": "open"
   },
   "web_search:mediobanca:markets-strategy-internship-european-rates-london": {
@@ -420,8 +425,8 @@
     "state": "unknown"
   },
   "web_search:point72:macro-data-analyst-internship-london": {
-    "how": "Live on Point72's own Greenhouse board, checked 26 Dec",
-    "on": "2026-12-26T07:21:51+00:00",
+    "how": "Live on Point72's own Greenhouse board 29 Dec",
+    "on": "2026-12-29T13:27:53+00:00",
     "state": "open"
   },
   "web_search:raymond-james:m-a-off-cycle-internship-march-2027-june-2027-london": {
@@ -494,6 +499,11 @@
     "on": "2026-12-25T07:33:43+00:00",
     "state": "unknown"
   },
+  "web_search:tam-asset-management:summer-investment-analyst-programme-2027-london": {
+    "how": "TAM's own page, seen in search 29 Dec, says apply by 15 Jan; the site can't be opened from here",
+    "on": "2026-12-29T13:27:52+00:00",
+    "state": "unknown"
+  },
   "web_search:teneo:financial-advisory-internship-2027-london": {
     "how": "Bright Network and a tracker say it closes 4 Jan; Teneo's own site can't be opened from here",
     "on": "2026-12-28T13:22:24+00:00",
@@ -535,8 +545,8 @@
     "state": "unknown"
   },
   "web_search:verition-fund-management:2027-investment-internship-london": {
-    "how": "Live on Verition's own Greenhouse board on 19 Dec 2026, no closing date shown",
-    "on": "2026-12-19T13:38:09+00:00",
+    "how": "Live on Verition's own Greenhouse board 29 Dec",
+    "on": "2026-12-29T13:27:53+00:00",
     "state": "open"
   },
   "web_search:vitol:early-careers-2027-commercial-analyst-london": {
@@ -550,9 +560,9 @@
     "state": "open"
   },
   "web_search:william-blair:2027-investment-banking-summer-analyst-debt-advisory-london": {
-    "how": "Live on William Blair's own board 26 Dec; closes 15 Jan; wants graduation Nov 2027 to June 2028",
-    "on": "2026-12-26T07:21:51+00:00",
-    "state": "open"
+    "how": "Gone from William Blair's own board on 29 Dec; a tracker still says it closes 15 Jan. Check their careers page",
+    "on": "2026-12-29T13:27:52+00:00",
+    "state": "unknown"
   },
   "web_search:zable-formerly-lendable:graduate-analyst-london": {
     "how": "Live on Zable's own Ashby board 27 Dec; no closing date or start date shown",
