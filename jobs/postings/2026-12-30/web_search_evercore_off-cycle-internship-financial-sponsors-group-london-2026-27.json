@@ -1,37 +1,37 @@
 {
-  "source": "web_search",
-  "source_id": "evercore:off-cycle-internship-financial-sponsors-group-london-2026-27",
-  "title": "Off-Cycle Internship - Financial Sponsors Group (London), 2026/27 start",
-  "company": "Evercore",
-  "url": "https://www.evercore.com/careers/students-graduates/students-graduates-europe-asia/",
-  "description": "Evercore - Off-Cycle Internship - Financial Sponsors Group (London), 2026/27 start. Found by the daily web search on 2026-12-30. Investment banking internship in the team that covers private equity firms, in London. Trackers show it opened on 2 or 3 October 2026 and one still lists it on 30 December, with no closing date. One listing says it lasts five and a half months, can start in 2026 or 2027, asks for a CV only and does not lead straight to a permanent job. The exact start date was not seen, so check it does not fall in the LSE year. Evercore's own site could not be opened from here.",
-  "city": "London",
-  "region": null,
-  "country": "United Kingdom",
-  "posted": null,
-  "closes": null,
-  "employment_type": "Internship",
-  "workplace": null,
-  "fetched_at": "2026-12-30T07:23:51+00:00",
-  "query": null,
-  "extra": {
-    "from": "daily web search, 2026-12-30"
-  },
-  "assessment": {
-    "score": 5.7,
-    "signals": [
-      "finance"
-    ],
-    "evidence": [],
-    "blockers": [],
-    "target": "off-cycle-internship",
-    "cv_track": "lending",
-    "notes": [
-      "Finance, not real estate (private equity, banking)"
-    ],
-    "verdict": "shortlist",
-    "flag_reason": "",
-    "starts_now": false
-  },
-  "why": "Covers private equity firms, 5.5 months. Check it is open and the start date."
+ "source": "web_search",
+ "source_id": "evercore:off-cycle-internship-financial-sponsors-group-london-2026-27",
+ "title": "Off-Cycle Internship - Financial Sponsors Group (London), 2026/27 start",
+ "company": "Evercore",
+ "url": "https://www.evercore.com/careers/students-graduates/students-graduates-europe-asia/",
+ "description": "Evercore - Off-Cycle Internship - Financial Sponsors Group (London), 2026/27 start. Found by the daily web search on 2026-12-30. Investment banking internship in the team that covers private equity firms, in London. Trackers show it opened on 2 or 3 October 2026 and one still lists it on 30 December, with no closing date. One listing says it lasts five and a half months, can start in 2026 or 2027, asks for a CV only and does not lead straight to a permanent job. The exact start date was not seen, so check it does not fall in the LSE year. Evercore's own site could not be opened from here.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-30T19:17:16+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-30"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "banking"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Investment banking internship in the team that covers private equity firms, in London. Trackers show it opened on 2 or 3 October 2026 and one still lists it on 30 December, with no closing date. One listing says it lasts five and a half months, can start in 2026 or 2027, asks for a CV only and does not lead straight to a permanent job. The exact start date was not seen, so check it does not fall in the LSE year. Evercore's own site could not be opened from here."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Covers private equity firms, 5.5 months. Check it is open and the start date."
 }

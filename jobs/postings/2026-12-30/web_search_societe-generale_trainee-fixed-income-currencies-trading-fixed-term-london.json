@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "societe-generale:trainee-fixed-income-currencies-trading-fixed-term-london",
+ "title": "Trainee - Fixed Income & Currencies Trading, fixed-term (London)",
+ "company": "Societe Generale",
+ "url": "https://www.the-inroad.com/companies/societe-generale",
+ "description": "Societe Generale - Trainee - Fixed Income & Currencies Trading, fixed-term (London). Found by the daily web search on 2026-12-30. Fixed-term traineeship on the bank's bond and currency trading side in London. A tracker shows it opened on 16 November 2026, with no closing date. The start date, length and entry requirements were not seen, so check they do not fall in the LSE year. The bank's own page could not be opened from here.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-30T19:17:16+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-30"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "banking"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Fixed-term traineeship on the bank's bond and currency trading side in London. A tracker shows it opened on 16 November 2026, with no closing date. The start date, length and entry requirements were not seen, so check they do not fall in the LSE year. The bank's own page could not be opened from here."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Bond and currency trading. Check the start date and that it is open."
+}

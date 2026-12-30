@@ -780,6 +780,26 @@ FINDS = {
          "consulting internship. The firm's own advert was not found and its site could not be opened from here.",
          "https://www.capitald.com/",
          "Closes 31 Dec. Full time from January, so it clashes with LSE.", "Internship"),
+        # 19:12 London run. All three seen on trackers or in search results only; the employers' own sites are blocked from here.
+        ("Forvis Mazars", "Monitoring Trustees Graduate Trainee (London), September 2027", "advisory", "",
+         "Graduate role starting September 2027 in the team that checks companies keep the promises they made to competition authorities when a "
+         "merger was approved: reports for the UK and EU authorities and work around large M&A deals, not deal-making itself. A tracker shows it "
+         "opened on 22 December 2026; no closing date was seen (last year's round ran to spring 2026). Last year's advert asked for an honours "
+         "degree and called finance, business, accountancy, economics and law especially relevant. This year's advert could not be opened from here.",
+         "https://careers-uk.forvismazars.com/",
+         "Work around big M&A deals, Sept 2027. Opened 22 Dec."),
+        ("Evercore", "Off-Cycle Internship - Private Capital Advisory, LP Advisory (London), January to June 2027", "banking", "",
+         "Five and a half months from January to June 2027 in the team that advises investors selling stakes in private equity funds: fund "
+         "analysis, pricing and running sales. A tracker shows it opened on 18 November 2026 and still listed on 29 December, with no closing date. "
+         "It runs through the LSE year, so it clashes. Evercore's own site could not be opened from here.",
+         "https://www.evercore.com/careers/students-graduates/students-graduates-europe-asia/",
+         "Private equity fund stakes, Jan to June 2027. Clashes with LSE.", "Internship"),
+        ("Societe Generale", "Trainee - Fixed Income & Currencies Trading, fixed-term (London)", "banking", "",
+         "Fixed-term traineeship on the bank's bond and currency trading side in London. A tracker shows it opened on 16 November 2026, with "
+         "no closing date. The start date, length and entry requirements were not seen, so check they do not fall in the LSE year. The bank's "
+         "own page could not be opened from here.",
+         "https://www.the-inroad.com/companies/societe-generale",
+         "Bond and currency trading. Check the start date and that it is open.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
