@@ -189,6 +189,11 @@
     "on": "2026-12-27T19:21:38+00:00",
     "state": "unknown"
   },
+  "web_search:capital-d:growth-private-equity-internship-london-january-2027": {
+    "how": "A job site says it closes 31 Dec; Capital D's own site is blocked from here",
+    "on": "2026-12-30T13:30:36+00:00",
+    "state": "unknown"
+  },
   "web_search:capstone:summer-policy-investment-internship-pathway-london-2027": {
     "how": "A tracker shows it open on 30 Dec; Capstone's own page is blocked from here",
     "on": "2026-12-30T13:20:27+00:00",
@@ -460,9 +465,9 @@
     "state": "unknown"
   },
   "web_search:rothschild-co:2027-uk-global-advisory-off-cycle-internship-london": {
-    "how": "Still live on Rothschild's own page, checked 22 Dec",
-    "on": "2026-12-22T13:20:22+00:00",
-    "state": "open"
+    "how": "Rothschild's page (opened 18 Dec, no closing date) shows in search but can't be opened from here",
+    "on": "2026-12-30T13:34:12+00:00",
+    "state": "unknown"
   },
   "web_search:rsm-uk:private-equity-coverage-graduate-new-business-london-septemb": {
     "how": "One tracker shows it open on 23 Dec; RSM's own site can't be opened from here",

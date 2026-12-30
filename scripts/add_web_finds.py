@@ -773,6 +773,13 @@ FINDS = {
          "2027 starters and closes 29 January 2027.",
          "https://fticonsulting.wd108.myworkdayjobs.com/en-US/CompassLexeconCareers/job/Analyst---Financial-Economics---London---Madrid_JR261532",
          "Valuation and disputes work. Check it can start in September 2027."),
+        ("Capital D", "Growth Private Equity Internship (London), January 2027", "investing", "2026-12-31",
+         "Six months with the investment team from January 2027 at Somerset House, London: market research, modelling, investment committee "
+         "papers and tracking portfolio companies. A CV and cover letter are asked for. One job site gives 31 December 2026 as the deadline; a tracker says 1 January. "
+         "It takes only people available full time, so it clashes with the LSE year. Wants top grades and ideally a past finance or "
+         "consulting internship. The firm's own advert was not found and its site could not be opened from here.",
+         "https://www.capitald.com/",
+         "Closes 31 Dec. Full time from January, so it clashes with LSE.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,

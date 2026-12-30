@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "capital-d:growth-private-equity-internship-london-january-2027",
+ "title": "Growth Private Equity Internship (London), January 2027",
+ "company": "Capital D",
+ "url": "https://www.capitald.com/",
+ "description": "Capital D - Growth Private Equity Internship (London), January 2027. Found by the daily web search on 2026-12-30. Six months with the investment team from January 2027 at Somerset House, London: market research, modelling, investment committee papers and tracking portfolio companies. A CV and cover letter are asked for. One job site gives 31 December 2026 as the deadline; a tracker says 1 January. It takes only people available full time, so it clashes with the LSE year. Wants top grades and ideally a past finance or consulting internship. The firm's own advert was not found and its site could not be opened from here.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": "2026-12-31",
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-30T13:34:12+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-30"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Six months with the investment team from January 2027 at Somerset House, London: market research, modelling, investment committee papers and tracking portfolio companies. A CV and cover letter are asked for. One job site gives 31 December 2026 as the deadline; a tracker says 1 January. It takes only people available full time, so it clashes with the LSE year. Wants top grades and ideally a past finance or consulting internship. The firm's own advert was not found and its site could not be opened from here."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Closes 31 Dec. Full time from January, so it clashes with LSE."
+}
