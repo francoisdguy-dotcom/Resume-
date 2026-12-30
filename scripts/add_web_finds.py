@@ -747,6 +747,16 @@ FINDS = {
          "https://targetjobs.co.uk/jobs/forensic-accounting-graduate-london-september-2027-262055",
          "Business valuations and disputes with the ACA, Sept 2027. Closes 30 Dec."),
     ],
+    # Found 30 Dec 2026 (07:12 London run). Seen on trackers only; Evercore's own site is blocked from here.
+    "2026-12-30": [
+        ("Evercore", "Off-Cycle Internship - Financial Sponsors Group (London), 2026/27 start", "banking", "",
+         "Investment banking internship in the team that covers private equity firms, in London. Trackers show it opened on 2 or 3 October 2026 "
+         "and one still lists it on 30 December, with no closing date. One listing says it lasts five and a half months, can start in 2026 or 2027, "
+         "asks for a CV only and does not lead straight to a permanent job. The exact start date was not seen, so check it does not fall "
+         "in the LSE year. Evercore's own site could not be opened from here.",
+         "https://www.evercore.com/careers/students-graduates/students-graduates-europe-asia/",
+         "Covers private equity firms, 5.5 months. Check it is open and the start date.", "Internship"),
+    ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
               "advisory": 5.2, "corporate_finance": 5.0}

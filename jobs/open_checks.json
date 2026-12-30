@@ -135,18 +135,18 @@
     "state": "unknown"
   },
   "web_search:azets:forensic-accounting-graduate-london-september-2027": {
-    "how": "TargetJobs' live page has an Apply button and says apply by 30 Dec (read 29 Dec)",
-    "on": "2026-12-29T19:20:16+00:00",
+    "how": "TargetJobs page live 30 Dec: Apply button, last day to apply",
+    "on": "2026-12-30T07:24:00+00:00",
     "state": "open"
   },
   "web_search:bank-of-england:2027-graduate-development-programme-postgraduate-stream-lond": {
-    "how": "Bank's own page says applications are open, close midday 8 Jan 2027",
-    "on": "2026-12-22T07:27:22+00:00",
-    "state": "open"
+    "how": "Bank's page 30 Dec: applications paused for a technical fault, reopening soon; it had said 8 Jan",
+    "on": "2026-12-30T07:25:16+00:00",
+    "state": "unknown"
   },
   "web_search:battery-ventures:2027-private-equity-internship-london": {
-    "how": "Live on Battery's own Greenhouse board 29 Dec",
-    "on": "2026-12-29T13:27:52+00:00",
+    "how": "Live on Battery's own Greenhouse board 30 Dec",
+    "on": "2026-12-30T07:25:17+00:00",
     "state": "open"
   },
   "web_search:bny:2027-bny-analyst-program-credit-lending-london": {
@@ -190,13 +190,13 @@
     "state": "unknown"
   },
   "web_search:capula-investment-management:2027-trading-and-research-summer-internship-london": {
-    "how": "Live on Capula's own Workable board today; rolling, no closing date",
-    "on": "2026-12-22T07:27:22+00:00",
-    "state": "open"
+    "how": "Its Workable advert no longer opens on 30 Dec; Capula's list could not be read",
+    "on": "2026-12-30T07:25:17+00:00",
+    "state": "unknown"
   },
   "web_search:citi:banking-financing-summer-analyst-london-2027": {
-    "how": "Still live on Citi's own page, checked 22 Dec",
-    "on": "2026-12-22T13:20:22+00:00",
+    "how": "Live on Citi's own page 30 Dec, Apply button; no deadline",
+    "on": "2026-12-30T07:25:16+00:00",
     "state": "open"
   },
   "web_search:citi:banking-investment-banking-financial-institution-group-fig-s": {
@@ -205,8 +205,8 @@
     "state": "closed"
   },
   "web_search:citi:banking-investment-banking-real-estate-summer-analyst-london": {
-    "how": "Still live on Citi's own page, checked 22 Dec",
-    "on": "2026-12-22T13:20:22+00:00",
+    "how": "Live on Citi's own page 30 Dec, Apply button; no deadline",
+    "on": "2026-12-30T07:25:16+00:00",
     "state": "open"
   },
   "web_search:citi:institutional-credit-management-full-time-analyst-london-202": {
@@ -244,6 +244,11 @@
     "on": "2026-12-24T13:19:14+00:00",
     "state": "unknown"
   },
+  "web_search:evercore:off-cycle-internship-financial-sponsors-group-london-2026-27": {
+    "how": "A tracker lists it on 30 Dec (opened 2 Oct); Evercore's own site can't be opened from here",
+    "on": "2026-12-30T07:24:00+00:00",
+    "state": "unknown"
+  },
   "web_search:evercore:off-cycle-internship-private-capital-advisory-capital-format": {
     "how": "Tracker saw it open on 24 Dec; Evercore's own page not found, no closing date seen",
     "on": "2026-12-24T13:19:13+00:00",
@@ -270,8 +275,8 @@
     "state": "unknown"
   },
   "web_search:frp-advisory:graduate-trainee-forensic-services-london": {
-    "how": "Live on FRP's own SmartRecruiters board 23 Dec; no closing date shown",
-    "on": "2026-12-23T07:34:50+00:00",
+    "how": "Live on FRP's own SmartRecruiters page 30 Dec; no closing date shown",
+    "on": "2026-12-30T07:25:17+00:00",
     "state": "open"
   },
   "web_search:frp-advisory:graduate-trainee-insolvency-administrator-restructuring-advi": {
@@ -340,8 +345,8 @@
     "state": "unknown"
   },
   "web_search:kbra-kroll-bond-rating-agency:2027-intern-cmbs-london": {
-    "how": "Live on KBRA's own Greenhouse board 29 Dec",
-    "on": "2026-12-29T13:27:53+00:00",
+    "how": "Live on KBRA's own Greenhouse board 30 Dec",
+    "on": "2026-12-30T07:25:17+00:00",
     "state": "open"
   },
   "web_search:kkr:2027-off-cycle-intern-private-equity-london": {
@@ -410,8 +415,8 @@
     "state": "open"
   },
   "web_search:onyx-capital-group:graduate-trader-london": {
-    "how": "Live on Onyx's own Workable page today; no closing date on the page",
-    "on": "2026-12-22T13:20:23+00:00",
+    "how": "Listed on Onyx's own Workable board 30 Dec; no closing date shown",
+    "on": "2026-12-30T07:25:17+00:00",
     "state": "open"
   },
   "web_search:pai-partners:investment-group-internship-london-h1-2027-6-months": {
@@ -545,9 +550,9 @@
     "state": "unknown"
   },
   "web_search:vanguard:investment-management-internship-2027-london": {
-    "how": "Live on TargetJobs, closes 10 Jan 2027; Vanguard's own site can't be opened from here",
-    "on": "2026-12-22T19:33:47+00:00",
-    "state": "unknown"
+    "how": "TargetJobs page live 30 Dec with Apply button, closes 10 Jan 2027; open to graduate students",
+    "on": "2026-12-30T07:25:24+00:00",
+    "state": "open"
   },
   "web_search:verition-fund-management:2027-investment-internship-london": {
     "how": "Live on Verition's own Greenhouse board 29 Dec",
@@ -560,8 +565,8 @@
     "state": "unknown"
   },
   "web_search:vortexa:graduate-energy-market-analyst-september-2027-start-london": {
-    "how": "Live on Vortexa's own Workable board 22 Dec; closes 15 Jan 2027",
-    "on": "2026-12-22T19:33:47+00:00",
+    "how": "Live on Vortexa's own Workable board 30 Dec; closes 15 Jan 2027",
+    "on": "2026-12-30T07:25:17+00:00",
     "state": "open"
   },
   "web_search:william-blair:2027-investment-banking-summer-analyst-debt-advisory-london": {
