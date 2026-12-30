@@ -177,6 +177,101 @@
       }
     },
     {
+      "id": "web_search:kbra-kroll-bond-rating-agency:2027-intern-cmbs-london",
+      "company": "KBRA (Kroll Bond Rating Agency)",
+      "role": "2027 Intern - CMBS (London)",
+      "url": "https://job-boards.greenhouse.io/krollbondratingagency/jobs/8971637002",
+      "location": "London, United Kingdom",
+      "status": "preparing",
+      "first_seen": "2026-12-30",
+      "updated": "2026-12-30",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-30",
+          "status": "preparing",
+          "note": "from the page"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-30T11:22:48.066Z",
+        "status": "preparing"
+      }
+    },
+    {
+      "id": "board:targetjobs:https://targetjobs.co.uk/jobs/graduate-commercial-strategy-analyst-strategic-infrastructure-warwick-261693",
+      "company": "National Grid",
+      "role": "Graduate Commercial Strategy Analyst, Strategic Infrastructure, Warwick",
+      "url": "https://targetjobs.co.uk/jobs/graduate-commercial-strategy-analyst-strategic-infrastructure-warwick-261693",
+      "location": "Warwick, United Kingdom",
+      "status": "preparing",
+      "first_seen": "2026-12-30",
+      "updated": "2026-12-30",
+      "applied_on": "",
+      "folder": "",
+      "note": "",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-30",
+          "status": "preparing",
+          "note": "from the page"
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-30T11:23:02.714Z",
+        "status": "preparing"
+      }
+    },
+    {
+      "id": "web_search:azets:forensic-accounting-graduate-london-september-2027",
+      "company": "Azets",
+      "role": "Forensic Accounting Graduate, London, September 2027",
+      "url": "https://targetjobs.co.uk/jobs/forensic-accounting-graduate-london-september-2027-262055",
+      "location": "London, United Kingdom",
+      "status": "tailored",
+      "first_seen": "2026-12-30",
+      "updated": "2026-12-30",
+      "applied_on": "",
+      "folder": "",
+      "note": "Not confirmed on Azets' own site from the cloud; the fill on his Mac checks the live page. Closes 30 Dec.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "status": "shortlisted",
+          "note": "found by the job finder"
+        },
+        {
+          "date": "2026-12-30",
+          "status": "preparing",
+          "note": "from the page"
+        },
+        {
+          "date": "2026-12-30",
+          "status": "tailored",
+          "note": "Not confirmed on Azets' own site from the cloud; the fill on his Mac checks the live page. Closes 30 Dec."
+        }
+      ],
+      "events": [],
+      "page": {
+        "at": "2026-12-30T11:22:16.030Z",
+        "status": "preparing"
+      }
+    },
+    {
       "id": "board:targetjobs:https://targetjobs.co.uk/jobs/investment-banking-internship-257989",
       "company": "GP Bullhound",
       "role": "Investment Banking Internship",

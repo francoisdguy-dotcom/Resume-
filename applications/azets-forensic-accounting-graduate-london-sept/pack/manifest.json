@@ -1,0 +1,37 @@
+[
+ {
+  "op": "set",
+  "path": "files/409aa0a1f143f29d-cv-0",
+  "file_path": "/home/user/Resume-/applications/azets-forensic-accounting-graduate-london-sept/pack/cv-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/409aa0a1f143f29d-cv-1",
+  "file_path": "/home/user/Resume-/applications/azets-forensic-accounting-graduate-london-sept/pack/cv-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/409aa0a1f143f29d-cvimg-0",
+  "file_path": "/home/user/Resume-/applications/azets-forensic-accounting-graduate-london-sept/pack/cvimg-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/409aa0a1f143f29d-cvimg-1",
+  "file_path": "/home/user/Resume-/applications/azets-forensic-accounting-graduate-london-sept/pack/cvimg-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/409aa0a1f143f29d-cvimg-2",
+  "file_path": "/home/user/Resume-/applications/azets-forensic-accounting-graduate-london-sept/pack/cvimg-2.json"
+ },
+ {
+  "op": "set",
+  "path": "files/409aa0a1f143f29d-letter-0",
+  "file_path": "/home/user/Resume-/applications/azets-forensic-accounting-graduate-london-sept/pack/letter-0.json"
+ },
+ {
+  "op": "set",
+  "path": "packs/409aa0a1f143f29d",
+  "file_path": "/home/user/Resume-/applications/azets-forensic-accounting-graduate-london-sept/pack/pack.json"
+ }
+]

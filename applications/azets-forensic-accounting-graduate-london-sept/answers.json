@@ -1,0 +1,130 @@
+{
+ "answers": [
+  {
+   "q": "Full legal name",
+   "a": "Francois Guy"
+  },
+  {
+   "q": "Preferred name",
+   "a": "Francois"
+  },
+  {
+   "q": "Email",
+   "a": "francoisdguy@gmail.com"
+  },
+  {
+   "q": "Phone",
+   "a": "+44 7886 191376"
+  },
+  {
+   "q": "Address",
+   "a": "28 Martin Lane, London EC4R 0DR, United Kingdom"
+  },
+  {
+   "q": "LinkedIn",
+   "a": "linkedin.com/in/francoisdguy"
+  },
+  {
+   "q": "Are you eligible to work in the UK?",
+   "a": "Yes - British citizen, unrestricted right to work"
+  },
+  {
+   "q": "Will you need visa sponsorship?",
+   "a": "No"
+  },
+  {
+   "q": "Current studies",
+   "a": "MSc Real Estate Economics and Finance, London School of Economics and Political Science, September 2026 to 31 August 2027"
+  },
+  {
+   "q": "Degree",
+   "a": "BSc Finance, Durham University (St Chad's College), First Class Honours, awarded 2 July 2026"
+  },
+  {
+   "q": "Dissertation",
+   "a": "Demand-Pull vs. Cost-Push Inflation and the Dynamic Inflation Beta of UK REITs, 2005-2024 (78%)"
+  },
+  {
+   "q": "Current employment",
+   "a": "Full-time postgraduate student at LSE - not currently employed"
+  },
+  {
+   "q": "Employment 1",
+   "a": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2026"
+  },
+  {
+   "q": "Employment 2",
+   "a": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2025"
+  },
+  {
+   "q": "Employment 3",
+   "a": "TCI Rent, Providenciales, TCI - Co-Founder (non-operational) - 2025 to 2026"
+  },
+  {
+   "q": "Employment 4",
+   "a": "Coriats HSMA, Providenciales, TCI - Compliance Assistant - July to September 2024"
+  },
+  {
+   "q": "Employment 5",
+   "a": "Baker Tilly, Providenciales, TCI - Accounting Intern - June to July 2022"
+  },
+  {
+   "q": "Professional memberships",
+   "a": "RICS Student Member (ID 0987507); NAIOP Student Member (ID 965337)"
+  },
+  {
+   "q": "Software",
+   "a": "Excel (advanced), Stata (advanced), Python (working knowledge)"
+  },
+  {
+   "q": "When can you start?",
+   "a": "September 2027, on completion of my MSc (31 August 2027)"
+  },
+  {
+   "q": "Why Azets?",
+   "a": "Valuation and disputes sit in one team. Paul Barwick, who leads the London office, also leads Forensic Accounting and Valuations for London and the South, and his work covers contentious valuations, post-transaction disputes and matrimonial disputes. I want to learn in a team where graduates work directly with Partners on that range of cases."
+  },
+  {
+   "q": "Why this role?",
+   "a": "At Meridian Financial Group, a private real estate mortgage fund, I supported a loan default through court proceedings to obtain power of sale and worked on the sale of the property. It showed me that once a dispute reaches court, a number is only as good as the documents behind it. This role would teach me to value businesses and assets, investigate irregularities and help prepare expert evidence."
+  },
+  {
+   "q": "Tell us about your analytical skills and attention to detail",
+   "a": "At Meridian I owned the credit process on two live loan applications totalling $400k, reviewing borrowers' finances and collateral and testing each loan against LTV, LTC and DSCR thresholds. At Coriats HSMA I verified client identity and source-of-funds documents under the Turks and Caicos anti-money laundering regime and drafted client-ready reports for trust officers."
+  },
+  {
+   "q": "Notice period",
+   "a": "None - currently a student"
+  },
+  {
+   "q": "Gender",
+   "a": "Male"
+  },
+  {
+   "q": "Disability",
+   "a": "No"
+  },
+  {
+   "q": "Ethnicity",
+   "a": "Black Caribbean - pick the first the form offers: Black Caribbean; else Mixed - White and Black Caribbean"
+  }
+ ],
+ "flags": [
+  "Closes today, 30 December. Send it before the end of the day.",
+  "The link is the TargetJobs page. Its Apply button may ask you to log in or take you to Azets' own site, which could not be checked from the cloud.",
+  "Azets says you may use AI to improve clarity, but what you submit must be accurate and your own. Read the letter and answers and put them in your own words where needed.",
+  "UK driving licence: desirable, not required. Your records here do not say if you have one, so answer that yourself.",
+  "The facts about Paul Barwick came from a search summary of Azets' site. Glance at the page before you send.",
+  "The form questions could not be seen from the cloud. Some answers here may not be needed.",
+  "Salary: if the form forces a number, it is yours to enter.",
+  "Referees, declarations and any other diversity questions: yours to fill."
+ ],
+ "custom": [
+  {
+   "_why": "His instruction for this form, 22 Dec 2026: put my postcode on it, EC4R 0DR",
+   "match": "/\\b(post ?code|postal ?code)\\b/",
+   "answer": "EC4R 0DR",
+   "override": true
+  }
+ ]
+}
