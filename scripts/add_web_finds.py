@@ -756,6 +756,23 @@ FINDS = {
          "in the LSE year. Evercore's own site could not be opened from here.",
          "https://www.evercore.com/careers/students-graduates/students-graduates-europe-asia/",
          "Covers private equity firms, 5.5 months. Check it is open and the start date.", "Internship"),
+        # 13:12 London run. Both employers' own Workday postings were read in search results only; the sites are blocked from here.
+        ("Capstone", "Summer Policy & Investment Internship - PATHWAY (London), 2027", "investing", "",
+         "Nine-week summer internship at a firm that advises investors on how regulation affects their investments: research, client work and "
+         "outreach. Capstone's own posting (JR100050), seen in search results, gives 7 June to 6 August 2027 in the London office, Monday to Thursday, "
+         "with Fridays optionally remote. A tracker shows it still open on 30 December, opened 6 November, with no closing date. The entry "
+         "requirements for London were not seen; the Washington version takes undergraduates and graduate students. The dates overlap with "
+         "the end of the LSE year. Not the same firm as Capstone Investment Advisors.",
+         "https://capstonedc.wd501.myworkdayjobs.com/en-US/Capstone/job/XMLNAME-2026-Summer-Policy---Investment-Internship---PATHWAY-London_JR100050",
+         "Research for investors, 7 June to 6 Aug 2027. Check who can apply.", "Internship"),
+        ("Compass Lexecon", "Analyst, Financial Economics (London)", "advisory", "",
+         "Analyst in the International Arbitration practice, London or Madrid: valuation, damages and building valuation models in Excel. The firm's own "
+         "posting (JR261532), seen in search results, usually wants a master's in finance or economics after an economics degree (his is "
+         "finance) and prefers French or Spanish. A job site listed it on 24 November 2026. No closing date or start date was seen and an older "
+         "copy says start as soon as possible, so ask for autumn 2027. The firm's separate London competition analyst role takes autumn "
+         "2027 starters and closes 29 January 2027.",
+         "https://fticonsulting.wd108.myworkdayjobs.com/en-US/CompassLexeconCareers/job/Analyst---Financial-Economics---London---Madrid_JR261532",
+         "Valuation and disputes work. Check it can start in September 2027."),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,

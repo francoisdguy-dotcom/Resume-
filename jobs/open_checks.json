@@ -189,6 +189,11 @@
     "on": "2026-12-27T19:21:38+00:00",
     "state": "unknown"
   },
+  "web_search:capstone:summer-policy-investment-internship-pathway-london-2027": {
+    "how": "A tracker shows it open on 30 Dec; Capstone's own page is blocked from here",
+    "on": "2026-12-30T13:20:27+00:00",
+    "state": "unknown"
+  },
   "web_search:capula-investment-management:2027-trading-and-research-summer-internship-london": {
     "how": "Its Workable advert no longer opens on 30 Dec; Capula's list could not be read",
     "on": "2026-12-30T07:25:17+00:00",
@@ -222,6 +227,11 @@
   "web_search:citygrad:graduate-private-equity-analyst-london-september-2027": {
     "how": "Seen on a job site's copy only; recruiter's own page not found, closing date not seen",
     "on": "2026-12-24T07:21:21+00:00",
+    "state": "unknown"
+  },
+  "web_search:compass-lexecon:analyst-financial-economics-london": {
+    "how": "Firm's own posting seen in search; site blocked, no closing or start date seen",
+    "on": "2026-12-30T13:20:27+00:00",
     "state": "unknown"
   },
   "web_search:cvc:liquid-credit-off-cycle-internship-h2-2027-london": {
