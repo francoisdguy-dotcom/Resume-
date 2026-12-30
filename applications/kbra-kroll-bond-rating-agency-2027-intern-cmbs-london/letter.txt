@@ -1,0 +1,15 @@
+Dear Hiring Team,
+
+Please consider me for the 2027 Intern - CMBS role in London, running from June to December 2027. I am studying for an MSc in Real Estate Economics and Finance at LSE, hold a First in Finance from Durham, and have spent two summers analysing real estate loans from the lender's side.
+
+At Meridian Financial Group, a private real estate mortgage fund, I owned the credit process on two live loan applications totalling $400k, sizing debt against collateral and testing each loan against LTV, LTC and DSCR thresholds. I adapted the fund's Excel models to each deal and stress-tested them for cost overruns, falling values and construction delays. I also saw what happens after closing. I identified budget shortfalls on live construction loans, and supported one default through court proceedings to obtain power of sale. That taught me to read a loan by asking what repays it if the first plan fails.
+
+My dissertation, marked 78%, estimated how UK REITs responded to inflation from 2005 to 2024, using Stata and Python. It gave me practice in building an analysis in stages and writing up the result clearly. Your posting mentions generative AI tools: this year I built a job-search agent on Anthropic's Claude that screens postings against fixed rules, with every fact checked against a single verified record.
+
+KBRA appeals to me because of the UK property behind its recent ratings. UK Logistics 2026-5, given preliminary ratings in November 2026, is a single-borrower transaction backed by 34 industrial properties held freehold or on long leases, with concentrations in the South East, the North and the Midlands. My own loan work has been one deal at a time. I want to learn how that analysis works across a whole portfolio, and how the cash flow becomes a rating.
+
+I live in London, am available from June 2027, and will finish my MSc on 31 August 2027. I am a British citizen with full right to work in the UK. Thank you for considering my application.
+
+Yours sincerely,
+
+Francois Guy

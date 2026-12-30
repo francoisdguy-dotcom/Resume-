@@ -1,0 +1,37 @@
+[
+ {
+  "op": "set",
+  "path": "files/fc000ee36ad6cb2f-cv-0",
+  "file_path": "/home/user/Resume-/applications/kbra-kroll-bond-rating-agency-2027-intern-cmbs-london/pack/cv-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/fc000ee36ad6cb2f-cv-1",
+  "file_path": "/home/user/Resume-/applications/kbra-kroll-bond-rating-agency-2027-intern-cmbs-london/pack/cv-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/fc000ee36ad6cb2f-cvimg-0",
+  "file_path": "/home/user/Resume-/applications/kbra-kroll-bond-rating-agency-2027-intern-cmbs-london/pack/cvimg-0.json"
+ },
+ {
+  "op": "set",
+  "path": "files/fc000ee36ad6cb2f-cvimg-1",
+  "file_path": "/home/user/Resume-/applications/kbra-kroll-bond-rating-agency-2027-intern-cmbs-london/pack/cvimg-1.json"
+ },
+ {
+  "op": "set",
+  "path": "files/fc000ee36ad6cb2f-cvimg-2",
+  "file_path": "/home/user/Resume-/applications/kbra-kroll-bond-rating-agency-2027-intern-cmbs-london/pack/cvimg-2.json"
+ },
+ {
+  "op": "set",
+  "path": "files/fc000ee36ad6cb2f-letter-0",
+  "file_path": "/home/user/Resume-/applications/kbra-kroll-bond-rating-agency-2027-intern-cmbs-london/pack/letter-0.json"
+ },
+ {
+  "op": "set",
+  "path": "packs/fc000ee36ad6cb2f",
+  "file_path": "/home/user/Resume-/applications/kbra-kroll-bond-rating-agency-2027-intern-cmbs-london/pack/pack.json"
+ }
+]

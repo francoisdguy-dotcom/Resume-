@@ -1,0 +1,147 @@
+{
+ "answers": [
+  {
+   "q": "Full legal name",
+   "a": "Francois Guy"
+  },
+  {
+   "q": "Preferred name",
+   "a": "Francois"
+  },
+  {
+   "q": "Email",
+   "a": "francoisdguy@gmail.com"
+  },
+  {
+   "q": "Phone",
+   "a": "+44 7886 191376"
+  },
+  {
+   "q": "Address",
+   "a": "28 Martin Lane, London EC4R 0DR, United Kingdom"
+  },
+  {
+   "q": "LinkedIn",
+   "a": "linkedin.com/in/francoisdguy"
+  },
+  {
+   "q": "Are you eligible to work in the UK?",
+   "a": "Yes - British citizen, unrestricted right to work"
+  },
+  {
+   "q": "Will you need visa sponsorship?",
+   "a": "No"
+  },
+  {
+   "q": "Current studies",
+   "a": "MSc Real Estate Economics and Finance, London School of Economics and Political Science, September 2026 to 31 August 2027"
+  },
+  {
+   "q": "Degree",
+   "a": "BSc Finance, Durham University (St Chad's College), First Class Honours, awarded 2 July 2026"
+  },
+  {
+   "q": "Dissertation",
+   "a": "Demand-Pull vs. Cost-Push Inflation and the Dynamic Inflation Beta of UK REITs, 2005-2024 (78%)"
+  },
+  {
+   "q": "Current employment",
+   "a": "Full-time postgraduate student at LSE - not currently employed"
+  },
+  {
+   "q": "Employment 1",
+   "a": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2026"
+  },
+  {
+   "q": "Employment 2",
+   "a": "Meridian Financial Group (a private real estate mortgage fund), Providenciales, TCI - Credit & Underwriting Analyst - June to September 2025"
+  },
+  {
+   "q": "Employment 3",
+   "a": "TCI Rent, Providenciales, TCI - Co-Founder (non-operational) - 2025 to 2026"
+  },
+  {
+   "q": "Employment 4",
+   "a": "Coriats HSMA, Providenciales, TCI - Compliance Assistant - July to September 2024"
+  },
+  {
+   "q": "Employment 5",
+   "a": "Baker Tilly, Providenciales, TCI - Accounting Intern - June to July 2022"
+  },
+  {
+   "q": "Professional memberships",
+   "a": "RICS Student Member (ID 0987507); NAIOP Student Member (ID 965337)"
+  },
+  {
+   "q": "Software",
+   "a": "Excel (advanced), Stata (advanced), Python (working knowledge)"
+  },
+  {
+   "q": "Notice period",
+   "a": "None - currently a student"
+  },
+  {
+   "q": "Gender",
+   "a": "Male"
+  },
+  {
+   "q": "Disability",
+   "a": "No"
+  },
+  {
+   "q": "Ethnicity",
+   "a": "Black Caribbean - pick the first the form offers: Black Caribbean; else Mixed - White and Black Caribbean"
+  },
+  {
+   "q": "Are you eligible to work full-time in the United Kingdom?",
+   "a": "Yes"
+  },
+  {
+   "q": "Will you require sponsorship to work in the United Kingdom now or in the future?",
+   "a": "No"
+  },
+  {
+   "q": "Were you referred by a current KBRA employee? If yes, then please indicate the specific KBRA employee. If no, then please say N/A.",
+   "a": "N/A"
+  },
+  {
+   "q": "Are you able to work onsite at the London office 3-5 days a week?",
+   "a": "Yes"
+  },
+  {
+   "q": "Are you available to start in June 2027?",
+   "a": "Yes"
+  },
+  {
+   "q": "What is you current or planned level of postgraduate study (e.g Masters degree completed, in progress or planned)",
+   "a": "Masters degree - in progress"
+  },
+  {
+   "q": "Do you meet the relevant educational criteria specified for this role?",
+   "a": "Yes"
+  },
+  {
+   "q": "Location",
+   "a": "London, United Kingdom"
+  },
+  {
+   "q": "Why KBRA?",
+   "a": "KBRA rates the kind of UK property lending I want to understand better. UK Logistics 2026-5, given preliminary ratings in November 2026, is a single-borrower transaction backed by 34 industrial properties. My own loan work has been one deal at a time, and I want to learn how that analysis works across a whole portfolio."
+  },
+  {
+   "q": "Why this role?",
+   "a": "At Meridian Financial Group, a private real estate mortgage fund, I sized debt against collateral, tested loans against LTV, LTC and DSCR thresholds and identified budget shortfalls on live construction loans. This internship applies the same questions to commercial property cash flows, loan monitoring and rating decisions."
+  },
+  {
+   "q": "Experience with generative AI tools",
+   "a": "In 2026 I built a job-search agent on Anthropic's Claude. It searches job boards, screens postings against fixed rules and drafts documents, with every fact checked against a single verified record. It never submits anything: I review each application myself."
+  }
+ ],
+ "flags": [
+  "June start: the form answer is Yes. Your MSc runs to 31 August 2027, so June to August overlaps with your LSE dissertation. Check you are happy with that, and with 3 to 5 days a week on site.",
+  "The UK Logistics 2026-5 facts came from a search summary of KBRA's press release. Read the release before you send.",
+  "The letter mentions the job-search agent you built on Claude, since the posting asks for AI tools. Be ready to talk about it.",
+  "Referral question is answered N/A. Change it if someone at KBRA referred you.",
+  "Referees, declarations and any other diversity questions: yours to fill."
+ ]
+}
