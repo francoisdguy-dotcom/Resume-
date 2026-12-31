@@ -1,0 +1,39 @@
+{
+  "source": "workable_search",
+  "source_id": "a2a9c8bd-65fe-40b8-ade6-e3d8a077502b",
+  "title": "Compute Capacity Lead",
+  "company": "Runware",
+  "url": "https://jobs.workable.com/view/m61tupUMoryM7yBqKVnyPe/remote-compute-capacity-lead-in-united-kingdom-at-runware",
+  "description": "Runware is building high-performance infrastructure and products to power the world's intelligence. Our platform enables developers and businesses to run fast, scalable inference across image, video, audio, text, 3D and emerging modalities, while our Serverless platform allows customers to deploy and scale their own AI workloads on production-grade GPU infrastructure.\nBy combining custom hardware with optimised software and orchestration, we deliver unmatched speed, reliability and cost efficiency across hundreds of thousands of models. Backed by top global investors, we're growing quickly and building a team to shape the future of AI development.\nAbout the role\nEvery Runware product runs on GPUs, and how well we use them decides how fast, reliable and cost-efficient our products are. We run capacity from our own Sonic Pods, GPU vendors and cloud providers. Our strategy is to bring all of it into one shared pool that every product draws on: our own pods first, vendors for gaps and cloud for bursts.\nWe're looking for a Compute Capacity Lead to own that capacity as a whole: how much we have, where it comes from, what it costs, how well we use it and which products get it. Our AI infrastructure team builds our Sonic Pods and brings them online. You'll decide how our products use that capacity, alongside what we buy from vendors and cloud, as the one person accountable for GPU capacity across Runware, working closely with Engineering, Product, Sales and Finance.\nIt's a role for someone who thinks in GPU-hours and unit economics, can negotiate with providers, and is technical enough to work with engineers on scheduling and utilisation.\nWhat you'll own\n- One trusted view of our GPU capacity across Sonic Pods, vendors and cloud: committed, reserved, available and in use\n- Demand forecasting and capacity planning across real-time inference, language models, Serverless and dedicated customers\n- How capacity is allocated across products and customers, including reserved commitments\n- Utilisation reporting by product, GPU type and provider\n- GPU unit economics: cost per GPU-hour, cost per generation and blended provider rates\n- Relationships, contracts and terms with GPU vendors and cloud providers\nIs this role a fit for you?\n- You think in GPU-hours, utilisation and cost per unit of output, and you want those numbers to drive decisions\n- You enjoy creating order where there's little: one source of truth, a planning rhythm and clear allocation rules\n- You can negotiate firmly with providers while keeping relationships strong\n- You can hold your own with engineers on GPUs, workloads and scheduling\n- You make calls under scarcity and explain them clearly to the people affected\n- You build your own models and dashboards, and use AI tools to move faster\n- You're comfortable working independently in a fast-moving, remote-first team\nWhat this role could entail\n- Build and own one view of capacity across Sonic Pods, vendors and cloud, by GPU type, region and product\n- Forecast demand with Product, Sales and Engineering, and turn it into a capacity plan: what to bring online, where, when and from whom\n- Decide how capacity is allocated across products and customers, keeping enough headroom for priority traffic\n- Track utilisation by product, GPU type and provider, and work with our runtime team to raise it as products move onto one shared pool\n- Own GPU unit economics, including the cost of idle capacity, and make them the basis for capacity decisions\n- Source and negotiate capacity with GPU vendors and cloud providers, including on-demand, reserved and flexible terms that match what we actually use\n- Manage GPU provider performance and reliability, and plan failover across our capacity sources\n- Give Sales and Finance clear availability and pricing guidance for reserved and dedicated commitments\n- Help sell idle capacity through lower-priority and interruptible tiers, with our runtime and product teams\n- Plan the move of work from vendors and cloud onto our own Sonic Pods as they come online, with our AI infrastructure team\n- Report capacity, utilisation and cost to leadership through an automated scorecard\n- Build the dashboards, models and tools that keep all of this current, using AI and automation\n\n- Proven experience in compute capacity planning, cloud or GPU infrastructure operations, or infrastructure strategy at a cloud, AI infrastructure or high-growth technology company\n- Strong analytical and modelling skills across demand forecasting, unit economics, total cost of ownership and utilisation\n- Experience sourcing and negotiating GPU or cloud capacity with providers, including on-demand, reserved and committed terms\n- Enough technical understanding of GPUs, inference workloads and scheduling to work credibly with engineers and judge trade-offs\n- Comfortable building your own analysis and dashboards with SQL and tools such as Metabase, and with Python or similar\n- Sound judgement when allocating scarce capacity, and the ability to explain decisions to Engineering, Sales and leadership\n- Excellent communication and stakeholder management, from engineers to executives\n- Comfortable working in a distributed, remote-first team\nNice to have\n- Experience at a GPU cloud, inference provider or hyperscaler\n- Familiarity with the GPU market, including generations, pricing, lead times and providers\n- Experience with FinOps or cloud cost management\n- Experience pricing compute products, such as on-demand, reserved, spot or batch capacity\n- Experience planning across owned hardware, colocation and cloud\n- A background in engineering, SRE or infrastructure\n- Familiarity with Kubernetes-based GPU scheduling or autoscaling",
+  "city": "",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": "2026-12-23T17:25:43.497Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "remote",
+  "fetched_at": "2026-12-31T13:32:22+00:00",
+  "query": "property research forecasting",
+  "extra": {
+    "geo_weight": 0.82
+  },
+  "assessment": {
+    "score": 0.47,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Finance, not real estate (infrastructure)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title names no role in his field, so the body's matches read as coincidence (it would otherwise have scored 0.47)",
+    "starts_now": true
+  }
+}

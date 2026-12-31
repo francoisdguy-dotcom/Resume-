@@ -1,0 +1,39 @@
+{
+  "source": "workable_search",
+  "source_id": "2d2c035a-0fe1-457b-902c-ad71d182d080",
+  "title": "Head of Group Treasury",
+  "company": "Karo Healthcare",
+  "url": "https://jobs.workable.com/view/6zwt2RWXdWRvkNmxJYeTPE/hybrid-head-of-group-treasury-in-maidenhead-at-karo-healthcare",
+  "description": "Karo Healthcare, a dynamic and growing personal-care retail company, is all about making smart choices for everyday healthcare. With a wide-ranging portfolio across seven categories including medical products, we own and sell over 80 brands in about 90 countries. Our portfolio includes such brands as E45, Pevaryl, Lamisil, Nutravita, Decubal and many others. Our core belief in empowering people to make intelligent health decisions drives our growth strategy, blending organic expansion and M&A.\nJoin us at Karo Healthcare on our exciting journey. We’re currently looking for a Head of Group Treasury for one of our offices in Warsaw, Stockholm, Maidenhead or Kaunas. This is a permanent, full-time role reporting directly to the Group CFO, with responsibility for Treasury across Karo’s international business.\nWhat’s in it for you?\n- Shape Karo’s financing and Treasury strategy as the business continues to grow and transform.\n- Turn Treasury expertise into measurable value , strengthening liquidity, working capital and cash generation.\n- Work directly with senior leaders, lenders and Karo’s shareholder , contributing to decisions that support the company’s financial resilience and growth.\nWhat you’ll be doing\n- Lead Group-wide cash and liquidity management, including forecasting, reporting, cash pooling and intercompany funding.\n- Support refinancing and debt optimisation, assessing financing options, maturity profiles, interest costs and covenant implications.\n- Develop working-capital financing opportunities, including receivables financing, factoring and supplier-financing programmes.\n- Manage relationships with banks, lenders, financing partners and advisers, coordinating reporting and financing discussions.\n- Partner with Finance, Commercial, Procurement, Operations and the Transformation Office to identify and deliver cash-generation initiatives across areas such as Order-to-Cash, Source-to-Pay and inventory.\n- Establish and maintain Treasury policies, controls and financial risk management, including foreign-exchange and interest-rate exposures.\n- Build a scalable, data-driven Treasury function, improving reporting, automation, systems integration and forward-looking analytics.\n\n- Significant progressive experience in corporate Treasury, including senior Group Treasury leadership.\n- Direct responsibility for debt financing, liquidity management and financial risk management.\n- Experience supporting or leading major refinancing transactions.\n- Strong knowledge of factoring, receivables financing and supply-chain financing.\n- Experience managing relationships with international banks, lenders and financial institutions.\n- Proven ability to improve cash forecasting, liquidity management and working-capital performance.\n- Strong understanding of Treasury accounting, financing documentation and financial controls.\n- Experience working in complex, international, multi-currency organisations.\n- Ability to operate independently and influence senior stakeholders.\n- Commercially astute and analytical, with strong financial judgement and attention to control and data quality.\n- Strategic and hands-on, proactive in identifying opportunities and effective at building relationships across Finance, Commercial, Procurement and Operations.\n- Experience in a private-equity-backed or leveraged business, syndicated loans, revolving credit facilities, covenant management, Treasury transformation or Treasury technology is an advantage.\n- Consumer healthcare, FMCG or pharmaceutical experience is also an advantage.",
+  "city": "Maidenhead",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-12-29T08:37:32.717Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "hybrid",
+  "fetched_at": "2026-12-31T13:30:22+00:00",
+  "query": "debt fund analyst",
+  "extra": {
+    "geo_weight": 0.82
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "lending",
+      "-clinical"
+    ],
+    "evidence": [],
+    "blockers": [
+      "Title implies seniority above analyst level - inferred from wording, verify"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title implies seniority above analyst level - inferred from wording, verify",
+    "starts_now": true
+  }
+}
