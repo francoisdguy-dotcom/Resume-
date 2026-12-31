@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "access-capital-partners:internship-buy-out-fund-of-funds-paris-or-london",
+ "title": "Internship - Buy-out Fund of Funds (Paris or London)",
+ "company": "Access Capital Partners",
+ "url": "https://www.access-capital-partners.com/en/news/internship-buy-out-fund-of-funds-primaries-secondaries",
+ "description": "Access Capital Partners - Internship - Buy-out Fund of Funds (Paris or London). Found by the daily web search on 2026-12-31. Six months with the team that invests in European buy-out funds and buys stakes in existing ones: due diligence, investment recommendations and financial modelling. A full-time job may follow. Past private equity, investment banking or transaction services experience is preferred. The advert is on the firm's own site in search results, which could not be opened from here; a tracker shows it reopened on 12 December 2026. No start or closing date was seen, so check the start fits the LSE year.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-31T13:19:02+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-31"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Six months with the team that invests in European buy-out funds and buys stakes in existing ones: due diligence, investment recommendations and financial modelling. A full-time job may follow. Past private equity, investment banking or transaction services experience is preferred. The advert is on the firm's own site in search results, which could not be opened from here; a tracker shows it reopened on 12 December 2026. No start or closing date was seen, so check the start fits the LSE year."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Private equity funds, 6 months, may lead to a job. Check the start date."
+}

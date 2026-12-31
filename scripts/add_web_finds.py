@@ -818,6 +818,28 @@ FINDS = {
          "internship already on this page. Vanguard's site could not be opened from here, so the link is its student careers page.",
          "https://www.vanguardjobs.com/students-and-recent-graduates/",
          "12 months of market research. Closes 11 Jan. Check the start date.", "Internship"),
+        # Found 31 Dec 2026 (13:12 London run). Goldman's own page was read; the other two employers' sites are blocked from here.
+        ("PAI Partners", "Investment Group Internship - London, H2 2027 (6 months)", "investing", "",
+         "Six-month private equity internship in London in the second half of 2027; the exact start month was not seen, so check it falls after "
+         "the LSE year ends on 31 August. Analysing deals, supporting live transactions and following portfolio companies. The ideal candidate "
+         "has already done six months in M&A, strategy consulting or private equity. Seen on job trackers, one of which shows it opened on "
+         "24 December 2026; no closing date seen. PAI's site could not be opened from here, so the link is its careers page: look for the "
+         "London H2-27 advert. It is separate from the first-half 2027 internship already on this page.",
+         "https://careers.paipartners.com/",
+         "Private equity, second half of 2027. Check the start month.", "Internship"),
+        ("Access Capital Partners", "Internship - Buy-out Fund of Funds (Paris or London)", "investing", "",
+         "Six months with the team that invests in European buy-out funds and buys stakes in existing ones: due diligence, investment "
+         "recommendations and financial modelling. A full-time job may follow. Past private equity, investment banking or transaction services "
+         "experience is preferred. The advert is on the firm's own site in search results, which could not be opened from here; a tracker shows "
+         "it reopened on 12 December 2026. No start or closing date was seen, so check the start fits the LSE year.",
+         "https://www.access-capital-partners.com/en/news/internship-buy-out-fund-of-funds-primaries-secondaries",
+         "Private equity funds, 6 months, may lead to a job. Check the start date.", "Internship"),
+        ("Goldman Sachs", "2027 Off-Cycle Internship - FICC & Equities, Structuring (London)", "banking", "",
+         "Off-cycle internship in London on the team that designs financial products for clients. Goldman's own page is up, with an Apply link "
+         "and no closing date, and a tracker shows it opened on 25 November 2026. The page does not give start dates and describes the programme "
+         "as for undergraduate students, so check a master's student can apply. Goldman allows up to four applications a year.",
+         "https://higher.gs.com/roles/189736",
+         "Structuring in markets. Check master's students can apply.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,

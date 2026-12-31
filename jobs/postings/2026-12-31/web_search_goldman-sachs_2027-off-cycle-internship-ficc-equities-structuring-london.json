@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "goldman-sachs:2027-off-cycle-internship-ficc-equities-structuring-london",
+ "title": "2027 Off-Cycle Internship - FICC & Equities, Structuring (London)",
+ "company": "Goldman Sachs",
+ "url": "https://higher.gs.com/roles/189736",
+ "description": "Goldman Sachs - 2027 Off-Cycle Internship - FICC & Equities, Structuring (London). Found by the daily web search on 2026-12-31. Off-cycle internship in London on the team that designs financial products for clients. Goldman's own page is up, with an Apply link and no closing date, and a tracker shows it opened on 25 November 2026. The page does not give start dates and describes the programme as for undergraduate students, so check a master's student can apply. Goldman allows up to four applications a year.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2026-12-31T13:19:02+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-31"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "banking"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Off-cycle internship in London on the team that designs financial products for clients. Goldman's own page is up, with an Apply link and no closing date, and a tracker shows it opened on 25 November 2026. The page does not give start dates and describes the programme as for undergraduate students, so check a master's student can apply. Goldman allows up to four applications a year."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Structuring in markets. Check master's students can apply."
+}
