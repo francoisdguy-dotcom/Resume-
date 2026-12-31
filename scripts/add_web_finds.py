@@ -840,6 +840,24 @@ FINDS = {
          "as for undergraduate students, so check a master's student can apply. Goldman allows up to four applications a year.",
          "https://higher.gs.com/roles/189736",
          "Structuring in markets. Check master's students can apply.", "Internship"),
+        # Found 31 Dec 2026 (19:12 London run). Avison Young's graduate page was read; its job search and the bank's site are blocked.
+        ("Avison Young", "London Commercial Graduate Surveyor, 2027", "real_estate", "",
+         "Graduate scheme in London towards becoming a chartered surveyor (RICS). Copies of the advert on job sites say London joiners can move "
+         "between teams such as investment, agency and valuation. A tracker shows it opened on 6 October 2026 and still lists it on "
+         "31 December, with no closing date; one job site's copy carries an expiry date of 5 January 2027, so check it soon. A visa guide says a "
+         "RICS-accredited real estate degree is needed. The start month was not seen. Avison Young's own graduate page was read: a two-year "
+         "scheme that pays the RICS assessment fees, with an Apply button that goes to its job search. That job search could not be opened from here, "
+         "so the link is the graduate page, not the job itself.",
+         "https://www.avisonyoung.co.uk/graduates-and-apprenticeships",
+         "Property investment, agency, valuation. May close 5 Jan. Check it is open."),
+        ("Societe Generale", "Trainee - Sustainable Finance & Impact Advisory, fixed-term (London)", "banking", "",
+         "Fixed-term traineeship in the team that advises companies, financial institutions and private equity firms on sustainable finance: "
+         "pitches, live mandates, research and market updates. The bank's own advert appears in search results and asks for a real interest in "
+         "sustainability and sustainable finance. A tracker shows it opened on 17 November 2026 and still lists it on 31 December; one job site's "
+         "copy expires on 14 February 2027. The start date, length and degree needed were not seen, so check it does not fall in the LSE year. "
+         "The page could not be opened from here.",
+         "https://careers.societegenerale.com/en/job-offers/trainee-sustainable-finance-impact-advisory-fixed-term-26000L9X-en",
+         "Sustainable finance deals at a bank. Check the start date.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,

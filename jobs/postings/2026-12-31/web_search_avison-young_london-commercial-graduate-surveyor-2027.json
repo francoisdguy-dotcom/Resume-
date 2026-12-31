@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "avison-young:london-commercial-graduate-surveyor-2027",
+ "title": "London Commercial Graduate Surveyor, 2027",
+ "company": "Avison Young",
+ "url": "https://www.avisonyoung.co.uk/graduates-and-apprenticeships",
+ "description": "Avison Young - London Commercial Graduate Surveyor, 2027. Found by the daily web search on 2026-12-31. Graduate scheme in London towards becoming a chartered surveyor (RICS). Copies of the advert on job sites say London joiners can move between teams such as investment, agency and valuation. A tracker shows it opened on 6 October 2026 and still lists it on 31 December, with no closing date; one job site's copy carries an expiry date of 5 January 2027, so check it soon. A visa guide says a RICS-accredited real estate degree is needed. The start month was not seen. Avison Young's own graduate page was read: a two-year scheme that pays the RICS assessment fees, with an Apply button that goes to its job search. That job search could not be opened from here, so the link is the graduate page, not the job itself.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Graduate programme",
+ "workplace": null,
+ "fetched_at": "2026-12-31T19:18:59+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2026-12-31"
+ },
+ "assessment": {
+  "score": 6.4,
+  "signals": [
+   "real_estate"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "graduate-2027",
+  "cv_track": "lending",
+  "notes": [
+   "Graduate scheme in London towards becoming a chartered surveyor (RICS). Copies of the advert on job sites say London joiners can move between teams such as investment, agency and valuation. A tracker shows it opened on 6 October 2026 and still lists it on 31 December, with no closing date; one job site's copy carries an expiry date of 5 January 2027, so check it soon. A visa guide says a RICS-accredited real estate degree is needed. The start month was not seen. Avison Young's own graduate page was read: a two-year scheme that pays the RICS assessment fees, with an Apply button that goes to its job search. That job search could not be opened from here, so the link is the graduate page, not the job itself."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Property investment, agency, valuation. May close 5 Jan. Check it is open."
+}
