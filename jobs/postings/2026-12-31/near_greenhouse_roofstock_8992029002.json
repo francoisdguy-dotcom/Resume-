@@ -1,0 +1,44 @@
+{
+  "source": "greenhouse",
+  "source_id": "roofstock:8992029002",
+  "title": "Corporate and Operations Recruiter (1099 Contractor)",
+  "company": "Roofstock",
+  "url": "https://job-boards.greenhouse.io/roofstock/jobs/8992029002",
+  "description": "About Roofstock\n\nRoofstock is an award-winning proptech platform that helps institutional and individual investors buy, manage and sell single-family rental properties. The company provides full-service property management, asset management and transaction services to drive portfolio performance, combining experienced local teams with proprietary AI-native technology. More than 5,500 owners trust Roofstock to manage nearly 20,000 homes across 72 markets, and the company has facilitated more than $10 billion in transactions since 2015. The Roofstock platform also includes Stessa, financial and portfolio management software used by more than 400,000 landlords and investors, and RentPrep, tenant screening and placement services for landlords. Learn more at roofstock.com.\n\nAbout the Role\n\nRoofstock is looking for a 1099 Recruiter to own full-cycle recruiting across our Corporate and Operations orgs, at both senior and non-senior levels. On the corporate side, that spans individual contributors through senior leaders in functions like Finance, Legal, Product, Technology, Marketing, and G&A. On the operations side, it ranges from Property Managers and field operations roles to regional and operations leadership.\n\nThis is a hands-on role for a recruiter who is comfortable shifting between corporate and operations roles, and between senior and non-senior searches, as priorities change. In a single week, you might partner with an executive on a leadership search, fill a batch of operations openings, and help with a recruiting team project. You do your best work in a fast-paced, ever-changing environment.\n\nThis is a 1099 contract role through June 2027, with the possibility of extension based on business needs.\n\nResponsibilities\n\n- Own full-cycle recruiting for corporate and operations roles at every level, from individual contributors to senior leaders, dynamically adjusting your approach and pace to match specific role needs.\n\n- Independently manage a complex requisition load, prioritizing across roles of varying urgency, complexity, and volume.\n\n- Identify workflow bottlenecks and drive solutions proactively.\n\n- Act as a trusted advisor to hiring managers: lead structured intake, challenge unrealistic requirements, and influence critical decisions regarding role scope, leveling, and process.\n\n- Coach hiring managers and interviewers on effective, consistent evaluation techniques to ensure high-quality hires.\n\n- Source proactively for passive and hard-to-find candidates through outbound outreach, referrals, and creative channels.\n\n- Screen candidates and present well-calibrated shortlists with clear, concise summaries.\n\n- Advise hiring teams with market intelligence, including compensation benchmarking, talent availability, and competitive dynamics.\n\n- Deliver a high-touch candidate experience from first contact through offer negotiation and close.\n\n- Jump in wherever the team needs support, from covering a teammate's searches to sourcing sprints and process projects.\n\nQualifications\n\n- 5+ years of full-cycle recruiting experience, across corporate and operations roles, at both senior and non-senior levels\n\n- Proven ability to manage a diverse req load effectively while maintaining quality and candidate experience.\n\n- Strategic mindset: track record of driving process and efficiency improvements rather than just maintaining the status quo.\n\n- Strong consultative skills: comfortable advising hiring managers, challenging assumptions, and influencing decision-making.\n\n- Ability to work autonomously with limited day-to-day direction.\n\n- Proficiency with modern ATS platforms (Greenhouse required) and the ability to use recruiting metrics to identify trends and inform decisions.\n\n- Comfortable leveraging AI tools to accelerate sourcing, drafting, and market research, with a track record of finding creative ways to apply new technology to make recruiting more efficient.\n\n- Thrives in a fast-paced, ever-changing environment and adapts quickly when priorities shift.\n\nNice to Have\n\n- Experience within the Single-Family Rental (SFR), proptech, or property management sectors\n\n- Experience scaling recruitment processes within a high-growth, fast-paced startup environment.\n\nLocation\n\nThis role is currently remote for candidates based within 50 miles of Atlanta, GA; Charlotte, NC; Dallas, TX; Houston, TX; Las Vegas, NV; Phoenix, AZ; or Tampa, FL.\n\nCompensation\n\n$45.00–$55.00 per hour\n\nCompensation may be adjusted based on experience, skills, and interview performance.\n\nPay Transparency\n\nOur compensation reflects several US geographic markets. The base pay for this position represents the expected salary for this position.  Ultimately, in determining your pay it will be based on several factors including location, job-related knowledge, skills, experience and other job related factors.  Roofstock is a total compensation company; the base salary is only a part of our total compensation package.\n\nMust be authorized to work in the U.S. is a precondition of employment and we are unable to sponsor H1-B Visas at this time.\n\nAny offer of employment is conditioned upon the successful completion of a background investigation.\n\nCommitment to Equal Employment Opportunity\n\nRoofstock is an equal opportunity employer. In keeping with the values of Roofstock, we make all employment decisions including hiring, evaluation, termination, promotional and training opportunities, without regard to race, religion, color, sex, age, national origin, ancestry, sexual orientation, physical handicap, mental disability, medical condition, disability, gender or identity or expression, pregnancy or pregnancy-related condition, marital status, height and/or weight.",
+  "city": "Atlanta",
+  "region": null,
+  "country": "United States",
+  "posted": "2026-12-30T17:48:29-05:00",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-31T07:12:57+00:00",
+  "query": null,
+  "extra": {
+    "tenant": "roofstock",
+    "location": "Atlanta, Georgia, United States; Charlotte, North Carolina, United States; Dallas, Texas, United States; Houston, Texas, United States; Las Vegas, Nevada, United States; Phoenix, Arizona, United States; Tampa, Florida, United States"
+  },
+  "assessment": {
+    "score": 1.68,
+    "signals": [
+      "real_estate",
+      "technical_build"
+    ],
+    "evidence": [
+      "T1 - built and shipped a production Next.js/Supabase rental platform"
+    ],
+    "blockers": [
+      "States ~5+ years' experience - he has placement-level experience"
+    ],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Rules out sponsorship - a positive signal given British and US citizenship (S1)",
+      "US role - US citizenship is a genuine differentiator here (S1)"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~5+ years' experience - he has placement-level experience",
+    "starts_now": false
+  }
+}

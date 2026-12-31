@@ -1,0 +1,50 @@
+{
+  "source": "greenhouse",
+  "source_id": "roofstock:8686159002",
+  "title": "Senior Legal Operations Manager",
+  "company": "Roofstock",
+  "url": "https://job-boards.greenhouse.io/roofstock/jobs/8686159002",
+  "description": "About Roofstock\n\nRoofstock is an award-winning proptech platform that helps institutional and individual investors buy, manage and sell single-family rental properties. The company provides full-service property management, asset management and transaction services to drive portfolio performance, combining experienced local teams with proprietary AI-native technology. More than 5,500 owners trust Roofstock to manage nearly 20,000 homes across 72 markets, and the company has facilitated more than $10 billion in transactions since 2015. The Roofstock platform also includes Stessa, financial and portfolio management software used by more than 400,000 landlords and investors, and RentPrep, tenant screening and placement services for landlords. Learn more at roofstock.com.\n\nAbout the Role\n\nRoofstock is looking to hire an organized, systems-minded, and experienced Senior Legal Operations Manager to join our Legal team. This individual will own how legal work moves through the business: how it comes in, how it gets tracked, how it gets executed, and how it gets approved and paid. The Senior Legal Operations Manager will build durable workflows in place of institutional memory, keep contract turnaround predictable, maintain clean and complete records, support claims and litigation management in-house, and help manage outside counsel spend against budget. This is a hands-on individual contributor role with broad visibility, partnering closely with Finance, People Operations, Compliance, and the business teams that depend on Legal to move quickly.\n\nResponsibilities\n\nLegal Operations & Contract Management\n\n- Contract Lifecycle Management: Own end-to-end contract intake, routing, workflow optimization, and status tracking using Zip.\n\n- First-Line Agreement Review: Perform initial triage and review of incoming third-party agreements in Zip, evaluating red flags, indemnification terms, and standard boilerplate before escalating complex issues to attorneys.\n\n- Process & Self-Service Optimization: Build and maintain contract templates, playbooks, and self-service tools to empower business teams and eliminate attorney bottlenecks on routine agreements.\n\n- Repository & Record Management: Establish repository standards (e.g., Google Drive structure) and manage post-execution filing and signature routing so critical legal records remain organized, current, and accessible.\n\nFinancial Management & Outside Counsel Operations\n\n- Spend Management & Billing: Oversee law firm billing guidelines, manage outside counsel engagements, and perform initial invoice reviews.\n\n- Finance & Accounting Alignment: Track legal spend against department budgets and collaborate directly with Accounting and Finance on monthly accruals, reporting, and operational friction points.\n\n- Vendor Negotiations: Support rate negotiations with outside counsel and evaluate third-party legal vendors.\n\nCorporate Governance, Transactions & Claims (Paralegal Support)\n\n- Entity Management & Cap Table: Manage corporate governance, state filings, annual reports, and registered agent coordination across multiple entities and jurisdictions. Maintain cap table and corporate records in Carta.\n\n- Transaction Support: Coordinate document collection, diligence request tracking, and virtual data room administration (e.g., DataSite) for corporate transactions and financings.\n\n- Litigation & Claims Support: Support in-house claims and litigation intake, issue litigation holds, corporate insurance, coordinate document collection, track deadlines, and liaise with outside litigation counsel.\n\nLegal Technology & Department Analytics\n\n- System Administration: Directly administer legal tooling, including Zip (CLM), Carta, e-signature tools, and billing software.\n\n- Reporting & Metrics: Build and maintain operational dashboards that track legal work volume, spend trends, and process bottlenecks for leadership.\n\n- AI & Automation: Identify and implement emerging AI tools and automation to reduce manual workflows while maintaining appropriate review protocols.\n\nQualifications\n\n- 5+ years of total experience in legal operations, contract management, or paralegal roles, with a strong core background (3+ years) in corporate paralegal responsibilities.\n\n- Experience in a high-growth, late-stage private company (Series B/C/E) or proptech/fintech/real estate environment preferred (public company experience is not required).\n\n- Solid working understanding of key contract terms (indemnification, liability, boilerplate provisions), corporate entity management across multiple jurisdictions, and litigation hold procedures.\n\n- Practical experience with litigation and claims management, including handling matter intake, issuing litigation holds, managing discovery/document collection, tracking critical deadlines, and coordinating with outside litigation counsel.\n\n- Proven ability to partner across business functions, particularly Finance, Accounting, and Human Resources to streamline operational pain points.\n\n- Adaptable \"jack-of-all-trades\" mindset and self-starter with strong ownership, high discretion, and a natural instinct to systematize and document processes.\n\n- Bachelor's degree or equivalent experience required\n\n- Advanced proficiency in Google Workspace and Microsoft Excel\n\n- Preferred practical exposure to Zip (CLM), Carta (cap table/entity management), DataSite (VDR), Serengeti/Tracker, or Ironclad\n\n- High degree of ownership, attention to detail, and bias toward action\n\n- Curiosity and willingness to use AI, automation, and emerging technologies to improve efficiency while maintaining proper validation and judgment\n\n- Real estate, proptech, fintech, or other regulated-industry experience preferred\n\nLocation\n\nThis position must be based in the greater Dallas area\n\nCompensation\n\n$100,000 - $115,000 annually.\n\nCompensation may be adjusted based on experience, skills, and interview performance.\n\nPay Transparency\n\nOur compensation reflects several US geographic markets. The base pay for this position represents the expected salary for this position. Ultimately, in determining your pay it will be based on several factors including location, job-related knowledge, skills, experience and other job related factors.  Roofstock is a total compensation company; the base salary is only a part of our total compensation package.\n\nCompetitive & Unique Benefits Package\n\n- Generous PTO Policy\n\n- 12 Paid Holidays\n\n- Volunteer Time Off\n\n- Paid Parental Leave\n\n- 401k Program\n\n- Wellness and home office/cell phone subsidies\n\n- Robust health, dental, vision insurance, and more\n\n- Wellness and home office/cell phone subsidies\n\nMust be authorized to work in the U.S. is a precondition of employment and we are unable to sponsor H1-B Visas at this time.\n\nAny offer of employment is conditioned upon the successful completion of a background investigation.\n\nCommitment to Equal Employment Opportunity\n\nRoofstock is an equal opportunity employer. In keeping with the values of Roofstock, we make all employment decisions including hiring, evaluation, termination, promotional and training opportunities, without regard to race, religion, color, sex, age, national origin, ancestry, sexual orientation, physical handicap, mental disability, medical condition, disability, gender or identity or expression, pregnancy or pregnancy-related condition, marital status, height and/or weight.",
+  "city": "Dallas",
+  "region": null,
+  "country": "United States",
+  "posted": "2026-12-30T18:21:30-05:00",
+  "closes": null,
+  "employment_type": null,
+  "workplace": null,
+  "fetched_at": "2026-12-31T07:12:57+00:00",
+  "query": null,
+  "extra": {
+    "tenant": "roofstock",
+    "location": "Dallas, Texas, United States",
+    "also_in": [
+      "Bay Area, United States"
+    ]
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "real_estate",
+      "-legal_practice",
+      "technical_build"
+    ],
+    "evidence": [
+      "T1 - built and shipped a production Next.js/Supabase rental platform"
+    ],
+    "blockers": [
+      "States ~5+ years' experience - he has placement-level experience"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Body reads as off-cycle-internship but the title does not - early-career bonus withheld",
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Rules out sponsorship - a positive signal given British and US citizenship (S1)",
+      "US role - US citizenship is a genuine differentiator here (S1)"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~5+ years' experience - he has placement-level experience",
+    "starts_now": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "source": "web_search",
+  "source_id": "vanguard:economics-markets-internship-investment-strategy-group-12-mo",
+  "title": "Economics & Markets Internship, Investment Strategy Group, 12 months (London)",
+  "company": "Vanguard",
+  "url": "https://www.vanguardjobs.com/students-and-recent-graduates/",
+  "description": "Vanguard - Economics & Markets Internship, Investment Strategy Group, 12 months (London). Found by the daily web search on 2026-12-31. Twelve-month contract internship in London in the team that researches the economy and markets. A tracker shows it opened on 30 December 2026 and closes on 11 January 2027. The advert itself was not found, so the start date, pay and entry requirements were not seen: check it does not start before the LSE year ends on 31 August. It is separate from Vanguard's ten-week investment management internship already on this page. Vanguard's site could not be opened from here, so the link is its student careers page.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": null,
+  "closes": "2027-01-11",
+  "employment_type": "Internship",
+  "workplace": null,
+  "fetched_at": "2026-12-31T07:25:36+00:00",
+  "query": null,
+  "extra": {
+    "from": "daily web search, 2026-12-31"
+  },
+  "assessment": {
+    "score": 6.5,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (asset management, markets)"
+    ],
+    "verdict": "shortlist",
+    "flag_reason": "",
+    "starts_now": false
+  },
+  "why": "12 months of market research. Closes 11 Jan. Check the start date."
+}

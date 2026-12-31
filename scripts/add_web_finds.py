@@ -801,6 +801,24 @@ FINDS = {
          "https://www.the-inroad.com/companies/societe-generale",
          "Bond and currency trading. Check the start date and that it is open.", "Internship"),
     ],
+    # Found 31 Dec 2026 (07:12 London run). Seen in search results and on a tracker; both employers' own sites are blocked from here.
+    "2026-12-31": [
+        ("OMERS", "Intern, Infrastructure Investments, Summer 2027 (London)", "investing", "2027-01-06",
+         "About ten weeks in summer 2027 with the infrastructure team of a Canadian pension fund, in London: researching companies and "
+         "industries for investment ideas, due diligence questions and reports. The employer's own posting (JR-8593), seen in search results on "
+         "31 December, gives a deadline of 6 January 2027, with four rounds of interviews starting in January. It asks for relevant experience "
+         "such as investment banking, investing or strategy consulting. Which degree years can apply was not seen. The dates may overlap with "
+         "the end of the LSE year. The page could not be opened from here, so check it is still open.",
+         "https://omers.wd3.myworkdayjobs.com/en-US/OMERS_External/job/Intern--Infrastructure-Investments-Summer-2027_JR-8593",
+         "Infrastructure investing at a pension fund, 10 weeks. Closes 6 Jan.", "Internship"),
+        ("Vanguard", "Economics & Markets Internship, Investment Strategy Group, 12 months (London)", "investing", "2027-01-11",
+         "Twelve-month contract internship in London in the team that researches the economy and markets. A tracker shows it opened on "
+         "30 December 2026 and closes on 11 January 2027. The advert itself was not found, so the start date, pay and entry requirements were not "
+         "seen: check it does not start before the LSE year ends on 31 August. It is separate from Vanguard's ten-week investment management "
+         "internship already on this page. Vanguard's site could not be opened from here, so the link is its student careers page.",
+         "https://www.vanguardjobs.com/students-and-recent-graduates/",
+         "12 months of market research. Closes 11 Jan. Check the start date.", "Internship"),
+    ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
               "advisory": 5.2, "corporate_finance": 5.0}
