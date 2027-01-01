@@ -125,9 +125,9 @@
     "state": "unknown"
   },
   "web_search:ardian:secondaries-primaries-intern-march-2027-london": {
-    "how": "Listed on Ardian's own openings page, 23 Dec; no closing date there",
-    "on": "2026-12-23T13:33:06+00:00",
-    "state": "open"
+    "how": "Was on Ardian's list on 23 Dec; not re-confirmed on 1 Jan, their job page is blocked from here",
+    "on": "2027-01-01T07:19:22+00:00",
+    "state": "unknown"
   },
   "web_search:astorg:private-equity-internship-midcap-healthcare-london-start-jan": {
     "how": "A tracker lists it as open; Astorg's own site is blocked here, and one listing said 15 Dec",
@@ -230,8 +230,8 @@
     "state": "open"
   },
   "web_search:citi:institutional-credit-management-full-time-analyst-london-202": {
-    "how": "Apply button live on Citi's page, posted 4 Dec 2026, rolling; start month not stated",
-    "on": "2026-12-15T20:11:25+00:00",
+    "how": "Citi's own page live 1 Jan with an Apply link, posted 4 Dec; start month not stated",
+    "on": "2027-01-01T07:19:09+00:00",
     "state": "open"
   },
   "web_search:citi:investment-banking-healthcare-placement-analyst-london-2027": {
@@ -315,8 +315,8 @@
     "state": "open"
   },
   "web_search:frp-advisory:graduate-trainee-insolvency-administrator-restructuring-advi": {
-    "how": "Live on FRP's own SmartRecruiters board, posted 7 Dec; no closing date shown",
-    "on": "2026-12-22T13:20:23+00:00",
+    "how": "Live on FRP's own board 1 Jan, target start September 2027; no closing date shown",
+    "on": "2027-01-01T07:19:09+00:00",
     "state": "open"
   },
   "web_search:goldman-sachs:2027-off-cycle-internship-ficc-equities-structuring-london": {
@@ -390,8 +390,8 @@
     "state": "open"
   },
   "web_search:kkr:2027-off-cycle-intern-private-equity-london": {
-    "how": "Live on KKR's own Greenhouse board (API), updated 10 Dec 2026; no closing date shown",
-    "on": "2026-12-18T19:34:15+00:00",
+    "how": "Live on KKR's own Greenhouse board 1 Jan; no closing date shown",
+    "on": "2027-01-01T07:19:09+00:00",
     "state": "open"
   },
   "web_search:kr8-advisory:real-estate-graduate-london": {
@@ -437,6 +437,11 @@
   "web_search:morgan-stanley:2027-equity-research-off-cycle-internship-london": {
     "how": "Trackers show it opened 23 Dec 2026; Morgan Stanley's own page is blocked from here",
     "on": "2026-12-25T19:20:48+00:00",
+    "state": "unknown"
+  },
+  "web_search:morgan-stanley:2027-investment-management-off-cycle-internship-emerging-mar": {
+    "how": "Morgan Stanley's own posting in search 1 Jan; no clear closing date; page blocked from here",
+    "on": "2027-01-01T07:19:22+00:00",
     "state": "unknown"
   },
   "web_search:mubadala-capital:private-equity-off-cycle-internship-london-july-2027": {
@@ -525,8 +530,8 @@
     "state": "unknown"
   },
   "web_search:smartestenergy:graduate-trading-scheme-september-2027-london": {
-    "how": "Own careers page says closes 31 Jan 2027 per search; page can't be opened from here",
-    "on": "2026-12-23T07:34:50+00:00",
+    "how": "Own page in search 1 Jan says closes 31 Jan 2027; page can't be opened from here",
+    "on": "2027-01-01T07:19:09+00:00",
     "state": "unknown"
   },
   "web_search:societe-generale:trainee-corporate-coverage-london": {
@@ -565,8 +570,13 @@
     "state": "unknown"
   },
   "web_search:societe-generale:trainee-sustainable-finance-impact-advisory-fixed-term-londo": {
-    "how": "Bank's advert in search, on a tracker 31 Dec; page could not be opened",
-    "on": "2026-12-31T19:19:00+00:00",
+    "how": "An earlier listing gave a 14 Dec 2026 start, so it may be filled; page could not be opened",
+    "on": "2027-01-01T07:19:09+00:00",
+    "state": "unknown"
+  },
+  "web_search:susquehanna-sig:equity-research-internship-summer-2027-london": {
+    "how": "SIG's own posting in search 1 Jan; a tracker says it closed 29 Nov; page blocked from here",
+    "on": "2027-01-01T07:19:22+00:00",
     "state": "unknown"
   },
   "web_search:tam-asset-management:summer-investment-analyst-programme-2027-london": {

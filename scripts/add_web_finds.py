@@ -859,6 +859,24 @@ FINDS = {
          "https://careers.societegenerale.com/en/job-offers/trainee-sustainable-finance-impact-advisory-fixed-term-26000L9X-en",
          "Sustainable finance deals at a bank. Check the start date.", "Internship"),
     ],
+    # Found 1 Jan 2027 (07:12 London run). Both employers' own postings seen in search results; their sites are blocked from here.
+    "2027-01-01": [
+        ("Susquehanna (SIG)", "Equity Research Internship - Summer 2027 (London)", "investing", "",
+         "Ten weeks from late June to late August 2027 with a trading desk in London, following a group of stocks for the traders who use the "
+         "analysis. SIG's own posting (job 11085), seen in search results on 1 January 2027, says it is open to people graduating in 2027 or "
+         "2028, and that interns can be invited onto its equity research graduate programme in January or August 2028. Applicants are reviewed as "
+         "they come in. One tracker says applications closed on 29 November 2026, so check it is still open. The dates fall inside the LSE "
+         "year. The posting could not be opened from here.",
+         "https://careers.sig.com/jobs/11085?lang=en-us",
+         "Takes 2027 graduates and can lead to a graduate job. Check it is open.", "Internship"),
+        ("Morgan Stanley", "2027 Investment Management Off-Cycle Internship - Emerging Markets Debt (London)", "investing", "",
+         "Twelve months with the team that invests in emerging market bonds, in London, for recent graduates who have done an internship. "
+         "Copies of the advert say January 2027 or the first quarter of 2027 for the start, so it clashes with the LSE year. They ask for a "
+         "degree with strong grades, prefer a master's, and list Python. Morgan Stanley's own posting (22340) is in search results, with no "
+         "clear closing date. The page could not be opened from here, so check it is still open.",
+         "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22340-2027-Investment-Management-Off-cycle-Internship-Emerging-Markets-Debt-London/en-GB",
+         "Bond investing, 12 months from early 2027. Clashes with LSE.", "Internship"),
+    ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
               "advisory": 5.2, "corporate_finance": 5.0}
