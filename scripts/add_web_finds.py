@@ -877,8 +877,8 @@ FINDS = {
          "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22340-2027-Investment-Management-Off-cycle-Internship-Emerging-Markets-Debt-London/en-GB",
          "Bond investing, 12 months from early 2027. Clashes with LSE.", "Internship"),
         # 13:12 London run: BGF's own Breezy posting seen in search results; its site is blocked from here.
-        ("BGF", "Summer Internship 2027 (UK)", "investing", "",
-         "Summer internship at BGF, which buys minority stakes in growing UK and Irish companies. BGF's own posting, seen in search results on "
+        ("BGF", "Summer Internship 2027 - Private Equity (UK)", "investing", "",
+         "Summer internship at BGF, a private equity investor that puts growth capital into small and mid-sized UK and Irish companies. BGF's own posting, seen in search results on "
          "1 January 2027, is open to students in their final or penultimate year, from any degree, with no grade or work experience needed. A tracker "
          "shows it opened on 23 December 2026 with applications read as they come in and no closing date. The posting gives only the United Kingdom "
          "as the place, so check there is a London seat. The dates were not seen, and a summer internship would likely fall inside the LSE year. "
