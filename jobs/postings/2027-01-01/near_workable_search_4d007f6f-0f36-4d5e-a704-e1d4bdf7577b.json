@@ -1,0 +1,41 @@
+{
+  "source": "workable_search",
+  "source_id": "4d007f6f-0f36-4d5e-a704-e1d4bdf7577b",
+  "title": "Business Development Manager (Pharmaceutical Services)",
+  "company": "Rightangled",
+  "url": "https://jobs.workable.com/view/avuFZpgeGbxzidHe6iNSyk/business-development-manager-(pharmaceutical-services)-in-london-at-rightangled",
+  "description": "SIBIE LTD Holding Group\nSibie Ltd is a healthcare group. We are an innovative company rapidly expanding our services to all of the UK, Europe, the USA, and the Gulf region. We are a preferred partner for several leading healthcare organisations due to the high quality of our products and services.\nRole Overview\nWe're looking for a results-driven Business Development Manager to lead our growth strategy within the pharmaceutical and digital healthcare services space, including our online pharmacy and telehealth services. This is a senior, target-carrying role: you'll own the full sales cycle for new business, build a strategic pipeline of clients and partners, and shape how we position and grow our service offering across markets. You will be selling services, not a physical product, so this role calls for strategic, consultative selling rather than transactional pitching.\n\nResponsibilities\n- Own and drive the end-to-end business development strategy, from lead generation to deal closure.\n- Identify and pursue new business opportunities with pharmaceutical manufacturers, distributors, healthcare providers and other healthcare organisations.\n- Build and manage a robust sales pipeline in the company CRM, forecasting accurately against revenue targets.\n- Lead contract negotiations and structure commercial agreements that align with company goals, working with legal and compliance teams.\n- Represent the company at industry conferences, trade shows and networking events to build market presence.\n- Work closely with leadership to define go-to-market strategy and identify priority markets and segments.\n- Monitor competitor activity, regulatory shifts and market trends, and ensure partnerships and promotional activity comply with healthcare advertising and data protection rules.\n- Report regularly on pipeline health, revenue performance and market insights.\n\nRequirements\n- 5+ years of experience in business development, sales or commercial leadership within the pharmaceutical, life sciences or healthcare services industry.\n- Strong understanding of pharmaceutical regulatory and market access environments, including UK bodies such as the MHRA and GPhC, healthcare and procurement frameworks such as the NHS, UAE regulatory authorities (e.g. MOHAP, DHA, DOH), and regional distribution and commercialisation models.\n- Demonstrated success navigating multi-market, cross-border sales, building trust and closing deals with stakeholders operating under different regulatory and commercial systems.\n- A track record of consistently meeting or exceeding revenue and growth targets.\n- Proven experience selling services or solutions (rather than physical products), with the ability to translate complex offerings into clear client value.\n- Strong commercial acumen, with experience structuring and negotiating high-value contracts.\n- Excellent leadership, communication and stakeholder management skills.\n- Strategic thinker who can also execute hands-on in a fast-moving environment.\n- Willingness to travel as needed for client meetings and industry events.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-10-02T12:02:09.364Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "on_site",
+  "fetched_at": "2027-01-01T13:27:30+00:00",
+  "query": "deals graduate",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 0.0,
+    "signals": [
+      "asset_and_development",
+      "-clinical"
+    ],
+    "evidence": [],
+    "blockers": [
+      "States ~5+ years' experience - he has placement-level experience"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "States ~5+ years' experience - he has placement-level experience",
+    "starts_now": true
+  }
+}
