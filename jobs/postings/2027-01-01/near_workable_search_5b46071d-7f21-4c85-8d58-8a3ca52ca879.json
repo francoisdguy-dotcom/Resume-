@@ -1,0 +1,37 @@
+{
+  "source": "workable_search",
+  "source_id": "5b46071d-7f21-4c85-8d58-8a3ca52ca879",
+  "title": "Microsoft Consultant",
+  "company": "Solirius Reply",
+  "url": "https://jobs.workable.com/view/cgH8qkzDmgz89LLHpBQRjR/hybrid-microsoft-consultant-in-london-at-solirius-reply",
+  "description": "About Us:\nSolirius Reply , part of the Reply Group , is a technology consultancy and digital transformation partner that helps organisations solve complex challenges through strategy, design, engineering, and delivery.\nWe work closely with our clients to deliver secure, accessible, user-focused services that evolve with their needs. By combining deep technical expertise with people-centred design, we create solutions that deliver meaningful, lasting impact.\nOur consultants partner directly with client teams, embedding into organisations to understand their goals, challenges, and users. This collaborative approach enables us to deliver tailored solutions that drive measurable outcomes across public and private sectors.\nPast and present clients include the Ministry of Justice, Department for Education, Ministry of Housing, Communities and Local Government, UEFA, International Olympic Committee, and Mercedes-Benz. Our services span the full digital delivery lifecycle, including architecture, engineering, delivery management, user-centred design, business analysis, data, DevOps, and AI.\nWe operate as a collaborative and inclusive organisation that empowers our people to take ownership, innovate, and develop their expertise. As an equal opportunities employer, we are committed to encouraging equality, diversity, and social mobility, while creating opportunities for our teams to work on meaningful projects that deliver lasting impact.\nAbout You:\nYou are a motivated and adaptable professional with a strong analytical mindset and a passion for using technology to solve real-world problems. You enjoy working in collaborative, agile teams and take pride in delivering high-quality solutions that make a tangible impact. With strong communication skills and a consultative approach, you’re comfortable engaging with clients, understanding their needs, and translating them into effective outcomes.\n\nThe Role\nWe are looking for a dynamic and experienced .NET Microsoft Consultant to join our team. The role will focus primarily on designing, developing, implementing, and supporting .NET-based applications and solutions, while also working across the wider Microsoft technology stack.\nThe ideal candidate will have strong hands-on .NET development experience, excellent problem-solving abilities, and the communication skills required to work directly with clients and business stakeholders. Experience with Microsoft 365, Power Platform, VBA, Crystal Reports, and Word macros will complement the core .NET skill set and enable the successful candidate to deliver broader business solutions.\n\nKey Responsibilities\n- Design, develop, test, implement, and maintain robust .NET applications and solutions.\n- Develop scalable and maintainable solutions using C#, .NET / .NET Core / .NET 6+ and related Microsoft technologies.\n- Analyse business and technical requirements and translate them into effective technical solutions.\n- Work with clients and stakeholders to understand requirements, provide technical guidance, and recommend appropriate solutions.\n- Troubleshoot, debug, and resolve application and integration issues.\n- Develop and integrate APIs and services with existing business applications and systems.\n- Contribute to application architecture, technical design, development standards, and best practices.\n- Perform code reviews and ensure solutions are secure, reliable, maintainable, and fit for purpose.\n- Work across the wider Microsoft ecosystem, including Microsoft 365 and Power Platform, where appropriate.\n- Develop automation and business solutions using VBA, particularly within Microsoft Excel and Word.\n- Create, maintain, and enhance Word macros to automate document production and business processes.\n- Develop and maintain business reports using Crystal Reports where required.\n- Identify opportunities to improve existing applications, processes, and systems through modern Microsoft technologies.\n- Produce technical documentation and support knowledge transfer to clients and internal teams.\n- Manage multiple projects or workstreams while maintaining a high standard of delivery.\n- Keep up to date with developments in the .NET and Microsoft technology ecosystem.\n\nKey Skills\n- Strong commercial experience with C# and .NET.\n- Experience developing applications using ASP.NET / ASP.NET Core.\n- Good understanding of object-oriented programming and software development principles.\n- Experience developing and consuming REST APIs / web services.\n- Strong understanding of software development lifecycle and coding best practices.\n- Experience working with relational databases such as SQL Server.\n- Ability to troubleshoot, debug, optimise, and maintain existing .NET applications.\n- Experience with source control such as Git.\n- Understanding of application architecture, integration, security, and performance.\n- Good experience with Microsoft 365 (M365).\n- Experience with Microsoft Power Platform, particularly Power Apps and Power Automate.\n- Experience developing VBA solutions, particularly Excel automation.\n- Experience or familiarity with Microsoft Word macros and document automation.\n- Familiarity with Microsoft Azure and cloud-based solutions would be advantageous.\n\nDesirable Skills\n- Experience with Crystal Reports, including report design, development, maintenance, and troubleshooting.\n- Experience creating and maintaining Microsoft Word macros using VBA.\n- Experience with Excel VBA and Office automation.\n- Experience with Azure / Azure DevOps.\n- Experience with Entity Framework / Entity Framework Core.\n- Knowledge of JavaScript, TypeScript, HTML, and CSS.\n- Experience with CI/CD and automated deployment pipelines.\n- Experience with Power BI, Dataverse, SharePoint, or Teams.\n- Microsoft certifications.\n- Previous experience in a client-facing consultancy environment.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-10-07T11:41:10.088Z",
+  "closes": null,
+  "employment_type": "",
+  "workplace": "hybrid",
+  "fetched_at": "2027-01-01T07:21:49+00:00",
+  "query": "development manager real estate",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 1.0,
+    "signals": [
+      "real_estate"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Title names no role in his field, so the body's matches read as coincidence (it would otherwise have scored 1.0)",
+    "starts_now": true
+  }
+}
