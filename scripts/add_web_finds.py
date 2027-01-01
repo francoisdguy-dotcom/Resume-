@@ -884,7 +884,7 @@ FINDS = {
          "as the place, so check there is a London seat. The dates were not seen, and a summer internship would likely fall inside the LSE year. "
          "The posting could not be opened from here.",
          "https://bgf.breezy.hr/p/f73778c7640701-summer-internship-2027",
-         "Growth investing. Takes final-year students. Check it is in London.", "Internship"),
+         "Growth investing. Takes final-year students. Check it is in London.", "Internship", None),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
@@ -906,11 +906,12 @@ def main():
     for row in rows:
         company, role, area, closes, note, link, why = row[:7]
         emp_type = row[7] if len(row) > 7 else "Graduate programme"
+        city = row[8] if len(row) > 8 else "London"  # None when the posting names no city
         sid = slug(company) + ":" + slug(role)
         rec = {
             "source": "web_search", "source_id": sid, "title": role, "company": company, "url": link,
             "description": f"{company} - {role}. Found by the daily web search on {args.day}. {note}",
-            "city": "London", "region": None, "country": "United Kingdom", "posted": None,
+            "city": city, "region": None, "country": "United Kingdom", "posted": None,
             "closes": closes or None, "employment_type": emp_type, "workplace": None,
             "fetched_at": now, "query": None, "extra": {"from": f"daily web search, {args.day}"},
             "assessment": {
