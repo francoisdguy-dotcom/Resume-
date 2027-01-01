@@ -885,6 +885,21 @@ FINDS = {
          "The posting could not be opened from here.",
          "https://bgf.breezy.hr/p/f73778c7640701-summer-internship-2027",
          "Growth investing. Takes final-year students. Check it is in London.", "Internship", None),
+        # 19:12 London run: both seen only in search results of the firms' own pages; the sites are blocked from here.
+        ("RBC Capital Markets", "2027 Summer Analyst - Real Estate Capital Partners (London)", "real_estate", "",
+         "Summer internship in London with RBC's real estate team, about nine weeks per one guide. RBC's own programmes page, seen in search "
+         "results on 1 January 2027, lists it under 'Open for Application' for penultimate or final year students. But one tracker says it "
+         "closed on 18 November 2026, so check it is still open. RBC lets you apply for only one programme per intake year. It would fall "
+         "inside the LSE year. The page could not be opened from here; the link is RBC's programmes page, so look for the role there.",
+         "https://www.rbccm.com/en/careers/programs",
+         "Real estate team, takes final-year students. Check it is still open.", "Internship"),
+        ("Baird", "Off-Cycle Intern Analyst Programme - M&A (London), July to December", "banking", "",
+         "Six-month paid investment banking internship in London. Baird's own Europe internships page, seen in search results on 1 January "
+         "2027, offers January to June or July to December, for penultimate and final year bachelor's or master's students, and says "
+         "applications open in winter 2027. No live posting for July to December 2027 was found, so it may not have opened yet. July and "
+         "August overlap the end of the LSE year. The page could not be opened from here.",
+         "https://www.bairdcareers.com/internships/global-investment-banking-intern-programme-europe/",
+         "M&A, six months from July. Takes master's students. May not be open yet.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,

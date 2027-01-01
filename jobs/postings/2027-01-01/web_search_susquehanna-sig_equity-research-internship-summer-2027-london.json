@@ -1,37 +1,37 @@
 {
-  "source": "web_search",
-  "source_id": "susquehanna-sig:equity-research-internship-summer-2027-london",
-  "title": "Equity Research Internship - Summer 2027 (London)",
-  "company": "Susquehanna (SIG)",
-  "url": "https://careers.sig.com/jobs/11085?lang=en-us",
-  "description": "Susquehanna (SIG) - Equity Research Internship - Summer 2027 (London). Found by the daily web search on 2027-01-01. Ten weeks from late June to late August 2027 with a trading desk in London, following a group of stocks for the traders who use the analysis. SIG's own posting (job 11085), seen in search results on 1 January 2027, says it is open to people graduating in 2027 or 2028, and that interns can be invited onto its equity research graduate programme in January or August 2028. Applicants are reviewed as they come in. One tracker says applications closed on 29 November 2026, so check it is still open. The dates fall inside the LSE year. The posting could not be opened from here.",
-  "city": "London",
-  "region": null,
-  "country": "United Kingdom",
-  "posted": null,
-  "closes": null,
-  "employment_type": "Internship",
-  "workplace": null,
-  "fetched_at": "2027-01-01T07:19:09+00:00",
-  "query": null,
-  "extra": {
-    "from": "daily web search, 2027-01-01"
-  },
-  "assessment": {
-    "score": 6.1,
-    "signals": [
-      "finance"
-    ],
-    "evidence": [],
-    "blockers": [],
-    "target": "off-cycle-internship",
-    "cv_track": "lending",
-    "notes": [
-      "Finance, not real estate (markets, research)"
-    ],
-    "verdict": "shortlist",
-    "flag_reason": "",
-    "starts_now": false
-  },
-  "why": "Takes 2027 graduates and can lead to a graduate job. Check it is open."
+ "source": "web_search",
+ "source_id": "susquehanna-sig:equity-research-internship-summer-2027-london",
+ "title": "Equity Research Internship - Summer 2027 (London)",
+ "company": "Susquehanna (SIG)",
+ "url": "https://careers.sig.com/jobs/11085?lang=en-us",
+ "description": "Susquehanna (SIG) - Equity Research Internship - Summer 2027 (London). Found by the daily web search on 2027-01-01. Ten weeks from late June to late August 2027 with a trading desk in London, following a group of stocks for the traders who use the analysis. SIG's own posting (job 11085), seen in search results on 1 January 2027, says it is open to people graduating in 2027 or 2028, and that interns can be invited onto its equity research graduate programme in January or August 2028. Applicants are reviewed as they come in. One tracker says applications closed on 29 November 2026, so check it is still open. The dates fall inside the LSE year. The posting could not be opened from here.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2027-01-01T19:19:49+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2027-01-01"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Ten weeks from late June to late August 2027 with a trading desk in London, following a group of stocks for the traders who use the analysis. SIG's own posting (job 11085), seen in search results on 1 January 2027, says it is open to people graduating in 2027 or 2028, and that interns can be invited onto its equity research graduate programme in January or August 2028. Applicants are reviewed as they come in. One tracker says applications closed on 29 November 2026, so check it is still open. The dates fall inside the LSE year. The posting could not be opened from here."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Takes 2027 graduates and can lead to a graduate job. Check it is open."
 }

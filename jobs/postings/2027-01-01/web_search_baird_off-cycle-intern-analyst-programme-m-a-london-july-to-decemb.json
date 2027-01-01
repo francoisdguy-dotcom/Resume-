@@ -1,0 +1,37 @@
+{
+ "source": "web_search",
+ "source_id": "baird:off-cycle-intern-analyst-programme-m-a-london-july-to-decemb",
+ "title": "Off-Cycle Intern Analyst Programme - M&A (London), July to December",
+ "company": "Baird",
+ "url": "https://www.bairdcareers.com/internships/global-investment-banking-intern-programme-europe/",
+ "description": "Baird - Off-Cycle Intern Analyst Programme - M&A (London), July to December. Found by the daily web search on 2027-01-01. Six-month paid investment banking internship in London. Baird's own Europe internships page, seen in search results on 1 January 2027, offers January to June or July to December, for penultimate and final year bachelor's or master's students, and says applications open in winter 2027. No live posting for July to December 2027 was found, so it may not have opened yet. July and August overlap the end of the LSE year. The page could not be opened from here.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2027-01-01T19:19:49+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2027-01-01"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "banking"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Six-month paid investment banking internship in London. Baird's own Europe internships page, seen in search results on 1 January 2027, offers January to June or July to December, for penultimate and final year bachelor's or master's students, and says applications open in winter 2027. No live posting for July to December 2027 was found, so it may not have opened yet. July and August overlap the end of the LSE year. The page could not be opened from here."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "M&A, six months from July. Takes master's students. May not be open yet."
+}

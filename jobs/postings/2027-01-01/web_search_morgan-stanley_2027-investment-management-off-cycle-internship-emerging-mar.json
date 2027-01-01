@@ -1,38 +1,37 @@
 {
-  "source": "web_search",
-  "source_id": "morgan-stanley:2027-investment-management-off-cycle-internship-emerging-mar",
-  "title": "2027 Investment Management Off-Cycle Internship - Emerging Markets Debt (London)",
-  "company": "Morgan Stanley",
-  "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22340-2027-Investment-Management-Off-cycle-Internship-Emerging-Markets-Debt-London/en-GB",
-  "description": "Morgan Stanley - 2027 Investment Management Off-Cycle Internship - Emerging Markets Debt (London). Found by the daily web search on 2027-01-01. Twelve months with the team that invests in emerging market bonds, in London, for recent graduates who have done an internship. Copies of the advert say January 2027 or the first quarter of 2027 for the start, so it clashes with the LSE year. They ask for a degree with strong grades, prefer a master's, and list Python. Morgan Stanley's own posting (22340) is in search results, with no clear closing date. The page could not be opened from here, so check it is still open.",
-  "city": "London",
-  "region": null,
-  "country": "United Kingdom",
-  "posted": null,
-  "closes": null,
-  "employment_type": "Internship",
-  "workplace": null,
-  "fetched_at": "2027-01-01T07:19:09+00:00",
-  "query": null,
-  "extra": {
-    "from": "daily web search, 2027-01-01"
-  },
-  "assessment": {
-    "score": 7.0,
-    "signals": [
-      "lending",
-      "finance"
-    ],
-    "evidence": [],
-    "blockers": [],
-    "target": "off-cycle-internship",
-    "cv_track": "lending",
-    "notes": [
-      "Finance, not real estate (asset management)"
-    ],
-    "verdict": "shortlist",
-    "flag_reason": "",
-    "starts_now": false
-  },
-  "why": "Bond investing, 12 months from early 2027. Clashes with LSE."
+ "source": "web_search",
+ "source_id": "morgan-stanley:2027-investment-management-off-cycle-internship-emerging-mar",
+ "title": "2027 Investment Management Off-Cycle Internship - Emerging Markets Debt (London)",
+ "company": "Morgan Stanley",
+ "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22340-2027-Investment-Management-Off-cycle-Internship-Emerging-Markets-Debt-London/en-GB",
+ "description": "Morgan Stanley - 2027 Investment Management Off-Cycle Internship - Emerging Markets Debt (London). Found by the daily web search on 2027-01-01. Twelve months with the team that invests in emerging market bonds, in London, for recent graduates who have done an internship. Copies of the advert say January 2027 or the first quarter of 2027 for the start, so it clashes with the LSE year. They ask for a degree with strong grades, prefer a master's, and list Python. Morgan Stanley's own posting (22340) is in search results, with no clear closing date. The page could not be opened from here, so check it is still open.",
+ "city": "London",
+ "region": null,
+ "country": "United Kingdom",
+ "posted": null,
+ "closes": null,
+ "employment_type": "Internship",
+ "workplace": null,
+ "fetched_at": "2027-01-01T19:19:49+00:00",
+ "query": null,
+ "extra": {
+  "from": "daily web search, 2027-01-01"
+ },
+ "assessment": {
+  "score": 5.8,
+  "signals": [
+   "investing"
+  ],
+  "evidence": [],
+  "blockers": [],
+  "target": "off-cycle-internship",
+  "cv_track": "lending",
+  "notes": [
+   "Twelve months with the team that invests in emerging market bonds, in London, for recent graduates who have done an internship. Copies of the advert say January 2027 or the first quarter of 2027 for the start, so it clashes with the LSE year. They ask for a degree with strong grades, prefer a master's, and list Python. Morgan Stanley's own posting (22340) is in search results, with no clear closing date. The page could not be opened from here, so check it is still open."
+  ],
+  "verdict": "shortlist",
+  "flag_reason": "",
+  "starts_now": false
+ },
+ "why": "Bond investing, 12 months from early 2027. Clashes with LSE."
 }
