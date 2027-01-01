@@ -876,6 +876,15 @@ FINDS = {
          "clear closing date. The page could not be opened from here, so check it is still open.",
          "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22340-2027-Investment-Management-Off-cycle-Internship-Emerging-Markets-Debt-London/en-GB",
          "Bond investing, 12 months from early 2027. Clashes with LSE.", "Internship"),
+        # 13:12 London run: BGF's own Breezy posting seen in search results; its site is blocked from here.
+        ("BGF", "Summer Internship 2027 (UK)", "investing", "",
+         "Summer internship at BGF, which buys minority stakes in growing UK and Irish companies. BGF's own posting, seen in search results on "
+         "1 January 2027, is open to students in their final or penultimate year, from any degree, with no grade or work experience needed. A tracker "
+         "shows it opened on 23 December 2026 with applications read as they come in and no closing date. The posting gives only the United Kingdom "
+         "as the place, so check there is a London seat. The dates were not seen, and a summer internship would likely fall inside the LSE year. "
+         "The posting could not be opened from here.",
+         "https://bgf.breezy.hr/p/f73778c7640701-summer-internship-2027",
+         "Growth investing. Takes final-year students. Check it is in London.", "Internship"),
     ],
 }
 AREA_SCORE = {"real_estate": 6.4, "credit": 6.2, "investing": 5.8, "banking": 5.8,
