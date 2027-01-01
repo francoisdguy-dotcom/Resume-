@@ -1,0 +1,41 @@
+{
+  "source": "workable_search",
+  "source_id": "b4ef3c88-c4a5-4a33-ae0f-b133bf9d0262",
+  "title": "Programme Manager - Munitions",
+  "company": "Onodrim Industries",
+  "url": "https://jobs.workable.com/view/okSoDZenKxwLr2PZuiXnzd/programme-manager---munitions-in-london-at-onodrim-industries",
+  "description": "About the role\nOnodrim is building Europe's largest defence and industrial platform. We acquire specialist manufacturers in critical defence and dual-use supply chains, then invest behind their growth with capital, technology and operating know-how.\nDemand for artillery ammunition, guided and loitering munitions, warheads and the energetic materials underneath them has outrun what Europe can produce, and the bottlenecks sit deep in the supply chain. The Programme Manager for Munitions runs the programmes that turn that intent into delivered capability. You'll be assigned to specific programmes – a capacity build-out at a portfolio company, a qualification campaign, a joint development with a partner or a research institute, a supply-chain integration – and own them from scope to acceptance.\nIn this role you'll need enough depth in warheads, energetic materials or munitions production to understand the key supply-chain bottlenecks in production and inform the direction of investment; enough programme discipline to keep budget, timeline, suppliers, authorities and customers aligned when all of them are moving; and the instinct to treat explosive safety and licensing as part of the plan, not something that happens to it. You'll spend time on plant floors, at test ranges and at partner sites, not only in meetings.\nWhat you'll do\n- Run the programme. Own scope, plan, budget, risk register and schedule for each programme you're assigned; report status weekly in numbers, escalate early, and land it.\n- Write the requirement. Turn a customer need, a capacity gap or a strategic decision into a requirement, a qualification plan and acceptance criteria – performance, safety, rate, cost – that engineers can build to and authorities can sign off.\n- Manage the parties. Coordinate plants, raw-material and component suppliers, test authorities, research institutes, partner companies and portfolio-company teams; negotiate statements of work, hold them to milestones and resolve conflicts.\n- Judge the engineering. Chair design and process reviews, read test, qualification and safety data, challenge formulation, filling and assembly choices, and decide when something is good enough to proceed.\n- Run the qualification and trials. Plan and execute safety testing, qualification campaigns and firing trials with the relevant national and NATO authorities, and turn the results into decisions.\n- Hold the safety and compliance bar. Make explosive safety, hazard classification, licensing, storage, transport and export control part of every plan and every review on your programme.\n- Support the deal team. Contribute the munitions-domain view to technical and operational diligence of acquisition targets and partnerships: what they can actually make, safely and repeatably, and what it would take to scale it.\n- Bridge to the portfolio. Take programme outcomes into the companies we own – a product to industrialise, a line to bring up, a process to fix – and work with their teams and our Forward Deployed Operators to make it stick.\n- Feed the strategy. Bring what you learn on the programme – technology, suppliers, customers, competitors, raw-material risk – back to the leadership team to shape what Onodrim invests in next.\n\nWhat you'll bring\n- A degree in chemistry, chemical engineering, mechanical or aerospace engineering, physics or a closely related discipline.\n- 5+ years in munitions field bringing deep understanding of the market as well as warhead designs, energetic materials or munitions production, ideally, including at least 3 years hands-on as an engineer before moving into programme or product responsibility.\n- At least 2 years running programmes or projects with real ownership: budget, schedule, suppliers, authorities and a customer who signs off.\n- Working knowledge of energetic materials and their industrial base – secondary explosives, PBX and melt-cast fills, propellants, components – and where European supply is concentrated or fragile.\n- Familiarity with munitions qualification and safety frameworks, hazard classification and national explosives licensing, and experience working with the authorities that administer them.\n- Experience with test-range trials or qualification campaigns, ideally with a defence customer or national test authority.\n- Comfort managing external partners – plants, suppliers, institutes, subcontractors – and holding them to commitments.\n- Structured, numbers-driven working style: risk registers, test plans and status reports that someone can act on.\n- Clear, direct communication in English, written and spoken, with engineers, plant managers, authorities and customers alike.\n- Willingness to travel extensively across Europe – plants, test ranges, partners, portfolio companies.\n- Right to work in Switzerland or the EU, and eligibility for a national security clearance in at least one of our operating countries.\nNice to have\n- We operate our business in English; knowledge of a European language other than English is beneficial.\n- Military service in an ammunition technical, EOD, artillery or ordnance role, or time as a user of the systems you'd be working on.\n- An existing clearance.\n- Experience with drone and loitering-munition payloads, low-cost effectors for counter-UAS, or guided-munition integration.\n- Experience bringing a filling line, energetics process or munitions production line up to rate, or working alongside a manufacturer that did.\n- Experience on the supplier side of a prime, NSPA or national procurement – proposal, qualification, framework contracts.\n- Exposure to export control (EU dual-use, ITAR/EAR) and classified-programme handling.\n- Experience in a start-up or small team where you did whatever the programme needed.",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "posted": "2026-11-09T05:21:12.862Z",
+  "closes": null,
+  "employment_type": "Full-time",
+  "workplace": "on_site",
+  "fetched_at": "2027-01-01T19:18:43+00:00",
+  "query": "investment agency surveyor",
+  "extra": {
+    "geo_weight": 1.0
+  },
+  "assessment": {
+    "score": 0.5,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [
+      "Requires security clearance or a licence not in the fact bank"
+    ],
+    "target": "experienced-or-unclear",
+    "cv_track": "lending",
+    "notes": [
+      "Title names no role in his field - body matches alone did not promote it",
+      "Title suggests a step above entry level - a stretch, not a bar",
+      "Finance, not real estate (deals and restructuring)",
+      "Reads as a full-time role starting now - the MSc runs to 31 August 2027"
+    ],
+    "verdict": "flagged",
+    "flag_reason": "Requires security clearance or a licence not in the fact bank",
+    "starts_now": true
+  }
+}

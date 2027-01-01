@@ -1,37 +1,37 @@
 {
- "source": "web_search",
- "source_id": "rbc-capital-markets:2027-summer-analyst-real-estate-capital-partners-london",
- "title": "2027 Summer Analyst - Real Estate Capital Partners (London)",
- "company": "RBC Capital Markets",
- "url": "https://www.rbccm.com/en/careers/programs",
- "description": "RBC Capital Markets - 2027 Summer Analyst - Real Estate Capital Partners (London). Found by the daily web search on 2027-01-01. Summer internship in London with RBC's real estate team, about nine weeks per one guide. RBC's own programmes page, seen in search results on 1 January 2027, lists it under 'Open for Application' for penultimate or final year students. But one tracker says it closed on 18 November 2026, so check it is still open. RBC lets you apply for only one programme per intake year. It would fall inside the LSE year. The page could not be opened from here; the link is RBC's programmes page, so look for the role there.",
- "city": "London",
- "region": null,
- "country": "United Kingdom",
- "posted": null,
- "closes": null,
- "employment_type": "Internship",
- "workplace": null,
- "fetched_at": "2027-01-01T19:19:49+00:00",
- "query": null,
- "extra": {
-  "from": "daily web search, 2027-01-01"
- },
- "assessment": {
-  "score": 6.4,
-  "signals": [
-   "real_estate"
-  ],
-  "evidence": [],
-  "blockers": [],
-  "target": "off-cycle-internship",
-  "cv_track": "lending",
-  "notes": [
-   "Summer internship in London with RBC's real estate team, about nine weeks per one guide. RBC's own programmes page, seen in search results on 1 January 2027, lists it under 'Open for Application' for penultimate or final year students. But one tracker says it closed on 18 November 2026, so check it is still open. RBC lets you apply for only one programme per intake year. It would fall inside the LSE year. The page could not be opened from here; the link is RBC's programmes page, so look for the role there."
-  ],
-  "verdict": "shortlist",
-  "flag_reason": "",
-  "starts_now": false
- },
- "why": "Real estate team, takes final-year students. Check it is still open."
+  "source": "web_search",
+  "source_id": "rbc-capital-markets:2027-summer-analyst-real-estate-capital-partners-london",
+  "title": "2027 Summer Analyst - Real Estate Capital Partners (London)",
+  "company": "RBC Capital Markets",
+  "url": "https://www.rbccm.com/en/careers/programs",
+  "description": "RBC Capital Markets - 2027 Summer Analyst - Real Estate Capital Partners (London). Found by the daily web search on 2027-01-01. Summer internship in London with RBC's real estate team, about nine weeks per one guide. RBC's own programmes page, seen in search results on 1 January 2027, lists it under 'Open for Application' for penultimate or final year students. But one tracker says it closed on 18 November 2026, so check it is still open. RBC lets you apply for only one programme per intake year. It would fall inside the LSE year. The page could not be opened from here; the link is RBC's programmes page, so look for the role there.",
+  "city": "London",
+  "region": null,
+  "country": "United Kingdom",
+  "posted": null,
+  "closes": null,
+  "employment_type": "Internship",
+  "workplace": null,
+  "fetched_at": "2027-01-01T19:19:49+00:00",
+  "query": null,
+  "extra": {
+    "from": "daily web search, 2027-01-01"
+  },
+  "assessment": {
+    "score": 7.0,
+    "signals": [
+      "real_estate",
+      "investment_transactions",
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [],
+    "verdict": "shortlist",
+    "flag_reason": "",
+    "starts_now": false
+  },
+  "why": "Real estate team, takes final-year students. Check it is still open."
 }

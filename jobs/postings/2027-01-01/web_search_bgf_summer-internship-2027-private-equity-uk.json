@@ -1,37 +1,37 @@
 {
- "source": "web_search",
- "source_id": "bgf:summer-internship-2027-private-equity-uk",
- "title": "Summer Internship 2027 - Private Equity (UK)",
- "company": "BGF",
- "url": "https://bgf.breezy.hr/p/f73778c7640701-summer-internship-2027",
- "description": "BGF - Summer Internship 2027 - Private Equity (UK). Found by the daily web search on 2027-01-01. Summer internship at BGF, a private equity investor that puts growth capital into small and mid-sized UK and Irish companies. BGF's own posting, seen in search results on 1 January 2027, is open to students in their final or penultimate year, from any degree, with no grade or work experience needed. A tracker shows it opened on 23 December 2026 with applications read as they come in and no closing date. The posting gives only the United Kingdom as the place, so check there is a London seat. The dates were not seen, and a summer internship would likely fall inside the LSE year. The posting could not be opened from here.",
- "city": null,
- "region": null,
- "country": "United Kingdom",
- "posted": null,
- "closes": null,
- "employment_type": "Internship",
- "workplace": null,
- "fetched_at": "2027-01-01T19:19:49+00:00",
- "query": null,
- "extra": {
-  "from": "daily web search, 2027-01-01"
- },
- "assessment": {
-  "score": 5.8,
-  "signals": [
-   "investing"
-  ],
-  "evidence": [],
-  "blockers": [],
-  "target": "off-cycle-internship",
-  "cv_track": "lending",
-  "notes": [
-   "Summer internship at BGF, a private equity investor that puts growth capital into small and mid-sized UK and Irish companies. BGF's own posting, seen in search results on 1 January 2027, is open to students in their final or penultimate year, from any degree, with no grade or work experience needed. A tracker shows it opened on 23 December 2026 with applications read as they come in and no closing date. The posting gives only the United Kingdom as the place, so check there is a London seat. The dates were not seen, and a summer internship would likely fall inside the LSE year. The posting could not be opened from here."
-  ],
-  "verdict": "shortlist",
-  "flag_reason": "",
-  "starts_now": false
- },
- "why": "Growth investing. Takes final-year students. Check it is in London."
+  "source": "web_search",
+  "source_id": "bgf:summer-internship-2027-private-equity-uk",
+  "title": "Summer Internship 2027 - Private Equity (UK)",
+  "company": "BGF",
+  "url": "https://bgf.breezy.hr/p/f73778c7640701-summer-internship-2027",
+  "description": "BGF - Summer Internship 2027 - Private Equity (UK). Found by the daily web search on 2027-01-01. Summer internship at BGF, a private equity investor that puts growth capital into small and mid-sized UK and Irish companies. BGF's own posting, seen in search results on 1 January 2027, is open to students in their final or penultimate year, from any degree, with no grade or work experience needed. A tracker shows it opened on 23 December 2026 with applications read as they come in and no closing date. The posting gives only the United Kingdom as the place, so check there is a London seat. The dates were not seen, and a summer internship would likely fall inside the LSE year. The posting could not be opened from here.",
+  "city": null,
+  "region": null,
+  "country": "United Kingdom",
+  "posted": null,
+  "closes": null,
+  "employment_type": "Internship",
+  "workplace": null,
+  "fetched_at": "2027-01-01T19:19:49+00:00",
+  "query": null,
+  "extra": {
+    "from": "daily web search, 2027-01-01"
+  },
+  "assessment": {
+    "score": 5.79,
+    "signals": [
+      "finance"
+    ],
+    "evidence": [],
+    "blockers": [],
+    "target": "off-cycle-internship",
+    "cv_track": "lending",
+    "notes": [
+      "Finance, not real estate (private equity)"
+    ],
+    "verdict": "shortlist",
+    "flag_reason": "",
+    "starts_now": false
+  },
+  "why": "Growth investing. Takes final-year students. Check it is in London."
 }
